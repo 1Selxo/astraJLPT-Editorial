@@ -1,0 +1,319 @@
+{
+  "unit": "N1_12_2026",
+  "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+  "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+  "method": "Read the visible character rows across each question and matching Facebook image, including the areas above characters, notes and notice cells. Distinguish headword underlines and the individual STAR marks from furigana. Gokakuya blanket inline readings were inspected separately.",
+  "source_groups": 0,
+  "question_pages": [
+    {
+      "physical_page": 2,
+      "facebook_image": "2.jpg",
+      "facebook_sha256": "80c9e8a0aae4d4651901b1423dfd2b46c1016d41fcc9b51a47167b1b51a5c306",
+      "items_and_headings": [
+        "vocab-s01",
+        "vocab-q001",
+        "vocab-q002",
+        "vocab-q003",
+        "vocab-q004",
+        "vocab-q005",
+        "vocab-q006"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 3,
+      "facebook_image": "3.jpg",
+      "facebook_sha256": "6c54b62d7a434412f350479945e72c0c1cbc5c4356ce4b6328f9067eb341d545",
+      "items_and_headings": [
+        "vocab-s02",
+        "vocab-q007",
+        "vocab-q008",
+        "vocab-q009",
+        "vocab-q010",
+        "vocab-q011",
+        "vocab-q012",
+        "vocab-q013"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 4,
+      "facebook_image": "4.jpg",
+      "facebook_sha256": "e654fbf6aadea3272b566a0ee929f4a33b4fe39730ba80b044a00319a4dcf72b",
+      "items_and_headings": [
+        "vocab-s03",
+        "vocab-q014",
+        "vocab-q015",
+        "vocab-q016",
+        "vocab-q017",
+        "vocab-q018",
+        "vocab-q019"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 5,
+      "facebook_image": "5.jpg",
+      "facebook_sha256": "141c50e8fd613e41d18889bfdb886630d871e681bd27767c74d712be0d5ba0b8",
+      "items_and_headings": [
+        "vocab-s04",
+        "vocab-q020",
+        "vocab-q021",
+        "vocab-q022",
+        "vocab-q023"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 6,
+      "facebook_image": "6.jpg",
+      "facebook_sha256": "c52297d2a2c669313e34437b439a763ec65bcf331f1b7053e6d116b0a90aff52",
+      "items_and_headings": [
+        "vocab-q024",
+        "vocab-q025"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 7,
+      "facebook_image": "7.jpg",
+      "facebook_sha256": "fde4358d17fb64b559168b538fccb22e4ca905b6e5c732db6ce3819b97b5c9d5",
+      "items_and_headings": [
+        "vocab-s05",
+        "vocab-q026",
+        "vocab-q027",
+        "vocab-q028",
+        "vocab-q029",
+        "vocab-q030"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 8,
+      "facebook_image": "8.jpg",
+      "facebook_sha256": "27d8d4208812b29dcccb4af2dc24b81ae69f74fb6f1ba9625fc199f1f909b13f",
+      "items_and_headings": [
+        "vocab-q031",
+        "vocab-q032",
+        "vocab-q033",
+        "vocab-q034",
+        "vocab-q035"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 9,
+      "facebook_image": "9.jpg",
+      "facebook_sha256": "1462d161dffa3132cfc2cf7a4c963683b3b559731e97a4bc68595ab90b369597",
+      "items_and_headings": [
+        "vocab-s06",
+        "vocab-q036",
+        "vocab-q037",
+        "vocab-q038",
+        "vocab-q039",
+        "vocab-q040"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 10,
+      "facebook_image": "10.jpg",
+      "facebook_sha256": "69bb59773ab99eea6d9a98319775958b0308a1e97e4bfaa03eebf6624eef7bb2",
+      "items_and_headings": [
+        "vocab-s07",
+        "vocab-b001"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 11,
+      "facebook_image": "11.jpg",
+      "facebook_sha256": "55c3131661e1be09d30d5f3ff886fc22a7f38531dc1b6c8445a85007e58a207f",
+      "items_and_headings": [
+        "vocab-q041",
+        "vocab-q042",
+        "vocab-q043",
+        "vocab-q044"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 12,
+      "facebook_image": "12.jpg",
+      "facebook_sha256": "14cc05f563a6ed608938e24ea3cf913f08c5382fa176a2c76b134de1dd41dc65",
+      "items_and_headings": [
+        "reading-s08",
+        "reading-b001",
+        "reading-q045",
+        "reading-b002",
+        "reading-q046"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 13,
+      "facebook_image": "13.jpg",
+      "facebook_sha256": "fa06190291a0e23fb20d6b54b76ffa047b354c0ae3b6098eaa90f461d4e9c789",
+      "items_and_headings": [
+        "reading-b003",
+        "reading-q047",
+        "reading-b004",
+        "reading-q048"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 14,
+      "facebook_image": "14.jpg",
+      "facebook_sha256": "aa44354ae529791746d2458161fc21ed1a772f4b21179975416a0aee3bc661f4",
+      "items_and_headings": [
+        "reading-s09",
+        "reading-b005",
+        "reading-q049",
+        "reading-q050"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 15,
+      "facebook_image": "15.jpg",
+      "facebook_sha256": "8b305a2b367faf015bbbdca5cd989864cc97ed418e99177a2a5d4bf502f9abea",
+      "items_and_headings": [
+        "reading-b006",
+        "reading-q051",
+        "reading-q052"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 16,
+      "facebook_image": "16.jpg",
+      "facebook_sha256": "90e961c860382f75b171c4024c8e75c242d11aedc7c57689fae3c8da68c182f5",
+      "items_and_headings": [
+        "reading-b007",
+        "reading-q053",
+        "reading-q054"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 17,
+      "facebook_image": "17.jpg",
+      "facebook_sha256": "5b6ae4efe8111f7e6c0e9ef6ad46ddc60b5a4eff91fe1c412c50efce7997a513",
+      "items_and_headings": [
+        "reading-b008",
+        "reading-q055",
+        "reading-q056"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 18,
+      "facebook_image": "18.jpg",
+      "facebook_sha256": "34dcda52c38f66aec9f7d949ff5b0516ccb05acf94e979cd2496d205f1e36506",
+      "items_and_headings": [
+        "reading-s10",
+        "reading-b009"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 19,
+      "facebook_image": "19.jpg",
+      "facebook_sha256": "957519c543a2075f39ad7eb5777907eb3b14db5ef48a804ca18f0abf2c16afc0",
+      "items_and_headings": [
+        "reading-q057",
+        "reading-q058",
+        "reading-q059"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 20,
+      "facebook_image": "20.jpg",
+      "facebook_sha256": "8b0374dace5907189d036a912753fc0bf1a5edf67f7525bcfcb035bf29554b38",
+      "items_and_headings": [
+        "reading-s11",
+        "reading-b010",
+        "reading-b011"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 21,
+      "facebook_image": "21.jpg",
+      "facebook_sha256": "64d244e823b67acfb7ad3bf1e9c3fa5e53148800642fe01f541a384bf46a827c",
+      "items_and_headings": [
+        "reading-q060",
+        "reading-q061"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 22,
+      "facebook_image": "22.jpg",
+      "facebook_sha256": "8c4fb09491935ee36cb496fbf9d975fc0f427e3c1814361c52dd5c3bbc0282b0",
+      "items_and_headings": [
+        "reading-s12",
+        "reading-b012"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 23,
+      "facebook_image": "23.jpg",
+      "facebook_sha256": "4ea7f9783546acbd644093d6cc56e1a073438f5bf8a3699a59743d40a6c38ad7",
+      "items_and_headings": [
+        "reading-q062",
+        "reading-q063",
+        "reading-q064"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 24,
+      "facebook_image": "24.jpg",
+      "facebook_sha256": "763cb0acfd00486aea3a1718e5451f98b4d225c127938179d48bc0c5052cc000",
+      "items_and_headings": [
+        "reading-s13",
+        "reading-q065",
+        "reading-q066"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    },
+    {
+      "physical_page": 25,
+      "facebook_image": "25.jpg",
+      "facebook_sha256": "1de188450e84487cd36d0f9997ca545e94691b8233c515d6afab80701d643eec",
+      "items_and_headings": [
+        "reading-b013"
+      ],
+      "visually_observed_ruby": [],
+      "scope": "Headings, scored material, options, rubrics, passages, glossary and notice where present."
+    }
+  ],
+  "exclusions": "Administrative cover and score metadata are outside the restored-body occurrence inventory."
+}

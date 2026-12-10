@@ -55,17 +55,21 @@ def parts(node, binding):
     return lines
 
 
+def columns(line, row):
+    text = row['label'] + row['separator'] + row['value']
+    if Projection({'html': line}).text != text:raise ValueError('Email metadata line changed')
+    split = len(row['label']); end = split + len(row['separator'])
+    return [slice_inline(line,a,b) for a,b in [(0,split),(split,end),(end,len(text))]]
+
+
 def render(conv, node, binding):
-    lines = parts(node, binding)
     width = binding.get('width_fraction', 1); padding = binding.get('padding_pt', 8)
     metadata = binding.get('metadata_columns', {})
     rows = {r['line']: r for r in metadata.get('rows', [])}
     rendered = []
-    for index, line in enumerate(lines):
+    for index, line in enumerate(parts(node, binding)):
         if index in rows:
-            row = rows[index]; split = len(row['label']); end = split + len(row['separator'])
-            pieces = [slice_inline(line, a, b) for a, b in [(0, split), (split, end), (end, len(binding['lines'][index]))]]
-            label, colon, value = [conv.value({'html': part}, 'option') for part in pieces]
+            label, colon, value = [conv.value({'html': part}, 'option') for part in columns(line,rows[index])]
             tex = (r'\makebox['+str(metadata['label_width_em'])+r'em][l]{'+label+'}'
                    +r'\makebox[1em][c]{'+colon+'}'+value)
         else:
@@ -78,7 +82,7 @@ def render(conv, node, binding):
         +r'{\PreserveDocumentDigitstrue\setlength\parindent{0pt}\setlength\parskip{0pt}'
         +r'\fontsize{'+str(binding['body_pt'])+'}{'+str(binding['baseline_pt'])+r'}\selectfont '+body+r'}\end{NoticeFrame}')
     conv.features.append({'kind': 'embedded_document', 'role': 'email', 'layout': 'explicit_email_lines',
-        'presentation': 'typed_box', 'line_count': len(lines), 'lines': binding['lines'],
+        'presentation': 'typed_box', 'line_count': len(rendered), 'lines': binding['lines'],
         'body_pt': binding['body_pt'], 'baseline_pt': binding['baseline_pt'], 'canonical_changed': False})
     if rows:conv.features.append({'kind':'embedded_email_metadata_columns','columns':metadata,'canonical_changed':False})
     return r'\par\addvspace{8pt}\noindent\begin{minipage}{'+str(width)+r'\linewidth}'+frame+r'\end{minipage}\par\vspace{7pt}'

@@ -1,0 +1,131 @@
+{
+  "unit": "N1_12_2026",
+  "editorial_sha256": "44bb7f727ea999a0ffec274956db1423850b40ddecacbf14774b0166ea0c5081",
+  "targets": {
+    "vocab-q035": {
+      "printed_label": {
+        "value": "35",
+        "basis": "observed_boxed_question_label",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_page": 8
+        }
+      }
+    },
+    "reading-s08": {
+      "task": "reading",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題8",
+        "content_sha256": "3366ba1569975c28901bebcdf71d93ee76db3aac50254536c39c9c6b338d4f6c",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            12
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    },
+    "reading-s09": {
+      "task": "reading",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題9",
+        "content_sha256": "29a1f23b3fb7e51f0dbedd61c32ffefe00c2b82f06718ed02dfc77c48fe71231",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            14
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    },
+    "reading-s10": {
+      "task": "reading",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題10",
+        "content_sha256": "27e091226957f4d76852071b802ea0d3575c3a3fee0be3db6369af9cd5f959b3",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            18
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    },
+    "reading-s11": {
+      "task": "paired_reading",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題11",
+        "content_sha256": "c81e485530bb97cca97a8c32d058059b332a9e84a88f31d555452177e5cc9c39",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            20
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    },
+    "reading-s12": {
+      "task": "reading",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題12",
+        "content_sha256": "c109a16ceb9b9e9179bc1207d3e9267f1532d6711f56de18f1ed36ab85065aef",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            22
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    },
+    "reading-s13": {
+      "task": "information_retrieval",
+      "basis": "explicit_heading_and_items",
+      "booklet": "combined_written",
+      "label_frame": {
+        "label": "問題13",
+        "content_sha256": "bd60987a403cebf6a1682461710ffdff4338df6c9a393a1f54cdfab6c5999018",
+        "evidence": {
+          "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "physical_pages": [
+            24
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "Frame surrounding the 問題 label and section numeral at the upper left of the reading instruction in the Xianyu reproduction."
+        }
+      }
+    }
+  }
+}

@@ -12,15 +12,15 @@ from semantic_html import add_style,add_class,pt,gap
 from presentation_slice import slice_inline
 
 
-def definition_label(soup,node,m):
+def definition_label(soup,node,m,number):
     """Match the native fixed label box and JFM parenthesis cells exactly.
 
     Generic mixed-script glue is not the authored spacing of a note label.
     Full-width parenthesis glyphs occupy half-em native cells; leaving their
     browser advances at one em crowds the following term for two-digit labels.
     """
-    text=node.get_text();match=re.fullmatch(r'([（(])注([0-9０-９]*)([）)])',text)
-    if not match:raise ValueError('Invalid atomic Old definition label')
+    text=node.get_text()
+    literal=text.lstrip(' \u3000')
     cfg=m['style'].get('historical_typography',{})
     before=cfg.get('note_after_chu_em',.22);after=cfg.get('note_after_digit_em',.12)
     if any(type(v) not in (int,float) or not 0<=v<=.5 for v in (before,after)):
@@ -28,20 +28,28 @@ def definition_label(soup,node,m):
     node.clear();add_class(node,'old-note-label')
     add_style(node,white_space='nowrap',overflow_wrap='normal',word_break='keep-all',text_indent='0',
               **{'--old-note-em':pt(m['style']['note_pt'])})
-    for n,token in enumerate(match.groups()):
-        if n==1:
-            node.append('注')
-            if token:
-                digits=soup.new_tag('span');digits.string=token
-                if token.isascii():add_class(digits,'tex-latin')
-                add_style(digits,margin_left=f'calc(var(--old-note-em) * {before})',margin_right=f'calc(var(--old-note-em) * {after})')
-                node.append(digits)
+    end=0
+    for index,token in enumerate((literal[0],'注',number,literal[-1])):
+        if not token:continue
+        start=text.index(token,end)
+        if start>end:
+            # Copy the literal spacing once. The printed cells own its visual width.
+            space=soup.new_tag('span',attrs={'class':'sr-only'})
+            space.string=text[end:start];node.append(space)
+        end=start+len(token)
+        if index==1:
+            node.append(token)
+        elif index==2:
+            digits=soup.new_tag('span');digits.string=token
+            if token.isascii():add_class(digits,'tex-latin')
+            add_style(digits,margin_left=f'calc(var(--old-note-em) * {before})',margin_right=f'calc(var(--old-note-em) * {after})')
+            node.append(digits)
         else:
             part=soup.new_tag('span');part.string=token
             if token in '（）':
                 add_class(part,'old-note-parenthesis')
                 add_style(part,display='inline-block',width='calc(var(--old-note-em) * .5)',text_indent='0')
-                if n==0:
+                if index==0:
                     part.clear();glyph=soup.new_tag('span');glyph.string=token
                     add_style(glyph,display='inline-block',transform='translateX(calc(var(--old-note-em) * .5 - 1em))')
                     part.append(glyph)
@@ -52,6 +60,19 @@ def definition_label(soup,node,m):
 
 def enabled(m):
     return m.get('exam',{}).get('generation')=='historical-1991-2009'
+
+
+def bound_notes(value,m,meta):
+    from note_definitions import historical_note_paragraphs
+    if not enabled(m) or not historical_note_paragraphs(value):
+        return None
+    if meta['notes'].get('separate_definitions'):raise ValueError('Historical definition paragraphs already own their boundaries')
+    from tex_html import render_inline
+    markup=render_inline(value,m,'notes')
+    # Native vertical passages put their exterior notes in ReadingNotes.
+    vertical=meta.get('writing_mode',{}).get('value') in ('vertical','vertical-rl')
+    wrapper='reading-notes' if vertical or meta['notes'].get('frame_placement') else 'historical-reading-notes'
+    return f'<div class="{wrapper}">{markup}</div>'
 
 
 def state(m):
@@ -292,23 +313,33 @@ def present_inline(soup,m):
                 # A bound notes block may already have been transferred by the
                 # shared note consumer; its empty anchor owns no second text.
                 n.decompose();continue
-            match=re.match(r'^([（(]注[0-9０-９]*[）)])(.*?[:：])(.*)$',text,re.S)
-            if not match:raise ValueError('Old definition lost its exact label/term: '+repr(text[:180]))
+            from note_definitions import historical_definition_parts
+            number,parts=historical_definition_parts(text)
             label_width=pt(m['style']['note_pt']*3.6)
-            n.clear();add_class(n,'old-note-definition');add_style(n,display='grid',grid_template_columns=f'{label_width} max-content minmax(0,1fr)',font_size=f'calc(var(--glyph-point) * {m["style"]["note_pt"]})',line_height=pt(m['style']['note_baseline_pt']),text_indent='0',margin='0')
-            for a,z in [match.span(k) for k in (1,2,3)]:
+            arrangement=n.get('data-historical-definition-arrangement')
+            columns=f'{label_width} minmax(0,1fr)'
+            leading='max(1.5em,calc(var(--point) * var(--note-baseline-pt) * var(--line-preset) * var(--line-adjust)))'
+            n.clear();add_class(n,'old-note-definition');add_style(n,display='grid',grid_template_columns=columns,font_size=f'calc(var(--glyph-point) * {m["style"]["note_pt"]})',line_height=leading,text_indent='0',margin='0')
+            for a,z in parts:
                 part=soup.new_tag('span')
                 if z>a:part.append(BeautifulSoup(slice_inline(raw,a,z),'html.parser'))
                 n.append(part)
-            definition_label(soup,n.contents[0],m)
+            definition_label(soup,n.contents[0],m,number)
             add_style(n.contents[1],min_width='0')
             add_style(n.contents[2],min_width='0')
             add_style(n.contents[1],padding_right='.2em')
-            arrangement=n.get('data-historical-definition-arrangement')
             if arrangement=='description_next_line':
-                add_style(n,grid_template_columns=f'{label_width} minmax(0,1fr)')
                 add_style(n.contents[2],grid_column='2',grid_row='2')
-            elif arrangement=='continuation_at_term':add_style(n,grid_template_columns=f'{label_width} auto minmax(0,1fr)')
+            else:
+                headword,description=n.contents[1:]
+                body=soup.new_tag('span')
+                body.extend([headword.extract(),description.extract()])
+                n.append(body)
+                # Continuations at the term share one inline flow with the headword.
+                # Ordinary definitions use hanging columns while both columns fit.
+                if arrangement!='continuation_at_term':
+                    add_class(body,'historical-definition-body')
+                    if len(text[parts[2][0]:].strip())<=5:add_style(description,flex_basis='auto')
         else:
             from historical_flow_html import prose_role
             prose_role(soup,n,m)

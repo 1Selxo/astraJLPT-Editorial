@@ -14,6 +14,8 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import RecordingPen
 ROOT=Path(__file__).resolve().parents[2]
 SITE=ROOT/'astraJLPT'
+# The shared faces use corpus-wide trimming. reader_font_extensions reproduces
+# each per-paper supplement from its native source and declared Unicode coverage.
 TARGETS=tuple(n+'-0.woff2' for n in (
     '05817e8ecde26621','0a314d5e5f29d41a','0bb6f1fb10846713',
     '15157483588f2778','15be144b9a98afb1','1bca3052abd0e355',

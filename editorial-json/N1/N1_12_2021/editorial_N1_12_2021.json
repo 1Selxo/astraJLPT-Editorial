@@ -1419,6 +1419,65 @@
             "occurrences": 1
           }
         ]
+      },
+      "reading-b004": {
+        "content_sha256": "06743bd6f02ac047514a58135dabcde9c0244899221303e654861bad4730949b",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2021/2021.12/2021年12月N1真题.pdf",
+          "source_sha256": "7d687d0187781fa4da90d688e7ffe9cf7cd07dce6217374206894a82b822edfb",
+          "physical_pages": [
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（黒井千次『図書』2007年2月号による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b005": {
+        "content_sha256": "141be71e8c95c8def53d962e614ee40eb32b3326269c91c3e4340af7aabe0ff4",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2021/2021.12/2021年12月N1真题.pdf",
+          "source_sha256": "7d687d0187781fa4da90d688e7ffe9cf7cd07dce6217374206894a82b822edfb",
+          "physical_pages": [
+            8,
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（田中詔一『ホンダの価値観——原点から守り続けるDNA』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b008": {
+        "content_sha256": "9fdbbfb0e1791c032080e998882e76646015cd64ccd3747bac64f24cfad5f929",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2021/2021.12/2021年12月N1真题.pdf",
+          "source_sha256": "7d687d0187781fa4da90d688e7ffe9cf7cd07dce6217374206894a82b822edfb",
+          "physical_pages": [
+            11,
+            12
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（渡邊二郎『現代の哲学』による）",
+            "role": "citation"
+          }
+        ]
       }
     },
     "inline_cloze_boxes": {

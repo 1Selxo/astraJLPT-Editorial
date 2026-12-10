@@ -71,7 +71,7 @@ def prose_role(soup,node,m):
     elif role=='labeled_paragraph':
         label=node.select_one('[data-historical-margin-label="true"]')
         if label is None:raise ValueError('Missing bound paragraph margin label')
-        add_style(node,position='relative',margin_left=em(3),text_indent=em(1),margin_bottom=gap(7))
+        add_style(node,position='relative',margin_left=em(3),text_indent=em(1),margin_bottom='0')
         add_style(label,position='absolute',left=em(-3),top='0',bottom='0',writing_mode='vertical-rl',font_family='Heading',font_size=pt(10),text_indent='0',display='flex',justify_content='center')
         bracket=soup.new_tag('span',attrs={'class':'old-paragraph-bracket visual-only','aria-hidden':'true'});add_style(bracket,position='absolute',left=em(-.8),top='0',bottom='0',width=em(.4),border_left=f'{pt(.5)} solid currentColor',border_top=f'{pt(.5)} solid currentColor',border_bottom=f'{pt(.5)} solid currentColor');node.append(bracket)
     else:raise ValueError('Unknown Old prose role: '+role)
@@ -126,7 +126,16 @@ def components(soup,m,item):
             add_class(node,'old-connected-sequence')
             add_style(node,margin_top='0',margin_bottom=gap(6))
     for node in soup.select('[data-historical-continuation-slot]'):
-        add_style(node,margin_top=gap(7),margin_bottom=gap(7))
+        before=7
+        previous=node.find_previous_sibling()
+        if previous and previous.name=='p' and not node.has_attr('data-historical-slot-geometry'):
+            # The opening instruction precedes either a lead-in or the first
+            # slot directly. A prose continuation keeps the paragraph rhythm.
+            first=node['data-historical-continuation-slot']=='ア'
+            before=8 if first and not previous.find_previous_sibling() else 0
+            if first and previous.has_attr('data-historical-inline-body'):
+                add_style(previous,margin_top=gap(17))
+        add_style(node,margin_top=gap(before),margin_bottom=gap(7))
         blank=node.select_one('[data-historical-framed-blank]')
         if blank:add_style(blank,border=f'{pt(.5)} solid currentColor',min_height=em(float(node.get('data-historical-slot-bottom',2))),display='grid',place_items='center',text_indent='0')
     for node in soup.select('[data-historical-bracket-label]'):

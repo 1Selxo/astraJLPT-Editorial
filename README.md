@@ -31,7 +31,7 @@ if you're building your own reader or auditing a paper, the full question record
 
 ## summary
 
-The present collection has 201 units covering vocabulary, grammar, and reading: modern N1–N5, older Levels 1–4, official workbooks, and samples. Some units are incomplete; their gaps and provisional choices are recorded.
+The present collection has 203 units covering vocabulary, grammar, and reading: modern N1–N5, older Levels 1–4, official workbooks, and samples. Some units are incomplete; their gaps and provisional choices are recorded.
 
 Mistakes were fixed by the LLM, GPT-6 Astra, at max reasoning effort. That means it compared available evidence and made editorial corrections; it does not mean every mistake was found or every reconstruction is certain. The public review records explain provisional fixes, alternatives, and remaining gaps.
 
@@ -62,7 +62,7 @@ Mistakes were fixed by the LLM, GPT-6 Astra, at max reasoning effort. That means
 
 **Differences, cases, and the Uncertainty Index**: A difference answers “what differs?”; a case answers “what remains uncertain, or how was it resolved?”; the index answers “where does this paper rank under our evidence-and-concern heuristic?” They overlap in evidence but serve different purposes. A confident correction can be a difference without an open case, and resolving a case does not necessarily erase the difference.
 
-**Editorial PDF**: A high-effort astraJLPT recreation, built from the ground up with LuaLaTeX to follow JLPT fonts, spacing, and formatting. All 402 PDFs in the present regular/no-rubi release are below **1.4 MB each**; the largest is 1,330,058 bytes. That claim is about these Editorial PDFs, not the principal scans or future additions.
+**Editorial PDF**: A high-effort astraJLPT recreation, built from the ground up with LuaLaTeX to follow JLPT fonts, spacing, and formatting. All 406 PDFs in the present regular/no-rubi release are below **1.4 MB each**; the largest is 1,330,164 bytes. That claim is about these Editorial PDFs, not the principal scans or future additions.
 
 **Editorial JSON**: A more machine-friendly version of the content, so it is easy to convert into whatever you want. It preserves question structure, answers, explanations, and meaningful markup. See the [JSON guide](editorial-json/README.md).
 
@@ -81,22 +81,22 @@ astraJLPT/                    Static website, including both PDF editions
 pdf-render/                   Native generator, full fonts, schemas, and contracts
 ai-ready-json/                One shareable written-paper JSON per level for your LLM
 editorial-json/               Authoritative editorials, final ruby, public review records
-editorial-json/private/       Working audits, source indexes, compressed fixlogs
+editorial-json/private/       Working audits, source indexes, JSONL fixlogs
 additional-assets/principals/ Restored principals outside the deployed website
 additional-assets/readme/     README screenshot
 rubi-restore/                 Frozen scorer, policy, decisions, and replay inputs
 .github/workflows/deploy.yml  Deploys only astraJLPT/
 ```
 
-the entire wealth of the cleaned JLPT is contained within editorial-json/, in the `editorial_<unit>.json` files. All 201 `editorial_<unit>.json` N1-N5 json files totals to only 53.5 MB.
+If you're an LLM performing data analysis, start with [ai-ready-json/](ai-ready-json/). Each file is under 9 MB and contains one level's written material, generated from `editorial-json/`. For most analysis tasks, this is sufficient.
 
-if you are an LLM being tasked to perform some data analysis on editorial-json/, you should just use the editorial json unless if your task is deeper that requires you to open fixlog, principal differences, unresolved cases. in most data analysis tasks, opening the editorial json is sufficient.
+For answer explanations (usually sourced from Đề Thi Tiếng Nhật), layout work, editorial audits, or understanding why specific corrections were made, consult `editorial-json/`, Principal Differences, Unresolved Cases, and the fixlogs as needed.
 
 “Private” contains fixlog etc, it's usually useless but may be useful if you want to continue the work or understand why things are the way they are.
 
 Source paths beginning with `src/` refer to MY RAW 43.5GB OF FILES used to create this.
 
-Good/Priority principals (official workbooks, UARS, and samples) are in `astraJLPT/assets/principals/`. Restored principals are in `additional-assets/principals/`. Review pages identify repository filenames for material outside the deployed site. Principal filenames describe the source document itself; they can cover several levels or years. Separate workbook PDFs retain their section suffixes.
+Principal PDFs for Base units, official workbooks, and samples are in `astraJLPT/assets/principals/`. Restored principals are in `additional-assets/principals/`. The website links to each unit's principal PDFs. Restored principals are hosted on GitHub and may load more slowly or require downloading. Review pages identify repository filenames for material outside the deployed site. Principal filenames describe the source document itself; they can cover several levels or years. Separate workbook PDFs retain their section suffixes.
 
 ### Identities and reproducibility
 
@@ -115,4 +115,4 @@ python verify.py
 
 Open the localhost URL printed by `serve.py`. “Remember this browser” is enabled by default. Preferences carry across pages. Both rubi settings share the same answers, timer and reading position for each paper. Saves from the retired no-rubi HTML readers stay in their original browser storage records. Explicit opt-out is respected. Browser storage stays local to that browser and origin; it is not account/cloud synchronization. Serve the site from one origin, as GitHub Pages does. Direct `file://` browsing cannot reliably share storage between files.
 
-`verify.py` checks packaged hashes, all 402 installed PDFs, local website links, and the website size budget. It also rebuilds the five AI-ready downloads in memory and compares their bytes. See [PDF regeneration](pdf-render/README.md), [the editorial data contract](editorial-json/audit-method/record-contract.md), and [ruby replay](rubi-restore/README.md#replaying-the-frozen-release) for the supported maintenance workflows. Generated outputs, environments, caches, and local publishing notes are ignored.
+`verify.py` checks packaged hashes, all 406 installed PDFs, local website links, and the website size budget. It also rebuilds the five AI-ready downloads in memory and compares their bytes. See [PDF regeneration](pdf-render/README.md), [the editorial data contract](editorial-json/audit-method/record-contract.md), and [ruby replay](rubi-restore/README.md#replaying-the-frozen-release) for the supported maintenance workflows. Generated outputs, environments, caches, and local publishing notes are ignored.

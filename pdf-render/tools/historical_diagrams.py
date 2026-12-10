@@ -55,7 +55,7 @@ def flow_tex(panel):
             start,end=(prefix+'A.south',prefix+c+'.north')if branch else(prefix+c+'.south',prefix+'A.north')
             lines.append(r'\draw[link]('+start+')--('+end+');')
     if passage:
-        lines.append(r'\node[font=\InstructionJapanese\fontsize{10}{12}\selectfont]at(90,99){図2-1};')
+        lines.append(r'\node[font=\InstructionJapanese\fontsize{10}{12}\selectfont]at(90,98){図2-1};')
         chain(30,'ABCD','p',ys=(79,56,33,10))
         lines.append(r'\draw(137,7)rectangle(179,82);')
         for c,y in zip('ABCD',[72,53,34,15]):lines.append(r'\node[font=\rmfamily\fontsize{10}{11}\selectfont]at(158,'+str(y)+'){'+c+'};')

@@ -1,0 +1,39 @@
+{
+  "physical_page": 1,
+  "source_sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+  "heading": "Language Knowledge (vocabulary/Grammar) ・Reading / 問題用紙",
+  "date": "（2026-2）",
+  "level": "N2",
+  "subject": "言語知識（文字・語彙・文法）・読解",
+  "time": "（105 分）",
+  "notes_heading": "注意 / Notes",
+  "notes": [
+    {
+      "ja": "試験が始まるまで、この問題用紙を開けないでください。",
+      "en": "Do not open this question booklet until the test begins"
+    },
+    {
+      "ja": "この問題用紙を持って帰ることはできません。",
+      "en": "Do not take this question booklet with you after the test."
+    },
+    {
+      "ja": "受験番号と名前を下の欄に、受験票と同じように書いてください。",
+      "en": "wrie yonr onrnesee reaieration number and name clearly in each box below as written on test voucher XINY"
+    },
+    {
+      "ja": "この問題用紙は、全部で33ページあります。",
+      "en": "This question booklet has 33 pages."
+    },
+    {
+      "ja": "問題には解答番号の ①②③④ が付いています。解答は、解答用紙にある同じ番号のとこるにマークしてください。",
+      "en": "One of the row numbers①②③④… is given for each question. Mark your answerin the same row of the answer sheet."
+    }
+  ],
+  "fields": [
+    "受験番号 / Examinee Registration Number",
+    "名前 / Name"
+  ],
+  "transcription": "Supplemental transcription of the visible reproduction front, physical page 1, checked during the final proof. The saved baseline already records its date, time, stated extent, registration boxes and damaged English. Both English lines and the Japanese answer-row typo follow the page.",
+  "unit": "N2_12_2026",
+  "printed_rubi": "No visible ruby on this front, including above 欄."
+}

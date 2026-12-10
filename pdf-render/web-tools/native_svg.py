@@ -167,6 +167,10 @@ class Vector:
 
     def coordinate(self,raw):
         if re.fullmatch(NUM+','+NUM,raw):return tuple(map(float,raw.split(',')))
+        shift=re.fullmatch(r'\[xshift=('+NUM+r')pt\](\w+(?:\.\w+)?)',raw)
+        if shift:
+            x,y=self.coordinate(shift[2])
+            return x+float(shift[1]),y
         name,_,anchor=raw.partition('.')
         if name not in self.named:raise ValueError('Unknown native vector coordinate '+raw)
         x,y,w,h=self.named[name]
@@ -241,12 +245,20 @@ class Vector:
             else:
                 self.text.append(run['text']);run['width']=self.widths(run['font'],run['text']);lines[-1].append(run)
         widths=[sum(r['width']for r in line)for line in lines];w=max(widths,default=0);baseline=font['baseline'];h=font['size']+(len(lines)-1)*baseline
+        # A named, right-aligned Japanese label ends at the closing bracket's
+        # half-width advance in the native box. The font hmtx includes its
+        # trailing half-em of white space. Keep the glyph itself intact.
+        if name and opts.get('anchor')=='east':
+            for i,line in enumerate(lines):
+                if line and line[-1]['text'].endswith('）'):
+                    widths[i]-=line[-1]['font']['size']/2
+            w=max(widths,default=0)
         pad=number(opts.get('inner sep'),0);px=number(opts.get('inner xsep'),pad);py=number(opts.get('inner ysep'),pad)
         outerw=max(w+2*px,number(opts.get('minimum width')));outerh=max(h+2*py,number(opts.get('minimum height')))
         anchor=opts.get('anchor','center');ox=0 if 'west'in anchor else -outerw if 'east'in anchor else -outerw/2
         oy=0 if 'north'in anchor else -outerh if 'south'in anchor else -outerh/2
         if 'base'in anchor:oy=-font['size']*.8-py
-        if name:self.named[name]=(x,y,outerw,outerh)
+        if name:self.named[name]=(x+ox+outerw/2,y-(oy+outerh/2)*self.yflip,outerw,outerh)
         self.parts.append('<g '+attrs(transform=f'translate({x:g} {y:g}) scale(1 {-self.yflip})'+(f' rotate({-number(opts["rotate"]):g})'if 'rotate'in opts else ''))+'>')
         if opts.get('draw')or opts.get('fill'):
             if opts.get('ellipse'):self.parts.append('<ellipse '+attrs(cx=ox+outerw/2,cy=oy+outerh/2,rx=outerw/2,ry=outerh/2)+' '+self.paint(opts,'draw')+'/>')

@@ -1024,6 +1024,20 @@
         "kind": "final_notice_exercise",
         "basis": "H28 authorizes native source-faithful layout for the new sample. Use the existing shared Modern notice family and keep this complete calendar/bus timetable with its own heading; no prose-size recalibration."
       }
+    },
+    "N1_12_2026": {
+      "reading-b013": {
+        "content_sha256": "8466b32b61a6b20021e2594c932faa2cfd18f57c1aa54ae404fbaf29bef84485",
+        "kind": "final_notice_exercise",
+        "basis": "Final information-retrieval notice, selected question PDF physical page 25. The native notice style follows the same-level shared family."
+      }
+    },
+    "N2_12_2026": {
+      "reading-b013": {
+        "content_sha256": "b286960c60be63e6f429cd3d91639096a2bf9bc488b21ac9a5339ee799b3d94f",
+        "kind": "final_notice_exercise",
+        "basis": "Final information-retrieval notice, selected question PDF physical page 29. The native notice style follows the same-level shared family."
+      }
     }
   },
   "protected_email": {

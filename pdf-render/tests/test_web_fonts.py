@@ -103,9 +103,31 @@ class WebFonts(unittest.TestCase):
 class FontSubsets(unittest.TestCase):
     def test_all_paper_faces_are_covered_and_ui_font_is_not_trimmed(self):
         import font_subsets as optimize
-        installed={p.name for p in (SITE/'assets/fonts').glob('*.woff2')}
-        self.assertEqual(set(optimize.TARGETS),installed-{'RobotoMono-Regular.woff2'})
-        self.assertNotIn('RobotoMono-Regular.woff2',optimize.TARGETS)
+        from reader_font_extensions import CONTRACT
+
+        shared = set(optimize.TARGETS)
+        supplemental = set()
+        for unit, bindings in json.loads(CONTRACT.read_bytes()).items():
+            self.assertIn(unit, contract()['owners'])
+            for logical, row in bindings.items():
+                with self.subTest(unit=unit, logical=logical):
+                    self.assertEqual(logical, fonts.logical_font_target(row['source_sha256'], row['font_index']))
+                    base = Path(fonts.installed_asset(logical, SITE))
+                    self.assertIn(base.name, shared)
+                    extension = Path(row['path'])
+                    self.assertEqual(extension.parent, Path('assets/fonts'))
+                    self.assertEqual(fonts.font_digest(SITE/extension), row['sha256'])
+                    with TTFont(SITE/base) as original, TTFont(SITE/extension) as extra:
+                        self.assertEqual(extra.flavor, 'woff2')
+                        self.assertEqual(sorted(extra.getBestCmap()), row['codepoints'])
+                        self.assertTrue(set(row['codepoints']).isdisjoint(original.getBestCmap()))
+                    supplemental.add(extension.name)
+
+        ui = 'RobotoMono-Regular.woff2'
+        self.assertNotIn(ui, shared | supplemental)
+        self.assertTrue(shared.isdisjoint(supplemental))
+        installed = {p.name for p in (SITE/'assets/fonts').glob('*.woff2')}
+        self.assertEqual(shared | supplemental | {ui}, installed)
 
     def test_corpus_includes_linked_scripts_css_and_all_declaring_pages(self):
         import font_subsets as optimize

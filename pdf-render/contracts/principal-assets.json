@@ -1696,5 +1696,21 @@
       "sha256": "df1bcb6e16629c68dba059b71a9f8b3dc7d4fc40dadb53f2b562fc8274b8f95f",
       "bytes": 4443728
     }
+  ],
+  "N1_12_2026": [
+    {
+      "role": "principal",
+      "path": "assets/principals/N1_12_2026.pdf",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "bytes": 1656572
+    }
+  ],
+  "N2_12_2026": [
+    {
+      "role": "principal",
+      "path": "assets/principals/N2_12_2026.pdf",
+      "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+      "bytes": 19634563
+    }
   ]
 }

@@ -1680,6 +1680,180 @@
       "paired_reading": {
         "heading_after_pt": 10
       }
+    },
+    "inline_presentations": {
+      "reading-b001": {
+        "content_sha256": "4e51321a5c157b3283f970a64dc0729ce97e5fc4092ae0ea3d9b644dd9c54438",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            6
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（岩下宣子「実践マナー塾」2009年4月18日付日本経済新聞による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b002": {
+        "content_sha256": "4f62ab684e6689c592259659eef2b1f0fcde9ba90fb4925da2e19b1178c88e96",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            6,
+            7
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（伊藤智章「窓」2008年2月20日付朝日新聞夕刊による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b005": {
+        "content_sha256": "96b19c29a72fa9fb1249ea0ef9d58061a4eef3dc780fd2b3553937dcc04f8c35",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（伊藤進『ほめるな』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b006": {
+        "content_sha256": "5b7f7ba8f81f05e58b34ba74e2e7ba272f016386d85fe88bc0db109ef381d992",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（斎藤孝「できる人」の極意！による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b007": {
+        "content_sha256": "697ea0bcb1f4de6014c71cc32034292ba2d944f920ca61b8eaac527ac9298cbf",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（光野有次『みんなでつくるバリアフリー』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b008": {
+        "content_sha256": "88507b59ea0f5a5493deb69c960b401182df86032aa026728afaf0e603316878",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            10
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（梅崎修『マンガに教わる仕事学』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b009": {
+        "content_sha256": "64dd8722102da41793c6b765fb44da65cfe3efcc18293d95e709191a5602c264",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            11
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（坂戸健司『メモの技術』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b010": {
+        "content_sha256": "efd7d7b30e30b7dc1eb1e945fab3077737b735b05e013df71051d5bf9331141c",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            11
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The B attribution ends at the right margin of the frame. The citation role also keeps it with the preceding paragraph."
+        },
+        "paragraphs": [
+          {
+            "text": "（外山滋比古『思考の整理学』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b011": {
+        "content_sha256": "851d749d996a599a175f4a912d3ae60c371ded4ae70311bcc782c9d09f2fe71c",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N2真题（2010-2026.07）/2010/2010.07/2010年07月N2真题.pdf",
+          "source_sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+          "physical_pages": [
+            12
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（勝間和代「勝間和代の人生を変えるコトバ」2009年4月11日付朝日新聞による）",
+            "role": "citation"
+          }
+        ]
+      }
     }
   },
   "layout": {
@@ -2496,14 +2670,6 @@
               "marker": "（注7）"
             }
           ]
-        },
-        "keep_with_previous": {
-          "projection_sha256": "f8e5aafa98abf2c91bca02f239f1b097f0aa848d706a63b92408b2a17f6e80c8",
-          "paragraphs": [
-            "（外山滋比古『思考の整理学』による）"
-          ],
-          "state": "inferred",
-          "basis": "H10-C09 actual trial page25/26 review: the corrected paired padding/indentation leaves the existing B attribution alone in a frame continuation. Keep this exact attribution with its preceding body paragraph. This per-unit pagination choice does not change shared passage size/padding or other document designs."
         }
       },
       "reading-q015": {

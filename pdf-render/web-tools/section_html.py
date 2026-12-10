@@ -91,7 +91,10 @@ def present(soup, spec, style, *, native_glyph_scale=1):
             if 'right_inset_em'in line:add_style(node,padding_right=f'calc(var(--nominal-em) * {line["right_inset_em"]})')
             if 'indent_em'in line:add_style(node,padding_left=f'calc(var(--nominal-em) * {line["indent_em"]})')
             if 'letter_space_em'in line:add_style(node,letter_spacing=f'calc(var(--nominal-em) * {line["letter_space_em"]})')
-            if 'rule_after_pt'in line:add_style(node,border_bottom=f'{pt(line["rule_after_pt"])} solid currentColor')
+            if 'rule_after_pt'in line:
+                add_class(node,'notice-heading-rule')
+                add_style(node,border_bottom=f'{pt(line["rule_after_pt"])} solid currentColor',
+                          padding_bottom=pt(.5),margin_bottom=f'calc({gap(line.get("after_pt",0))} - {pt(.5)})')
             if line.get('attached_bar') and 'line_sizes_pt' not in line:
                 from notice_html import ribbon
                 ribbon(node,line['attached_bar'],line['font_pt'],pad)

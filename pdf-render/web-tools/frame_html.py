@@ -30,6 +30,8 @@ def vertical(soup,source,meta,style):
     frame=wrap_tail(soup,'vertical-frame')
     # Native TeX unwraps the copied source containers inside vertical passages.
     for wrapper in list(frame.find_all(['center','div'])):wrapper.unwrap()
+    from passage_html import split_passage_paragraphs
+    split_passage_paragraphs(frame)
     for br in frame.select('[data-vertical-soft-break]'):
         if br.get('data-vertical-soft-break')!='true':raise ValueError('Invalid vertical line marker')
         add_class(br,'source-joined-break')

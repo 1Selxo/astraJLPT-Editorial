@@ -1,4 +1,4 @@
-// The data script also runs this check before a cached application can grade.
+// Cached readers still load grading keys from an external script.
 function matchingReaderQuestions(shared) {
   const script = document.getElementById('question-data');
   if (shared?.version && shared.version === script?.dataset.questionVersion) return true;
@@ -18,7 +18,5 @@ function matchingReaderQuestions(shared) {
   return false;
 }
 
-// New shells also load this after the deferred data script. That covers an
-// unversioned payload followed by a cached application, or a missing payload.
 if (typeof document !== 'undefined' && document.getElementById('question-data') &&
     !matchingReaderQuestions(globalThis.AstraQuestions)) globalThis.AstraQuestions = null;

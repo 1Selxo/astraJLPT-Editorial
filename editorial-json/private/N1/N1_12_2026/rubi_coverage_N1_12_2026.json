@@ -1,0 +1,262 @@
+{
+  "unit": "N1_12_2026",
+  "release": "rubi-december-20261210-v1",
+  "model": "priorgloss 58-column frozen scorer; fresh candidate projections",
+  "candidate_count": 2850,
+  "reviewed_occurrences": 38,
+  "rejected_occurrences": 0,
+  "screening_counts": {
+    "administrative_or_worked_template": 121,
+    "protected:marked_question_target": 10,
+    "protected:tested_or_intentionally_variant_choice": 175,
+    "protected:unmarked_lexical_prompt": 6,
+    "reading_guard:First calendar day vs duration; ついたち is not decomposable into a secure suffix-only annotation.": 1,
+    "reading_guard:Unsupported or zero expression; no inferred forced reading.": 1,
+    "reading_guard:tokenizer_oov": 3,
+    "reading_guard:unverified_personal_name": 7,
+    "reading_guard:unverified_place_name": 1,
+    "review_eligible": 2269,
+    "unresolved_field:N1_12_2026-art-subject": 14,
+    "unresolved_field:N1_12_2026-coaching-option,N1_12_2026-PD-012": 5,
+    "unresolved_field:N1_12_2026-costume-identity": 49,
+    "unresolved_field:N1_12_2026-notice-slot": 22,
+    "unresolved_field:N1_12_2026-q031-stem": 11,
+    "unresolved_field:N1_12_2026-survey-conclusion,N1_12_2026-PD-010": 17,
+    "unresolved_field:N1_12_2026-survey-distractor": 7,
+    "unresolved_field:N1_12_2026-survey-experts,N1_12_2026-PD-009": 21,
+    "unresolved_field:N1_12_2026-survey-needs,N1_12_2026-PD-008": 22,
+    "unresolved_field:N1_12_2026-translation-note": 73,
+    "unresolved_field:N1_12_2026-vegetable-heat": 12,
+    "unverified_proper_name": 3
+  },
+  "selection_skips_after_context_review": {
+    "protected": 191,
+    "allowance": 2231,
+    "unresolved_field": 253,
+    "administrative_or_worked_template": 121,
+    "reading_guard": 13,
+    "unverified_proper_name": 3
+  },
+  "source_ruby_review": {
+    "path": "editorial-json/private/N1/N1_12_2026/audit_work/source_ruby_inspection_N1_12_2026.json",
+    "sha256": "bb5785b06e237c8689afee3d3b28e099ee476ece21f6c57fa415c2c7df81b0bd",
+    "finding": "No source ruby appeared on principal question pages 2–25 or their corresponding Facebook question pages. The private source auditor recorded each inspected page separately."
+  },
+  "source_ruby_occurrences": [],
+  "same_level_reference_owners": {
+    "N1_07_2025": "N1_07_2025",
+    "N1_12_2023": "N1_12_2023",
+    "N1_12_2025": "N1_12_2025",
+    "N1_sample_2009": "N1_sample_2009"
+  },
+  "candidates": {
+    "path": "editorial-json/private/N1/N1_12_2026/rubi_candidates_N1_12_2026.json.gz",
+    "sha256": "d875e2cff79d4f945510689a9276e5900e9ce47878b6de94adf5318c8e58f6df"
+  },
+  "decisions": {
+    "path": "editorial-json/private/N1/N1_12_2026/rubi_review_N1_12_2026.json",
+    "sha256": "66069724bd9af5ea3da00482a2c764aeeddcc283080ae389384e7618ccda1ef1"
+  },
+  "paper": {
+    "unit": "N1_12_2026",
+    "level": "N1",
+    "era": "modern-2010",
+    "public_class": "restored",
+    "kanji": 4631,
+    "source_covered": 0,
+    "current_covered": 0,
+    "expected_covered": 69.03,
+    "additional_allowance": 69,
+    "section_allowance": 69
+  },
+  "paper_range": {
+    "unit": "N1_12_2026",
+    "expected_covered": 69.0288,
+    "expected_range": [
+      35,
+      92
+    ],
+    "donor_lineages": 4,
+    "method": "Same-lineage full-paper composition predictions; 2400 descriptive lineage/count draws, not a calibrated predictive confidence interval."
+  },
+  "sections": [
+    {
+      "section": "vocab-s01",
+      "part": "vocab",
+      "task": "reading_test",
+      "kanji": 54,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 1.6214,
+      "additional_allowance": 2,
+      "added_groups": 2,
+      "added_covered_kanji": 2,
+      "unused_allowance": 0
+    },
+    {
+      "section": "vocab-s02",
+      "part": "vocab",
+      "task": "vocabulary",
+      "kanji": 93,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 3.089,
+      "additional_allowance": 3,
+      "added_groups": 2,
+      "added_covered_kanji": 3,
+      "unused_allowance": 0
+    },
+    {
+      "section": "vocab-s03",
+      "part": "vocab",
+      "task": "paraphrase",
+      "kanji": 73,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 2.1368,
+      "additional_allowance": 2,
+      "added_groups": 1,
+      "added_covered_kanji": 2,
+      "unused_allowance": 0
+    },
+    {
+      "section": "vocab-s04",
+      "part": "vocab",
+      "task": "usage",
+      "kanji": 235,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 3.3462,
+      "additional_allowance": 3,
+      "added_groups": 0,
+      "added_covered_kanji": 0,
+      "unused_allowance": 3
+    },
+    {
+      "section": "vocab-s05",
+      "part": "vocab",
+      "task": "grammar",
+      "kanji": 178,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 4.6977,
+      "additional_allowance": 5,
+      "added_groups": 2,
+      "added_covered_kanji": 5,
+      "unused_allowance": 0
+    },
+    {
+      "section": "vocab-s06",
+      "part": "vocab",
+      "task": "sentence_composition",
+      "kanji": 122,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 5.6851,
+      "additional_allowance": 6,
+      "added_groups": 2,
+      "added_covered_kanji": 6,
+      "unused_allowance": 0
+    },
+    {
+      "section": "vocab-s07",
+      "part": "vocab",
+      "task": "cloze",
+      "kanji": 263,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 7.6258,
+      "additional_allowance": 8,
+      "added_groups": 5,
+      "added_covered_kanji": 8,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s08",
+      "part": "reading",
+      "task": "reading",
+      "kanji": 504,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 8.0649,
+      "additional_allowance": 8,
+      "added_groups": 4,
+      "added_covered_kanji": 8,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s09",
+      "part": "reading",
+      "task": "reading",
+      "kanji": 1241,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 18.0049,
+      "additional_allowance": 18,
+      "added_groups": 11,
+      "added_covered_kanji": 18,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s10",
+      "part": "reading",
+      "task": "reading",
+      "kanji": 618,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 3.7489,
+      "additional_allowance": 4,
+      "added_groups": 3,
+      "added_covered_kanji": 4,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s11",
+      "part": "reading",
+      "task": "paired_reading",
+      "kanji": 325,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 3.4712,
+      "additional_allowance": 3,
+      "added_groups": 2,
+      "added_covered_kanji": 3,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s12",
+      "part": "reading",
+      "task": "reading",
+      "kanji": 517,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 7.5306,
+      "additional_allowance": 7,
+      "added_groups": 4,
+      "added_covered_kanji": 7,
+      "unused_allowance": 0
+    },
+    {
+      "section": "reading-s13",
+      "part": "reading",
+      "task": "information_retrieval",
+      "kanji": 408,
+      "source_groups": 0,
+      "source_covered_kanji": 0,
+      "expected_covered_kanji": 0.0063,
+      "additional_allowance": 0,
+      "added_groups": 0,
+      "added_covered_kanji": 0,
+      "unused_allowance": 0
+    }
+  ],
+  "totals": {
+    "kanji": 4631,
+    "source_groups": 0,
+    "source_covered_kanji": 0,
+    "additional_allowance": 69,
+    "added_groups": 38,
+    "added_covered_kanji": 66,
+    "unused_allowance": 3
+  }
+}

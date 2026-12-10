@@ -16,6 +16,20 @@ PRESETS = {'original': {'line': 100, 'block': 100},
            'compact': {'line': 80, 'block': 50}}
 
 
+def semantic_questions(m):
+    return [{k:q[k] for k in ('id','stem','options','key')}
+            for s in m['document']['sections']
+            for q in physical_items(s,m['tasks'][s['id']]) if 'stem' in q]
+
+
+def authored_answer_tokens(m):
+    """Bind first-release progress to the authored item, independent of display rubi."""
+    from model import digest
+    return [{'id':q['id'],'key':q['key'],'binding':digest({k:q[k] for k in ('id','stem','options','key')})}
+            for s in m['canonical_editorial']['sections']
+            for q in physical_items(s,m['tasks'][s['id']]) if 'stem' in q]
+
+
 def preserve_answer_bindings(m, questions):
     """Reuse installed browser tokens only for the exact accepted question content.
 
@@ -30,14 +44,14 @@ def preserve_answer_bindings(m, questions):
     from public_paths import html_path
     from release_contract import owner
     from renditions import variant
-    mode=variant(m);binding=owner(m['unit'])['reader_semantics'][mode]
-    semantic=[{k:q[k] for k in ('id','stem','options','key')}
-              for s in m['document']['sections']
-              for q in physical_items(s,m['tasks'][s['id']]) if 'stem' in q]
-    if digest(semantic)!=binding['questions_sha256']:
+    row=owner(m['unit']);binding=row['reader_semantics'][variant(m)]
+    if digest(semantic_questions(m))!=binding['questions_sha256']:
         raise ValueError('Reader question content changed; review answer-binding migration')
-    path=ROOT/'astraJLPT'/html_path(m['unit'])
-    saved=read_page_data(path.read_text('utf-8'))['questions']
+    if row.get('reader_binding_format')=='authored-question-v1':
+        saved=authored_answer_tokens(m)
+    else:
+        path=ROOT/'astraJLPT'/html_path(m['unit'])
+        saved=read_page_data(path.read_text('utf-8'))['questions']
     # Practice domains are derived from sections after the answer tokens are bound.
     tokens=[{k:v for k,v in q.items() if k!='domain'} for q in saved]
     if digest(tokens)!=binding['answer_tokens_sha256']:
@@ -133,17 +147,21 @@ def resolve_metrics(m, pdf):
     with fitz.open(pdf) as doc:
         pinned=any(item.get('horizontal_frame',{}).get('pins') and item.get('structured_document',{}).get('genre')=='public_notice'
                    for item in m['layout']['items'].values())
+        from reader_note_html import index_original_note_lines
+        note_lines={}
         tracking=pinned_instruction_tracking(doc) if pinned else {}
-        sizes=collections.Counter(round(s['size'],6) for page in doc
-            for b in page.get_text('dict')['blocks'] if 'lines' in b
-            for line in b['lines'] for s in line['spans']
-            if same_font(s['font'],face) and re.search(r'[\u3040-\u30ff\u4e00-\u9fff]',s['text']))
+        sizes=collections.Counter()
+        for page in doc:
+            blocks=page.get_text('dict')['blocks']
+            index_original_note_lines(blocks,note_lines)
+            sizes.update(round(s['size'],6) for b in blocks for line in b.get('lines',()) for s in line['spans']
+                         if same_font(s['font'],face) and re.search(r'[\u3040-\u30ff\u4e00-\u9fff]',s['text']))
     expected=style['body_pt']*72/72.27
     candidates=[size for size in sizes if .9 < size/expected < 1.05]
     if not candidates:raise ValueError('No bound body-font size found in PDF: '+m['unit']+' '+face)
     body_bp=min(candidates,key=lambda x:abs(x-expected*.9622))
     return {**layout_metrics(m,body_bp/expected),'measured_body_bp':body_bp,'measured_body_font':face,
-            'pinned_instruction_tracking':tracking}
+            'pinned_instruction_tracking':tracking,'original_note_lines':note_lines}
 
 
 def layout_metrics(m,scale):

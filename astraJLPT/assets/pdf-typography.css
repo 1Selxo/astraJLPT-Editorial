@@ -121,8 +121,24 @@
 .source-block{--nominal-em:calc(var(--point) * var(--passage-body-pt,var(--body-pt)));text-align:justify;text-justify:inter-character}
 /* Native spaced passages keep the unused width at the end of each line. */
 .source-block:where(.paragraph-flow:has(.wakachi)){text-align:start}
+.source-block :where([data-native-url-citation]){text-align:start}
+.source-block [data-native-url-citation]{text-indent:0}
+.source-block :is([data-paragraph-role=citation],[data-paragraph-role=signature]){display:block;text-align:right;text-indent:0;margin-block-start:calc(var(--point) * 4 * var(--block-preset) * var(--block-adjust))}
+.source-block :is([data-paragraph-role=citation],[data-paragraph-role=signature]) + br{display:none}
+.source-block :is([data-citation-url=breakable],[data-citation-attribution=kept]){display:inline-block;max-inline-size:100%;overflow-wrap:anywhere;text-indent:0}
 .paragraph-flow p{text-indent:calc(var(--nominal-em) * var(--paragraph-indent-em,1))}
 .paragraph-flow :is(.notice-frame,.email-frame) p,.paragraph-flow .reading-notes p{ text-indent:0 }
+/* The half-em closing bracket and the native .45em headword gap together
+   occupy approximately one glyph. The digit follows 注 by .16em. */
+.glossary-label{display:inline-block;position:relative;font-family:Annotation,Body,serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:start;text-indent:0;text-spacing-trim:space-all}
+/* Justifying these rows adds a different gap between each label and headword. */
+.reading-notes:has(.glossary-label){text-align:start}
+.literal-note-label{white-space:nowrap}
+/* Only a row with a printed word space advances its headword. */
+.glossary-label[data-word-gap]{padding-inline-end:calc(var(--point) * var(--note-pt) / 3)}
+.glossary-label::before{content:"（注"}
+.glossary-label::after{content:attr(data-number) "）"}
+.glossary-label:not([data-number=""])::after{margin-inline-start:.16em}
 [data-note-definition-colon],[data-japanese-label-colon]{margin-inline:.12em;white-space:nowrap}
 .paragraph-flow .document-group{ text-indent:inherit }
 .source-block .context-intro{text-indent:calc(var(--nominal-em) * var(--paragraph-indent-em,1));text-align:left}
@@ -169,6 +185,8 @@
 /* The printed choice sequence may itself be wider than a full mobile line. */
 .section-heading.wide-word-column :is(.heading-selector,.selector-source-calibrated){white-space:normal!important}
 .dialogue.wide-word-column{display:block}
+.dialogue.wide-word-column:has(>.old-dialogue-opening){margin-left:0!important}
+.dialogue.wide-word-column>.old-dialogue-opening{position:static!important}
 .dialogue.wide-word-column .dialogue-speaker{text-align:start}
 .dialogue.wide-word-column .dialogue-utterance{margin-left:0;text-indent:0}
 :is(.dialogue,.question-content).wide-word-column :is(.cloze-punctuation,.context-blank){display:inline-flex;align-items:baseline;max-width:100%;text-indent:0}
@@ -195,6 +213,17 @@
 .paired-frame[data-frame-style=none]{border:0;padding:0!important}
 .notice-title-lines{text-align:center;font-family:Heading,sans-serif;text-indent:0}
 .notice-title-lines strong{font:inherit}
+.notice-arch.flat-arch{padding-top:0!important;line-height:1.25!important;overflow-wrap:anywhere}
+.notice-arch.flat-arch>span{display:inline!important;white-space:normal!important;transform:none!important;width:auto!important}
+/* Each intact word contributes its own ascent and descent. In a folded
+   memo the zero-height inter-word glue can otherwise collapse a broken line. */
+.paper:is([data-layout=responsive],[data-enlarged-text]) .native-folded-memo .wakachi:not(.wakachi-wrap){display:inline-block}
+/* Stacked printed labels do not share a baseline with the first answer. */
+body[data-rubi=show] .old-label-answer.wide-word-column:has(.options-grid rt){row-gap:.4em}
+body[data-spacing=original] [data-historical-margin-bracket]{line-height:calc(var(--point) * 27 * var(--line-preset) * var(--line-adjust))}
+[data-task=grammar]>.question+.source-block:has(>.dialogue>.old-dialogue-opening){
+  margin-top:calc(var(--point) * 13.5 * var(--block-preset) * var(--block-adjust))
+}
 .notice-contact p{margin:0;text-align:inherit}
 .source-table,.question-content .table-scroll{text-indent:0}
 .paper .star-worked-table{width:100%;table-layout:fixed;line-height:inherit}
@@ -229,16 +258,49 @@ body[data-spacing=original]:has(#source-text[aria-pressed=true]) .paper[data-lay
 .example-source-options>li{padding:0;min-width:0;text-indent:0}
 .worked-example p.example-explanation{text-indent:1em}
 .annotated-term,.annotation-base,.annotation-label{text-indent:0}
-.paper .annotated-term,.paper .annotation-initial{display:inline-grid;grid-template-columns:max-content;grid-template-rows:auto auto;position:relative;padding:0;white-space:nowrap;vertical-align:baseline;line-height:1.2;text-indent:0}
-.paper .annotation-base,.paper .annotation-initial-base{display:block;grid-row:1;text-indent:0}
+.paper .annotated-term{display:inline-grid;grid-template-columns:max-content;grid-template-rows:auto auto;position:relative;padding:0;white-space:nowrap;vertical-align:baseline;line-height:1.2;text-indent:0}
+.paper .annotation-base{display:block;grid-row:1;text-indent:0}
 .paper .annotation-label{position:static;translate:var(--note-shift,none);grid-row:2;margin:0;padding-top:calc(var(--point) * 1);font-size:calc(var(--point) * 6.5);line-height:calc(var(--point) * 7);text-align:left;text-indent:0;white-space:nowrap}
 .paper .annotation-breakable,.paper .annotation-breakable>.annotation-base{display:inline;white-space:normal;line-height:inherit}
-.paper .annotation-initial>.annotation-label{width:0;min-width:0;overflow:visible;justify-self:start}
+/* Horizontal passage labels share the existing leading and take no horizontal space. */
+.paper .inline-note,.paper .inline-note>.annotation-base{display:inline;line-height:inherit}
+.paper .inline-note>.annotation-base{white-space:inherit}
+.passage-marker-start{white-space:nowrap}
+.passage-marker{--marker-depth:.85em;position:relative;display:inline-block;width:0;height:var(--marker-depth);vertical-align:calc(-1 * var(--marker-depth));line-height:0;text-indent:0}
+.paper[data-layout] .passage-marker{--marker-depth:0px}
+.paper .passage-marker>.passage-marker-text{position:absolute;inset:calc(var(--nominal-em) * .1) auto auto 0;width:max-content;margin:0;padding-top:0;line-height:1;text-align:start;text-indent:0;white-space:nowrap;translate:var(--note-shift,none);pointer-events:none}
+.passage-marker-text::before{content:attr(data-label)}
+.passage-marker-text{transform:translateY(calc(var(--note-drop,0px) + var(--reference-note-drop,0px)))}
+.paper .passage-marker>.reference-label{top:calc(var(--nominal-em) * .28);font-size:.6em}
+/* Without a measured layout, the copied label supplies the minimum width of
+   the term in the same row. Lower circled references also clear the next ruby. */
+.paper:not([data-layout]) .inline-note{display:inline-grid;grid-template:auto / max-content}
+.paper:not([data-layout]) .inline-note>.annotation-base{display:block;grid-area:1/1}
+.paper:not([data-layout]) .inline-note>.sr-only{position:static;grid-area:1/1;width:max-content;font:calc(var(--point) * 6.5)/1 Annotation,Body,serif}
+/* Use the term's left edge even when ruby centers its first glyph. The
+   static vertical position still follows that glyph's baseline. */
+.paper:not([data-layout]) .inline-note .passage-marker{position:static}
+.paper:not([data-layout]) .inline-note .annotation-label{top:auto;margin-top:calc(var(--nominal-em) * .1)}
+.paper:not([data-layout]) .inline-note:has(.shared-reference-note) .passage-marker{--marker-depth:1.65em}
+.paper:not([data-layout]) .inline-note .shared-reference-note{margin-top:calc(var(--nominal-em) * 1.15)}
+.paper:not([data-layout]) .passage-marker:has(>.reference-label){--marker-depth:1.4em}
 .worked-example p{margin-bottom:calc(var(--point) * 2 * var(--block-preset) * var(--block-adjust))}
 .worked-example :is(.example-options,.example-native-options){display:grid;gap:0;margin-block:calc(var(--point) * 2);font-size:inherit;line-height:inherit;grid-template-columns:repeat(var(--example-columns,4),minmax(0,1fr))}
 .worked-example .example-answer-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:safe center;gap:.4em calc(var(--nominal-em) * 1.4);max-width:100%;overflow:auto}
 .paper[data-narrow=true] .worked-example .example-answer-line{padding-right:0!important}
 .worked-example .example-answer-line>span{white-space:nowrap}
+.worked-example .example-answer-line.fit-answers{
+  padding-inline:0!important;margin-inline:0!important;column-gap:0;max-width:100%;
+  scrollbar-width:thin;scrollbar-color:currentColor transparent;overscroll-behavior-inline:contain
+}
+.worked-example .fit-answers>span:first-child{flex-basis:100%;text-align:center;white-space:normal}
+.paper .fit-answers .example-answer-table :is(td,th){padding-inline:.14em!important}
+.fit-answers .answer-example-label{--printed-label-width:2.3em}
+.fit-answers .answer-example-label[data-label-script=kana]{--printed-label-width:3.1em}
+.fit-answers .answer-bubble-cell .answer-bubble+.answer-bubble{margin-inline-start:.25em}
+.fit-answers:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.example-answer-table .answer-example-label{translate:0 var(--label-center,0px)}
+.example-answer-table .answer-bubble{translate:0 var(--row-center,0px)}
 .paper .example-answer-table{--nominal-em:calc(var(--point) * var(--body-pt));font-size:calc(var(--glyph-point) * var(--body-pt))!important;width:auto!important;line-height:calc(var(--point) * var(--example-answer-baseline-pt,22) * 1.15)!important;border:calc(var(--point) * .4) solid currentColor;flex-shrink:0}
 .paper .example-answer-table :is(td,th){padding:0 calc(var(--point) * var(--example-answer-colsep-pt,5))!important;border:0;text-align:left;white-space:nowrap}
 .paper .example-answer-table:not([data-answer-label=false]) :is(td,th):first-child{border-right:calc(var(--point) * .4) solid currentColor}
@@ -287,6 +349,19 @@ body[data-spacing=original]:has(#source-text[aria-pressed=true]) .paper[data-lay
 .old-glossary-triplet{display:grid;grid-template-columns:55% 44%;column-gap:1%;align-items:start;margin-bottom:calc(var(--point) * 8);text-indent:0}
 .old-glossary-triplet>p{min-width:0}
 .old-glossary-caption>.old-note-label{white-space:nowrap}
+/* The available measure changes with both the paper width and the text size.
+   Keep the two printed columns only while they have room for text and art. */
+:is(.old-glossary-triplet,[data-historical-illustrated-notes],[data-historical-note-group],[data-historical-after-label-illustration]){container:illustrated-notes / inline-size}
+@container illustrated-notes (max-width:20em){
+  :is(.old-glossary-triplet,[data-historical-illustrated-notes],[data-historical-note-group])>:is(p,div){grid-column:1/-1!important;grid-row:auto!important;min-width:0}
+  /* The printed image and text tracks need not add up to the whole line. */
+  [data-historical-note-group]>div{width:100cqi}
+  .old-glossary-triplet>p:has(>.old-glossary-caption),[data-historical-after-label-illustration]>p{display:flex!important;flex-wrap:wrap;align-items:center!important;gap:.35em!important;text-indent:0}
+  .old-glossary-triplet .old-glossary-caption{white-space:normal!important;padding-top:0!important}
+  .old-glossary-triplet .old-glossary-caption+.source-image{width:min(6em,100%)!important}
+  [data-historical-after-label-illustration] .source-image{width:100%!important}
+  [data-historical-illustrated-notes]>p{text-indent:0}
+}
 .old-connected-sequence>p{line-height:calc(var(--point) * 15)!important}
 .star-unavailable{display:none;position:absolute;bottom:0;right:0;transform:translateY(100%);margin:0;font-size:10px;line-height:1.3;color:var(--muted)}
 
@@ -305,9 +380,14 @@ body[data-spacing=original] .paper:not([data-narrow=true]) .printed-instruction-
 .notice-label-row{align-items:start}
 .notice-label-row.wide-word-column{grid-template-columns:minmax(0,1fr)!important}
 .notice-label-row.wide-word-column>:first-child{justify-self:start}
-:is(.old-target-row,.old-example-target,.notice-time-grid).wide-word-column{grid-template-columns:minmax(0,1fr)!important;margin-inline:0!important}
+:is(.old-target-row,.old-example-target,.old-label-answer,.notice-time-grid).wide-word-column{grid-template-columns:minmax(0,1fr)!important;margin-inline:0!important}
 :is(.old-note-definition,.document-metadata-row).wide-word-column{display:block!important}
 .old-note-definition.wide-word-column>:last-child{display:block}
+.historical-definition-body{display:flex;flex-wrap:wrap;align-items:baseline;min-width:0}
+.historical-definition-body>:first-child{max-width:100%}
+/* Keep the printed hanging column while it fits. A long meaning that would
+   get fewer than five Japanese characters starts beneath the headword. */
+.historical-definition-body>:last-child{flex:1 1 5em}
 .document-metadata-row.wide-word-column>:nth-child(3n)::after{content:"";display:block}
 .document-metadata-row.wide-word-column .literal-identifier{white-space:normal;overflow-wrap:anywhere}
 .notice-inline-list>span{width:max-content;max-width:100%;white-space:normal!important;text-indent:0}
@@ -375,7 +455,18 @@ rt{padding-bottom:var(--ruby-intergap,0)}
 .question-context-table{display:flow-root;margin-left:calc(var(--nominal-em) * var(--question-continuation-indent-em,1.5))}
 .grouped-source-anchor,.transferred-table-anchor{margin:0!important;padding:0!important}
 .old-reference-start{white-space:nowrap}
+.old-reference-start:has(>ruby){display:inline-block;padding-bottom:var(--circle-extra,0px);text-indent:0;text-decoration:inherit;text-underline-offset:inherit;text-decoration-thickness:inherit}
 .old-reference-label{text-decoration:none;font-family:Body}
+/* Use the original face and stroke for a fitted horizontal circle. The
+   decoration follows every inline fragment and contributes no line height. */
+.paper u.fitted-circle-rule{text-decoration:none}
+.old-reference-label>.circle-art{position:absolute;inset:0 auto auto 0;width:1px;height:1px;overflow:visible;pointer-events:none;user-select:none;fill:currentColor}
+.fitted-circle-rule .old-reference-label{-webkit-text-fill-color:transparent}
+@media print,(forced-colors:active){
+  .paper u.fitted-circle-rule{text-decoration:underline}
+  .old-reference-label>.circle-art{display:none}
+  .fitted-circle-rule .old-reference-label{-webkit-text-fill-color:currentColor}
+}
 .old-pie-title,.old-pie{text-align:center;font-weight:bold}
 .old-pies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%;row-gap:calc(var(--point) * 7)}
 .old-pie-title{margin-bottom:calc(var(--point) * 6)}
@@ -385,3 +476,73 @@ rt{padding-bottom:var(--ruby-intergap,0)}
 .old-pie-legend i{display:inline-block;width:calc(var(--point) * 10);height:calc(var(--point) * 7);border:calc(var(--point) * .35) solid currentColor;margin-right:.35em}
 .pie-fill-0{background:currentColor}.pie-fill-1{background:radial-gradient(currentColor 12%,transparent 16%) 0 0 / calc(var(--point) * 2) calc(var(--point) * 2)}
 .example-source-options>li::before{content:counter(list-item);display:inline-block;width:1em;margin-right:1em;font-family:Choice,Body,serif;font-size:var(--nominal-em);font-feature-settings:var(--choice-features);transform:scaleX(var(--choice-scale,1));transform-origin:center}
+
+/* Keep absolute accessibility text within the clipped paper, including at
+   native zoom where .paper has no transform to establish a containing block. */
+.paper-frame{position:relative}
+/* In vertical text a historical circle is printed to the right of the first
+   glyph. Draw the rule on each underline fragment at the printed glyph edge.
+   Native vertical underline offsets vary with each engine's font box. */
+.vertical-frame u:has(.old-reference-label){
+  text-decoration:none;
+  background:linear-gradient(currentColor,currentColor) calc(50% + .525em) 0 / max(1px,.049em) 100% no-repeat;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone
+}
+.vertical-frame u .old-reference-label{transform:translateX(calc((var(--nominal-em) * var(--glyph-scale,1) + 1em) / 2 + max(3px,.13em)))!important}
+@media print,(forced-colors:active){
+  .vertical-frame u:has(.old-reference-label){background:none;text-decoration:underline;text-underline-offset:0!important}
+}
+:is(.old-reference-start,.passage-marker-start):not(.vertical-frame *)>.old-reference-label{translate:0 calc(-1 * var(--circle-lift,0px))}
+:is(.old-reference-start,.passage-marker-start).circle-clearance::after{content:"";display:inline-block;width:0;height:var(--circle-depth);vertical-align:calc(-1 * var(--circle-depth));line-height:0}
+/* These rows retain their printed columns until visible content crosses the
+   available measure. Keep the number, headword, or other label in reading order. */
+.notice-panels.reflow-printed-row tr{grid-template-columns:minmax(0,1fr)}
+.paper .options-grid.fit-spellings{
+  display:grid!important;grid-template-columns:repeat(var(--spelling-columns),minmax(0,1fr))!important;
+  width:100%!important;margin-inline:0!important;column-gap:0!important;row-gap:.25em
+}
+.worked-example .example-options.fit-spellings{
+  margin-inline:0!important;width:100%!important;row-gap:.25em;
+  grid-template-columns:repeat(var(--spelling-columns),minmax(0,1fr))!important
+}
+.example-options.fit-spellings>span{min-width:0;white-space:nowrap}
+.example-options.fit-spellings .source-image-glyph{max-width:calc(100% - 2.25em)!important;object-fit:contain}
+.paper .fit-spellings .option{grid-template-columns:1.1em minmax(0,1fr) 1em!important;column-gap:.15em;align-items:center}
+.paper .options-grid.fit-spellings .option-text{margin-inline:0!important;min-width:0;text-indent:0!important}
+.paper .fit-spellings .option-text>.source-image-glyph{max-width:100%!important;object-fit:contain;object-position:left center}
+.paper .options-grid.reflow-printed-row:not([data-image-panels]),.example-options.reflow-printed-row:not([data-image-panels]){
+  grid-template-columns:minmax(0,1fr)!important;width:100%!important;margin-inline:0!important
+}
+.paper .worked-example>p.reflow-printed-row,
+.paper :is(.notice-frame,.document-section) p.reflow-printed-row{
+  padding-inline-start:0!important;text-indent:0!important;clear:both
+}
+.paper .options-grid.reflow-printed-row .source-native-frame{padding-inline:.35em!important;text-indent:0}
+.paper .options-grid.reflow-printed-row .source-native-frame .tex-latin{overflow-wrap:anywhere;white-space:normal}
+.embedded-document.reflow-printed-row{width:100%!important;margin-inline:0!important}
+.embedded-document.reflow-printed-row .embedded-document-frame{padding-inline:.4em!important}
+.embedded-document.reflow-printed-row .embedded-memo-rows{display:block;padding-inline:0!important;text-align:start}
+.embedded-document.reflow-printed-row .embedded-memo-rows>:nth-child(3n){display:block}
+.embedded-document.reflow-printed-row .embedded-memo-rows>:nth-child(3n):not(:last-child){margin-block-end:.5em}
+.label-value-list.reflow-printed-row{grid-template-columns:minmax(0,1fr)!important;margin-inline:0!important}
+.label-value-list.reflow-printed-row>span{text-align:start;white-space:normal}
+.notice-frame.reflow-printed-row{box-sizing:border-box;min-width:0!important;max-width:100%!important;margin-inline:0!important}
+.notice-art-row.reflow-printed-row{display:block}
+.notice-contact.reflow-printed-row,.notice-art-row.reflow-printed-row .notice-contact{margin-inline:0!important;width:auto!important;max-width:100%}
+.notice-contact.reflow-printed-row p>span:not(.mixed-word-space){width:auto!important;max-width:100%;white-space:normal!important}
+.notice-contact.reflow-printed-row :is(.tex-latin,.literal-identifier){white-space:normal!important;overflow-wrap:anywhere}
+p.reflow-printed-row:has(>.indent-measure){display:block!important}
+p.reflow-printed-row>.indent-measure{display:none}
+.old-picture-dialogue.reflow-printed-row{margin-left:0!important}
+p:has(+.old-picture-dialogue.reflow-printed-row){position:static!important;width:auto!important}
+:is(.options-grid,.example-options)[data-image-panels].reflow-printed-row{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,3.8em),1fr))!important;width:100%!important;margin-inline:0!important}
+[data-image-panels].reflow-printed-row img{max-width:100%;height:auto}
+[data-image-panels].reflow-printed-row .option-number{margin-inline:0!important}
+.option-text.reflow-printed-row{min-width:0;grid-template-columns:minmax(0,1fr)!important}
+.q-stem.reflow-printed-row>.question-no{position:static!important;width:auto!important;height:auto!important;display:block}
+.q-stem.reflow-printed-row>.question-content,[data-historical-text-role="embedded_query"].reflow-printed-row{padding-inline-start:0!important;text-indent:0!important}
+[data-historical-text-role="embedded_query"].reflow-printed-row{margin-inline-start:calc(-1 * var(--query-outdent,0px))!important}
+.reflow-printed-row :is(.wakachi,[data-bounded-word]).wakachi-wrap{white-space:normal!important;overflow-wrap:anywhere}
+/* Give an oversized list entry a full line before wrapping its text. */
+.reflow-printed-row .wrapped-list-entry{display:inline-block;width:max-content;max-width:100%;vertical-align:top;text-indent:0}
+.original-note-line{display:block;width:max-content;max-width:none;text-indent:0;white-space:nowrap;transform-origin:left center}

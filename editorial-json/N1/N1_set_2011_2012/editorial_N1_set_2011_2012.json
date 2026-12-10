@@ -1491,6 +1491,16 @@
         },
         "breakable_urls": [
           "http://jpa.umin.jp/download/media/proposal02.pdf"
+        ],
+        "paragraphs": [
+          {
+            "text": "（社団法人日本小児科医会 <http://jpa.umin.jp/download/media/proposal02.pdf> 2010年6月18日取得による）",
+            "role": "citation"
+          },
+          {
+            "text": "（小西行郎『早期教育と脳』光文社新書による）",
+            "role": "citation"
+          }
         ]
       },
       "reading-b006": {
@@ -1513,6 +1523,121 @@
             "text": "（山崎武也『シニアこそ都会に住もう——田舎暮らしは不安がいっぱい』PHP研究所による）",
             "role": "citation",
             "preferred_break_after": "——"
+          }
+        ]
+      },
+      "reading-b001": {
+        "content_sha256": "cdf3deec2f222fb695007337b8672c50488244d793bbeb0113d8d74773c90efc",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            5,
+            6
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（江口滉『やきものの世界』岩波書店による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b004": {
+        "content_sha256": "8549230defaf7201d4290950b38668e2a0c736218949e7e5eb98ef971e87c533",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            6
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（正高信男『父親力』中央公論新社による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b005": {
+        "content_sha256": "eab99ea6e746649da98fe6bb0075a2c1011495370656e6fcb68b0eccd0955907",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            7
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（酒井邦嘉『科学者という仕事』中央公論新社による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b007": {
+        "content_sha256": "7d8492d2af6883461c197bddd19da096438d57452f7211a1670b64d270e91ba4",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（寺島実郎『世界を知る力』PHP研究所による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b008": {
+        "content_sha256": "4541288a9ebb1b81c06c1aa98d6472c6f19ee0a1b9f56fba48b6e4e04f8fe306",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（前田英樹『独学の精神』筑摩書房による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b010": {
+        "content_sha256": "3b0ef0bda4feb87e49123b772ab6adf9e7cae355414c5e0b198e981c24249788",
+        "evidence": {
+          "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
+          "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
+          "physical_pages": [
+            11
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（内山節『「里」という思想』新潮社による）",
+            "role": "citation"
           }
         ]
       }

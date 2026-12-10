@@ -86,7 +86,19 @@ def present(soup,m,q):
         add_style(table,column_gap=pt(6),row_gap=pt(10),padding=f'{pt(5)} {pt(3)}')
         frame.append(table);node.decompose()
     elif layout=='explicit_email_lines':
-        for child in list(node.contents):frame.append(child.extract())
+        from embedded_email_lines import parts,columns
+        metadata=binding.get('metadata_columns',{})
+        rows={row['line']:row for row in metadata.get('rows',[])}
+        for index,line in enumerate(parts(node,binding)):
+            row=soup.new_tag('div')
+            if index in rows:
+                em=binding['body_pt']
+                add_style(row,display='grid',grid_template_columns=f'{pt(metadata["label_width_em"]*em)} {pt(em)} max-content',align_items='baseline')
+                for part in columns(line,rows[index]):
+                    cell=soup.new_tag('span');cell.append(BeautifulSoup(part,'html.parser'));row.append(cell)
+                add_style(row.contents[1],text_align='center')
+            else:row.append(BeautifulSoup(line,'html.parser'))
+            frame.append(row)
         node.decompose()
     else:raise ValueError('Unknown embedded document layout')
     if title:

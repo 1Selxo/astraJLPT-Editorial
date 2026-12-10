@@ -1665,6 +1665,205 @@
             "occurrences": 1
           }
         ]
+      },
+      "vocab-b001": {
+        "content_sha256": "ec01f9cdf9125caf8fddbc8e53cdc83fac0eb9292bb60d536aeae6955f445365",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            5
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（林道義『父性の復権』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b001": {
+        "content_sha256": "21df88a564aafb575083fca1610d7180b31efce6306582dc0cc104ada0e788ef",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            5
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（小竹裕一『アジア人との正しい付き合い方―異文化へのまなざし』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b002": {
+        "content_sha256": "f5636974c2dae0827400e14dc009caa6279e95e4583e1bd144979876ae46c495",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            6
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（竹内薫・荒野健彦『「透明人間」の作り方』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b004": {
+        "content_sha256": "e38171e65464ddcde4ae49c1e71918b3efed88fa21aee0b9966d15bead8fd599",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            7
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（木通隆行『ネーミングの極意―日本語の魅力は音がつくる』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b005": {
+        "content_sha256": "35f9abc611ed53e4a2dcd8831afa7ebc585d53849a90562d0ce13d14faa44ad2",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            7,
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（斉藤茂太『どんなグズもなおる本―17タイプ別グズ解消法』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b006": {
+        "content_sha256": "9d8af6246a814794cbdfc288c6edd1b0366690c6282f4601ec37199fb6b400e7",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            8,
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（七尾純『テクテク観察ツバメ日記』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b007": {
+        "content_sha256": "0a88941494cd5d196228c7eea18048141a62cabaa05310972621917cd8df4194",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（岸本重陳『経済のしくみ100話』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b008": {
+        "content_sha256": "4db63eed98a4fe9d795764e31de404867c5f5504ad3bfc67626b86a6c08a421a",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            9,
+            10
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（佐藤静『こころサポート』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b009": {
+        "content_sha256": "99e24a311956f455264da0dd467d3ec93ae84186358569b3cce36b3c0d65e556",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            10,
+            11
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（和田寿栄子『子供を東大に入れる母親のちょっとした「習慣術」』による）",
+            "role": "citation"
+          },
+          {
+            "text": "（盛田昭夫『学歴無用論』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b010": {
+        "content_sha256": "f959e22de4e965b46adee9594c18408b13cc07b2dac19aa687a13a75e1dc70a7",
+        "evidence": {
+          "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2010/2010.07/2010年07月N1真题.pdf",
+          "source_sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+          "physical_pages": [
+            11,
+            12
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（松永真理『シゴトのココロ』による）",
+            "role": "citation"
+          }
+        ]
       }
     }
   },

@@ -2,6 +2,8 @@
 % Native LuaTeX-ja components. Body dimensions are injected by build.py.
 \usepackage{luatexja-fontspec,luatexja-ruby,lua-ul}
 \directlua{dofile(assert(os.getenv("ASTRAJLPT_ROOT")) .. "/pdf-render/tex/font-cache.lua")}
+\newattribute\ReferenceInk
+\directlua{dofile(assert(os.getenv("ASTRAJLPT_ROOT")) .. "/pdf-render/tex/line-clearance.lua")}
 \usepackage{geometry,fancyhdr,graphicx,needspace,tabularray,xcolor,mdframed,hyperref}
 % Paint frame backgrounds before top edges. Default mdframed paints them after,
 % which erases subpixel borders in Poppler at certain page coordinates.
@@ -61,7 +63,8 @@
 \AtBeginDocument{\providecommand\PassageIntroAfter{23pt}\providecommand\DocumentIntroAfter{6pt}}
 \AtBeginDocument{\providecommand\UnderlineDrop{.45ex}\providecommand\UnderlineThickness{.1ex}\providecommand\ReferenceDrop{2ex}}
 \NewCommandCopy\OriginalUnderLine\underLine
-\RenewDocumentCommand\underLine{o +m}{\IfNoValueTF{#1}{\OriginalUnderLine[top=-\UnderlineDrop,height=\UnderlineThickness]{#2}}{\OriginalUnderLine[#1]{#2}}}
+\newif\ifInPassageUnderline
+\RenewDocumentCommand\underLine{o +m}{\IfNoValueTF{#1}{\OriginalUnderLine[top=-\UnderlineDrop,height=\UnderlineThickness]{\InPassageUnderlinetrue #2}}{\OriginalUnderLine[#1]{#2}}}
 \ltjsetparameter{autospacing=true,autoxspacing=true}
 \ltjsetruby{size=.48,intergap=.08,pre=0,post=0,mode=1}
 \newfontfamily\SymbolFont[Path={\AstraRoot/pdf-render/fonts/}]{d2f8326a3544-seguisym.ttf}
@@ -131,16 +134,24 @@
 \newsavebox\AnnotationLabelProbe
 \newdimen\AnnotationDepth
 \newdimen\AnnotationDrop
+\newdimen\AnnotationGap
 \newcommand\AnnotatedTerm[2]{\leavevmode\begingroup
  \sbox\AnnotationTermProbe{#1}%
+ \AnnotationGap=1pt\relax
+ \ifInPassageUnderline
+  \ifdim\dp\AnnotationTermProbe<\dimexpr\UnderlineDrop+\UnderlineThickness\relax
+   \advance\AnnotationGap by\dimexpr\UnderlineDrop+\UnderlineThickness-\dp\AnnotationTermProbe\relax
+  \fi
+ \fi
  \ifdim\wd\AnnotationTermProbe>.25\linewidth
-  \sbox\AnnotationLabelProbe{\fontsize{6.5}{7}\selectfont #2}%
-  \AnnotationDrop=\dimexpr\dp\AnnotationTermProbe+1pt+\ht\AnnotationLabelProbe\relax
+  \sbox\AnnotationLabelProbe{\ReferenceInk=1\relax\fontsize{6.5}{7}\selectfont #2}%
+  \AnnotationDrop=\dimexpr\dp\AnnotationTermProbe+\AnnotationGap+\ht\AnnotationLabelProbe\relax
   \AnnotationDepth=\dimexpr\AnnotationDrop+\dp\AnnotationLabelProbe\relax
-  \allowbreak\rlap{\raisebox{-\AnnotationDrop}[0pt][\AnnotationDepth]{\usebox\AnnotationLabelProbe}}\nobreak#1%
+  \allowbreak{\ReferenceInk=4\relax\rlap{\raisebox{-\AnnotationDrop}[0pt][\AnnotationDepth]{\usebox\AnnotationLabelProbe}}}\nobreak#1%
   \typeout{ANNOTATED phrase naturally breakable: \the\wd\AnnotationTermProbe}%
  \else
-  \allowbreak\hbox{\vtop{\offinterlineskip\hbox{#1}\kern1pt\hbox{\fontsize{6.5}{7}\selectfont #2}}}%
+  \allowbreak{\ReferenceInk=4\relax\hbox{\ReferenceInk=-2147483647\relax
+   \vtop{\offinterlineskip\hbox{#1}\kern\AnnotationGap\hbox{\ReferenceInk=1\relax\fontsize{6.5}{7}\selectfont #2}}}}%
  \fi\endgroup}
 % A structured STAR solution keeps each numbered fragment whole. Measure the
 % real native font/choice widths before allocating its four equal inner columns.
@@ -220,6 +231,7 @@
 \newcommand\HeadingSlot{\allowbreak\hbox{\hspace{\HeadingSlotSide}\rule[-.25ex]{\SlotWidth}{.45pt}\hspace{\HeadingSlotSide}}}
 \newcommand\HeadingContinuationPullback{.5em}
 \newcommand\HeadingLabel[1]{\settowidth\HeadingIndent{\HeadingLabelText{#1}\hspace{\HeadingLabelGap}}\advance\HeadingIndent by -\HeadingContinuationPullback\hangindent=\HeadingIndent\hangafter=1 \HeadingLabelText{#1}\hspace{\HeadingLabelGap}}
+\newcommand\BoxedHeadingLabel[1]{\HeadingLabel{{\setlength\fboxsep{1.15pt}\setlength\fboxrule{.55pt}\fbox{#1}}}}
 \newcommand\HeadingParagraph[1]{{\let\Slot\HeadingSlot\sffamily\gtfamily\mdseries\InstructionLatin\InstructionJapanese\fontsize{\HeadingSize}{\HeadingBaseline}\selectfont\raggedright\hangindent=3.8em\hangafter=1 #1\par}}
 \newcommand\SectionHeading[2]{\hypertarget{#1}{}\label{#1}\ifdim\HeadingHorizontalScale pt=1pt\HeadingParagraph{#2}\else\noindent\scalebox{\HeadingHorizontalScale}[1]{\begin{minipage}[t]{\HeadingWidthMultiplier\linewidth}\HeadingParagraph{#2}\end{minipage}}\par\fi\vspace{\HeadingAfter}}
 \newsavebox\MeasureOption
@@ -356,6 +368,13 @@
  \else #1\par #2\par #3\par #4\fi\fi\end{minipage}\par\endgroup}
 \newcommand\StarTableAlignment{\def\CenterAlignment{center}\ifx\StarBoxAlign\CenterAlignment\centering\else\raggedright\fi}
 \newcommand\AnswerExampleLabel[1]{\makebox[\AnswerLabelWidth][c]{\ltjsetruby{intergap=0,ybaseheight=\AnswerLabelRubyBaseHeight}#1}}
+% #1 is the visible center above the cell baseline. Align it to the existing
+% row strut. Report the original dimensions so the frame and page stay fixed.
+\makeatletter
+\newcommand\CenteredAnswerCell[2]{%
+ \raisebox{\dimexpr(\ht\@arstrutbox-\dp\@arstrutbox)/2-#1\relax}%
+  [\height][\depth]{#2}}
+\makeatother
 \newcommand\NativeInlineLabel[1]{{\setlength\fboxsep{.2em}\setlength\fboxrule{.4pt}\fbox{\strut #1}}}
 \newcommand\AnswerLine[2]{\par\nointerlineskip\vspace{\AnswerBefore}\noindent\hbox to\linewidth{\hfil\kern\AnswerOffset #1\hspace{1.4em}{\fontsize{\BodySize}{\AnswerBaseline}\selectfont\setlength\tabcolsep{\AnswerColsep}\renewcommand\arraystretch{1.15}\begin{tabular}{|l|llll|}\hline #2\\\hline\end{tabular}}\kern-\AnswerOffset\hfil}\par}
 \newcommand\InlineAnswerLine[3]{\par\nointerlineskip\vspace{\AnswerBefore}\noindent\hbox to\linewidth{\hfil\kern\AnswerOffset #1\hspace{.6em}{\fontsize{\BodySize}{\AnswerBaseline}\selectfont\setlength\tabcolsep{\AnswerColsep}\renewcommand\arraystretch{1.15}\begin{tabular}{|llll|}\hline #2\\\hline\end{tabular}}\hspace{.3em}#3\kern-\AnswerOffset\hfil}\par}
@@ -449,8 +468,21 @@
 % actual label face, keeping its first-character x anchor and native underline.
 \newcommand\ReferenceLabelSize{7.5}
 \newcommand\ReferenceLabelBaseline{8}
-\newcommand\UnderlinedReference[3][0]{\leavevmode\begingroup\sbox\ReferenceLabelBox{\fontsize{\ReferenceLabelSize}{\ReferenceLabelBaseline}\selectfont #2}\ReferenceLabelDrop=\ReferenceDrop\relax\ReferenceMinimumDrop=\dimexpr\ht\ReferenceLabelBox+\UnderlineDrop+\UnderlineThickness+.6pt\relax\ifdim\ReferenceLabelDrop<\ReferenceMinimumDrop\ReferenceLabelDrop=\ReferenceMinimumDrop\fi\ifdim#1pt>0pt\rule[-\dimexpr\ReferenceLabelDrop+#1pt\relax]{0pt}{\dimexpr\ReferenceLabelDrop+#1pt\relax}\fi\rlap{\raisebox{-\ReferenceLabelDrop}[0pt][0pt]{\usebox\ReferenceLabelBox}}\underLine{#3}\endgroup}
+\newcommand\ReferenceAnchor[2]{\leavevmode\begingroup
+ \sbox\ReferenceLabelBox{\ReferenceInk=\ifdim#1pt>0pt 3\else 2\fi\relax
+   \fontsize{\ReferenceLabelSize}{\ReferenceLabelBaseline}\selectfont #2}%
+ \ReferenceLabelDrop=\ReferenceDrop\relax
+ \ReferenceMinimumDrop=\dimexpr\ht\ReferenceLabelBox+\UnderlineDrop+\UnderlineThickness+.6pt\relax
+ \ifdim\ReferenceLabelDrop<\ReferenceMinimumDrop\ReferenceLabelDrop=\ReferenceMinimumDrop\fi
+ \ifdim#1pt>0pt\rule[-\dimexpr\ReferenceLabelDrop+#1pt\relax]{0pt}{\dimexpr\ReferenceLabelDrop+#1pt\relax}\fi
+ \rlap{\raisebox{-\ReferenceLabelDrop}[0pt][0pt]{\usebox\ReferenceLabelBox}}\endgroup}
+\newcommand\UnderlinedReference[3][0]{\ReferenceAnchor{#1}{#2}\underLine{#3}}
+% Include the glue between the first cluster and the rest in the same lua-ul run.
+\newcommand\BoundReference[4]{\underLine{\mbox{\ReferenceAnchor{#1}{#2}#3}#4}}
 
+% Split the existing space after a ruled heading across both sides of its rule.
+\newcommand\NoticeHeadingRule[2]{\par\nobreak\kern.5pt\hrule height #1\relax\nobreak
+ \ifdim#2>.5pt\vspace{\dimexpr #2-.5pt\relax}\fi}
 % Source-bound stacked inset groups; original table associations remain native.
 \newcommand\NoticeInsetPanel[3]{\par\begingroup
  \renewcommand\NoticePanelDash{[] 0 d}

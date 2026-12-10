@@ -84,7 +84,8 @@ def tex(art):
            4:{3:(480,331),4:(514,331)},5:{3:(488,387),4:(525,387)}}
     for j,(row,y)in enumerate(zip(d['rows'],row_y)):
         b=boundaries(row)
-        node(146,y,text_tex(row['gender']+f"（{row['respondents']:,}人）"),'anchor=east')
+        label=text_tex(row['gender']+f"（{row['respondents']:,}人）")
+        lines.append(rf'\node[anchor=east](respondent{j})at(146,{y}){{{label}}};')
         for k,(a,z,pattern,label)in enumerate(zip(b,b[1:],d['patterns'],row['percentages'])):
             low=x0+scale*a;high=x0+scale*z
             opts='fill='+('black'if pattern=='black'else'white')
@@ -100,9 +101,11 @@ def tex(art):
         if j%2==0:
             nxt=boundaries(d['rows'][j+1])
             for k in range(1,6):draw([(x0+scale*b[k],y+height/2),(x0+scale*nxt[k],row_y[j+1]-height/2)],'densely dotted,line width=.45pt')
-    for g,y in zip('ABC',[162,274,386]):
+    for i,(g,y)in enumerate(zip('ABC',[162,274,386])):
         node(24,y,g,r'font=\rmfamily\fontsize{32}{36}\selectfont')
-        draw([(58,y-28),(45,y-28),(45,y+28),(58,y+28)],'line width=.55pt')
+        # Leave clearance at the measured start of each right-aligned label.
+        lines.append(rf'\draw[line width=.55pt]([xshift=-2pt]respondent{2*i}.west)'
+                     rf'--(45,{y-28})--(45,{y+28})--([xshift=-2pt]respondent{2*i+1}.west);')
     draw([(156,444),(536,444)],'line width=.6pt')
     for v in range(0,101,10):
         x=156+3.8*v;draw([(x,440),(x,446)],'line width=.6pt');node(x,456,str(v),'anchor=north')

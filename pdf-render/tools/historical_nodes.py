@@ -162,7 +162,7 @@ def render(conv,node,context):
         # The lexical term was already atomic in AnnotatedTerm. Bind both
         # labels to that same term and allow the remaining underline to wrap.
         conv.features.append(dict(kind='historical_bound_reference_start',label=label,text=plain,first_cluster=Projection({'html':leading.decode_contents()}).text,shared_note=True,canonical_changed=False))
-        return r'\mbox{\UnderlinedReference['+clearance+']{'+conv.text(label)+note_tex+'}{'+head+'}}'+(r'\underLine{'+tail+'}'if tail else'')
+        return r'\BoundReference{'+clearance+'}{'+conv.text(label)+note_tex+'}{'+head+'}{'+tail+'}'
     if (node.name=='u' and re.fullmatch(r'[①-⑳]',node.get('data-reference-label',''))
         and context=='body' and not getattr(conv,'active_vertical_body',False)
         and not node.find(['br','p','div','table','img'])):
@@ -176,8 +176,7 @@ def render(conv,node,context):
             label=node['data-reference-label'];clearance=node.get('data-reference-clearance')
             conv.features.append(dict(kind='underline_reference',label=label,text=plain,**({'clearance_below_pt':float(clearance)}if clearance is not None else{})))
             conv.features.append(dict(kind='historical_bound_reference_start',label=label,text=plain,first_cluster=plain[:cut],shared_note=False,canonical_changed=False))
-            target=r'\UnderlinedReference'+('['+clearance+']'if clearance is not None else'')+'{'+conv.text(label)+'}{'+head+'}'
-            return r'\mbox{'+target+'}'+r'\underLine{'+tail+'}'
+            return r'\BoundReference{'+(clearance or '0')+'}{'+conv.text(label)+'}{'+head+'}{'+tail+'}'
     from historical_spatial import render as render_spatial
     spatial=render_spatial(conv,node,context)
     if spatial is not None:return spatial
@@ -372,7 +371,10 @@ def render(conv,node,context):
                 or set(attrs)!={'data-historical-bracket-label'}):
                 raise ValueError('Numbered source bracket requires one complete prose paragraph')
             conv.features.append({'kind':'historical_native_numbered_bracket','label':label,'label_in_spine_gap':True})
-            return r'\HistoricalNumberedBracket{'+conv.text(label)+'}{'+children()+'}'
+            # Retain the original continuation page when removing the two
+            # oversized gaps above the numbered brackets.
+            reserve=r'\par\enlargethispage{-\baselineskip}' if label=='〔1〕' else ''
+            return reserve+r'\HistoricalNumberedBracket{'+conv.text(label)+'}{'+children()+'}'
         if label not in list('ABCD'):raise ValueError('Unknown historical bracket label')
         if getattr(conv,'historical_letter_brackets',None):
             return render_aligned_letter_bracket(conv,label,children())
@@ -397,6 +399,13 @@ def render(conv,node,context):
         prose=''.join(conv.node(c,context)for c in parts[0].children)
         conv.features.append({'kind':'historical_native_continuation_slot','label':label,'step':'after_actual_last_prose_line'})
         tex=r'\HistoricalContinuationSlot{'+prose+'}{'+conv.text(label)+'}'
+        previous=node.find_previous_sibling()
+        if previous and previous.name=='p' and 'data-historical-slot-geometry' not in attrs:
+            # Keep a separate lead-in after the numbered instruction, but
+            # follow an ordinary sentence by one local baseline interval.
+            intro=label=='ア' and previous.find_previous_sibling() is None
+            before='8pt' if intro else '0pt'
+            tex=r'{\renewcommand\HistoricalSlotAlignment{t}\renewcommand\HistoricalSlotBefore{'+before+'}'+tex+'}'
         if 'data-historical-slot-bottom' in attrs:
             tex=r'{\renewcommand\HistoricalSlotBottom{'+attrs['data-historical-slot-bottom']+'em}'+tex+'}'
         if 'data-historical-slot-geometry'in attrs:
@@ -443,14 +452,13 @@ def render_aligned_letter_bracket(conv,label,body):
     p=conv.historical_letter_brackets
     cap=str(p['cap_inset_em']);spine=str(p['spine_inset_em']);offset=str(p['label_inset_em'])
     conv.features.append(dict(kind='historical_native_bracket',label=label,label_outside=True,body_aligned=True,**p))
-    return (r'\par\addvspace{'+str(p['before_pt'])+r'pt}\noindent'
-        +r'\sbox\HistoricalComponentBox{\begin{minipage}{\linewidth}\setlength\parindent{1em}'+body+r'\par\end{minipage}}'
+    return (r'\par\noindent\HistoricalBracketText{'+body+'}'
         +r'\begin{tikzpicture}[baseline=(body.base)]'
         +r'\node[inner sep=0pt,outer sep=0pt,anchor=north west](body)at(0,0){\usebox\HistoricalComponentBox};'
         +r'\draw[line width=.5pt]([xshift=-'+cap+r'em]body.north west)--([xshift=-'+spine+r'em]body.north west)--([xshift=-'+spine+r'em]body.south west)--([xshift=-'+cap+r'em]body.south west);'
         +r'\node[anchor=east,inner sep=0pt]at([xshift=-'+offset+r'em]body.west){'+conv.text(label)+r'};'
         +r'\pgfresetboundingbox\path[use as bounding box](body.north west)rectangle(body.south east);'
-        +r'\end{tikzpicture}\par\addvspace{'+str(p['after_pt'])+r'pt}')
+        +r'\end{tikzpicture}\HistoricalBracketEnd')
 
 
 def render_source_order_frame(conv,node,label,rule,body):

@@ -599,5 +599,29 @@
     "progress": "Both modes use the canonical paper record. Existing norubi records are left in browser storage.",
     "retired_html_files": 219,
     "paired_pdf_files": 402
+  },
+  "december_2026_written": {
+    "units": [
+      "N1_12_2026",
+      "N2_12_2026"
+    ],
+    "release": "rubi-december-20261210-v1",
+    "owners": 203,
+    "installed_regular": 203,
+    "installed_norubi": 203,
+    "publication": "local release",
+    "historical_queues": "closed",
+    "exam_scope": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "source_approval": "unapproved_witness",
+    "audit_directories": [
+      "editorial-json/private/N1/N1_12_2026",
+      "editorial-json/private/N2/N2_12_2026"
+    ],
+    "reader_source": "pdf-render/web-tools/first_reader.py",
+    "pdf_installation": "pdf-render/install.py"
   }
 }

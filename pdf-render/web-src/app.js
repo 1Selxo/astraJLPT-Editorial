@@ -111,7 +111,7 @@
   }
   if(data.paper)displayRubi(rubiControls.length?preferences.rubi:'show');
   function status() {
-    setText($('#save-status'),remember&&paperRecord?.unsaved?'Paper progress could not be saved. Free browser storage and try again.':!storage.available?'Browser storage is unavailable. You can still read and answer.':remember?'Saved on this browser. Settings are shared across pages. Your answers and position are saved in each paper.':'Saving is off. This visit stays in memory.');
+    setText($('#save-status'),remember&&paperRecord?.unsaved?"Current paper progress couldn't be saved. Free up some browser storage and try again.":!storage.available?'Browser storage is unavailable. You can still read and answer though.':remember?'Saved on this browser. Settings are shared across pages. Your answers and position are saved in each paper.':'Saving is off. This visit stays in memory and your progress will reset when you reload the page.');
   }
   function persist(enable=false) {
     if(!remember&&!enable)return true;
@@ -346,7 +346,7 @@
   }
   let rubiAnchor=null;
   const sizingContainers=paper?[$('.exam-section',paper),...$$('.cloze-frame',paper)].filter(Boolean):[];
-  let paperZoom=1, sizingFrame=0, paperFrame, currentLayout,lastSizingKey='',fittedLayoutKey='',fittedRubi,fontGeneration=0;
+  let paperZoom=1, sizingFrame=0, paperFrame, currentLayout,lastSizingKey='',fittedLayoutKey='',fittedRubi,metricGeneration=0;
   const nativeMarginAnchors=CSS.supports('anchor-scope: all')&&CSS.supports('top: anchor(--choice-1 center)');
   function alignMarginAnswers(){
     if(nativeMarginAnchors||document.body.dataset.marking!=='margin')return;
@@ -388,7 +388,16 @@
       if(next.textContent.trim())break;
     }
   }
-  const annotationOriginals=new WeakMap();
+  // Keep the out-of-flow paint layer in place across fits. Inserting an
+  // inline child during measurement can leave Chromium's neighboring ruby
+  // lines at a different pitch until the paragraph is laid out again.
+  for(const rule of paper?$$('u[data-reference-label]:not([data-reference-clearance])',paper):[]){
+    const label=rule.querySelector('.old-reference-label');
+    if(!label||rule.closest('.vertical-frame')||rule.querySelector('.shared-reference-note'))continue;
+    const art=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    art.setAttribute('class','circle-art');art.setAttribute('aria-hidden','true');art.setAttribute('focusable','false');
+    label.append(art);
+  }
   const spacedClozes=new Set();
   const wordColumns=new Map();
   const stemBlanks=paper?$$(':is(.dialogue-utterance,.question-content) :is(.cloze-punctuation,.context-blank)',paper):[];
@@ -517,10 +526,12 @@
     }
   }
   function fitOptions(metricsKey,optionMetrics){
-    if(!paper)return;
     const px=value=>parseFloat(value)||0;
-    const rows=$$('.question').filter(q=>!q.hasAttribute('data-image-panels')).map(q=>({q,grid:$('.options-grid',q),wanted:Number(q.dataset.nativeCols)||1,samples:[]}));
-    // Batch DOM writes before measurements; do not force layout per answer.
+    // A printed single column keeps its layout at every width and text size.
+    const flexible=':not([data-native-cols="1"],[data-image-panels])';
+    const rows=$$('.question'+flexible,paper).map(q=>({
+      q,grid:$('.options-grid',q),wanted:Number(q.dataset.nativeCols)||1,samples:[]
+    }));
     for(const row of rows){
       const cached=optionMetrics.get(row.grid);
       if(cached?.key===metricsKey){row.requirements=cached.requirements;continue;}
@@ -560,10 +571,9 @@
         row.grid.style.columnGap=cols===row.wanted?((1-row.weights.reduce((a,b)=>a+b,0))/(cols-1)*100)+'%':'0';
       }
     }
-    // Worked examples are unscored, but their printed choices need the same
-    // measured four/two/one-column fitting as answer choices. Explicit source
-    // vertical layouts retain their inline one-column rule.
-    const examples=$$('.example-options,.example-native-options,.example-source-options').filter(grid=>!grid.hasAttribute('data-image-panels')).map(grid=>({grid,wanted:Number(grid.dataset.nativeCols)||4,samples:[]}));
+    // Worked examples also use their printed column count as the upper bound.
+    const examples=$$(':is(.example-options,.example-native-options,.example-source-options)'+flexible,paper)
+      .map(grid=>({grid,wanted:Number(grid.dataset.nativeCols)||4,samples:[]}));
     for(const row of examples){
       const cached=optionMetrics.get(row.grid);
       if(cached?.key===metricsKey){row.required=cached.required;continue;}
@@ -602,6 +612,168 @@
     for(const row of rows)row.hang=Math.max(0,row.label.getBoundingClientRect().width/zoom/row.horizontal+row.margin-row.em*(Number.isFinite(row.pullback)?row.pullback:1));
     for(const row of rows)row.heading.style.setProperty('--heading-hang',row.hang+'px');
     headingMetricsKey=metricsKey;
+  }
+  // A scanned spelling has no text runs. Measure the installed image in its
+  // actual answer cell. An image can extend into the next choice even when
+  // every number fits. Respect the viewing window of a cropped source image.
+  function fitSpellingChoices(){
+    const changes=[];
+    // Unscored examples have neither an option-text track nor a feedback
+    // column. Measure the number and its authored gap up to the decoded scan.
+    for(const grid of $$('.example-options:not([data-image-panels]):has(img.source-image-glyph)',paper)){
+      const scans=$$('img.source-image-glyph',grid);
+      let required=0,escaped=false;
+      for(const img of scans){
+        const cell=img.closest('.example-options>span');
+        if(!cell)continue;
+        const r=document.createRange();r.setStart(cell,0);r.setEndBefore(img.closest('.source-pixel-window')||img);
+        const label=[...r.getClientRects()].reduce((sum,b)=>Math.max(sum,b.width),0);
+        const box=(img.closest('.source-pixel-window')||img).getBoundingClientRect();
+        const track=cell.getBoundingClientRect();
+        if(box.left<track.left-.5||box.right>track.right+.5)escaped=true;
+        required=Math.max(required,(box.width+label)/paperZoom+parseFloat(getComputedStyle(cell).fontSize));
+      }
+      const wanted=Number(grid.dataset.nativeCols)||scans.length;
+      // Some printed examples put the number above a full-size scan. Those
+      // tracks already fit, even if the two would not fit side by side.
+      if(!required||!escaped&&grid.scrollWidth<=grid.clientWidth+1)continue;
+      let columns=wanted;
+      const gap=parseFloat(getComputedStyle(grid).columnGap)||0;
+      while(columns>1&&(grid.parentElement.clientWidth-(columns-1)*gap)/columns<required)columns=columns>2?2:1;
+      changes.push([grid,columns]);
+    }
+    for(const grid of $$('.options-grid:has(img.source-image-glyph)',paper)){
+      let width=0,short=false;
+      for(const img of $$('img.source-image-glyph',grid)){
+        const cell=img.closest('.option-item'),box=(img.closest('.source-pixel-window')||img).getBoundingClientRect();
+        if(!cell||!box.width)continue;
+        const text=cell.getBoundingClientRect();
+        if(box.right>text.right+.5||box.left<text.left-.5)short=true;
+        width=Math.max(width,box.width/paperZoom);
+      }
+      if(!short)continue;
+      const em=parseFloat(getComputedStyle(grid).fontSize);
+      const question=grid.closest('.question'),available=question.clientWidth;
+      let columns=Number(question.dataset.nativeCols)||1;
+      // Numeral, feedback, gaps and inset use 2.6 em in the fallback grid.
+      while(columns>1&&available/columns<width+2.6*em)columns=columns>2?2:1;
+      changes.push([grid,columns]);
+    }
+    for(const [grid,columns] of changes){
+      grid.style.setProperty('--spelling-columns',columns);
+      grid.classList.add('fit-spellings');fittedRows.add(grid);
+      const row=grid.closest('.old-target-row');if(row)tightColumns.add(row);
+    }
+  }
+  function fitNoticeTitles(){
+    const titles=$$('.notice-arch',paper);
+    for(const title of titles)title.classList.remove('flat-arch');
+    const flat=titles.filter(title=>{
+      const letters=[...title.children];
+      return letters.some(glyph=>glyph.offsetTop!==letters[0].offsetTop)||title.scrollWidth>title.clientWidth+1;
+    });
+    for(const title of flat)title.classList.add('flat-arch');
+  }
+  function fitAnswerExamples(){
+    const lines=$$('.example-answer-line:has(.answer-example-label)',paper);
+    if(!lines.length)return;
+    for(const line of lines){
+      line.classList.remove('fit-answers');
+      line.style.removeProperty('--label-center');line.style.removeProperty('--row-center');
+    }
+    const short=lines.filter(line=>line.scrollWidth>line.clientWidth+1);
+    for(const line of short)line.classList.add('fit-answers');
+    // Measure the visible reading and base together. In no-rubi mode an
+    // empty ruby box can remain, so use the actual rendered text fragments.
+    const r=document.createRange(),ctx=document.createElement('canvas').getContext('2d'),writes=[];
+    for(const line of lines){
+      const label=$('.answer-example-label',line);
+      if(!label)continue;
+      const kana=label.dataset.labelScript==='kana';
+      if(kana?parseFloat(getComputedStyle(label).getPropertyValue('--example-answer-baseline-pt'))<26:!$('ruby',label))continue;
+      const cell=label.closest('td,th').getBoundingClientRect();
+      let top=Infinity,bottom=-Infinity;
+      const walker=document.createTreeWalker(label,NodeFilter.SHOW_TEXT);
+      while(walker.nextNode()){
+        const n=walker.currentNode;
+        if(!n.data.trim()||n.parentElement.closest('rp,.sr-only'))continue;
+        r.selectNodeContents(n);const b=r.getBoundingClientRect();if(!b.height)continue;
+        const cs=getComputedStyle(n.parentElement);
+        ctx.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
+        const m=ctx.measureText(n.data);
+        top=Math.min(top,b.top+((m.fontBoundingBoxAscent-m.actualBoundingBoxAscent)||0)*paperZoom);
+        bottom=Math.max(bottom,b.bottom-((m.fontBoundingBoxDescent-m.actualBoundingBoxDescent)||0)*paperZoom);
+      }
+      if(!Number.isFinite(top))continue;
+      const center=(cell.top+cell.bottom)/2;
+      let shift=center-(top+bottom)/2;
+      if(kana){
+        // Tall historical kana rows already include a label-only optical
+        // offset. Balance the group without changing its internal placement.
+        const bubble=$('.answer-bubble',line).getBoundingClientRect();
+        shift=(shift+center-(bubble.top+bubble.bottom)/2)/2;
+      }
+      if(Math.abs(shift)>.5)writes.push({line,kana,shift:shift/paperZoom+'px'});
+    }
+    for(const {line,kana,shift} of writes){
+      line.style.setProperty('--label-center',shift);
+      if(kana)line.style.setProperty('--row-center',shift);
+    }
+  }
+  // Some historical measures fit their box but leave almost no room for
+  // speech, an explanation or an answer. Release just that indent or column.
+  function fitReadingColumns(){
+    const compact=new Set();
+    function measure(el){
+      const s=getComputedStyle(el),em=parseFloat(s.fontSize);
+      return (el.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight))/em;
+    }
+    for(const el of $$('.dialogue-utterance,.notice-label-row>:last-child,.document-metadata-row>:nth-child(3n)',paper)){
+      if(measure(el)<4&&el.getBoundingClientRect().height)
+        tightColumns.add(el.closest('.dialogue,.notice-label-row,.document-metadata-row'));
+    }
+    for(const el of $$('.notice-art-row>:not(img),.label-value-list>:last-child',paper)){
+      if(measure(el)<4&&el.textContent.trim())compact.add(el.parentElement);
+    }
+    for(const el of $$('.old-question .question-content:not(.sr-only),.example-options,.worked-example>p,.notice-frame p,.document-section p',paper)){
+      if(!el.clientHeight||el.closest('.table-scroll,.vertical-frame,.old-note-definition'))continue;
+      if(el.matches('.example-options[data-image-panels]')){
+        const bounds=el.closest('.worked-example,.source-block').getBoundingClientRect();
+        if($$('img',el).some(img=>img.getBoundingClientRect().right>bounds.right+1))compact.add(el);
+        continue;
+      }
+      if(measure(el)>=3.5)continue;
+      if(el.matches('.question-content'))tightColumns.add(el);
+      else if(el.matches('.example-options')||parseFloat(getComputedStyle(el).paddingLeft)>0)compact.add(el);
+    }
+    for(const el of $$('.native-folded-memo,.notice-frame,.old-picture-dialogue',paper)){
+      if(measure(el)>=5.5)continue;
+      if(el.matches('.old-picture-dialogue'))compact.add(el);
+      else tightColumns.add(el);
+    }
+    for(const el of $$('.option-text',paper)){
+      if(!el.clientHeight||el.closest('.chronology-scroll,.fit-spellings')||el.querySelector('img'))continue;
+      const s=getComputedStyle(el),grid=el.closest('.options-grid');
+      const split=s.display==='grid'&&el.children.length>1;
+      const framed=el.querySelector(':scope>.source-native-frame');
+      // Reclaim a printed answer indent before splitting a word that
+      // fits on a complete line. Leave the number and feedback in place.
+      if(grid&&wordColumns.has(el)&&el.scrollWidth>el.clientWidth+1){
+        const width=el.getBoundingClientRect().width,indent=parseFloat(getComputedStyle(grid).marginLeft)*paperZoom;
+        // A wider sibling may need the full row, with the number above.
+        // Leave that decision to fitLongWords while its original indent remains.
+        if(indent>0&&wordColumns.get(el).some(word=>word.getBoundingClientRect().width>width+.5)&&
+           $$('.wakachi',grid).every(word=>word.getBoundingClientRect().width<=width+indent+.5))compact.add(grid);
+      }
+      if(split&&measure(el)/el.children.length<3.5)compact.add(el);
+      // Give a framed form the entire row if an identifier crosses its rule.
+      else if(framed&&(measure(framed)<5||framed.scrollWidth>framed.clientWidth))tightColumns.add(grid);
+      else if(measure(el)>=3.1||el.clientHeight<=3.5*parseFloat(s.lineHeight))continue;
+      compact.add(grid);
+      const row=grid.closest('.old-label-answer,.old-target-row');
+      if(row)tightColumns.add(row);
+    }
+    for(const el of compact){el.classList.add('reflow-printed-row');fittedRows.add(el);}
   }
   function fitLongWords(){
     // Keep ordinary Japanese groups intact. Only measure individual words
@@ -672,80 +844,791 @@
       ruby.replaceWith(parts);
     }
   }
-  function fitAnnotations(modeOnly){
-    const terms=$$('.annotated-term',paper).filter(term=>!term.closest('.vertical-frame'));
-    const probes=[];
-    for(const term of terms){
-      const base=$(':scope>.annotation-base',term),initial=$('.annotation-initial',base);
-      $('.annotation-label',term).style.removeProperty('--note-shift');
-      if(initial){
-        const label=$('.annotation-label',initial),first=$('.annotation-initial-base',initial);
-        const splitRuby=initial.closest('ruby');
-        term.append(label);
-        const original=modeOnly?annotationOriginals.get(base):null;
-        annotationOriginals.delete(base);
-        if(original){
-          base.replaceChildren(...original.childNodes);
-        }else{
-          while(first.firstChild)initial.before(first.firstChild);
-          initial.remove();
-        }
-        splitRuby?.normalize();
+  const printParagraphs=paper?$$('[data-original-note-lines]',paper):[],originalChildren=new Map();
+  function fitOriginalNoteLines(enabled){
+    for(const p of printParagraphs){
+      if(originalChildren.has(p)){
+        p.replaceChildren(...originalChildren.get(p));originalChildren.delete(p);
       }
+      if(!enabled)continue;
+      // Offsets count visible body characters. Keep ruby readings with their
+      // bases, and leave the original nodes untouched for a return to Auto.
+      const ends=p.dataset.originalNoteLines.split(' ').map(Number);
+      const w=document.createTreeWalker(p,NodeFilter.SHOW_TEXT),points=[];
+      let n,index=0,remaining=ends[0];
+      while(index<ends.length&&(n=w.nextNode())){
+        if(n.parentElement.closest('rt,rp,.sr-only,.visual-only,[aria-hidden=true]'))continue;
+        for(const m of n.data.matchAll(/\S/gu)){
+          if(--remaining)continue;
+          let end=n,offset=m.index+m[0].length;
+          if(offset===n.length){
+            while(end.parentNode!==p&&(!end.nextSibling||end.nextSibling.nodeName==='RT'))end=end.parentNode;
+            points.push([end.parentNode,[...end.parentNode.childNodes].indexOf(end)+1]);
+          }else points.push([n,offset]);
+          remaining=ends[++index];if(index===ends.length)break;
+        }
+      }
+      if(points.length!==ends.length)continue;
+      const original=[...p.childNodes],fragment=document.createDocumentFragment(),r=document.createRange(),lines=[];
+      r.setStart(p,0);
+      for(const [node,offset] of points){
+        r.setEnd(node,offset);const line=document.createElement('span');
+        line.className='original-note-line';line.append(r.cloneContents());
+        fragment.append(line);lines.push(line);r.collapse(false);
+      }
+      r.setEnd(p,p.childNodes.length);fragment.append(r.cloneContents());
+      originalChildren.set(p,original);p.replaceChildren(fragment);
+      const indent=parseFloat(getComputedStyle(p).textIndent)||0;
+      for(const [i,line] of lines.entries()){
+        const inset=i===0?indent:0,available=p.clientWidth-inset;
+        line.style.marginLeft=inset+'px';
+        const natural=line.getBoundingClientRect().width/paperZoom;
+        // Align a full printed line to its measure, including its last note.
+        if(natural>0&&available>0)line.style.transform='scaleX('+available/natural+')';
+      }
+    }
+  }
+  const fittedRows=new Set();
+  function fitDefinitions(){
+    const range=document.createRange();
+    for(const colon of $$('.historical-definition-body [data-japanese-label-colon]',paper)){
+      const term=colon.parentElement,box=colon.getBoundingClientRect();
+      if(!box.width||box.left>term.getBoundingClientRect().left+box.width*.6)continue;
+      // A colon at the start of its own line needs the label's space too.
+      range.setStart(term,0);range.setEndBefore(colon);
+      if(![...range.getClientRects()].some(b=>b.width>1&&b.height&&Math.abs(b.top-box.top)<box.height*.45))
+        tightColumns.add(colon.closest('.old-note-definition'));
+    }
+  }
+  function fitClozeBreaks(){
+    // A nonbreaking word before a punctuated box can carry the box outside
+    // the frame. Keep its punctuation and the word intact on separate lines.
+    const pending=new Set($$('.source-block .cloze-slot',paper));
+    while(pending.size){
+      const changes=[];
+      for(const slot of pending){
+        const line=slot.closest('p,.cloze-frame,.source-block');
+        const group=slot.closest('.cloze-punctuation')||slot;
+        if(group.getBoundingClientRect().right>line.getBoundingClientRect().right+1){
+          pending.delete(slot);changes.push(group);
+        }
+      }
+      if(!changes.length)break;
+      for(const group of changes){
+        const br=document.createElement('wbr');group.before(br);wordBreaks.push(br);
+      }
+    }
+  }
+  // A printed indent or grid can leave the final column outside the paper.
+  // Release only the row whose visible text crosses its edge. In particular,
+  // a scrollable source table and an intentionally positioned SR label do not
+  // indicate that its surrounding passage needs different line breaks.
+  function fitPrintedRows(){
+    const bounds=paper.getBoundingClientRect(),r=document.createRange();
+    const skip='.sr-only,.visual-only,rp,rt,.slot-glyph,svg,[hidden],[aria-hidden=true]';
+    const fitted=el=>{if(el){el.classList.add('reflow-printed-row');fittedRows.add(el);}};
+    function escaped(el,box,visit){
+      const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;
+      while(n=w.nextNode()){
+        if(!n.data.trim()||n.parentElement.closest(skip))continue;
+        r.selectNodeContents(n);
+        const outside=[...r.getClientRects()].filter(b=>b.width&&b.height&&(b.right>box.right+1||b.left<box.left-1));
+        if(!outside.length)continue;
+        let visible=true;
+        for(let e=n.parentElement;e&&e!==el.parentElement;e=e.parentElement){
+          const s=getComputedStyle(e);
+          if(s.visibility==='hidden'||s.opacity==='0'||(e.clientWidth&&e.scrollWidth>e.clientWidth+1&&['auto','scroll'].includes(s.overflowX))){visible=false;break;}
+        }
+        if(visible)visit(n.parentElement,outside);
+      }
+    }
+    // All notices in one table use the same column arrangement.
+    for(const grid of $$('.notice-panels',paper)){
+      let narrow=false;
+      for(const panel of $$('.notice-panel',grid))escaped(panel,panel.getBoundingClientRect(),()=>{narrow=true;});
+      if(narrow)fitted(grid);
+    }
+    const blocks=$$('.source-block,.question',paper).filter(b=>b.scrollWidth>b.clientWidth+1||b.getBoundingClientRect().right>bounds.right+1);
+    const structures=new Set(),selectors=[
+      '.embedded-document','.label-value-list','.notice-art-row','.notice-contact','.old-picture-dialogue',
+      '[data-image-panels]','[data-historical-text-role="embedded_query"]','p:has(>.indent-measure)',
+      '.option-text:has(>span+span)', '.q-stem:has(>.question-no)'
+    ];
+    // A narrow amount column can split a number digit by digit inside the
+    // frame, even when none of the digits escapes the paper.
+    for(const number of $$('.embedded-memo-rows>:nth-child(3n) .tex-latin',paper)){
+      r.selectNodeContents(number);
+      const fragments=[...r.getClientRects()].filter(b=>b.width);
+      if(fragments.some(b=>Math.abs(b.top-fragments[0].top)>1))structures.add(number.closest('.embedded-document'));
+    }
+    // The visible stroke of a blank has no text range. Include it when
+    // checking a hanging question label or an indented dialogue prompt.
+    for(const block of blocks)for(const blank of $$('.answer-slot',block)){
+      if(blank.closest('.sr-only,.table-scroll,.vertical-scroll,[hidden]'))continue;
+      const b=blank.getBoundingClientRect();
+      if(!b.width||b.right<=bounds.right+1&&b.left>=bounds.left-1)continue;
+      const row=blank.closest('[data-historical-text-role="embedded_query"],.q-stem:has(>.question-no)');
+      if(row)structures.add(row);
+    }
+    for(const block of blocks)escaped(block,bounds,el=>{
+      const frame=el.closest('.notice-frame');
+      if(frame){
+        const b=frame.getBoundingClientRect();
+        if(b.left<bounds.left-1||b.right>bounds.right+1)structures.add(frame);
+      }
+      for(const sel of selectors){
+        const row=el.closest(sel);if(!row)continue;
+        if(row.matches('.option-text')&&getComputedStyle(row).display!=='grid')continue;
+        if(row.matches('.q-stem')&&!row.firstElementChild.textContent.includes('【'))continue;
+        structures.add(row);
+      }
+    });
+    for(const row of structures){
+      if(row.matches('[data-historical-text-role="embedded_query"]')){
+        const stem=row.closest('.question-content');
+        if(stem)row.style.setProperty('--query-outdent',getComputedStyle(stem).paddingLeft);
+      }
+      fitted(row);
+    }
+    // Gecko sometimes carries adjacent ruby and word spans past the edge.
+    // Keep a group intact if it fits on a fresh line. A wbr overrides the
+    // browser's Japanese punctuation rules, so inspect both sides first.
+    const lines=new Set();
+    const collect=el=>lines.add(el.closest('.option-text,.dialogue-utterance,.question-content>p,.question-content,p,li,td')||el);
+    for(const block of blocks)escaped(block,bounds,collect);
+    for(const panel of $$('.notice-panels.reflow-printed-row .notice-panel,.notice-frame:has([data-bounded-word])',paper))escaped(panel,panel.getBoundingClientRect(),collect);
+    const group='.wakachi,[data-bounded-word]',protectedText=skip+',.passage-marker-start,.old-reference-start,.inline-literal-note';
+    const open=/[\p{Ps}\p{Pi}‘“]$/u,close=/^[\p{Pe}\p{Pf}、。，．：；？！・ー々ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ]/u;
+    for(const line of lines){
+      fitted(line);
+      const words=$$(group+',ruby',line).filter(el=>!el.closest(protectedText)&&!el.parentElement.closest(group+',ruby'));
+      // Measure inside the word's own cell, including rows nested in a stem.
+      const measures=new Map();
+      for(const word of words){
+        if(!word.matches(group))continue;
+        let c=word.parentElement;
+        while(c!==paper&&['inline','contents'].includes(getComputedStyle(c).display))c=c.parentElement;
+        if(!measures.has(c)){
+          const cs=getComputedStyle(c);
+          measures.set(c,(c.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight))*paperZoom);
+        }
+        if(word.getBoundingClientRect().width>measures.get(c)+.5){
+          word.classList.add('wakachi-wrap');wrappedWords.push(word);
+          if(word.matches('[data-bounded-word]')&&/^[①-⑳]/u.test(word.textContent))word.classList.add('wrapped-list-entry');
+        }
+      }
+      const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT),nodes=[],indices=new Map();
+      while(walker.nextNode()){
+        const n=walker.currentNode;if(!n.data.trim()||n.parentElement.closest(skip))continue;
+        indices.set(n,nodes.length);nodes.push(n);
+      }
+      const rubyBreaks=new Map();
+      function addBreak(word,before){
+        if((before?word.previousSibling:word.nextSibling)?.nodeName==='WBR')return;
+        const br=document.createElement('wbr');if(before)word.before(br);else word.after(br);
+        wordBreaks.push(br);
+      }
+      for(const word of words){
+        const inner=document.createTreeWalker(word,NodeFilter.SHOW_TEXT);
+        let first,last;while(inner.nextNode())if(indices.has(inner.currentNode)){first??=inner.currentNode;last=inner.currentNode;}
+        if(!first)continue;
+        for(const before of [true,false]){
+          const sibling=before?word.previousSibling:word.nextSibling;
+          if(!sibling||sibling.nodeName==='WBR')continue;
+          const i=indices.get(before?first:last)+(before?0:1);
+          if(!i||i===nodes.length||open.test(nodes[i-1].data.trimEnd())||close.test(nodes[i].data.trimStart()))continue;
+          if(word.matches('ruby')){
+            if(!rubyBreaks.has(word))rubyBreaks.set(word,[]);
+            rubyBreaks.get(word).push(before);
+          }else addBreak(word,before);
+        }
+      }
+      // A break beside an otherwise fitting ruby can leave a lone kana on
+      // another line. Add ruby breaks only on lines that still cross the
+      // edge. Each pass consumes candidates, including after a rewrap.
+      const limit=line.closest('.notice-panel,.notice-frame')?.getBoundingClientRect()||bounds;
+      while(rubyBreaks.size){
+        const outside=[],fix=[];
+        escaped(line,limit,(_,rects)=>outside.push(...rects));
+        if(!outside.length)break;
+        for(const word of rubyBreaks.keys()){
+          if([...word.getClientRects()].some(b=>outside.some(o=>Math.min(b.bottom,o.bottom)-Math.max(b.top,o.top)>.5*Math.min(b.height,o.height))))fix.push(word);
+        }
+        if(!fix.length)break;
+        for(const word of fix){
+          for(const before of rubyBreaks.get(word))addBreak(word,before);
+          rubyBreaks.delete(word);
+        }
+      }
+    }
+  }
+  function fitAnnotations(){
+    const probes=[];
+    for(const term of $$('.inline-note',paper)){
       term.classList.remove('annotation-breakable');
-      const probe=base.cloneNode(true);
+      const probe=$(':scope>.annotation-base',term).cloneNode(true);
       probe.style.cssText='position:absolute;visibility:hidden;display:block;white-space:nowrap;width:max-content;max-width:none';
       probe.setAttribute('aria-hidden','true');term.append(probe);
-      probes.push({term,base,probe});
+      probes.push({term,probe});
     }
+    // A long term may wrap after its anchored first glyph. Measure all terms
+    // before changing their layout, including when the rubi setting changes.
     for(const row of probes){
       const container=row.term.closest('p,td,.source-block');
       row.long=row.probe.getBoundingClientRect().width>(container?.getBoundingClientRect().width||paper.clientWidth)/4;
     }
-    for(const {term,base,probe,long} of probes){
-      probe.remove();if(!long)continue;
-      const walker=document.createTreeWalker(base,NodeFilter.SHOW_TEXT,{acceptNode(node){return node.parentElement.closest('rt,rp,.source-literal,.visual-only')||!node.data.length?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
-      const first=walker.nextNode();if(!first)continue;
-      const range=document.createRange();range.setStart(base,0);
-      const ruby=first.parentElement.closest('ruby');
-      // With the reading hidden, anchor the note to one glyph in place.
-      // Extracting across its ruby wrapper would split the reading on Show.
-      const insideRuby=ruby&&base.contains(ruby)&&preferences.rubi==='hide';
-      if(insideRuby)range.setStart(first,0);
-      if(ruby&&base.contains(ruby)&&!insideRuby)range.setEndAfter(ruby);
-      else range.setEnd(first,[...first.data][0].length);
-      // A range ending inside a styled prefix splits its wrapper. Reuse the
-      // intact measurement copy so switching modes cannot accumulate spacers.
-      if(!insideRuby&&first.parentElement!==base&&range.endContainer!==base)annotationOriginals.set(base,probe);
-      const anchor=document.createElement('span'),content=document.createElement('span');
-      anchor.className='annotation-initial';content.className='annotation-initial-base';
-      content.append(range.extractContents());anchor.append(content,$(':scope>.annotation-label',term));
-      if(insideRuby)first.before(anchor);else base.prepend(anchor);
-      term.classList.add('annotation-breakable');
+    for(const {term,probe,long} of probes){
+      probe.remove();
+      if(long)term.classList.add('annotation-breakable');
     }
   }
-  function fitNoteEdges(){
-    const range=document.createRange(),pageRight=paper.getBoundingClientRect().right;
-    const nextByLine=new Map(),shifts=[];
-    // Work from the end of the line. Adjacent notes can share the inset
-    // without changing the word spacing or painting over one another.
-    for(const term of $$('.annotated-term',paper).reverse()){
-      if(term.closest('.vertical-frame'))continue;
-      const label=$('.annotation-label',term),container=term.closest('p,td,.source-block')||paper;
-      range.selectNodeContents(label);
-      const box=range.getBoundingClientRect();
+  // Some engines add ruby ascent at the start of a new formatting context
+  // even where the ordinary leading on the previous line already admits it.
+  // Only join the printed, contiguous paragraph boundaries. An annotation
+  // crossing one of them is measured afterwards, at its actual position.
+  const joinedParagraphs=new Map();
+  function fitPrintedParagraphs(){
+    for(const [el,margin] of joinedParagraphs)el.style.marginTop=margin;
+    joinedParagraphs.clear();
+    if(preferences.spacing!=='original'||preferences.rubi!=='show'||Number(preferences.text)!==100||
+       paper.dataset.layout!=='fixed')return;
+    const range=document.createRange(),changes=[];
+    for(const el of $$('[data-historical-bracket-label]+:is(p,[data-historical-bracket-label]),'+
+      '[data-historical-margin-bracket]+[data-historical-margin-bracket],'+
+      'p[data-historical-inline-body]+[data-historical-continuation-slot]:not([data-historical-slot-geometry])',paper)){
+      const p=el.matches('p')?el:el.querySelector('p');
+      if(!p?.querySelector('rt')||el.closest('.reading-notes'))continue;
+      const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
+      let first;
+      while(walker.nextNode()){
+        const n=walker.currentNode;
+        if(!n.data.trim()||n.parentElement.closest('.sr-only,.visual-only,rt,rp,[data-historical-margin-label=true],.tex-latin'))continue;
+        range.selectNodeContents(n);first=range.getClientRects()[0];if(first)break;
+      }
+      if(!first)continue;
+      const cs=getComputedStyle(p),pitch=parseFloat(cs.lineHeight);
+      const start=p.getBoundingClientRect().top+(parseFloat(cs.paddingTop)+parseFloat(cs.borderTopWidth))*paperZoom;
+      const excess=(first.top+first.height/2-start)/paperZoom-pitch/2;
+      if(excess>.5&&excess<parseFloat(cs.fontSize)/2)changes.push([el,parseFloat(getComputedStyle(el).marginTop)-excess]);
+    }
+    for(const [el,margin] of changes){
+      joinedParagraphs.set(el,el.style.marginTop);el.style.marginTop=margin+'px';
+    }
+  }
+  function fitNoteEdges(labelsOverlap){
+    const pageBox=paper.getBoundingClientRect();
+    const rows=[];
+    const labels=$$('.passage-marker>.passage-marker-text',paper);
+    for(const label of labels){
+      label.style.removeProperty('--note-shift');
+      label.style.removeProperty('--reference-note-drop');
+    }
+    // Only the readable edge can move an independent label sideways.
+    for(const label of labels){
+      const container=label.closest('p,td,.source-block')||paper;
+      const box=label.getBoundingClientRect();
       if(!box.width)continue;
-      const next=nextByLine.get(container);
-      let right=box.right;
-      if(term.classList.contains('annotation-breakable'))right=Math.min(right,container.getBoundingClientRect().right,pageRight);
-      if(next&&box.top<next.bottom&&next.top<box.bottom)right=Math.min(right,next.left);
-      const shift=right-box.right;
-      if(shift<0)shifts.push([label,shift]);
-      nextByLine.set(container,{top:box.top,bottom:box.bottom,left:box.left+shift});
+      const bounds=container.getBoundingClientRect(),minLeft=Math.max(bounds.left,pageBox.left);
+      let circles=[];
+      if(label.classList.contains('shared-reference-note')){
+        const range=document.createRange(),underline=label.closest('u');
+        // Historical references have zero advance. Measure their printed glyphs.
+        const referenceBox=mark=>{range.selectNodeContents(mark);return range.getBoundingClientRect();};
+        const shared=underline.querySelector('.old-reference-label');
+        const own=referenceBox(shared);
+        circles=[own,...$$('.old-reference-label',container).filter(mark=>mark!==shared).map(referenceBox)
+          .filter(r=>r.width&&r.top<own.bottom&&r.bottom>own.top)];
+      }
+      rows.push({label,container,box,minLeft,maxRight:Math.min(bounds.right,pageBox.right),circles});
     }
-    for(const [label,shift] of shifts)label.style.setProperty('--note-shift',shift/paperZoom+'px');
+    const placed=new Map();
+    for(const {label,container,box,minLeft,maxRight,circles} of rows.reverse()){
+      if(!placed.has(container))placed.set(container,[]);
+      const neighbors=placed.get(container);
+      let left=Math.max(minLeft,Math.min(box.right,maxRight)-box.width),top=box.top;
+      const overlaps=(r,x,y)=>r.left<x+box.width&&r.right>x&&r.top<y+box.height&&r.bottom>y&&
+        (!r.label||labelsOverlap(label,box.width,x,r));
+      if(circles.length){
+        const [own,...others]=circles,beside=Math.max(left,own.right);
+        top=own.top+(own.height-box.height)/2;
+        if(beside+box.width<=maxRight+.01&&![...others,...neighbors].some(r=>overlaps(r,beside,top))){
+          left=beside;
+        }else{
+          // Keep the note on its word when another reference or the line edge
+          // occupies the adjacent space. The per-line clearance pass runs next.
+          top=Math.max(...circles.filter(r=>r.left<left+box.width&&r.right>left).map(r=>r.bottom),own.bottom)+paperZoom;
+        }
+      }
+      for(const r of neighbors)if(overlaps(r,left,top))top=r.bottom+paperZoom;
+      if(Math.abs(top-box.top)>.01)label.style.setProperty('--reference-note-drop',(top-box.top)/paperZoom+'px');
+      if(Math.abs(left-box.left)>.01)label.style.setProperty('--note-shift',(left-box.left)/paperZoom+'px');
+      neighbors.push({label,top,bottom:top+box.height,left,right:left+box.width});
+    }
   }
-  function fitClozeClearance(reflow){
+  // Resolve the two facing outlines in device pixels. CSS lengths and DOM
+  // rectangles are converted once, on opposite sides of the paper transform.
+  const spacedChoices=new Set();
+  // Release the previous measurements before any inline text is fitted.
+  // Otherwise a line formed with fallback fonts can retain their descent
+  // when a long annotated term changes from unbroken to breakable.
+  function resetAnnotationClearance(){
+    for(const cell of spacedChoices)cell.style.removeProperty('padding-block-start');
+    spacedChoices.clear();
+    const marks=$$('.passage-marker-text,u[data-reference-label] .old-reference-label',paper)
+      .filter(m=>!m.closest('.vertical-frame')&&(m.dataset.label||/^[①-⑳]$/u.test(m.textContent)));
+    for(const mark of marks){
+      const slot=mark.parentElement,rule=mark.closest('.fitted-circle-rule');
+      if(rule){
+        rule.classList.remove('fitted-circle-rule');
+        mark.querySelector(':scope>.circle-art')?.replaceChildren();
+      }
+      mark.style.removeProperty('--circle-lift');mark.style.removeProperty('--note-drop');
+      mark.style.removeProperty('--reference-note-drop');
+      slot.style.removeProperty('--marker-depth');slot.style.removeProperty('--circle-depth');
+      slot.style.removeProperty('--circle-extra');slot.classList.remove('circle-clearance');
+    }
+    return marks;
+  }
+  function fitAnnotationClearance(marks){
+    const grids=preferences.rubi==='show'?$$('.options-grid:has(.option-text rt)',paper):[];
+    if(!marks.length&&!grids.length)return;
+    const range=document.createRange(),canvas=document.createElement('canvas');
+    const ctx=canvas.getContext('2d',{willReadFrequently:true}),faces=new Map(),styles=new WeakMap(),regions=new Map();
+    const dpr=window.devicePixelRatio||1,scale=dpr*paperZoom;
+    const ruler=document.createElement('span');
+    ruler.style.cssText='position:absolute;visibility:hidden;width:var(--point);height:0';
+    paper.append(ruler);
+    const minimum=parseFloat(getComputedStyle(ruler).width)*scale/2;
+    ruler.remove();
+    for(const mark of marks){
+      const block=mark.closest('.source-block,.question');
+      if(!block)continue;
+      if(!regions.has(block))regions.set(block,[]);
+      regions.get(block).push(mark);
+    }
+    function face(el){
+      if(styles.has(el))return styles.get(el);
+      const cs=getComputedStyle(el),size=parseFloat(cs.fontSize),key=cs.fontWeight+' '+size+'px '+cs.fontFamily;
+      if(!faces.has(key)){
+        ctx.font=key;const m=ctx.measureText('国');
+        faces.set(key,{layoutFont:key,font:cs.fontWeight+' '+size*scale+'px '+cs.fontFamily,
+          ascent:m.fontBoundingBoxAscent,descent:m.fontBoundingBoxDescent,size,glyphs:new Map()});
+      }
+      const f=faces.get(key);styles.set(el,f);return f;
+    }
+    function outline(f,ch){
+      if(f.glyphs.has(ch))return f.glyphs.get(ch);
+      ctx.font=f.font;const m=ctx.measureText(ch);
+      const x=-Math.ceil(m.actualBoundingBoxLeft)-2,y=-Math.ceil(m.actualBoundingBoxAscent)-2;
+      const w=Math.max(1,Math.ceil(m.actualBoundingBoxRight)-x+3),h=Math.max(1,Math.ceil(m.actualBoundingBoxDescent)-y+3);
+      if(canvas.width<w)canvas.width=w;if(canvas.height<h)canvas.height=h;
+      ctx.clearRect(0,0,w,h);ctx.font=f.font;ctx.fillText(ch,-x,-y);
+      const data=ctx.getImageData(0,0,w,h).data,top=new Float32Array(w).fill(Infinity),bottom=new Float32Array(w).fill(-Infinity);
+      let highest=Infinity,lowest=-Infinity,first=w,last=-1;
+      for(let j=0;j<h;j++)for(let i=0;i<w;i++)if(data[4*(j*w+i)+3]>24){
+        top[i]=Math.min(top[i],y+j);bottom[i]=y+j+1;
+        highest=Math.min(highest,y+j);lowest=Math.max(lowest,y+j+1);
+        first=Math.min(first,i);last=Math.max(last,i);
+      }
+      const topEdge=new Float32Array(w),bottomEdge=new Float32Array(w);
+      for(let i=0;i<w;i++)if(Number.isFinite(top[i])){
+        topEdge[i]=1-data[4*((top[i]-y)*w+i)+3]/255;
+        bottomEdge[i]=1-data[4*((bottom[i]-1-y)*w+i)+3]/255;
+      }
+      const g={x,top,bottom,topEdge,bottomEdge,highest,lowest,first,last,width:m.width};
+      f.glyphs.set(ch,g);return g;
+    }
+    // The historical font has a zero-advance label. At fractional zoom its
+    // transformed text and the browser's underline can snap independently.
+    // For a plain circled reference, paint the same loaded glyph at the
+    // actual output scale and keep the rule and its ink on a common grid.
+    const circles=new Map();
+    function rangeAscent(f){
+      if(f.rangeAscent!==undefined)return f.rangeAscent;
+      const probe=document.createElement('span'),base=document.createElement('span');
+      probe.style.cssText='position:absolute;visibility:hidden;white-space:pre;text-indent:0;font:'+f.layoutFont;
+      base.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';
+      probe.append('国',base);paper.append(probe);range.selectNodeContents(probe.firstChild);
+      f.rangeAscent=(base.getBoundingClientRect().bottom-range.getBoundingClientRect().top)*dpr;
+      probe.remove();return f.rangeAscent;
+    }
+    function placeCircle(c,lift){
+      const box=c.mark.getBoundingClientRect(),rects=c.rule.getClientRects(),pen=c.svg.getBoundingClientRect();
+      const origin=(box.top+scrollY)*dpr,baseline=origin+c.base;
+      const top=baseline+c.offset-lift,height=Math.max(1,Math.round(c.thickness));
+      const first=top-(rects[0].top+scrollY)*dpr;
+      const strokes=[];
+      for(const r of rects)if(r.width){
+        const x=(r.left-pen.left)/paperZoom,y=((r.top-pen.top)*dpr+first)/scale;
+        strokes.push('M'+x+' '+y+'h'+r.width/paperZoom+'v'+height/scale+'H'+x+'z');
+      }
+      c.stroke.setAttribute('d',strokes.join(' '));
+      c.dy=top+height+Math.ceil(minimum)-origin;
+      c.glyph.setAttribute('y',c.dy/scale);
+    }
+    for(const mark of marks){
+      const svg=mark.querySelector(':scope>.circle-art');
+      if(!svg||matchMedia('print, (forced-colors: active)').matches)continue;
+      const rule=mark.closest('u[data-reference-label]');
+      const f=face(mark),g=outline(f,mark.textContent),css=getComputedStyle(rule);
+      const offset=parseFloat(css.textUnderlineOffset)*scale,thickness=parseFloat(css.textDecorationThickness)*scale;
+      if(!Number.isFinite(offset)||!Number.isFinite(thickness)||!Number.isFinite(g.highest)||!rule.getClientRects().length)continue;
+      const walker=document.createTreeWalker(rule,NodeFilter.SHOW_TEXT);let base,descent=-Infinity;
+      while(walker.nextNode()){
+        const n=walker.currentNode;
+        if(!n.data.trim()||n.parentElement.closest('.visual-only,.sr-only,rt,rp'))continue;
+        const body=face(n.parentElement);
+        if(base===undefined&&mark.parentElement.contains(n)){
+          // Use the anchored text's baseline without adding a strut to its line.
+          range.selectNodeContents(n);
+          const first=Array.from(range.getClientRects()).find(r=>r.width);
+          if(first)base=(first.top-mark.getBoundingClientRect().top)*dpr+rangeAscent(body);
+        }
+        ctx.font=body.font;descent=Math.max(descent,ctx.measureText(n.data).actualBoundingBoxDescent);
+      }
+      if(base===undefined||!Number.isFinite(descent))continue;
+      if(!g.mask){
+        const bitmap=document.createElement('canvas');bitmap.width=g.top.length;bitmap.height=g.lowest-g.highest;
+        const paint=bitmap.getContext('2d');paint.font=f.font;paint.fillStyle='white';paint.fillText(mark.textContent,-g.x,-g.highest);
+        g.mask=bitmap.toDataURL();
+      }
+      const slack=Math.max(0,offset-descent-minimum);
+      const node=(name,attrs={})=>{
+        const el=document.createElementNS('http://www.w3.org/2000/svg',name);
+        for(const [key,value] of Object.entries(attrs))el.setAttribute(key,value);
+        return el;
+      };
+      const id='astra-circle-mask-'+circles.size;
+      const mask=node('mask',{id,maskContentUnits:'objectBoundingBox',x:0,y:0,width:1,height:1});
+      mask.append(node('image',{href:g.mask,width:1,height:1,preserveAspectRatio:'none'}));
+      const stroke=node('path');
+      const glyph=node('rect',{class:'circle-glyph',x:g.x/scale,width:g.top.length/scale,
+        height:(g.lowest-g.highest)/scale,mask:'url(#'+id+')'});
+      svg.replaceChildren(mask,stroke,glyph);
+      const circle={mark,rule,svg,stroke,glyph,base,offset,thickness,slack,lift:0,
+        rubyStart:!!mark.parentElement.querySelector(':scope>ruby')};
+      circles.set(mark,circle);rule.classList.add('fitted-circle-rule');
+      placeCircle(circle,0);
+    }
+    function annotation(mark){
+      const slot=mark.parentElement,historical=mark.classList.contains('old-reference-label');
+      const cs=getComputedStyle(mark),f=face(mark),ink=outline(f,mark.dataset.label||mark.textContent);
+      let b,baseline,origin;
+      const c=circles.get(mark);
+      if(c){
+        const box=mark.getBoundingClientRect(),paint=c.glyph.getBoundingClientRect();
+        origin=paint.top*dpr-ink.highest;baseline=box.top*dpr+c.base;
+        return {mark,slot,historical,b:{top:(origin+ink.highest)/dpr,bottom:(origin+ink.lowest)/dpr,
+          left:box.left,right:box.left+ink.width/dpr,width:ink.width/dpr},baseline,origin,ink,stretch:1,
+          left:paint.left*dpr,bottom:origin+ink.lowest,circle:true,paint:c};
+      }
+      if(historical){
+        range.selectNodeContents(mark);b=range.getBoundingClientRect();
+        origin=b.top*dpr+f.ascent*scale;
+        const lift=parseFloat(mark.style.getPropertyValue('--circle-lift'))||0;
+        baseline=origin-(new DOMMatrixReadOnly(cs.transform).m42-lift)*scale;
+      }else{
+        b=mark.getBoundingClientRect();baseline=slot.getBoundingClientRect().top*dpr;
+        origin=b.top*dpr+(f.ascent+(parseFloat(cs.lineHeight)-f.ascent-f.descent)/2)*scale;
+      }
+      const stretch=b.width*dpr/ink.width;
+      return {mark,slot,historical,b,baseline,origin,ink,stretch,
+        left:b.left*dpr+ink.x*stretch,bottom:origin+ink.lowest,
+        circle:historical||mark.classList.contains('reference-label')};
+    }
+    // Correct the ink's distance from its own stroke first. A modern label
+    // is generated by ::before, whereas a historical label has zero advance.
+    const drops=[];
+    for(const mark of marks){
+      const u=mark.closest('u');
+      if(!u||circles.has(mark)||mark.matches('.shared-reference-note'))continue;
+      const a=annotation(mark),cs=getComputedStyle(u);
+      const stroke=(parseFloat(cs.textUnderlineOffset)||0)+(parseFloat(cs.textDecorationThickness)||1);
+      // A transformed zero-width circle and the underline are rasterized
+      // separately. Their hinted edges can each round inward by half a pixel.
+      const printed=a.historical||!a.circle||u.previousElementSibling?.matches('.source-literal');
+      const room=a.origin+a.ink.highest-a.baseline-stroke*scale-(printed?1:0);
+      if(room<minimum&&(printed||Math.round(room)<minimum))
+        drops.push([mark,a.historical?'--circle-lift':'--note-drop',(a.historical?-1:1)*(minimum-room)/scale]);
+    }
+    for(const [el,prop,value] of drops)el.style.setProperty(prop,value+'px');
+    // A full-width parenthesis can have a large blank side bearing. Only
+    // stack neighboring labels if the facing columns of ink need clearance.
+    function span(mark,width,x){
+      const ink=outline(face(mark),mark.dataset.label||mark.textContent);
+      const {first,last}=ink;
+      if(first>last||!ink.width)return [x,x+width];
+      return [x+(ink.x+first)*width/ink.width,x+(ink.x+last+1)*width/ink.width];
+    }
+    fitNoteEdges((mark,width,x,other)=>{
+      const [l,r]=span(mark,width,x),[left,right]=span(other.label,other.right-other.left,other.left);
+      return Math.min(r,right)-Math.max(l,left)>-minimum/dpr;
+    });
+
+    function opposing(a,n,line,gap,above=false){
+      const f=face(n.parentElement),by=line.top*dpr+(a.paint||(above&&circles.size)?rangeAscent(f):f.ascent*scale);
+      if(above?Math.abs(by-a.baseline)>f.size*scale*.3:
+         by<=a.baseline+minimum||by-f.size*scale*1.3>a.bottom+gap)return 0;
+      let need=0;
+      for(const ch of n.data.matchAll(/\S/gu)){
+        range.setStart(n,ch.index);range.setEnd(n,ch.index+ch[0].length);
+        for(const rect of range.getClientRects()){
+          if(!rect.width||Math.abs(rect.top-line.top)>.5||rect.left>a.b.right+1||rect.right<a.b.left-1)continue;
+          const glyph=outline(f,ch[0]);
+          if(!above&&by+glyph.highest>=a.bottom+gap)continue;
+          const advance=rect.width*dpr-glyph.width;
+          // Ruby distributes kana across the base. Engines may include
+          // both side bearings of each distributed kana in its Range.
+          const reading=n.parentElement.closest('rt');
+          if(reading&&a.paint){
+            // Distributed kana occupy their own run. Column rounding may
+            // include an adjacent pixel, but cannot extend the run across
+            // the empty side bearing of a circle beside it.
+            const left=line.left*dpr+Math.min(0,glyph.x+glyph.first);
+            const right=line.right*dpr+Math.max(0,glyph.x+glyph.last+1-glyph.width);
+            if(right<=a.left+a.ink.first*a.stretch||left>=a.left+(a.ink.last+1)*a.stretch)continue;
+          }
+          const extra=Math.max(0,reading?advance:Math.min(f.size*scale/2,advance))/2;
+          const trimmed=/^[\p{Ps}\p{Pi}]$/u.test(ch[0])?Math.max(0,-advance):0;
+          for(let i=0;i<a.ink.bottom.length;i++){
+            if(!Number.isFinite(a.ink.bottom[i]))continue;
+            // Justification contributes half of an inter-glyph space. Include
+            // both possible pixel columns when either origin is fractional.
+            const j=a.left+i*a.stretch-rect.left*dpr-glyph.x;
+            // A multi-kana run can apportion the excess between characters
+            // rather than around them. Include the edge of the first kana.
+            const centered=reading&&ch[0]===n.data;
+            const plain=a.paint&&!reading&&!a.paint.rubyStart;
+            const lo=Math.max(0,plain?Math.floor(j-extra):Math.floor(j-extra-.5));
+            const hi=Math.min(glyph.top.length-1,plain?Math.ceil(j+trimmed):Math.ceil(j+trimmed-(centered?extra:0)+.5));
+            for(let k=lo;k<=hi;k++){
+              const space=above&&a.facingReading?Math.floor(a.origin+a.ink.top[i])-Math.ceil(by+glyph.bottom[k]):
+                above?a.origin+a.ink.top[i]-by-glyph.bottom[k]:
+                by+glyph.top[k]-a.origin-a.ink.bottom[i];
+              // A fractional sliver between independently hinted faces need
+              // not contain a single clear device pixel. Count complete rows.
+              // A ruby-start cluster is an independent inline block. Its
+              // baseline and the following text can snap to different rows.
+              const deficit=a.paint?.rubyStart&&!reading?Math.ceil(gap)-Math.floor(space):
+                a.paint&&!reading?gap-space-a.ink.bottomEdge[i]-glyph.topEdge[k]:
+                above?Math.ceil(gap)-Math.floor(space):gap-space;
+              need=Math.max(need,deficit);
+              // Once the ink edges prove a shortfall at ordinary pitch,
+              // cover both independently hinted boundary pixels in the fit.
+              if(plain&&minimum-space-a.ink.bottomEdge[i]-glyph.topEdge[k]>.03)
+                a.bodyReserve=Math.max(a.bodyReserve||0,Math.ceil(minimum)-Math.floor(space));
+            }
+          }
+        }
+      }
+      return need;
+    }
+    // Native ruby can rise above the answer track, particularly after a
+    // wrapped choice. Compare its ink with the preceding row at that x only.
+    // All choices sharing a row get the same single adjustment.
+    const choiceWrites=[];
+    for(const grid of grids){
+      const items=$$('.option-item',grid).map(cell=>({cell,box:cell.getBoundingClientRect()}));
+      const needs=new Map();
+      for(const {cell,box} of items){
+        const text=$('.option-text',cell);
+        if(!text||text.getBoundingClientRect().top>=box.top)continue;
+        const previous=items.filter(c=>c.box.bottom<=box.top+.5&&c.box.right>box.left&&c.box.left<box.right);
+        if(!previous.length)continue;
+        for(const rt of $$('rt',text)){
+          const reading=rt.firstChild;
+          if(reading?.nodeType!==Node.TEXT_NODE)continue;
+          range.selectNodeContents(reading);
+          const line=range.getBoundingClientRect();
+          if(!line.width||line.top>=box.top)continue;
+          for(const prev of previous){
+            if(line.top>prev.box.bottom+minimum/dpr)continue;
+            const w=document.createTreeWalker($('.option',prev.cell),NodeFilter.SHOW_TEXT);
+            while(w.nextNode()){
+              const n=w.currentNode;
+              if(!n.data.trim()||n.parentElement.closest('rt,rp,.sr-only,.option-feedback'))continue;
+              range.selectNodeContents(n);
+              const run=range.getBoundingClientRect();
+              if(run.bottom+minimum/dpr<line.top||run.right<line.left||run.left>line.right)continue;
+              const f=face(n.parentElement);
+              for(const ch of n.data.matchAll(/\S/gu)){
+                range.setStart(n,ch.index);range.setEnd(n,ch.index+ch[0].length);
+                const b=range.getBoundingClientRect();
+                if(!b.width||b.bottom+minimum/dpr<line.top||b.right<line.left||b.left>line.right)continue;
+                const ink=outline(f,ch[0]),origin=b.top*dpr+f.ascent*scale;
+                const a={b,origin,ink,stretch:1,left:b.left*dpr+ink.x,bottom:origin+ink.lowest,baseline:origin};
+                const need=opposing(a,reading,line,minimum);
+                if(need>.03)needs.set(box.top,Math.max(needs.get(box.top)||0,need));
+              }
+            }
+          }
+        }
+      }
+      // Two independently hinted rows can lose a fraction of a pixel.
+      // Count the complete rows already clear before rounding the target.
+      for(const {cell,box} of items)if(needs.has(box.top)){
+        const clear=minimum-needs.get(box.top);
+        choiceWrites.push([cell,(Math.ceil(minimum)-Math.floor(clear))/scale]);
+      }
+    }
+    for(const [cell,px] of choiceWrites){
+      cell.style.paddingBlockStart=px+'px';spacedChoices.add(cell);
+    }
+    function reserve(a,extra,following){
+      const {historical,slot}=a,ruby=historical&&slot.querySelector(':scope>ruby');
+      const prop=ruby?'--circle-extra':historical?'--circle-depth':'--marker-depth';
+      const used=parseFloat(slot.style.getPropertyValue(prop))||0;
+      const body=face(slot.parentElement),pitch=parseFloat(getComputedStyle(slot.parentElement).lineHeight);
+      let descent=ruby?0:body.descent+(pitch-body.ascent-body.descent)/2;
+      if(a.paint&&extra>0&&following){
+        // Measure the descent the real line already uses. A zero-width
+        // strut only moves the following baseline once it exceeds that
+        // descent, which may include other inline boxes or a nearby label.
+        const [node,index]=following;
+        range.selectNodeContents(node);
+        const at=()=>range.getClientRects()[index].top-a.mark.getBoundingClientRect().top;
+        const before=at(),probe=Math.max(used,pitch*2)+extra/scale;
+        const previous=slot.style.getPropertyValue(prop),classed=slot.classList.contains('circle-clearance');
+        slot.classList.add('circle-clearance');slot.style.setProperty(prop,probe+'px');
+        descent=probe-(at()-before)/paperZoom;
+        slot.classList.toggle('circle-clearance',classed);
+        if(previous)slot.style.setProperty(prop,previous);else slot.style.removeProperty(prop);
+      }
+      const explicit=!historical&&parseFloat(getComputedStyle(a.mark).paddingBottom)>0?
+        (a.b.bottom*dpr-a.baseline)/scale:0;
+      const value=Math.max(explicit,extra>0?Math.max(used,descent)+extra/scale:0);
+      return value>used+.03?{slot,prop,value}:null;
+    }
+    for(const [block,labels] of regions){
+      const runs=[],walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+      const brackets=$$('[data-historical-bracket-label],.old-paragraph-bracket',block);
+      while(walker.nextNode()){
+        const n=walker.currentNode;
+        if(n.data.trim()&&!n.parentElement.closest('.sr-only,.visual-only,.annotation-label,rp,[aria-hidden=true]'))runs.push(n);
+      }
+      // Ordinary notes can be below a glyph with a deep descender, with no
+      // underline at all. Check the facing ink of that same line first.
+      function fragments(){
+        const lines=[];
+        for(const n of runs){
+          range.selectNodeContents(n);
+          const rects=range.getClientRects();
+          for(let i=0;i<rects.length;i++)if(rects[i].width&&rects[i].height)lines.push([n,rects[i],i]);
+        }
+        return lines;
+      }
+      const below=[],initial=fragments();
+      for(const mark of labels){
+        if(!mark.matches('.annotation-label:not(.shared-reference-note)'))continue;
+        const a=annotation(mark);
+        // A fitted historical circle can shift the rows of a later note by
+        // a fractional pixel. Measure its own inline baseline for that case.
+        const f=face(mark);
+        if(circles.size&&f.labelAscent===undefined){
+          const probe=document.createElement('span');
+          probe.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';
+          mark.append(probe);f.labelAscent=(probe.getBoundingClientRect().bottom-a.b.top)*dpr;probe.remove();
+        }
+        // Between a base and a facing reading the two lines can snap to
+        // different pixel rows as the ruby clears. Only count whole pixels
+        // of the generated label's leading in this tight fit.
+        const facing=initial.some(([n,line])=>line.top*dpr>a.baseline&&line.top*dpr<a.bottom+minimum+1&&
+          line.left<a.b.right&&line.right>a.b.left&&n.parentElement.closest('rt')&&opposing(a,n,line,minimum+1)>.03);
+        if(facing){
+          a.facingReading=circles.size>0;
+          a.origin=a.b.top*dpr+Math.floor(a.origin-a.b.top*dpr+.0001);
+        }else if(circles.size)a.origin=a.b.top*dpr+f.labelAscent;
+        let need=0;
+        for(const [n,line] of initial){
+          if(line.bottom*dpr<a.origin+a.ink.highest-minimum||line.top*dpr>a.baseline||
+             line.left>a.b.right+1||line.right<a.b.left-1||n.parentElement.closest('rt'))continue;
+          need=Math.max(need,opposing(a,n,line,minimum,true));
+        }
+        if(need>.03)below.push([mark,need/scale+(parseFloat(mark.style.getPropertyValue('--note-drop'))||0)]);
+      }
+      for(const [mark,drop] of below)mark.style.setProperty('--note-drop',drop+'px');
+      // Explicit depth is a minimum. First let it participate in real layout.
+      const authored=labels.map(mark=>reserve(annotation(mark),0)).filter(Boolean);
+      for(const {slot,prop,value} of authored)slot.style.setProperty(prop,value+'px');
+      for(let pass=0;pass<5;pass++){
+        const lines=circles.size||pass||authored.length?fragments():initial;
+        const pairs=[];let adjustedRule=false;
+        for(const mark of labels){
+          const a=annotation(mark);if(!a.b.width)continue;
+          const gap=minimum;
+          const pitch=parseFloat(getComputedStyle(a.slot.parentElement).lineHeight)*scale;
+          let need=0,next=Infinity,readingConflict=false,near=0,following;
+          const margin=a.paint?Math.ceil(scale):0;
+          for(const bracket of brackets){
+            if(bracket.contains(mark)||!(mark.compareDocumentPosition(bracket)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
+            const b=bracket.getBoundingClientRect(),y=b.top*dpr;
+            if(y<a.baseline||y>=a.bottom+gap||b.left>a.b.right)continue;
+            const left=b.left*dpr,right=left+parseFloat(getComputedStyle(bracket).borderLeftWidth)*scale;
+            for(let i=0;i<a.ink.bottom.length;i++){
+              const x=a.left+i*a.stretch;
+              if(x>=left-1&&x<=right)need=Math.max(need,a.origin+a.ink.bottom[i]+gap-y);
+            }
+          }
+          for(const [n,line,index] of lines){
+            if(a.slot.contains(n)||line.bottom*dpr<a.baseline)continue;
+            // The actual following baseline already includes ruby ascent,
+            // paragraph boundaries, and any reserve by this or another mark.
+            if(line.top*dpr<a.baseline+pitch*1.5&&!n.parentElement.closest('rt')){
+              const body=face(n.parentElement),dy=line.top*dpr+body.ascent*scale-a.baseline;
+              if(dy>pitch*.55&&dy<next&&body.size>=face(a.slot.parentElement).size*.85){
+                next=dy;following=[n,index];
+              }
+            }
+            if(line.left>a.b.right+1||line.right<a.b.left-1||line.top*dpr>=a.bottom+gap+margin)continue;
+            // The ruby run is a separate hinted line. Ordinary body text
+            // already shares the measured baseline of this line box.
+            const reading=n.parentElement.closest('rt');
+            const measure=opposing(a,n,line,gap+(reading&&!a.historical?1:reading?0:margin));
+            if(!reading&&a.paint)near=Math.max(near,measure);
+            const deficit=measure-(!reading?margin:0);
+            if(reading&&a.circle&&deficit>.03)readingConflict=true;
+            need=Math.max(need,deficit);
+          }
+          if(a.paint&&!readingConflict&&near>.03){
+            const c=a.paint,lift=Math.min(Math.max(0,c.slack-c.lift),Math.ceil(near));
+            if(lift>.03){
+              c.lift+=lift;placeCircle(c,c.lift);adjustedRule=true;
+              continue;
+            }
+          }
+          if(need<=.03)continue;
+          if(readingConflict)need=Math.max(need,pitch*27/23.11-next);
+          else if(a.paint)need=Math.max(Math.ceil(need),a.bodyReserve||0);
+          // One descent per visual line. Inline boxes on the same baseline
+          // share that descent, even if their anchors are in different words.
+          const pair=pairs.find(v=>Math.abs(v.baseline-a.baseline)<scale*1.5);
+          if(!pair)pairs.push({a,baseline:a.baseline,need,following});
+          else if(need>pair.need){pair.a=a;pair.need=need;pair.following=following;}
+        }
+        const writes=pairs.map(({a,need,following})=>reserve(a,need,following)).filter(Boolean);
+        if(!writes.length&&!adjustedRule)break;
+        for(const {slot,prop,value} of writes){
+          if(prop==='--circle-depth')slot.classList.add('circle-clearance');
+          slot.style.setProperty(prop,value+'px');
+        }
+      }
+    }
+    // A reserve can move the second fragment of a wrapped underline.
+    for(const c of circles.values())placeCircle(c,c.lift);
+    // A blank can project into the empty side bearing of a parenthesis.
+    // Compare only the ink columns facing its independently snapped top rule.
+    return (mark,frame)=>{
+      const a=annotation(mark);
+      let bottom=-Infinity;
+      for(let i=0;i<a.ink.bottom.length;i++){
+        const x=a.left+i*a.stretch;
+        if(x+a.stretch<=frame.left*dpr||x>=frame.right*dpr)continue;
+        bottom=Math.max(bottom,a.origin+a.ink.bottom[i]);
+      }
+      return (Math.ceil(minimum)-Math.floor(frame.top*dpr-bottom))/scale;
+    };
+  }
+  function fitClozeClearance(reflow,frameClearance){
     for(const slot of spacedClozes){
       slot.style.removeProperty('--cloze-above');slot.style.removeProperty('--cloze-below');
     }
@@ -755,7 +1638,7 @@
     for(const slot of $$('.cloze-slot[data-cloze-label]',paper)){
       const block=slot.closest('.source-block,.section-heading,.question');
       if(!block||slot.closest('.sr-only,.vertical-frame'))continue;
-      if(!groups.has(block))groups.set(block,{slots:[],labels:$$('rt,.annotation-label',block).filter(n=>!n.closest('.sr-only'))});
+      if(!groups.has(block))groups.set(block,{slots:[],labels:$$('rt,.annotation-label,.passage-marker>.reference-label',block).filter(n=>!n.closest('.sr-only'))});
       groups.get(block).slots.push(slot);
     }
     if(!groups.size)return;
@@ -763,6 +1646,7 @@
     // Font rectangles include unused ascent and descent. Only the visible
     // ink of a reading below, or a note above, can touch the printed edge.
     function ink(node){
+      if(node.classList.contains('passage-marker-text'))return node.getBoundingClientRect();
       range.selectNodeContents(node);
       const r=range.getBoundingClientRect(),style=getComputedStyle(node);
       canvas.font=style.fontWeight+' '+style.fontSize+' '+style.fontFamily;
@@ -778,12 +1662,18 @@
         const visible=labels.map(node=>({node,rect:node.getBoundingClientRect()})).filter(v=>v.rect.width>0);
         for(const slot of slots){
           const frame=$(':scope>.visual-only',slot).getBoundingClientRect(),need={above:0,below:0};
+          const above=parseFloat(slot.style.getPropertyValue('--cloze-above'))||0;
+          let upper=-Infinity;
           for(const v of visible){
             const {rect,node}=v;
-            if(rect.right<=frame.left||rect.left>=frame.right||rect.bottom<frame.top-paperZoom||rect.top>frame.bottom+paperZoom)continue;
+            if(rect.right<=frame.left||rect.left>=frame.right||
+               rect.bottom<frame.top-(above+3)*paperZoom||rect.top>frame.bottom+paperZoom)continue;
             const below=node.tagName==='RT';
             const follows=Boolean(slot.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);
             if(below!==follows||(rect.top+rect.bottom>frame.top+frame.bottom)!==below)continue;
+            if(!below&&frameClearance&&node.classList.contains('passage-marker-text')){
+              upper=Math.max(upper,frameClearance(node,frame));continue;
+            }
             const bounds=v.ink||(v.ink=ink(node)),side=below?'below':'above';
             const overlap=below?frame.bottom-bounds.top:bounds.bottom-frame.top;
             const reserved=slot.style.getPropertyValue('--cloze-'+side);
@@ -792,6 +1682,11 @@
             const threshold=reserved ? .95*paperZoom : .5/window.devicePixelRatio;
             if(overlap>=-threshold)need[side]=Math.max(need[side],1+overlap/paperZoom);
           }
+          // A taller strut first consumes any unused ascent. After the
+          // frame actually moves, return every surplus whole pixel.
+          if(upper>0)need.above=Math.max(need.above,upper);
+          else if(above&&!need.above&&Number.isFinite(upper)&&upper<0)
+            changes.push([slot,'--cloze-above',Math.max(0,above+upper)]);
           for(const side of ['above','below'])if(need[side]){
             const name='--cloze-'+side,used=parseFloat(slot.style.getPropertyValue(name))||0;
             changes.push([slot,name,used+Math.max(need[side],used)]);
@@ -808,7 +1703,7 @@
     const width=sizingPolicy.A4,available=Math.max(1,stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight));
     const mobile=window.innerWidth<=650;
     const marginLayout=preferences.marking==='margin'?(preferences.autoSpoil?'pair':'single'):null;
-    const key=JSON.stringify([available,mobile,window.devicePixelRatio,preferences.rubi,marginLayout,preferences.text,preferences.zoom,preferences.zoomWidth,preferences.zoomMargins,preferences.line,preferences.block,fontGeneration]);
+    const key=JSON.stringify([available,mobile,window.devicePixelRatio,preferences.rubi,marginLayout,preferences.text,preferences.zoom,preferences.zoomWidth,preferences.zoomMargins,preferences.line,preferences.block,metricGeneration]);
     if(key===lastSizingKey){rubiAnchor=null;return;}
     lastSizingKey=key;
     const cs=getComputedStyle(paper),bodyPt=parseFloat(cs.getPropertyValue('--body-pt'))||11.3,glyphScale=parseFloat(cs.getPropertyValue('--glyph-scale'))||1;
@@ -829,7 +1724,7 @@
     paper.dataset.narrow=String(responsive&&currentLayout.baseWidth<=650);
     // Intrinsic text widths survive a container resize or magnification change.
     // Font completion, text size, spacing and responsive CSS invalidate them.
-    const metricsKey=JSON.stringify([scale,preferences.line,preferences.block,mobile,paper.dataset.narrow,fontGeneration]);
+    const metricsKey=JSON.stringify([scale,preferences.line,preferences.block,mobile,paper.dataset.narrow,metricGeneration]);
     paper.style.width=layout+'px';paper.style.maxWidth='none';paper.style.transform=zoom===1?'none':'scale('+zoom+')';
     const margins=currentLayout.margins;
     ['Right','Bottom','Left'].forEach((side,i)=>{paper.style['padding'+side]=margins[i+1]+'px';});
@@ -850,13 +1745,21 @@
     $('#line-adjust').value=preferences.line;$('#block-adjust').value=preferences.block;
     setText($('#line-output'),preferences.line+'%');setText($('#block-output'),preferences.block+'%');
     if(layoutOnly)return;
+    const marks=resetAnnotationClearance();
     // Magnification trims spare margins without changing the text measure.
     // Refit only after typography, responsive rules or that measure change.
     // Cloze frames can extend into trimmed margins. Include their resolved
     // widths, and the browser's rounded column width, before reusing a fit.
     const layoutKey=JSON.stringify([metricsKey,responsive,marginLayout,Math.round((layout-margins[1]-margins[3])*64),...sizingContainers.map(node=>getComputedStyle(node).width)]);
+    fitOriginalNoteLines(!mobile&&!responsive&&preferences.spacing==='original'&&Number(preferences.text)===100&&
+      (preferences.zoom==='reference'||Number(preferences.zoom)===100));
     if(layoutKey!==fittedLayoutKey||preferences.rubi!==fittedRubi){
-      for(const word of wrappedWords)word.classList.remove('wakachi-wrap');
+      for(const row of fittedRows){
+        row.classList.remove('reflow-printed-row','fit-spellings');
+        row.style.removeProperty('--query-outdent');row.style.removeProperty('--spelling-columns');
+      }
+      fittedRows.clear();
+      for(const word of wrappedWords)word.classList.remove('wakachi-wrap','wrapped-list-entry');
       for(const br of wordBreaks)br.remove();
       for(const [parts,ruby] of originalHeadingRuby)parts.replaceWith(ruby);
       originalHeadingRuby.clear();
@@ -864,12 +1767,17 @@
       wrappedWords.length=0;wordBreaks.length=0;tightColumns.clear();
       const metrics=rubiMetrics[preferences.rubi];
       fitHeadings(metricsKey+preferences.rubi);fitTables(metricsKey,metrics.tables);fitOptions(metricsKey,metrics.options);
-      fitAnnotations(layoutKey===fittedLayoutKey);fitLongWords();fitNoteEdges();
+      fitSpellingChoices();
+      if(responsive||scale>1){fitReadingColumns();fitDefinitions();}
+      fitAnnotations();fitLongWords();fitNoticeTitles();
+      if(responsive||scale>1){fitPrintedRows();fitClozeBreaks();}
+      fitAnswerExamples();fitPrintedParagraphs();
       fittedLayoutKey=layoutKey;fittedRubi=preferences.rubi;
     }
     // A zoom-only change can move painted edges onto different device pixels
     // even when the column width and line breaks are identical.
-    fitClozeClearance(responsive||Math.abs(scale-1)>.001||Number(preferences.line)!==100);
+    const frameClearance=fitAnnotationClearance(marks);
+    fitClozeClearance(responsive||Math.abs(scale-1)>.001||Number(preferences.line)!==100,frameClearance);
     sizePaperFrame();
     alignMarginAnswers();
     if(rubiAnchor){
@@ -1175,7 +2083,7 @@
   });
   confirmBrowserAction($('#forget'),'This will turn off saving and delete all saved data for this site on this browser, including your settings, answers, practice counts, timers, and reading positions. This action cannot be undone.',()=>{
     forget();
-    toast('Saved data removed. Current answers remain until you leave.');
+    toast('Saved data removed from this browser and turned off "remember this browser".');
   });
   function applyPaperAction(action){
     if(action!=='clear'&&!(action==='spoil'&&preferences.spoilAll))return;
@@ -1194,8 +2102,14 @@
   practiceUI=AstraPracticeUI({...practiceContext,exportUI,progress,saveAnswers,applyAutoSpoil,applyPaperAction});
   apply();progress();persist();
   if(paper){
-    document.fonts.ready.then(()=>{fontGeneration++;sizing();});
+    // A scan sized by height has no reliable width until its image arrives.
+    // Only observe the installed choices, never the temporary measuring clones.
+    const metricsReady=()=>{metricGeneration++;sizing();};
+    document.fonts.ready.then(metricsReady);
+    document.fonts.addEventListener('loadingdone',metricsReady);
+    for(const img of $$('.options-grid img.source-image-glyph,.example-options img',paper))
+      if(!img.complete)img.addEventListener('load',metricsReady,{once:true});
     new ResizeObserver(()=>{sizePaperFrame();alignMarginAnswers();}).observe(paper);
-    let frame;window.addEventListener('resize',()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(sizing);});
+    window.addEventListener('resize',sizing);
   }
 })();

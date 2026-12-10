@@ -4,6 +4,35 @@ globalThis.AstraLlmExport = function(context) {
   const {$,$$,data,prefs,persist,syncPreferences,storage,answers,syncPaper,reportAnswers,toast}=context;
   const defaultPrompt='I’ve finished {unit_name}. For each question marked wrong, give the question number, my choice, and the correct answer. In one or two sentences, point to the Japanese word, grammar pattern, or passage detail that explains why the correct answer fits and what rules out my choice.';
   const paper=data.paper, title=$('#score-title')?.textContent || '';
+  const source=paper && ($('#rubi-startup[data-src]') || $('#llm-data'));
+  let sections,loading;
+  async function readPayload() {
+    if(source.loading){
+      await source.loading;
+      delete source.loading;
+      return globalThis.AstraPaperExport;
+    }
+    if(!source.dataset.src)return JSON.parse(source.textContent);
+    return new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src=source.dataset.src;
+      script.onload=()=>{script.remove();resolve(globalThis.AstraPaperExport);};
+      script.onerror=()=>{script.remove();reject();};
+      document.head.append(script);
+    });
+  }
+  function loadSections() {
+    // Cached readers already have their original export in the grading script.
+    if(!source)return globalThis.AstraQuestions?.sections;
+    if(sections || loading)return sections || loading;
+    loading=readPayload().then(value=>{
+      if(value?.unit===paper.unit && value.version===source.dataset.version && Array.isArray(value.sections)){
+        sections=value.sections;
+      }
+      return sections;
+    }).catch(()=>null).finally(()=>{loading=null;});
+    return loading;
+  }
   const template=()=>prefs().llmPrompt ?? defaultPrompt;
   const expand=text=>text.replaceAll('{unit_name}',()=>title);
   const warnOnUnload=event=>{event.preventDefault();event.returnValue='';};
@@ -121,6 +150,7 @@ globalThis.AstraLlmExport = function(context) {
   }
 
   let editor,paperField,paperResetError,exportButton,bottom,disclosure,reportButtons;
+  let exportEnabled=false;
   function displayPrompt() {
     const value=paperDraft ?? expand(template());
     if(paperField && paperField.value!==value)paperField.value=value;
@@ -135,6 +165,8 @@ globalThis.AstraLlmExport = function(context) {
       $('[name='+name+'][value='+value+']').checked=true;
     }
     if(!paper)return;
+    if(prefs().llmEnabled && !exportEnabled)loadSections();
+    exportEnabled=prefs().llmEnabled;
     const auto=prefs().autoGrade;
     const host=auto?bottom:reportButtons;
     if(exportButton.parentElement!==host)host.prepend(exportButton);
@@ -172,7 +204,7 @@ globalThis.AstraLlmExport = function(context) {
       paperDraft=paperField.value===expand(template())?null:paperField.value;
     });
     $('#llm-reset-paper').addEventListener('click',()=>confirm(
-      "Restore the prompt from settings for this paper? This won't reset the default website's global prompt and it won't change your saved prompt in settings. This action cannot be undone.",
+      "Replace this paper’s prompt with the one saved in Settings? Your saved prompt stays the same.",
       'reset settings prompt',()=>{syncPreferences();paperDraft=null;paperResetError.hidden=true;displayPrompt();}));
     $('#llm-reset-paper-website').addEventListener('click',confirmWebsiteReset);
   }
@@ -191,11 +223,13 @@ globalThis.AstraLlmExport = function(context) {
   });
 
   async function copy() {
+    if(!prefs().llmEnabled)return;
+    const material=sections || await loadSections();
+    if(!prefs().llmEnabled)return;
+    if(!material){toast('Could not load this paper’s export text. Try Export to LLM again.',exportButton.closest('dialog'));return;}
     syncPaper();
     const auto=prefs().autoGrade;
-    const sections=globalThis.AstraQuestions?.sections;
-    if(!sections){toast('Reload this paper to load its export data.',exportButton.closest('dialog'));return;}
-    const payload=AstraPractice.exportPaper(paper.unit,title,sections,auto?answers():reportAnswers(),auto,prefs().llmScope);
+    const payload=AstraPractice.exportPaper(paper.unit,title,material,auto?answers():reportAnswers(),auto,prefs().llmScope);
     const json=JSON.stringify(payload,null,2);
     const prompt=expand(paperField.value);
     let text=json;

@@ -18,11 +18,34 @@ def render(unit,variant,compile_pdf=True):
     (work/'paper.tex').write_text(generate(model,work),encoding='utf-8')
     if not compile_pdf:return {'unit':unit,'variant':variant,'status':'native-tex-validated'}
     env=environment()
-    for pass_number in (1,2):
+    from line_clearance import plan,write_plan,boundaries,reserves,preserve_page
+    targets={};held=set();pass_number=0
+    while True:
+        pass_number+=1
+        env['ASTRAJLPT_APPLY_CLEARANCE']='1' if pass_number>1 else '0'
         log=work/f'compile-{pass_number}.txt'
         with log.open('w',encoding='utf-8') as stream:
             result=subprocess.run([str(engine()),'-no-shell-escape','-interaction=nonstopmode','-halt-on-error','-file-line-error','-recorder','paper.tex'],cwd=work,env=env,stdout=stream,stderr=subprocess.STDOUT,timeout=300)
         if result.returncode:raise RuntimeError(f'LuaLaTeX failed; inspect {log}')
+        measured=plan(work)
+        if pass_number==1:
+            reductions=reserves(work,measured)
+            before=boundaries(work) if measured else None
+        elif {k:v for k,v in measured.items() if k not in held}==targets:
+            if before is None:
+                break
+            after=boundaries(work)
+            if before==after:
+                break
+            if not preserve_page(before,after,reductions,reserves(work,targets),held):
+                page=next((i for i,(a,b) in enumerate(zip(before,after),1) if a!=b),
+                          min(len(before),len(after))+1)
+                raise RuntimeError(f'Annotation clearance changed pagination in {unit} {variant}, '
+                                   f'body page {page}. Review {work} before publishing.')
+        elif pass_number>=3+len(held):
+            raise RuntimeError(f'Unstable annotation positions in {work}')
+        targets={k:v for k,v in measured.items() if k not in held}
+        write_plan(work,targets)
     from public_paths import RENAMED,stem
     name=stem(unit)+('.norubi' if variant=='norubi' and unit in RENAMED else '' )+'.pdf' if unit in RENAMED else unit+'.'+model['public_output']['class']+'.pdf'
     target=BASE/('outputnorubi' if variant=='norubi' else 'output')/name

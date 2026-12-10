@@ -1,0 +1,177 @@
+{
+  "N1_12_2026": {
+    "assets/fonts/86e2572e8b691610-0.woff": {
+      "source_sha256": "86e2572e8b6916102c0a0e1738f9c0eb73538141f8e5c1ef8da9c2a754fb91b1",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        25467,
+        26454,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/86e2572e8b691610-0-5c4d258908dbd444.woff2",
+      "sha256": "5c4d258908dbd444c98e9f6622c32e933437794c0f46f3f0ebe72d1ab74c5f41"
+    },
+    "assets/fonts/b338caa746daa6ac-0.woff": {
+      "source_sha256": "b338caa746daa6ac445aec2b2e8201fc888ab5f7a74e946b8445f776ee8b721c",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        25467,
+        26454,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/b338caa746daa6ac-0-82d6b766aefef0a7.woff2",
+      "sha256": "82d6b766aefef0a73201755564b2737295f22c31113f0d9a52e9fe6be9388920"
+    },
+    "assets/fonts/8563d912f7a90640-0.woff": {
+      "source_sha256": "8563d912f7a9064079623c2497fbeefe89d4060f13346df56d667273a71d50dc",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        24833,
+        25198,
+        25467,
+        25484,
+        26454,
+        26885,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/8563d912f7a90640-0-11e9c654c16754f8.woff2",
+      "sha256": "11e9c654c16754f8fae4e6415d7c2acb8dcc3d221b7495b0adbf9eefb06d012f"
+    },
+    "assets/fonts/5905a6fb914d6f27-0.woff": {
+      "source_sha256": "5905a6fb914d6f27a6e9e8995e69a61f86033812ddbeaf9bbec3dabd271d9a95",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        25467,
+        26454,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/5905a6fb914d6f27-0-7b63e4cf9081f0c3.woff2",
+      "sha256": "7b63e4cf9081f0c359464601ee5c337e4dafb44a7f0ccbf2d2010aca86cc4385"
+    },
+    "assets/fonts/15be144b9a98afb1-0.woff": {
+      "source_sha256": "15be144b9a98afb192b61f3dce6edeaddab04f18ae7722a9f05e2b0bbf60fcfe",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        24833,
+        25198,
+        25467,
+        25484,
+        26454,
+        26885,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/15be144b9a98afb1-0-3c2f95ebb47c6cb2.woff2",
+      "sha256": "3c2f95ebb47c6cb2e55a6e70871b380ccd0de8f70e4c1329778783c0e1912367"
+    },
+    "assets/fonts/05817e8ecde26621-0.woff": {
+      "source_sha256": "05817e8ecde2662112f922ec6c4d9f49f417ec70b631f04a46b1b6392a64fbdb",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        25467,
+        26454,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/05817e8ecde26621-0-ea19454ea7086a24.woff2",
+      "sha256": "ea19454ea7086a2405be14249fc9ca939fe1de6bf59f0e08729a9284b0a891a6"
+    },
+    "assets/fonts/bc454d70b8f90662-0.woff": {
+      "source_sha256": "bc454d70b8f90662227cb202bd9202965de24c2d1bb05b153aa00ee643c5de4f",
+      "font_index": 0,
+      "codepoints": [
+        22549,
+        25467,
+        26454,
+        30165,
+        32016,
+        38765
+      ],
+      "path": "assets/fonts/bc454d70b8f90662-0-08ff330b9dbc0e3c.woff2",
+      "sha256": "08ff330b9dbc0e3c6c5135e1cad43f798d70ba28df78fd1b5d0aedfc13c87cda"
+    }
+  },
+  "N2_12_2026": {
+    "assets/fonts/86e2572e8b691610-0.woff": {
+      "source_sha256": "86e2572e8b6916102c0a0e1738f9c0eb73538141f8e5c1ef8da9c2a754fb91b1",
+      "font_index": 0,
+      "codepoints": [
+        30959
+      ],
+      "path": "assets/fonts/86e2572e8b691610-0-814ba32c8dfc1595.woff2",
+      "sha256": "814ba32c8dfc159541ed50cb3ca9142c814292760d0afdaae112761318342cc1"
+    },
+    "assets/fonts/b338caa746daa6ac-0.woff": {
+      "source_sha256": "b338caa746daa6ac445aec2b2e8201fc888ab5f7a74e946b8445f776ee8b721c",
+      "font_index": 0,
+      "codepoints": [
+        30959
+      ],
+      "path": "assets/fonts/b338caa746daa6ac-0-b7b136ff2b4e9941.woff2",
+      "sha256": "b7b136ff2b4e99411c856b911faab24dec839c92b6d6fd0606f4388f71045c4f"
+    },
+    "assets/fonts/8563d912f7a90640-0.woff": {
+      "source_sha256": "8563d912f7a9064079623c2497fbeefe89d4060f13346df56d667273a71d50dc",
+      "font_index": 0,
+      "codepoints": [
+        30959,
+        39347
+      ],
+      "path": "assets/fonts/8563d912f7a90640-0-c8a664feffa9d40d.woff2",
+      "sha256": "c8a664feffa9d40d2b687065746c628fc1317de9228deb7aade4d4af53eb583b"
+    },
+    "assets/fonts/5905a6fb914d6f27-0.woff": {
+      "source_sha256": "5905a6fb914d6f27a6e9e8995e69a61f86033812ddbeaf9bbec3dabd271d9a95",
+      "font_index": 0,
+      "codepoints": [
+        30959
+      ],
+      "path": "assets/fonts/5905a6fb914d6f27-0-d42d554c2ae3712b.woff2",
+      "sha256": "d42d554c2ae3712b3d6b713d682995f0264c9fb95629d914cab322c7c038258e"
+    },
+    "assets/fonts/15be144b9a98afb1-0.woff": {
+      "source_sha256": "15be144b9a98afb192b61f3dce6edeaddab04f18ae7722a9f05e2b0bbf60fcfe",
+      "font_index": 0,
+      "codepoints": [
+        30959,
+        39347
+      ],
+      "path": "assets/fonts/15be144b9a98afb1-0-c1b27c820249b135.woff2",
+      "sha256": "c1b27c820249b135be5ea78286ec23fb2a9d64420ed5100a279a7d1227f6c4db"
+    },
+    "assets/fonts/05817e8ecde26621-0.woff": {
+      "source_sha256": "05817e8ecde2662112f922ec6c4d9f49f417ec70b631f04a46b1b6392a64fbdb",
+      "font_index": 0,
+      "codepoints": [
+        30959
+      ],
+      "path": "assets/fonts/05817e8ecde26621-0-089e8d777856fb23.woff2",
+      "sha256": "089e8d777856fb23b631120aa793bcdc6e447f491da2b91bc4f1e8c61647b3f9"
+    },
+    "assets/fonts/bc454d70b8f90662-0.woff": {
+      "source_sha256": "bc454d70b8f90662227cb202bd9202965de24c2d1bb05b153aa00ee643c5de4f",
+      "font_index": 0,
+      "codepoints": [
+        30959
+      ],
+      "path": "assets/fonts/bc454d70b8f90662-0-6cecb3078fd3f01b.woff2",
+      "sha256": "6cecb3078fd3f01be13f9050db642fce1da1f3dc8640692d2de593d93ba576db"
+    }
+  }
+}

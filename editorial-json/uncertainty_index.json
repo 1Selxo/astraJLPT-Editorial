@@ -48730,6 +48730,452 @@
         "scope_note": "21 written sample questions with all contexts and examples. Deliberately altered distractor glyphs are printed task content, not source defects. No listening assessment."
       },
       "evidence": []
+    },
+    {
+      "unit": "N2_12_2026",
+      "sample": false,
+      "year": 2026,
+      "month": 12,
+      "evidence_base": 1000,
+      "evidence_tier": 3,
+      "concern_points": 34,
+      "index": 1034,
+      "concern_counts": {
+        "metadata_flags": 0,
+        "missing_units": 0,
+        "major_defects": 2,
+        "minor_defects": 11,
+        "uncertain_fields": 2
+      },
+      "principal_history": {
+        "unit": "N2_12_2026",
+        "level": "N2",
+        "year": 2026,
+        "month": 12,
+        "principal_path": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
+        "principal_sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+        "written_physical_pages": "2-29",
+        "review_status": "complete_written_review",
+        "provenance_status": "unverified",
+        "provenance_points": 100,
+        "provenance_basis": "The selected Xianyu PDF is a study reproduction with bold answers and a reflowed question body. Its custody and relation to an original setting could not be authenticated. Same-sitting evidence does not establish the missing STAR example or the possible glossary-related paragraph.",
+        "metadata_flags": 0,
+        "missing_units": 0,
+        "major_defects": 2,
+        "minor_defects": 11,
+        "uncertain_fields": 2,
+        "uncertainty_index": 134,
+        "score_evidence": [
+          {
+            "id": "N2_12_2026-S-001",
+            "kind": "major_defects",
+            "item_id": "vocab-q043",
+            "field": "/key",
+            "locator": "Physical page 11. Q43 third of four slots; option 2 printed bold",
+            "evidence": "Both blind assemblies give 3–2–4–1. The principal and Facebook separately show a third-position star, so that slot takes the family-outing phrase, option 4. The redrawn question also marks 4. The portal’s option 2 and the local key cannot score the visible third blank.",
+            "audit_records": [
+              "N2_12_2026-D003"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-002",
+            "kind": "major_defects",
+            "item_id": "reading-b007",
+            "field": "/content",
+            "locator": "Physical page 18. S11 (2) closing paragraph, contrast with さらなる興味 / S11 (2) closing paragraph, contrast with さらなる興味",
+            "evidence": "A good preparation method sustains curiosity about the interviewee. The preceding account explicitly describes 相手への興味が薄れてしまっていた, and the parallel clause describes increased interest. The surviving literal reference to losing the person’s talk is unexplained.",
+            "audit_records": [
+              "N2_12_2026-D010",
+              "N2_12_2026-C002"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-003",
+            "kind": "minor_defects",
+            "item_id": "vocab-q038",
+            "field": "/stem",
+            "locator": "Physical page 10. Q38 mother’s deadline before friends arrive tomorrow",
+            "evidence": "The mother asks for cleaning before tomorrow’s visit and the child starts immediately. The separately reported question reproduces 今日のうちに. 今月 would permit waiting until after the visit.",
+            "audit_records": [
+              "N2_12_2026-D002"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-004",
+            "kind": "minor_defects",
+            "item_id": "vocab-s09",
+            "field": "/heading",
+            "locator": "Physical page 12. S9 instruction before the station melody passage",
+            "evidence": "Four actual slots and four choice sets are numbered 48–51. Q52 is the first email comprehension question on the next page.",
+            "audit_records": [
+              "N2_12_2026-D004"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-005",
+            "kind": "minor_defects",
+            "item_id": "vocab-b001",
+            "field": "/content",
+            "locator": "Physical page 12. S9 final paragraph, 単なる合図 / Physical page 12. S9 final sentence, immediately before Q48 choices",
+            "evidence": "The construction にとどまらない means that melody serves purposes beyond signalling. The repeated voiced initial kana produces no such verb. The sentence and passage end here. The Facebook continuation supplies the final full stop.",
+            "audit_records": [
+              "N2_12_2026-D005",
+              "N2_12_2026-D006"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-006",
+            "kind": "minor_defects",
+            "item_id": "reading-b002",
+            "field": "/content",
+            "locator": "Physical page 14. S10 (2), penultimate sentence quoted in Q53",
+            "evidence": "The Facebook passage underlines the exact phrase named and underlined in Q53. Its line ends before the sentence’s full stop.",
+            "audit_records": [
+              "N2_12_2026-D007"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-007",
+            "kind": "minor_defects",
+            "item_id": "reading-b006",
+            "field": "/content",
+            "locator": "Physical page 17. S11 (1), 未知 paragraph, imagined prospective friend / Physical page 17. S11 (1), 確認 paragraph, immediately before the author’s own preference",
+            "evidence": "The narrator infers what a stranger might know from his expression. The pre-existing Mori Hiroshi excerpt has the appearance construction 知っていそうだ. Hearsay 知っているそうだ supplies no report in this scene. The reader seeks confirmation of their own self and opinions. The attributed earlier reproduction of the same source paragraph gives 自身. The local forms are homophones.",
+            "audit_records": [
+              "N2_12_2026-D008",
+              "N2_12_2026-D009"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-008",
+            "kind": "minor_defects",
+            "item_id": "reading-b008",
+            "field": "/content",
+            "locator": "Physical page 20. S11 (3), final paragraph at the first mention of dispersal",
+            "evidence": "Uno Japano marks the phrase quoted in Q62. Its underline excludes the following parenthetical note.",
+            "audit_records": [
+              "N2_12_2026-D011"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-009",
+            "kind": "minor_defects",
+            "item_id": "reading-q062",
+            "field": "/stem",
+            "locator": "Physical page 21. Q62 quoted phrase, from かくし場所 through ちらす",
+            "evidence": "The Facebook question underlines the same reference as the passage, with the Japanese quotation marks outside the rule.",
+            "audit_records": [
+              "N2_12_2026-D012"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-010",
+            "kind": "minor_defects",
+            "item_id": "reading-b009",
+            "field": "/content",
+            "locator": "Physical page 21. S11 (4), first paragraph about children who remember discipline / S11 (4), first paragraph about children who remember discipline",
+            "evidence": "子ども names the animate individual who might want the memory. The smallest syntactic repair uses いる and leaves the author’s sequence of examples intact.",
+            "audit_records": [
+              "N2_12_2026-D013",
+              "N2_12_2026-C003"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-011",
+            "kind": "minor_defects",
+            "item_id": "reading-q066",
+            "field": "/options/0",
+            "locator": "Physical page 24. Q66 choice 1, embedded proposition in the rejected answer / Q66 choice 1, embedded proposition in the rejected answer",
+            "evidence": "The embedded proposition needs a subject for 仕事の一部である, and the whole proposition is already marked を before 説明. Restoring が preserves the wrong claim about what both writers advise.",
+            "audit_records": [
+              "N2_12_2026-D014",
+              "N2_12_2026-C004"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-012",
+            "kind": "minor_defects",
+            "item_id": "reading-b012",
+            "field": "/content",
+            "locator": "Physical page 25. S13 second paragraph, reported survey answer quoted in Q67 / S13 education passage and the last two entries of its glossary",
+            "evidence": "Uno Japano underlines the expression inside its quotation marks in both passage and question. The principal preserves this underline only in Q67. The two unreferenced glossary entries and a choice about avoiding haste point to lost or edited passage text. No source establishes its length, location or words. Both notes and the surviving conclusion are retained.",
+            "audit_records": [
+              "N2_12_2026-D015",
+              "N2_12_2026-C007"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-013",
+            "kind": "minor_defects",
+            "item_id": "reading-b013",
+            "field": "/content",
+            "locator": "Physical page 29. S14 schedule table, row immediately after the four column headings / Physical page 29. S14 final line, printed municipal contest URL",
+            "evidence": "Each cell of the extra row contains a Markdown-style rule. It carries no contest division, topic, time or quota. The Facebook table has precisely the two named divisions below its header. The independently typeset notice supplies a conventional URL with the same municipal stem and tabunka component. Retain all other printed contact facts and treat the address as exam text.",
+            "audit_records": [
+              "N2_12_2026-D016",
+              "N2_12_2026-D017"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-014",
+            "kind": "uncertain_fields",
+            "item_id": "vocab-q014",
+            "field": "/options/1",
+            "locator": "Physical page 5. Q14 choice 2, modifier immediately before 料理 / Q14 choice 2, modifier immediately before 料理",
+            "evidence": "The four choices supply modifiers of 料理. The explanation explicitly expands choice 2 to 偉大な. Restoring な gives a grammatical distractor whose meaning still does not describe the lavish meal.",
+            "audit_records": [
+              "N2_12_2026-D001",
+              "N2_12_2026-C001"
+            ]
+          },
+          {
+            "id": "N2_12_2026-S-015",
+            "kind": "uncertain_fields",
+            "item_id": "vocab-q015",
+            "field": "/options/2",
+            "locator": "Q15 choice 3, meeting-date misunderstanding",
+            "evidence": "The printed form is anomalous and neither the explanation nor the other local sheet identifies a grammatical original for 私の（　）だった.",
+            "audit_records": [
+              "N2_12_2026-C005"
+            ]
+          }
+        ],
+        "assessment_origin": "December 2026 new written audit, using the published assessment definitions."
+      },
+      "evidence": [
+        {
+          "kind": "december_written_review",
+          "source": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
+          "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+          "locator": "2-29",
+          "audit": "editorial-json/private/N2/N2_12_2026/editorial_audit.md",
+          "basis": "The selected Xianyu PDF is a study reproduction with bold answers and a reflowed question body. Its custody and relation to an original setting could not be authenticated. Same-sitting evidence does not establish the missing STAR example or the possible glossary-related paragraph."
+        }
+      ]
+    },
+    {
+      "unit": "N1_12_2026",
+      "sample": false,
+      "year": 2026,
+      "month": 12,
+      "evidence_base": 1000,
+      "evidence_tier": 3,
+      "concern_points": 40,
+      "index": 1040,
+      "concern_counts": {
+        "metadata_flags": 2,
+        "missing_units": 0,
+        "major_defects": 5,
+        "minor_defects": 3,
+        "uncertain_fields": 5
+      },
+      "principal_history": {
+        "unit": "N1_12_2026",
+        "level": "N1",
+        "year": 2026,
+        "month": 12,
+        "principal_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+        "principal_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+        "written_physical_pages": "2-25",
+        "review_status": "complete_written_review",
+        "provenance_status": "known_reconstruction",
+        "provenance_points": 200,
+        "provenance_basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction.",
+        "metadata_flags": 2,
+        "missing_units": 0,
+        "major_defects": 5,
+        "minor_defects": 3,
+        "uncertain_fields": 5,
+        "uncertainty_index": 240,
+        "score_evidence": [
+          {
+            "id": "N1_12_2026-S-001",
+            "kind": "metadata_flags",
+            "item_id": null,
+            "field": "/layout/booklets/0/cover/page_count",
+            "locator": "Principal p1, printed booklet extent",
+            "evidence": "The retyped cover gives a body extent inconsistent with the supplied question sequence.",
+            "audit_records": [
+              "N1_12_2026-PD-cover-folios"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-002",
+            "kind": "metadata_flags",
+            "item_id": null,
+            "field": "/layout/booklets/0/cover/instructions",
+            "locator": "Principal p1, third administrative instruction",
+            "evidence": "English administrative wording is visibly corrupted on the selected cover.",
+            "audit_records": [
+              "N1_12_2026-PD-cover-english"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-003",
+            "kind": "major_defects",
+            "item_id": "vocab-q031",
+            "field": "/stem",
+            "locator": "Q31; clause between the teammates’ quotation and 涙が出る",
+            "evidence": "Retain the witnessed wording. Several fluent reconstructions take different paths and the Xianyu detailed explanation repeats precisely the same gap.",
+            "audit_records": [
+              "N1_12_2026-q031-stem"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-004",
+            "kind": "major_defects",
+            "item_id": "reading-b003",
+            "field": "/content/html",
+            "locator": "Physical page 13; Q47, 「無駄」 paragraph before the first note / Physical page 13; Q47, adverb before 起こし続け",
+            "evidence": "The pre-exam textbook page gives the missing 何の in the same sentence, making the negative idiom complete. The pre-exam version has ランダムに. The question PDF itself defines that exact adverb in note 1 and the keyed conclusion concerns undirected variation.",
+            "audit_records": [
+              "N1_12_2026-PD-001",
+              "N1_12_2026-PD-002"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-005",
+            "kind": "major_defects",
+            "item_id": "reading-b004",
+            "field": "/content/html",
+            "locator": "Physical page 13; Q48, body, quotation following 文句を言うこと / Physical page 13; Q48, body, second quotation / Physical page 13; Q48, first definition",
+            "evidence": "The intended idiom matches the printed gloss and the alternate practice spelling. The Japanese distributive expression requires でも; the alternate practice transcription supplies the missing kana. The headword repeats the corrected expression and is independently constrained by its definition.",
+            "audit_records": [
+              "N1_12_2026-PD-003",
+              "N1_12_2026-PD-004",
+              "N1_12_2026-PD-005"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-006",
+            "kind": "major_defects",
+            "item_id": "reading-b009",
+            "field": "/content/html",
+            "locator": "Physical page 18; Q57–59, second prose paragraph after 商品特徴や価値が / Physical page 18; Q57–59, third prose paragraph at the repeated 専門家を招く / Physical page 18; Q57–59, final paragraph immediately before それに基づいて / Q57–59, second prose paragraph after 商品特徴や価値が / Q57–59, third prose paragraph at the repeated 専門家を招く / Q57–59, final paragraph immediately before それに基づいて",
+            "evidence": "The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction. The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together. The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.",
+            "audit_records": [
+              "N1_12_2026-PD-008",
+              "N1_12_2026-PD-009",
+              "N1_12_2026-PD-010",
+              "N1_12_2026-survey-needs",
+              "N1_12_2026-survey-experts",
+              "N1_12_2026-survey-conclusion"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-007",
+            "kind": "major_defects",
+            "item_id": "reading-q060",
+            "field": "/options/1",
+            "locator": "Physical page 21; Q60, option 2, consequence common to A and B / Q60, option 2, consequence common to A and B",
+            "evidence": "Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.",
+            "audit_records": [
+              "N1_12_2026-PD-012",
+              "N1_12_2026-coaching-option"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-008",
+            "kind": "minor_defects",
+            "item_id": "reading-b005",
+            "field": "/content/html",
+            "locator": "Physical page 14; Q49–50, fourth definition / Q49–50, prose versus definition 4",
+            "evidence": "疑いようもない defines 紛れもない. The competing printed headword has no corresponding sense. The missing point of attachment remains separately registered. Correct the definitional headword, and leave all six notes in order. No position for an in-text anchor can be identified.",
+            "audit_records": [
+              "N1_12_2026-PD-006",
+              "N1_12_2026-translation-note"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-009",
+            "kind": "minor_defects",
+            "item_id": "reading-b008",
+            "field": "/content/html",
+            "locator": "Physical page 17; Q55–56, paragraph beginning 今の会社の, before でしょう",
+            "evidence": "The established adjective meaning quick and simple takes the sokuon. The surrounding 即時 business-advice construction selects it.",
+            "audit_records": [
+              "N1_12_2026-PD-007"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-010",
+            "kind": "minor_defects",
+            "item_id": "reading-b012",
+            "field": "/content/html",
+            "locator": "Physical page 22; Q62–64, fifth paragraph, immediately before the painter’s ear incident",
+            "evidence": "The identifiable artist is Van Gogh. Both the same-order practice and differently ordered recall name him.",
+            "audit_records": [
+              "N1_12_2026-PD-011"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-011",
+            "kind": "uncertain_fields",
+            "item_id": "reading-b001",
+            "field": "/content/html",
+            "locator": "Q45, final two sentences before the single definition",
+            "evidence": "Preserve the visible sentence without supplying an unattested subject. The question remains answerable from its complete context.",
+            "audit_records": [
+              "N1_12_2026-art-subject"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-012",
+            "kind": "uncertain_fields",
+            "item_id": "reading-b006",
+            "field": "/content/html",
+            "locator": "Q51–52, middle paragraph, temperature and transport",
+            "evidence": "Retain the legible 摘まれる. The pre-exam book summary confirms the source and cold-chain argument but omits precisely this sentence.",
+            "audit_records": [
+              "N1_12_2026-vegetable-heat"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-013",
+            "kind": "uncertain_fields",
+            "item_id": "reading-b007",
+            "field": "/content/html",
+            "locator": "Q53–54, second costume function, ensuing sentence and note 2",
+            "evidence": "Retain the two printed expressions and the unmatched definition. The later phrase 1週間と待たなくては also reads awkwardly. No image gives a different particle.",
+            "audit_records": [
+              "N1_12_2026-costume-identity"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-014",
+            "kind": "uncertain_fields",
+            "item_id": "reading-q059",
+            "field": "/options/0",
+            "locator": "Q59, distractor 1, before バランス良く取り入れるべきだ",
+            "evidence": "Keep the original choice text. Its cue about balancing methods differs from the author’s goal, and independent reasoning still yields option 4.",
+            "audit_records": [
+              "N1_12_2026-survey-distractor"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-015",
+            "kind": "uncertain_fields",
+            "item_id": "reading-b013",
+            "field": "/content/html",
+            "locator": "Q65–66, rightmost table header after columns ①②③",
+            "evidence": "Retain ⑤, all four observed time periods, and all twenty prices. The stated times and fees make both answers determinate.",
+            "audit_records": [
+              "N1_12_2026-notice-slot"
+            ]
+          }
+        ],
+        "assessment_origin": "December 2026 new written audit, using the published assessment definitions."
+      },
+      "evidence": [
+        {
+          "kind": "december_written_review",
+          "source": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+          "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+          "locator": "2-25",
+          "audit": "editorial-json/private/N1/N1_12_2026/editorial_audit.md",
+          "basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction."
+        }
+      ]
     }
   ],
   "unit_aliases": "editorial-json/unit_aliases.json"

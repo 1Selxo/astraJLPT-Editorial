@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="dark light" name="color-scheme"/><title>Developer review · N1_12_2026 · astraJLPT</title><link href="data:," rel="icon"/><link href="../assets/fonts-cdc3f105ffa586b9.css?v=cdc3f105ffa5" rel="stylesheet"/><link href="../assets/themes.css?v=fde881001552" rel="stylesheet"/><noscript><link href="../assets/themes-no-script.css?v=3615bfbc4b8d" rel="stylesheet"/></noscript><link href="../assets/answer-marking.css?v=e9c745ec215c" rel="stylesheet"/><link href="../assets/site.css?v=fc58ab21412b" rel="stylesheet"/><link href="../assets/pdf-typography.css?v=7af628363b1a" rel="stylesheet"/><link rel="stylesheet" href="../assets/paper-shared.css?v=4b09ed462dd3"></head><body class="catalog-page" data-theme="astraJLPT_dark"><a class="skip-link" href="#content">Skip to content</a><header class="topbar" id="page-top" tabindex="-1"><a class="wordmark" href="../index.html" id="brand">astra<span>JLPT</span></a><details class="settings" id="settings"><summary aria-label="Open settings" title="Settings"><span aria-hidden="true">⚙</span><span class="sr-only">Settings</span></summary><div class="settings-panel"><div class="settings-title"><h2>settings</h2><button aria-label="Close settings" class="js-only" id="close-settings" type="button">×</button></div><div aria-label="Settings categories" class="settings-tabs" role="group"><label><input checked="" name="settings-view" type="radio" value="appearance"/><span>theme</span></label><label><input name="settings-view" type="radio" value="timer"/><span>timer</span></label><label><input name="settings-view" type="radio" value="browser"/><span>browser</span></label></div><section data-settings="appearance"><div class="theme-workspace"><div class="theme-picker"><div class="setting-heading"><h3>theme</h3></div><div class="theme-grid originals"><label class="theme-card ps-gh"><input id="theme-jlpt_paper" name="theme" type="radio" value="jlpt_paper"/><span>jlpt_paper</span></label><label class="theme-card ps-ck"><input checked="" id="theme-astraJLPT_dark" name="theme" type="radio" value="astraJLPT_dark"/><span>astraJLPT_dark</span></label><label class="theme-card ps-ga"><input id="theme-astraJLPT_sepia" name="theme" type="radio" value="astraJLPT_sepia"/><span>astraJLPT_sepia</span></label></div><div class="js-only"><p class="settings-label">three random picks</p><div class="theme-grid" id="quick-picks"></div></div><details class="js-only"><summary>all 187 Monkeytype palettes</summary><label class="theme-search">find a palette<input autocomplete="off" id="theme-search" placeholder="search themes" type="search"/></label><div class="theme-grid theme-catalog"><label class="theme-card ps-e9"><input id="theme-8008" name="theme" type="radio" value="8008"/><span>8008</span></label><label class="theme-card ps-cw"><input id="theme-80s_after_dark" name="theme" type="radio" value="80s_after_dark"/><span>80s after dark</span></label><label class="theme-card ps-fq"><input id="theme-9009" name="theme" type="radio" value="9009"/><span>9009</span></label><label class="theme-card ps-cc"><input id="theme-aether" name="theme" type="radio" value="aether"/><span>aether</span></label><label class="theme-card ps-cz"><input id="theme-alduin" name="theme" type="radio" value="alduin"/><span>alduin</span></label><label class="theme-card ps-el"><input id="theme-alpine" name="theme" type="radio" value="alpine"/><span>alpine</span></label><label class="theme-card ps-bg"><input id="theme-anti_hero" name="theme" type="radio" value="anti_hero"/><span>anti hero</span></label><label class="theme-card ps-c3"><input id="theme-arch" name="theme" type="radio" value="arch"/><span>arch</span></label><label class="theme-card ps-bt"><input id="theme-aurora" name="theme" type="radio" value="aurora"/><span>aurora</span></label><label class="theme-card ps-g8"><input id="theme-beach" name="theme" type="radio" value="beach"/><span>beach</span></label><label class="theme-card ps-dz"><input id="theme-bento" name="theme" type="radio" value="bento"/><span>bento</span></label><label class="theme-card ps-f1"><input id="theme-bingsu" name="theme" type="radio" value="bingsu"/><span>bingsu</span></label><label class="theme-card ps-dl"><input id="theme-bliss" name="theme" type="radio" value="bliss"/><span>bliss</span></label><label class="theme-card ps-bn"><input id="theme-blue_dolphin" name="theme" type="radio" value="blue_dolphin"/><span>blue dolphin</span></label><label class="theme-card ps-dd"><input id="theme-blueberry_dark" name="theme" type="radio" value="blueberry_dark"/><span>blueberry dark</span></label><label class="theme-card ps-fd"><input id="theme-blueberry_light" name="theme" type="radio" value="blueberry_light"/><span>blueberry light</span></label><label class="theme-card ps-ep"><input id="theme-botanical" name="theme" type="radio" value="botanical"/><span>botanical</span></label><label class="theme-card ps-cl"><input id="theme-bouquet" name="theme" type="radio" value="bouquet"/><span>bouquet</span></label><label class="theme-card ps-fk"><input id="theme-breeze" name="theme" type="radio" value="breeze"/><span>breeze</span></label><label class="theme-card ps-dk"><input id="theme-bushido" name="theme" type="radio" value="bushido"/><span>bushido</span></label><label class="theme-card ps-f5"><input id="theme-cafe" name="theme" type="radio" value="cafe"/><span>cafe</span></label><label class="theme-card ps-g1"><input id="theme-camping" name="theme" type="radio" value="camping"/><span>camping</span></label><label class="theme-card ps-e4"><input id="theme-carbon" name="theme" type="radio" value="carbon"/><span>carbon</span></label><label class="theme-card ps-d3"><input id="theme-catppuccin" name="theme" type="radio" value="catppuccin"/><span>catppuccin</span></label><label class="theme-card ps-ch"><input id="theme-chaos_theory" name="theme" type="radio" value="chaos_theory"/><span>chaos theory</span></label><label class="theme-card ps-g3"><input id="theme-cheesecake" name="theme" type="radio" value="cheesecake"/><span>cheesecake</span></label><label class="theme-card ps-e7"><input id="theme-cherry_blossom" name="theme" type="radio" value="cherry_blossom"/><span>cherry blossom</span></label><label class="theme-card ps-eh"><input id="theme-comfy" name="theme" type="radio" value="comfy"/><span>comfy</span></label><label class="theme-card ps-ef"><input id="theme-copper" name="theme" type="radio" value="copper"/><span>copper</span></label><label class="theme-card ps-g6"><input id="theme-creamsicle" name="theme" type="radio" value="creamsicle"/><span>creamsicle</span></label><label class="theme-card ps-em"><input id="theme-cy_red" name="theme" type="radio" value="cy_red"/><span>cy red</span></label><label class="theme-card ps-co"><input id="theme-cyberspace" name="theme" type="radio" value="cyberspace"/><span>cyberspace</span></label><label class="theme-card ps-cd"><input id="theme-dark" name="theme" type="radio" value="dark"/><span>dark</span></label><label class="theme-card ps-bz"><input id="theme-dark_magic_girl" name="theme" type="radio" value="dark_magic_girl"/><span>dark magic girl</span></label><label class="theme-card ps-d6"><input id="theme-dark_note" name="theme" type="radio" value="dark_note"/><span>dark note</span></label><label class="theme-card ps-g5"><input id="theme-darling" name="theme" type="radio" value="darling"/><span>darling</span></label><label class="theme-card ps-bw"><input id="theme-deku" name="theme" type="radio" value="deku"/><span>deku</span></label><label class="theme-card ps-g9"><input id="theme-desert_oasis" name="theme" type="radio" value="desert_oasis"/><span>desert oasis</span></label><label class="theme-card ps-cx"><input id="theme-dev" name="theme" type="radio" value="dev"/><span>dev</span></label><label class="theme-card ps-ek"><input id="theme-diner" name="theme" type="radio" value="diner"/><span>diner</span></label><label class="theme-card ps-gi"><input id="theme-dino" name="theme" type="radio" value="dino"/><span>dino</span></label><label class="theme-card ps-e6"><input id="theme-discord" name="theme" type="radio" value="discord"/><span>discord</span></label><label class="theme-card ps-fc"><input id="theme-dmg" name="theme" type="radio" value="dmg"/><span>dmg</span></label><label class="theme-card ps-fj"><input id="theme-dollar" name="theme" type="radio" value="dollar"/><span>dollar</span></label><label class="theme-card ps-ce"><input id="theme-dots" name="theme" type="radio" value="dots"/><span>dots</span></label><label class="theme-card ps-dq"><input id="theme-dracula" name="theme" type="radio" value="dracula"/><span>dracula</span></label><label class="theme-card ps-cq"><input id="theme-drowning" name="theme" type="radio" value="drowning"/><span>drowning</span></label><label class="theme-card ps-eo"><input id="theme-dualshot" name="theme" type="radio" value="dualshot"/><span>dualshot</span></label><label class="theme-card ps-dr"><input id="theme-earthsong" name="theme" type="radio" value="earthsong"/><span>earthsong</span></label><label class="theme-card ps-ci"><input id="theme-everblush" name="theme" type="radio" value="everblush"/><span>everblush</span></label><label class="theme-card ps-bq"><input id="theme-evil_eye" name="theme" type="radio" value="evil_eye"/><span>evil eye</span></label><label class="theme-card ps-bp"><input id="theme-ez_mode" name="theme" type="radio" value="ez_mode"/><span>ez mode</span></label><label class="theme-card ps-c8"><input id="theme-fire" name="theme" type="radio" value="fire"/><span>fire</span></label><label class="theme-card ps-eb"><input id="theme-fledgling" name="theme" type="radio" value="fledgling"/><span>fledgling</span></label><label class="theme-card ps-f3"><input id="theme-fleuriste" name="theme" type="radio" value="fleuriste"/><span>fleuriste</span></label><label class="theme-card ps-bl"><input id="theme-floret" name="theme" type="radio" value="floret"/><span>floret</span></label><label class="theme-card ps-fh"><input id="theme-froyo" name="theme" type="radio" value="froyo"/><span>froyo</span></label><label class="theme-card ps-et"><input id="theme-frozen_llama" name="theme" type="radio" value="frozen_llama"/><span>frozen llama</span></label><label class="theme-card ps-f9"><input id="theme-fruit_chew" name="theme" type="radio" value="fruit_chew"/><span>fruit chew</span></label><label class="theme-card ps-en"><input id="theme-fundamentals" name="theme" type="radio" value="fundamentals"/><span>fundamentals</span></label><label class="theme-card ps-e0"><input id="theme-future_funk" name="theme" type="radio" value="future_funk"/><span>future funk</span></label><label class="theme-card ps-dc"><input id="theme-github" name="theme" type="radio" value="github"/><span>github</span></label><label class="theme-card ps-fn"><input id="theme-godspeed" name="theme" type="radio" value="godspeed"/><span>godspeed</span></label><label class="theme-card ps-e3"><input id="theme-graen" name="theme" type="radio" value="graen"/><span>graen</span></label><label class="theme-card ps-ea"><input id="theme-grand_prix" name="theme" type="radio" value="grand_prix"/><span>grand prix</span></label><label class="theme-card ps-dv"><input id="theme-grape" name="theme" type="radio" value="grape"/><span>grape</span></label><label class="theme-card ps-dp"><input id="theme-gruvbox_dark" name="theme" type="radio" value="gruvbox_dark"/><span>gruvbox dark</span></label><label class="theme-card ps-g2"><input id="theme-gruvbox_light" name="theme" type="radio" value="gruvbox_light"/><span>gruvbox light</span></label><label class="theme-card ps-bu"><input id="theme-hammerhead" name="theme" type="radio" value="hammerhead"/><span>hammerhead</span></label><label class="theme-card ps-fa"><input id="theme-hanok" name="theme" type="radio" value="hanok"/><span>hanok</span></label><label class="theme-card ps-ed"><input id="theme-hedge" name="theme" type="radio" value="hedge"/><span>hedge</span></label><label class="theme-card ps-fu"><input id="theme-honey" name="theme" type="radio" value="honey"/><span>honey</span></label><label class="theme-card ps-d0"><input id="theme-horizon" name="theme" type="radio" value="horizon"/><span>horizon</span></label><label class="theme-card ps-bf"><input id="theme-husqy" name="theme" type="radio" value="husqy"/><span>husqy</span></label><label class="theme-card ps-cj"><input id="theme-iceberg_dark" name="theme" type="radio" value="iceberg_dark"/><span>iceberg dark</span></label><label class="theme-card ps-fl"><input id="theme-iceberg_light" name="theme" type="radio" value="iceberg_light"/><span>iceberg light</span></label><label class="theme-card ps-c7"><input id="theme-incognito" name="theme" type="radio" value="incognito"/><span>incognito</span></label><label class="theme-card ps-d8"><input id="theme-ishtar" name="theme" type="radio" value="ishtar"/><span>ishtar</span></label><label class="theme-card ps-eu"><input id="theme-iv_clover" name="theme" type="radio" value="iv_clover"/><span>iv clover</span></label><label class="theme-card ps-c2"><input id="theme-iv_spade" name="theme" type="radio" value="iv_spade"/><span>iv spade</span></label><label class="theme-card ps-cu"><input id="theme-joker" name="theme" type="radio" value="joker"/><span>joker</span></label><label class="theme-card ps-de"><input id="theme-laser" name="theme" type="radio" value="laser"/><span>laser</span></label><label class="theme-card ps-ex"><input id="theme-lavender" name="theme" type="radio" value="lavender"/><span>lavender</span></label><label class="theme-card ps-ew"><input id="theme-leather" name="theme" type="radio" value="leather"/><span>leather</span></label><label class="theme-card ps-fo"><input id="theme-lil_dragon" name="theme" type="radio" value="lil_dragon"/><span>lil dragon</span></label><label class="theme-card ps-gd"><input id="theme-lilac_mist" name="theme" type="radio" value="lilac_mist"/><span>lilac mist</span></label><label class="theme-card ps-er"><input id="theme-lime" name="theme" type="radio" value="lime"/><span>lime</span></label><label class="theme-card ps-df"><input id="theme-luna" name="theme" type="radio" value="luna"/><span>luna</span></label><label class="theme-card ps-ez"><input id="theme-macroblank" name="theme" type="radio" value="macroblank"/><span>macroblank</span></label><label class="theme-card ps-gk"><input id="theme-magic_girl" name="theme" type="radio" value="magic_girl"/><span>magic girl</span></label><label class="theme-card ps-du"><input id="theme-mashu" name="theme" type="radio" value="mashu"/><span>mashu</span></label><label class="theme-card ps-ei"><input id="theme-matcha_moccha" name="theme" type="radio" value="matcha_moccha"/><span>matcha moccha</span></label><label class="theme-card ps-dn"><input id="theme-material" name="theme" type="radio" value="material"/><span>material</span></label><label class="theme-card ps-be"><input id="theme-matrix" name="theme" type="radio" value="matrix"/><span>matrix</span></label><label class="theme-card ps-br"><input id="theme-menthol" name="theme" type="radio" value="menthol"/><span>menthol</span></label><label class="theme-card ps-dg"><input id="theme-metaverse" name="theme" type="radio" value="metaverse"/><span>metaverse</span></label><label class="theme-card ps-ca"><input id="theme-metropolis" name="theme" type="radio" value="metropolis"/><span>metropolis</span></label><label class="theme-card ps-g0"><input id="theme-mexican" name="theme" type="radio" value="mexican"/><span>mexican</span></label><label class="theme-card ps-fv"><input id="theme-miami" name="theme" type="radio" value="miami"/><span>miami</span></label><label class="theme-card ps-cn"><input id="theme-miami_nights" name="theme" type="radio" value="miami_nights"/><span>miami nights</span></label><label class="theme-card ps-c0"><input id="theme-midnight" name="theme" type="radio" value="midnight"/><span>midnight</span></label><label class="theme-card ps-gf"><input id="theme-milkshake" name="theme" type="radio" value="milkshake"/><span>milkshake</span></label><label class="theme-card ps-bv"><input id="theme-mint" name="theme" type="radio" value="mint"/><span>mint</span></label><label class="theme-card ps-ey"><input id="theme-mizu" name="theme" type="radio" value="mizu"/><span>mizu</span></label><label class="theme-card ps-dy"><input id="theme-modern_dolch" name="theme" type="radio" value="modern_dolch"/><span>modern dolch</span></label><label class="theme-card ps-fe"><input id="theme-modern_dolch_light" name="theme" type="radio" value="modern_dolch_light"/><span>modern dolch light</span></label><label class="theme-card ps-gm"><input id="theme-modern_ink" name="theme" type="radio" value="modern_ink"/><span>modern ink</span></label><label class="theme-card ps-do"><input id="theme-monokai" name="theme" type="radio" value="monokai"/><span>monokai</span></label><label class="theme-card ps-cs"><input id="theme-moonlight" name="theme" type="radio" value="moonlight"/><span>moonlight</span></label><label class="theme-card ps-c9"><input id="theme-mountain" name="theme" type="radio" value="mountain"/><span>mountain</span></label><label class="theme-card ps-f8"><input id="theme-mr_sleeves" name="theme" type="radio" value="mr_sleeves"/><span>mr sleeves</span></label><label class="theme-card ps-gj"><input id="theme-ms_cupcakes" name="theme" type="radio" value="ms_cupcakes"/><span>ms cupcakes</span></label><label class="theme-card ps-ej"><input id="theme-muted" name="theme" type="radio" value="muted"/><span>muted</span></label><label class="theme-card ps-cg"><input id="theme-nautilus" name="theme" type="radio" value="nautilus"/><span>nautilus</span></label><label class="theme-card ps-db"><input id="theme-nebula" name="theme" type="radio" value="nebula"/><span>nebula</span></label><label class="theme-card ps-da"><input id="theme-night_runner" name="theme" type="radio" value="night_runner"/><span>night runner</span></label><label class="theme-card ps-dj"><input id="theme-nord" name="theme" type="radio" value="nord"/><span>nord</span></label><label class="theme-card ps-fp"><input id="theme-nord_light" name="theme" type="radio" value="nord_light"/><span>nord light</span></label><label class="theme-card ps-di"><input id="theme-norse" name="theme" type="radio" value="norse"/><span>norse</span></label><label class="theme-card ps-e5"><input id="theme-oblivion" name="theme" type="radio" value="oblivion"/><span>oblivion</span></label><label class="theme-card ps-fm"><input id="theme-olive" name="theme" type="radio" value="olive"/><span>olive</span></label><label class="theme-card ps-cy"><input id="theme-olivia" name="theme" type="radio" value="olivia"/><span>olivia</span></label><label class="theme-card ps-e2"><input id="theme-onedark" name="theme" type="radio" value="onedark"/><span>onedark</span></label><label class="theme-card ps-f4"><input id="theme-our_theme" name="theme" type="radio" value="our_theme"/><span>our theme</span></label><label class="theme-card ps-ee"><input id="theme-pale_nimbus" name="theme" type="radio" value="pale_nimbus"/><span>pale nimbus</span></label><label class="theme-card ps-fr"><input id="theme-paper" name="theme" type="radio" value="paper"/><span>paper</span></label><label class="theme-card ps-eq"><input id="theme-passion_fruit" name="theme" type="radio" value="passion_fruit"/><span>passion fruit</span></label><label class="theme-card ps-ff"><input id="theme-pastel" name="theme" type="radio" value="pastel"/><span>pastel</span></label><label class="theme-card ps-ds"><input id="theme-peach_blossom" name="theme" type="radio" value="peach_blossom"/><span>peach blossom</span></label><label class="theme-card ps-fg"><input id="theme-peaches" name="theme" type="radio" value="peaches"/><span>peaches</span></label><label class="theme-card ps-bk"><input id="theme-phantom" name="theme" type="radio" value="phantom"/><span>phantom</span></label><label class="theme-card ps-fz"><input id="theme-pink_lemonade" name="theme" type="radio" value="pink_lemonade"/><span>pink lemonade</span></label><label class="theme-card ps-cm"><input id="theme-pulse" name="theme" type="radio" value="pulse"/><span>pulse</span></label><label class="theme-card ps-d4"><input id="theme-purpleish" name="theme" type="radio" value="purpleish"/><span>purpleish</span></label><label class="theme-card ps-fy"><input id="theme-rainbow_trail" name="theme" type="radio" value="rainbow_trail"/><span>rainbow trail</span></label><label class="theme-card ps-ct"><input id="theme-red_dragon" name="theme" type="radio" value="red_dragon"/><span>red dragon</span></label><label class="theme-card ps-es"><input id="theme-red_samurai" name="theme" type="radio" value="red_samurai"/><span>red samurai</span></label><label class="theme-card ps-e1"><input id="theme-repose_dark" name="theme" type="radio" value="repose_dark"/><span>repose dark</span></label><label class="theme-card ps-fs"><input id="theme-repose_light" name="theme" type="radio" value="repose_light"/><span>repose light</span></label><label class="theme-card ps-fb"><input id="theme-retro" name="theme" type="radio" value="retro"/><span>retro</span></label><label class="theme-card ps-bx"><input id="theme-retrocast" name="theme" type="radio" value="retrocast"/><span>retrocast</span></label><label class="theme-card ps-cd"><input id="theme-rgb" name="theme" type="radio" value="rgb"/><span>rgb</span></label><label class="theme-card ps-d5"><input id="theme-rose_pine" name="theme" type="radio" value="rose_pine"/><span>rose pine</span></label><label class="theme-card ps-gc"><input id="theme-rose_pine_dawn" name="theme" type="radio" value="rose_pine_dawn"/><span>rose pine dawn</span></label><label class="theme-card ps-dt"><input id="theme-rose_pine_moon" name="theme" type="radio" value="rose_pine_moon"/><span>rose pine moon</span></label><label class="theme-card ps-cv"><input id="theme-rudy" name="theme" type="radio" value="rudy"/><span>rudy</span></label><label class="theme-card ps-by"><input id="theme-ryujinscales" name="theme" type="radio" value="ryujinscales"/><span>ryujinscales</span></label><label class="theme-card ps-fi"><input id="theme-serika" name="theme" type="radio" value="serika"/><span>serika</span></label><label class="theme-card ps-e8"><input id="theme-serika_dark" name="theme" type="radio" value="serika_dark"/><span>serika dark</span></label><label class="theme-card ps-dh"><input id="theme-sewing_tin" name="theme" type="radio" value="sewing_tin"/><span>sewing tin</span></label><label class="theme-card ps-gg"><input id="theme-sewing_tin_light" name="theme" type="radio" value="sewing_tin_light"/><span>sewing tin light</span></label><label class="theme-card ps-bi"><input id="theme-shadow" name="theme" type="radio" value="shadow"/><span>shadow</span></label><label class="theme-card ps-f6"><input id="theme-shoko" name="theme" type="radio" value="shoko"/><span>shoko</span></label><label class="theme-card ps-ge"><input id="theme-slambook" name="theme" type="radio" value="slambook"/><span>slambook</span></label><label class="theme-card ps-f2"><input id="theme-snes" name="theme" type="radio" value="snes"/><span>snes</span></label><label class="theme-card ps-gb"><input id="theme-soaring_skies" name="theme" type="radio" value="soaring_skies"/><span>soaring skies</span></label><label class="theme-card ps-bm"><input id="theme-solarized_dark" name="theme" type="radio" value="solarized_dark"/><span>solarized dark</span></label><label class="theme-card ps-g4"><input id="theme-solarized_light" name="theme" type="radio" value="solarized_light"/><span>solarized light</span></label><label class="theme-card ps-bj"><input id="theme-solarized_osaka" name="theme" type="radio" value="solarized_osaka"/><span>solarized osaka</span></label><label class="theme-card ps-dw"><input id="theme-sonokai" name="theme" type="radio" value="sonokai"/><span>sonokai</span></label><label class="theme-card ps-c5"><input id="theme-spiderman" name="theme" type="radio" value="spiderman"/><span>spiderman</span></label><label class="theme-card ps-bs"><input id="theme-stealth" name="theme" type="radio" value="stealth"/><span>stealth</span></label><label class="theme-card ps-fw"><input id="theme-strawberry" name="theme" type="radio" value="strawberry"/><span>strawberry</span></label><label class="theme-card ps-cf"><input id="theme-striker" name="theme" type="radio" value="striker"/><span>striker</span></label><label class="theme-card ps-ec"><input id="theme-suisei" name="theme" type="radio" value="suisei"/><span>suisei</span></label><label class="theme-card ps-d9"><input id="theme-sunset" name="theme" type="radio" value="sunset"/><span>sunset</span></label><label class="theme-card ps-dm"><input id="theme-superuser" name="theme" type="radio" value="superuser"/><span>superuser</span></label><label class="theme-card ps-bo"><input id="theme-sweden" name="theme" type="radio" value="sweden"/><span>sweden</span></label><label class="theme-card ps-g7"><input id="theme-tangerine" name="theme" type="radio" value="tangerine"/><span>tangerine</span></label><label class="theme-card ps-f0"><input id="theme-taro" name="theme" type="radio" value="taro"/><span>taro</span></label><label class="theme-card ps-cr"><input id="theme-terminal" name="theme" type="radio" value="terminal"/><span>terminal</span></label><label class="theme-card ps-c4"><input id="theme-terra" name="theme" type="radio" value="terra"/><span>terra</span></label><label class="theme-card ps-ft"><input id="theme-terrazzo" name="theme" type="radio" value="terrazzo"/><span>terrazzo</span></label><label class="theme-card ps-c1"><input id="theme-terror_below" name="theme" type="radio" value="terror_below"/><span>terror below</span></label><label class="theme-card ps-f7"><input id="theme-tiramisu" name="theme" type="radio" value="tiramisu"/><span>tiramisu</span></label><label class="theme-card ps-eg"><input id="theme-trackday" name="theme" type="radio" value="trackday"/><span>trackday</span></label><label class="theme-card ps-bh"><input id="theme-trance" name="theme" type="radio" value="trance"/><span>trance</span></label><label class="theme-card ps-c6"><input id="theme-tron_orange" name="theme" type="radio" value="tron_orange"/><span>tron orange</span></label><label class="theme-card ps-ev"><input id="theme-vaporwave" name="theme" type="radio" value="vaporwave"/><span>vaporwave</span></label><label class="theme-card ps-cb"><input id="theme-vesper" name="theme" type="radio" value="vesper"/><span>vesper</span></label><label class="theme-card ps-gl"><input id="theme-vesper_light" name="theme" type="radio" value="vesper_light"/><span>vesper light</span></label><label class="theme-card ps-dx"><input id="theme-viridescent" name="theme" type="radio" value="viridescent"/><span>viridescent</span></label><label class="theme-card ps-cp"><input id="theme-voc" name="theme" type="radio" value="voc"/><span>voc</span></label><label class="theme-card ps-d2"><input id="theme-vscode" name="theme" type="radio" value="vscode"/><span>vscode</span></label><label class="theme-card ps-d7"><input id="theme-watermelon" name="theme" type="radio" value="watermelon"/><span>watermelon</span></label><label class="theme-card ps-d1"><input id="theme-wavez" name="theme" type="radio" value="wavez"/><span>wavez</span></label><label class="theme-card ps-fx"><input id="theme-witch_girl" name="theme" type="radio" value="witch_girl"/><span>witch girl</span></label></div></details><div class="js-only" id="monkeytype-text-source">
+<h3>reading text color</h3>
+<p class="control-help">Auto chooses the more readable palette color. Choose sub or text to set it yourself; answer colors adapt.</p>
+<div aria-label="Monkeytype reading text color" class="segmented" role="group">
+<label><input checked="" name="text-source" type="radio" value="auto"/><span>auto</span></label>
+<label><input name="text-source" type="radio" value="sub"/><span>sub</span></label>
+<label><input name="text-source" type="radio" value="text"/><span>text</span></label>
+</div>
+<p aria-live="polite" class="control-help ps-14i" id="monkeytype-text-status" role="status"></p>
+</div></div><template id="theme-editor-template"></template></div></section><section class="js-only" data-settings="timer"><div class="setting-row"><div><h3>timer</h3><p>Show the paper timer. Time used is recorded even when the timer is hidden.</p></div><div class="segmented"><label><input checked="" name="timer-enabled" type="radio" value="yes"/><span>enabled</span></label><label><input name="timer-enabled" type="radio" value="no"/><span>disabled</span></label></div></div>
+<div id="timer-settings"><div class="setting-row"><div><h3>banner controls</h3><p>Show pause/resume and reset beside the timer.</p></div><div class="segmented"><label><input checked="" name="timer-controls" type="radio" value="show"/><span>show</span></label><label><input name="timer-controls" type="radio" value="hide"/><span>hide</span></label></div></div>
+<div class="setting-row"><div><h3>timer behavior</h3><p>Count down from the time limit or count up from zero. Switching preserves your elapsed time.</p></div><div class="segmented"><label><input checked="" name="timer-direction" type="radio" value="down"/><span>count down</span></label><label><input name="timer-direction" type="radio" value="up"/><span>count up</span></label></div></div></div></section><section data-settings="browser"><div class="setting-row js-only"><div><h3>(danger zone) remember this browser</h3><p id="save-status">Saving is on by default. No account required.</p></div><label class="switch"><input checked="" id="remember" type="checkbox"/>save settings, answers, timers and position</label></div><div class="button-row browser-actions js-only"><button id="reset-preferences" type="button">reset settings</button><button id="forget" type="button">forget all saved data</button></div><div class="developer-only developer-settings"><h3>developer mode</h3><p>Principal differences and editorial cases are visible. This local switch is not authentication.</p><button id="disable-dev" type="button">hide developer tools</button></div></section></div></details></header><main class="review-page" id="content"><div class="review-content"><a href="../levels/N1.html">← N1 papers</a><h1>N1 · December 2026</h1><p>Uncertainty index: <strong>1040</strong> · 22 differences · 10 unresolved · 4 provisional fixes</p><p>Evidence base 1000 + source concerns 40 = 1040. Concerns are uncapped; browsing order uses evidence tier before concern points.</p><p>This is an editorial evidence assessment, not a probability, an error rate or a practice score.</p><details><summary>Assessment evidence and original source scores</summary><pre>{
+  "unit": "N1_12_2026",
+  "sample": false,
+  "year": 2026,
+  "month": 12,
+  "evidence_base": 1000,
+  "evidence_tier": 3,
+  "concern_points": 40,
+  "index": 1040,
+  "concern_counts": {
+    "metadata_flags": 2,
+    "missing_units": 0,
+    "major_defects": 5,
+    "minor_defects": 3,
+    "uncertain_fields": 5
+  },
+  "principal_history": {
+    "unit": "N1_12_2026",
+    "level": "N1",
+    "year": 2026,
+    "month": 12,
+    "principal_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+    "principal_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "written_physical_pages": "2-25",
+    "review_status": "complete_written_review",
+    "provenance_status": "known_reconstruction",
+    "provenance_points": 200,
+    "provenance_basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction.",
+    "metadata_flags": 2,
+    "missing_units": 0,
+    "major_defects": 5,
+    "minor_defects": 3,
+    "uncertain_fields": 5,
+    "uncertainty_index": 240,
+    "score_evidence": [
+      {
+        "id": "N1_12_2026-S-001",
+        "kind": "metadata_flags",
+        "item_id": null,
+        "field": "/layout/booklets/0/cover/page_count",
+        "locator": "Principal p1, printed booklet extent",
+        "evidence": "The retyped cover gives a body extent inconsistent with the supplied question sequence.",
+        "audit_records": [
+          "N1_12_2026-PD-cover-folios"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-002",
+        "kind": "metadata_flags",
+        "item_id": null,
+        "field": "/layout/booklets/0/cover/instructions",
+        "locator": "Principal p1, third administrative instruction",
+        "evidence": "English administrative wording is visibly corrupted on the selected cover.",
+        "audit_records": [
+          "N1_12_2026-PD-cover-english"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-003",
+        "kind": "major_defects",
+        "item_id": "vocab-q031",
+        "field": "/stem",
+        "locator": "Q31; clause between the teammates’ quotation and 涙が出る",
+        "evidence": "Retain the witnessed wording. Several fluent reconstructions take different paths and the Xianyu detailed explanation repeats precisely the same gap.",
+        "audit_records": [
+          "N1_12_2026-q031-stem"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-004",
+        "kind": "major_defects",
+        "item_id": "reading-b003",
+        "field": "/content/html",
+        "locator": "Physical page 13; Q47, 「無駄」 paragraph before the first note / Physical page 13; Q47, adverb before 起こし続け",
+        "evidence": "The pre-exam textbook page gives the missing 何の in the same sentence, making the negative idiom complete. The pre-exam version has ランダムに. The question PDF itself defines that exact adverb in note 1 and the keyed conclusion concerns undirected variation.",
+        "audit_records": [
+          "N1_12_2026-PD-001",
+          "N1_12_2026-PD-002"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-005",
+        "kind": "major_defects",
+        "item_id": "reading-b004",
+        "field": "/content/html",
+        "locator": "Physical page 13; Q48, body, quotation following 文句を言うこと / Physical page 13; Q48, body, second quotation / Physical page 13; Q48, first definition",
+        "evidence": "The intended idiom matches the printed gloss and the alternate practice spelling. The Japanese distributive expression requires でも; the alternate practice transcription supplies the missing kana. The headword repeats the corrected expression and is independently constrained by its definition.",
+        "audit_records": [
+          "N1_12_2026-PD-003",
+          "N1_12_2026-PD-004",
+          "N1_12_2026-PD-005"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-006",
+        "kind": "major_defects",
+        "item_id": "reading-b009",
+        "field": "/content/html",
+        "locator": "Physical page 18; Q57–59, second prose paragraph after 商品特徴や価値が / Physical page 18; Q57–59, third prose paragraph at the repeated 専門家を招く / Physical page 18; Q57–59, final paragraph immediately before それに基づいて / Q57–59, second prose paragraph after 商品特徴や価値が / Q57–59, third prose paragraph at the repeated 専門家を招く / Q57–59, final paragraph immediately before それに基づいて",
+        "evidence": "The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction. The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together. The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.",
+        "audit_records": [
+          "N1_12_2026-PD-008",
+          "N1_12_2026-PD-009",
+          "N1_12_2026-PD-010",
+          "N1_12_2026-survey-needs",
+          "N1_12_2026-survey-experts",
+          "N1_12_2026-survey-conclusion"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-007",
+        "kind": "major_defects",
+        "item_id": "reading-q060",
+        "field": "/options/1",
+        "locator": "Physical page 21; Q60, option 2, consequence common to A and B / Q60, option 2, consequence common to A and B",
+        "evidence": "Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.",
+        "audit_records": [
+          "N1_12_2026-PD-012",
+          "N1_12_2026-coaching-option"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-008",
+        "kind": "minor_defects",
+        "item_id": "reading-b005",
+        "field": "/content/html",
+        "locator": "Physical page 14; Q49–50, fourth definition / Q49–50, prose versus definition 4",
+        "evidence": "疑いようもない defines 紛れもない. The competing printed headword has no corresponding sense. The missing point of attachment remains separately registered. Correct the definitional headword, and leave all six notes in order. No position for an in-text anchor can be identified.",
+        "audit_records": [
+          "N1_12_2026-PD-006",
+          "N1_12_2026-translation-note"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-009",
+        "kind": "minor_defects",
+        "item_id": "reading-b008",
+        "field": "/content/html",
+        "locator": "Physical page 17; Q55–56, paragraph beginning 今の会社の, before でしょう",
+        "evidence": "The established adjective meaning quick and simple takes the sokuon. The surrounding 即時 business-advice construction selects it.",
+        "audit_records": [
+          "N1_12_2026-PD-007"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-010",
+        "kind": "minor_defects",
+        "item_id": "reading-b012",
+        "field": "/content/html",
+        "locator": "Physical page 22; Q62–64, fifth paragraph, immediately before the painter’s ear incident",
+        "evidence": "The identifiable artist is Van Gogh. Both the same-order practice and differently ordered recall name him.",
+        "audit_records": [
+          "N1_12_2026-PD-011"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-011",
+        "kind": "uncertain_fields",
+        "item_id": "reading-b001",
+        "field": "/content/html",
+        "locator": "Q45, final two sentences before the single definition",
+        "evidence": "Preserve the visible sentence without supplying an unattested subject. The question remains answerable from its complete context.",
+        "audit_records": [
+          "N1_12_2026-art-subject"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-012",
+        "kind": "uncertain_fields",
+        "item_id": "reading-b006",
+        "field": "/content/html",
+        "locator": "Q51–52, middle paragraph, temperature and transport",
+        "evidence": "Retain the legible 摘まれる. The pre-exam book summary confirms the source and cold-chain argument but omits precisely this sentence.",
+        "audit_records": [
+          "N1_12_2026-vegetable-heat"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-013",
+        "kind": "uncertain_fields",
+        "item_id": "reading-b007",
+        "field": "/content/html",
+        "locator": "Q53–54, second costume function, ensuing sentence and note 2",
+        "evidence": "Retain the two printed expressions and the unmatched definition. The later phrase 1週間と待たなくては also reads awkwardly. No image gives a different particle.",
+        "audit_records": [
+          "N1_12_2026-costume-identity"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-014",
+        "kind": "uncertain_fields",
+        "item_id": "reading-q059",
+        "field": "/options/0",
+        "locator": "Q59, distractor 1, before バランス良く取り入れるべきだ",
+        "evidence": "Keep the original choice text. Its cue about balancing methods differs from the author’s goal, and independent reasoning still yields option 4.",
+        "audit_records": [
+          "N1_12_2026-survey-distractor"
+        ]
+      },
+      {
+        "id": "N1_12_2026-S-015",
+        "kind": "uncertain_fields",
+        "item_id": "reading-b013",
+        "field": "/content/html",
+        "locator": "Q65–66, rightmost table header after columns ①②③",
+        "evidence": "Retain ⑤, all four observed time periods, and all twenty prices. The stated times and fees make both answers determinate.",
+        "audit_records": [
+          "N1_12_2026-notice-slot"
+        ]
+      }
+    ],
+    "assessment_origin": "December 2026 new written audit, using the published assessment definitions."
+  },
+  "evidence": [
+    {
+      "kind": "december_written_review",
+      "source": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "locator": "2-25",
+      "audit": "editorial-json/private/N1/N1_12_2026/editorial_audit.md",
+      "basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction."
+    }
+  ]
+}</pre></details><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Open principal source ↗</a><ul><li><a href="../assets/principals/N1_12_2026.pdf">principal source</a></li></ul><div class="review-controls"><label>Show <select id="review-filter"><option value="all">All records</option><option value="difference">Principal differences</option><option value="unresolved">Unresolved cases</option><option value="provisional_fix">Provisional fixes</option></select></label><label>Find <input id="review-search" placeholder="Item, wording, evidence…" type="search"/></label></div><p class="control-help" id="review-count" role="status"></p><section class="review-group" data-kinds="difference unresolved" id="review-coverage"><div class="review-group-heading"><h2>Paper coverage</h2><a href="../papers/N1_12_2026.html#content">Open in paper →</a></div><div class="review-record" id="unresolved_cases-N1_12_2026-worked-example"><div class="review-label">Unresolved ·  · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">A</mark> <mark class="diff-old">worked example may have preceded the five scored STAR rows. Its words and solution are un</mark>reco<mark class="diff-old">ve</mark>red<mark class="diff-old">.</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">Not</mark> recor<mark class="diff-new">d</mark>ed</pre></div></div><p>The complete available question sequence is playable. The same-level example is comparative material and has not supplied a December question.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An independent copy of the original opening of 問題6 could confirm whether an example was present.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">The passage from the end of 問題5 on p8 to the start of 問題6 on p9 contains no worked STAR demonstration.</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=9" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Immediately after 問題6 instruction and before Q36<p>Instruction jumps directly to the first scored row.</p></li><li>Facebook 9.jpg · 9.jpg, First ruled STAR row below heading<p>No worked example visible.</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q36, group 7801095b-d739-4fea-af06-3bac55fff460, question 8bbc970b-a67f-416b-a67a-9779af6fe5ed<p>Opens directly on the scored question.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-worked-example</summary><pre>{
+  "case_id": "N1_12_2026-worked-example",
+  "unit": "N1_12_2026",
+  "item_id": null,
+  "field": "",
+  "context": "The passage from the end of 問題5 on p8 to the start of 問題6 on p9 contains no worked STAR demonstration.",
+  "alternatives": [
+    {
+      "value": "A worked example may have preceded the five scored STAR rows. Its words and solution are unrecovered.",
+      "assessment": "A question booklet from this period could contain a standard worked example before the five scored rows. Its sitting-specific contents are unknown."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        9
+      ],
+      "locator": "Immediately after 問題6 instruction and before Q36",
+      "reading": "Instruction jumps directly to the first scored row."
+    },
+    {
+      "source_label": "Facebook 9.jpg",
+      "sha256": "1462d161dffa3132cfc2cf7a4c963683b3b559731e97a4bc68595ab90b369597",
+      "physical_pages": [],
+      "locator": "9.jpg, First ruled STAR row below heading",
+      "reading": "No worked example visible.",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q36, group 7801095b-d739-4fea-af06-3bac55fff460, question 8bbc970b-a67f-416b-a67a-9779af6fe5ed",
+      "reading": "Opens directly on the scored question.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    }
+  ],
+  "rationale": "The complete available question sequence is playable. The same-level example is comparative material and has not supplied a December question.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Immediately after 問題6 instruction and before Q36 — Instruction jumps directly to the first scored row.",
+    "Facebook 9.jpg — 9.jpg, First ruled STAR row below heading — No worked example visible.",
+    "Gokakuya guest practice, December 2026 N1 — Q36, group 7801095b-d739-4fea-af06-3bac55fff460, question 8bbc970b-a67f-416b-a67a-9779af6fe5ed — Opens directly on the scored question.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An independent copy of the original opening of 問題6 could confirm whether an example was present.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": null
+}</pre></details></div><div class="review-record" id="unresolved_cases-N1_12_2026-source-typography"><div class="review-label">Unresolved ·  · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">In-text n</mark>ot<mark class="diff-old">e numbers,</mark> re<mark class="diff-old">fe</mark>r<mark class="diff-old">ence un</mark>de<mark class="diff-old">rlines or </mark>d<mark class="diff-old">ifferent writing directions may have appeared in the original typesetting.</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">N</mark>ot re<mark class="diff-new">co</mark>rded</pre></div></div><p>Retain the observable quotation and gloss structure. The closed source families cannot establish the historical exact marking. The regular and no-rubi editions use the level defaults.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An independent scan preserving the original typography would settle the extent and writing direction of marks. This is a fully inspected provenance limit.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Historical in-text note markers, reading-passage direction and reference underlining. The local question setting consistently uses horizontal type and detached glosses.</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=12" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Short reading passages and Q45 quotation<p>Horizontal retype, detached gloss, no visible reference underline.</p></li><li>Facebook 15.jpg · 15.jpg, Q51 passage and first question<p>鮮度にうるさい is unmarked.</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7<p>Definitions present, blanket teaching rubi, no underline token on the reference.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-source-typography</summary><pre>{
+  "case_id": "N1_12_2026-source-typography",
+  "unit": "N1_12_2026",
+  "item_id": null,
+  "field": "",
+  "context": "Historical in-text note markers, reading-passage direction and reference underlining. The local question setting consistently uses horizontal type and detached glosses.",
+  "alternatives": [
+    {
+      "value": "In-text note numbers, reference underlines or different writing directions may have appeared in the original typesetting.",
+      "assessment": "The original may have printed reference underlines, note markers or different writing directions lost in the retypes."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        12
+      ],
+      "locator": "Short reading passages and Q45 quotation",
+      "reading": "Horizontal retype, detached gloss, no visible reference underline."
+    },
+    {
+      "source_label": "Facebook 15.jpg",
+      "sha256": "8b305a2b367faf015bbbdca5cd989864cc97ed418e99177a2a5d4bf502f9abea",
+      "physical_pages": [],
+      "locator": "15.jpg, Q51 passage and first question",
+      "reading": "鮮度にうるさい is unmarked.",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7",
+      "reading": "Definitions present, blanket teaching rubi, no underline token on the reference.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    }
+  ],
+  "rationale": "Retain the observable quotation and gloss structure. The closed source families cannot establish the historical exact marking. The regular and no-rubi editions use the level defaults.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Short reading passages and Q45 quotation — Horizontal retype, detached gloss, no visible reference underline.",
+    "Facebook 15.jpg — 15.jpg, Q51 passage and first question — 鮮度にうるさい is unmarked.",
+    "Gokakuya guest practice, December 2026 N1 — Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7 — Definitions present, blanket teaching rubi, no underline token on the reference.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An independent scan preserving the original typography would settle the extent and writing direction of marks. This is a fully inspected provenance limit.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": null
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-cover-english"><div class="review-label">Principal difference ·  · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">w</mark>rie yo<mark class="diff-old">n</mark>r <mark class="diff-old">o</mark>n<mark class="diff-old">rnes</mark>ee re<mark class="diff-old">a</mark>i<mark class="diff-old">e</mark>ration number and name clearly in each box below as written on test voucher<mark class="diff-old"> XINY</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">W</mark>ri<mark class="diff-new">t</mark>e yo<mark class="diff-new">u</mark>r <mark class="diff-new">exami</mark>nee re<mark class="diff-new">g</mark>i<mark class="diff-new">st</mark>ration number and name clearly in each box below as written on <mark class="diff-new">your </mark>test voucher<mark class="diff-new">.</mark></pre></div></div><p>The native cover uses the same-level registration instruction. The Japanese beside the damaged English states the same action. The literal English has been archived in the private cover transcription.</p><a href="../assets/principals/N1_12_2026.pdf#page=1" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Cover 注意 3, English registration instruction, both lines</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-cover-english</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-cover-english",
+  "unit": "N1_12_2026",
+  "item_id": null,
+  "field": "",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      1
+    ],
+    "locator": "Cover 注意 3, English registration instruction, both lines",
+    "reading": "wrie yonr onrnesee reaieration number and name clearly in each box below as written on test voucher XINY",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "Write your examinee registration number and name clearly in each box below as written on your test voucher.",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The native cover uses the same-level registration instruction. The Japanese beside the damaged English states the same action. The literal English has been archived in the private cover transcription.",
+  "linked_case_ids": [],
+  "current_value": null
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-cover-folios"><div class="review-label">Principal difference ·  · high</div><div class="comparison"><div><h4>Principal</h4><pre>この問題用紙は、全部で3<mark class="diff-old">3</mark>ページあります。 / This question booklet has 3<mark class="diff-old">3</mark> pages.</pre></div><div><h4>Editorial</h4><pre>この問題用紙は、全部で3<mark class="diff-new">1</mark>ページあります。 / This question booklet has 3<mark class="diff-new">1</mark> pages.</pre></div></div><p>The reconstruction has a 25-page source member, and the authored text is repaginated using the collection template. A constant 33 would misdirect practice users.</p><a href="../assets/principals/N1_12_2026.pdf#page=1" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Cover 注意 4, Japanese and English extent</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-cover-folios</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-cover-folios",
+  "unit": "N1_12_2026",
+  "item_id": null,
+  "field": "",
+  "categories": [
+    "numbers"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      1
+    ],
+    "locator": "Cover 注意 4, Japanese and English extent",
+    "reading": "この問題用紙は、全部で33ページあります。 / This question booklet has 33 pages.",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "この問題用紙は、全部で31ページあります。 / This question booklet has 31 pages.",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The reconstruction has a 25-page source member, and the authored text is repaginated using the collection template. A constant 33 would misdirect practice users.",
+  "linked_case_ids": [],
+  "current_value": null
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-cover-labels"><div class="review-label">Principal difference ·  · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">問題には解答番号の ①②③④ が付いています。解答は、解答用紙にある同じ番号のとこるにマークしてください。 / On</mark>e o<mark class="diff-old">f</mark> the <mark class="diff-old">r</mark>o<mark class="diff-old">w</mark> numbers<mark class="diff-old">①②③④… is given</mark> fo<mark class="diff-old">r</mark> ea<mark class="diff-old">ch</mark> <mark class="diff-old">questio</mark>n<mark class="diff-old">.</mark> Mark your answerin the same row of the answer sheet.</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">Th</mark>e <mark class="diff-new">native c</mark>o<mark class="diff-new">ver prints</mark> th<mark class="diff-new">re</mark>e <mark class="diff-new">b</mark>o<mark class="diff-new">xed</mark> numbers fo<mark class="diff-new">llowed by an</mark> e<mark class="diff-new">llipsis. It re</mark>a<mark class="diff-new">ds</mark> <mark class="diff-new">同じ番号のところに a</mark>n<mark class="diff-new">d</mark> Mark your answer<mark class="diff-new"> </mark>in the same row of the answer she…</pre></div></div><p>The local administrative sample shows four circled digits. A close reading of its last Japanese line gives とこるに. The English joins answerin. The native same-level cover supplies the numbered boxes and standard Japanese and English directions.</p><a href="../assets/principals/N1_12_2026.pdf#page=1" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Cover 注意 5, circled examples and following Japanese and English answer-row instructions</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-cover-labels</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-cover-labels",
+  "unit": "N1_12_2026",
+  "item_id": null,
+  "field": "",
+  "categories": [
+    "numbers",
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      1
+    ],
+    "locator": "Cover 注意 5, circled examples and following Japanese and English answer-row instructions",
+    "reading": "問題には解答番号の ①②③④ が付いています。解答は、解答用紙にある同じ番号のとこるにマークしてください。 / One of the row numbers①②③④… is given for each question. Mark your answerin the same row of the answer sheet.",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "The native cover prints three boxed numbers followed by an ellipsis. It reads 同じ番号のところに and Mark your answer in the same row of the answer sheet.",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The local administrative sample shows four circled digits. A close reading of its last Japanese line gives とこるに. The English joins answerin. The native same-level cover supplies the numbered boxes and standard Japanese and English directions.",
+  "linked_case_ids": [],
+  "current_value": null
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-vocab-q031"><div class="review-group-heading"><h2>vocab-q031</h2><a href="../papers/N1_12_2026.html#vocab-q031">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">足を骨折して大事な試合に出られなくなってしまったとき、チームの仲間が「よく頑張ったね」と温かい言葉に涙が出る（　）。<ol><li>見込みだった</li><li>思いだった</li><li>ようなものだった</li><li>だけのことだった</li></ol><p>Editorial key: 2</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-q031-stem"><div class="review-label">Unresolved · /stem · medium</div><div class="comparison"><div><h4>Alternative</h4><pre>「よく頑張ったね」と<mark class="diff-old">かけてくれた</mark>温かい言葉に</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">足を骨折して大事な試合に出られなくなってしまったとき、チームの仲間が</mark>「よく頑張ったね」と温かい言葉に<mark class="diff-new">涙が出る（　）。</mark></pre></div></div><p>Retain the witnessed wording. Several fluent reconstructions take different paths and the Xianyu detailed explanation repeats precisely the same gap.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An unrelated reproduction of the entire first sentence could identify the predicate or particle.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q31; clause between the teammates’ quotation and 涙が出る</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=8" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q31; clause between the teammates’ quotation and 涙が出る<p>チームの仲間が「よく頑張ったね」と温かい言葉に</p></li><li>Facebook 8.jpg · 8.jpg, Q31; clause between the teammates’ quotation and 涙が出る<p>チームの仲間が「よく頑張ったね」と温かい言葉に</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e<p>Same incomplete wording.</p></li><li>2026年12月N1真题答案与详解.docx · Sentence immediately preceding 第31题<p>The example repeats と温かい言葉に.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-q031-stem</summary><pre>{
+  "case_id": "N1_12_2026-q031-stem",
+  "unit": "N1_12_2026",
+  "item_id": "vocab-q031",
+  "field": "/stem",
+  "context": "Q31; clause between the teammates’ quotation and 涙が出る",
+  "alternatives": [
+    {
+      "value": "「よく頑張ったね」とかけてくれた温かい言葉に",
+      "assessment": "The quoted speech and が suggest a missing predicate. A subject change such as 仲間の…という温かい言葉 is also viable."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        8
+      ],
+      "locator": "Q31; clause between the teammates’ quotation and 涙が出る",
+      "reading": "チームの仲間が「よく頑張ったね」と温かい言葉に"
+    },
+    {
+      "source_label": "Facebook 8.jpg",
+      "sha256": "27d8d4208812b29dcccb4af2dc24b81ae69f74fb6f1ba9625fc199f1f909b13f",
+      "physical_pages": [],
+      "locator": "8.jpg, Q31; clause between the teammates’ quotation and 涙が出る",
+      "reading": "チームの仲間が「よく頑張ったね」と温かい言葉に",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e",
+      "reading": "Same incomplete wording.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "2026年12月N1真题答案与详解.docx",
+      "sha256": "5132645f6793cf073099584823da35ff1446f067aa98744f97d26d1e40d9c123",
+      "locator": "Sentence immediately preceding 第31题",
+      "reading": "The example repeats と温かい言葉に.",
+      "availability": "reference_only"
+    }
+  ],
+  "rationale": "Retain the witnessed wording. Several fluent reconstructions take different paths and the Xianyu detailed explanation repeats precisely the same gap.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q31; clause between the teammates’ quotation and 涙が出る — チームの仲間が「よく頑張ったね」と温かい言葉に",
+    "Facebook 8.jpg — 8.jpg, Q31; clause between the teammates’ quotation and 涙が出る — チームの仲間が「よく頑張ったね」と温かい言葉に",
+    "Gokakuya guest practice, December 2026 N1 — Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e — Same incomplete wording.",
+    "2026年12月N1真题答案与详解.docx — Sentence immediately preceding 第31题 — The example repeats と温かい言葉に.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An unrelated reproduction of the entire first sentence could identify the predicate or particle.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "足を骨折して大事な試合に出られなくなってしまったとき、チームの仲間が「よく頑張ったね」と温かい言葉に涙が出る（　）。"
+}</pre></details></div><div class="review-record" id="unresolved_cases-N1_12_2026-q031-grade"><div class="review-label">Unresolved · /key · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">3</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">2</mark></pre></div></div><p>Option 2 best describes the speaker’s near-tears on receiving encouragement. The short and explained keys for this option order agree. The broken stem limits the historical certainty of scoring.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>A clear unabridged question and its corresponding established answer would distinguish a recalled version from a key error.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q31 blank immediately after 涙が出る; ordered options 2 and 3</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=8" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q31 blank immediately after 涙が出る; ordered options 2 and 3<p>2 思いだった / 3 ようなものだった</p></li><li>Facebook 8.jpg · 8.jpg, Q31 blank immediately after 涙が出る; ordered options 2 and 3<p>2 思いだった / 3 ようなものだった</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q32<p>涙が出るようなものだった</p></li><li>2026年12月N1答案.docx · 問題5, entry 6 (written Q31)<p>2</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e<p>The options include both 思いだった and ようなものだった.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-q031-grade</summary><pre>{
+  "case_id": "N1_12_2026-q031-grade",
+  "unit": "N1_12_2026",
+  "item_id": "vocab-q031",
+  "field": "/key",
+  "context": "Q31 blank immediately after 涙が出る; ordered options 2 and 3",
+  "alternatives": [
+    {
+      "value": 3,
+      "assessment": "A separate sitting-recall list explicitly gives 涙が出るようなものだった. It supplies neither the full question nor its four options."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        8
+      ],
+      "locator": "Q31 blank immediately after 涙が出る; ordered options 2 and 3",
+      "reading": "2 思いだった / 3 ようなものだった"
+    },
+    {
+      "source_label": "Facebook 8.jpg",
+      "sha256": "27d8d4208812b29dcccb4af2dc24b81ae69f74fb6f1ba9625fc199f1f909b13f",
+      "physical_pages": [],
+      "locator": "8.jpg, Q31 blank immediately after 涙が出る; ordered options 2 and 3",
+      "reading": "2 思いだった / 3 ようなものだった",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q32",
+      "reading": "涙が出るようなものだった"
+    },
+    {
+      "source_label": "2026年12月N1答案.docx",
+      "sha256": "c34eb9a2d0e617b27c1875395a95e1320711f7da9bc4dad41002d341884584e1",
+      "physical_pages": [],
+      "locator": "問題5, entry 6 (written Q31)",
+      "reading": "2",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e",
+      "reading": "The options include both 思いだった and ようなものだった.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    }
+  ],
+  "rationale": "Option 2 best describes the speaker’s near-tears on receiving encouragement. The short and explained keys for this option order agree. The broken stem limits the historical certainty of scoring.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q31 blank immediately after 涙が出る; ordered options 2 and 3 — 2 思いだった / 3 ようなものだった",
+    "Facebook 8.jpg — 8.jpg, Q31 blank immediately after 涙が出る; ordered options 2 and 3 — 2 思いだった / 3 ようなものだった",
+    "Gokakuya separately ordered recall answers — Written Q32 — 涙が出るようなものだった",
+    "2026年12月N1答案.docx — 問題5, entry 6 (written Q31) — 2",
+    "Gokakuya guest practice, December 2026 N1 — Q31, group 7a52530e-527b-4a0a-a964-be2fc1eef90a, question 4bc99c72-b269-4a4f-a2ce-533802ee910e — The options include both 思いだった and ようなものだった.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "A clear unabridged question and its corresponding established answer would distinguish a recalled version from a key error.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": 2
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-vocab-q035"><div class="review-group-heading"><h2>vocab-q035</h2><a href="../papers/N1_12_2026.html#vocab-q035">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">（リビングで）母「たかし、部屋のストーブが（　）。危ないから気をつけてね。」たかし「あ、消すの忘れてた。」<ol><li>つけっぱなしにしないでよ</li><li>つけたことにしないでよ</li><li>つけっぱなしになってたよ</li><li>つけたことになってたよ</li></ol><p>Editorial key: 3</p></div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-vocab-q035"><div class="review-label">Principal difference · /stem · high</div><div class="comparison"><div><h4>Principal</h4><pre>（リビングで）母「たかし<mark class="diff-old">、部屋の</mark>ストーブが<mark class="diff-old">（　）。危ないから気をつけてね。」たかし「あ、消すの忘れてた。」</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">Three rows: </mark>（リビングで）<mark class="diff-new">, </mark>母「<mark class="diff-new">…」, </mark>たかし<mark class="diff-new">「…」. One answer blank follows </mark>ストーブが<mark class="diff-new">.</mark></pre></div></div><p>The question page runs both speakers together. The speaker labels and quotation boundaries support the three-row dialogue requested by the examinee.</p><a href="../assets/principals/N1_12_2026.pdf#page=8" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q35, setting and both turns immediately above choices 1–4</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-vocab-q035</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-vocab-q035",
+  "unit": "N1_12_2026",
+  "item_id": "vocab-q035",
+  "field": "/stem",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      8
+    ],
+    "locator": "Q35, setting and both turns immediately above choices 1–4",
+    "reading": "（リビングで）母「たかし、部屋のストーブが（　）。危ないから気をつけてね。」たかし「あ、消すの忘れてた。」",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "Three rows: （リビングで）, 母「…」, たかし「…」. One answer blank follows ストーブが.",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The question page runs both speakers together. The speaker labels and quotation boundaries support the three-row dialogue requested by the examinee.",
+  "linked_case_ids": [],
+  "current_value": "（リビングで）母「たかし、部屋のストーブが（　）。危ないから気をつけてね。」たかし「あ、消すの忘れてた。」"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s08"><div class="review-group-heading"><h2>reading-s08</h2><a href="../papers/N1_12_2026.html#reading-s08">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題8　次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s08"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題8 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題8 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=12" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題8</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s08</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s08",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s08",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      12
+    ],
+    "locator": "Section opening, border around 問題8",
+    "reading": "問題8 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題8 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題8　次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-reading-b001"><div class="review-group-heading"><h2>reading-b001</h2><a href="../papers/N1_12_2026.html#reading-b001">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（1）</p><p>お金を出して美術作品を買って自分のコレクションにすることは、ただ眺めるのとはずいぶん違った愛着を芽生えさせる。いい作品であれば、毎日見ていても飽きることはない。むしろ、いつも家にいる自分の子どもに接するような気持ちにもなる。そうしたものとは対極にありそうな人間の根源的な感情を喚起する。極めて興味深い現象である。</p><p>（注）対極：ここでは、反対側</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-art-subject"><div class="review-label">Unresolved · /content/html · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">A missing ex</mark>p<mark class="diff-old">licit subject indicating the act of buying art with money.</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">&lt;</mark>p<mark class="diff-new">&gt;（1）&lt;/p&gt;&lt;p&gt;お金を出して美術作品を買って自分のコレクションにすることは、ただ眺めるのとはずいぶん違った愛着を芽生えさせる。いい作品であれば、毎日見ていても飽きることはない。むしろ、いつも家にいる自分の子どもに接するような気持ちにもなる。そうしたものとは対極にありそうな</mark>…</pre></div></div><p>Preserve the visible sentence without supplying an unattested subject. The question remains answerable from its complete context.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>The exact wording and whether the exam repeated the subject require a separate page.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q45, final two sentences before the single definition</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=12" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q45, final two sentences before the single definition<p>そうしたものとは対極にありそうな人間の根源的な感情を喚起する。</p></li><li>Facebook 12.jpg · 12.jpg, Q45, final two sentences before the single definition<p>そうしたものとは対極にありそうな人間の根源的な感情を喚起する。</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q45, group 518f946d-26f3-460a-a29f-56eaf1da2c69, question a44d9bef-9772-46a9-a4a5-6b7359d53d6a<p>The same transition without an explicit subject.</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q46<p>Buying art can evoke a family-like attachment.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-art-subject</summary><pre>{
+  "case_id": "N1_12_2026-art-subject",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b001",
+  "field": "/content/html",
+  "context": "Q45, final two sentences before the single definition",
+  "alternatives": [
+    {
+      "value": "A missing explicit subject indicating the act of buying art with money.",
+      "assessment": "The contrast and keyed option support this sense. The topic of the first sentence can also carry over."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        12
+      ],
+      "locator": "Q45, final two sentences before the single definition",
+      "reading": "そうしたものとは対極にありそうな人間の根源的な感情を喚起する。"
+    },
+    {
+      "source_label": "Facebook 12.jpg",
+      "sha256": "14cc05f563a6ed608938e24ea3cf913f08c5382fa176a2c76b134de1dd41dc65",
+      "physical_pages": [],
+      "locator": "12.jpg, Q45, final two sentences before the single definition",
+      "reading": "そうしたものとは対極にありそうな人間の根源的な感情を喚起する。",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q45, group 518f946d-26f3-460a-a29f-56eaf1da2c69, question a44d9bef-9772-46a9-a4a5-6b7359d53d6a",
+      "reading": "The same transition without an explicit subject.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q46",
+      "reading": "Buying art can evoke a family-like attachment."
+    }
+  ],
+  "rationale": "Preserve the visible sentence without supplying an unattested subject. The question remains answerable from its complete context.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q45, final two sentences before the single definition — そうしたものとは対極にありそうな人間の根源的な感情を喚起する。",
+    "Facebook 12.jpg — 12.jpg, Q45, final two sentences before the single definition — そうしたものとは対極にありそうな人間の根源的な感情を喚起する。",
+    "Gokakuya guest practice, December 2026 N1 — Q45, group 518f946d-26f3-460a-a29f-56eaf1da2c69, question a44d9bef-9772-46a9-a4a5-6b7359d53d6a — The same transition without an explicit subject.",
+    "Gokakuya separately ordered recall answers — Written Q46 — Buying art can evoke a family-like attachment.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "The exact wording and whether the exam repeated the subject require a separate page.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "&lt;p&gt;（1）&lt;/p&gt;&lt;p&gt;お金を出して美術作品を買って自分のコレクションにすることは、ただ眺めるのとはずいぶん違った愛着を芽生えさせる。いい作品であれば、毎日見ていても飽きることはない。むしろ、いつも家にいる自分の子どもに接するような気持ちにもなる。そうしたものとは対極にありそうな人間の根源的な感情を喚起する。極めて興味深い現象である。&lt;/p&gt;&lt;p&gt;（注）対極：ここでは、反対側&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-b003"><div class="review-group-heading"><h2>reading-b003</h2><a href="../papers/N1_12_2026.html#reading-b003">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（3）</p><p>生命の継続を可能とした戦略の本質は、通常イメージされている、適応的な進化のような一方向を向いたものではない。本当に大切なことは、実はその<ruby data-rubi-id="rr26-0b0a945f5b8bea00ed38" data-rubi-origin="project_rubi_restore">環境<rt>かんきょう</rt></ruby>下で生きることには何の役にも立たない、「無駄」な変異をランダムに起こし続け、それを許容することなのである。単純な話ではあるが、他の環境で有利に働く変異は、現環境下では基本的に「無駄」なのだ。それを許容して生み出し続けることが、現状とは違う環境で生存できる新しい生き物を生み出し、簡単には全滅しない<ruby data-rubi-id="rr26-53c30c541810d079f8e2" data-rubi-origin="project_rubi_restore">強靭<rt>きょうじん</rt></ruby>性を生命に与える。</p><p>（注1）ランダムに：不規則に</p><p>（注2）強靭性：ここでは、強さ</p></div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-001"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>生きることには役にも立たない</pre></div><div><h4>Editorial</h4><pre>生きることには<mark class="diff-new">何の</mark>役にも立たない</pre></div></div><p>The pre-exam textbook page gives the missing 何の in the same sentence, making the negative idiom complete.</p><a href="../assets/principals/N1_12_2026.pdf#page=13" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q47, 「無駄」 paragraph before the first note</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-001</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-001",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b003",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      13
+    ],
+    "locator": "Q47, 「無駄」 paragraph before the first note",
+    "reading": "生きることには役にも立たない",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "生きることには何の役にも立たない",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The pre-exam textbook page gives the missing 何の in the same sentence, making the negative idiom complete.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（3）&lt;/p&gt;&lt;p&gt;生命の継続を可能とした戦略の本質は、通常イメージされている、適応的な進化のような一方向を向いたものではない。本当に大切なことは、実はその環境下で生きることには何の役にも立たない、「無駄」な変異をランダムに起こし続け、それを許容することなのである。単純な話ではあるが、他の環境で有利に働く変異は、現環境下では基本的に「無駄」なのだ。それを許容して生み出し続けることが、現状とは違う環境で生存できる新しい生き物を生み出し、簡単には全滅しない強靭性を生命に与える。&lt;/p&gt;&lt;p&gt;（注1）ランダムに：不規則に&lt;/p&gt;&lt;p&gt;（注2）強靭性：ここでは、強さ&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-002"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">うっかり</mark>起こし続け</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">ランダムに</mark>起こし続け</pre></div></div><p>The pre-exam version has ランダムに. The question PDF itself defines that exact adverb in note 1 and the keyed conclusion concerns undirected variation.</p><a href="../assets/principals/N1_12_2026.pdf#page=13" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q47, adverb before 起こし続け</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-002</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-002",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b003",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      13
+    ],
+    "locator": "Q47, adverb before 起こし続け",
+    "reading": "うっかり起こし続け",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "ランダムに起こし続け",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The pre-exam version has ランダムに. The question PDF itself defines that exact adverb in note 1 and the keyed conclusion concerns undirected variation.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（3）&lt;/p&gt;&lt;p&gt;生命の継続を可能とした戦略の本質は、通常イメージされている、適応的な進化のような一方向を向いたものではない。本当に大切なことは、実はその環境下で生きることには何の役にも立たない、「無駄」な変異をランダムに起こし続け、それを許容することなのである。単純な話ではあるが、他の環境で有利に働く変異は、現環境下では基本的に「無駄」なのだ。それを許容して生み出し続けることが、現状とは違う環境で生存できる新しい生き物を生み出し、簡単には全滅しない強靭性を生命に与える。&lt;/p&gt;&lt;p&gt;（注1）ランダムに：不規則に&lt;/p&gt;&lt;p&gt;（注2）強靭性：ここでは、強さ&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-b004"><div class="review-group-heading"><h2>reading-b004</h2><a href="../papers/N1_12_2026.html#reading-b004">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（4）</p><p>以下は、<ruby data-rubi-id="rr26-85688121c9cb2f609b9f" data-rubi-origin="project_rubi_restore">批判的<rt>ひはんてき</rt></ruby>に読むことについて書かれた文章である。</p><p>「批判的」というと、「文句を言うこと」「斜に構えて論破しようとする態度」のようにネガティブに<ruby data-rubi-id="rr26-099261ea39b3c4338000" data-rubi-origin="project_rubi_restore">捉<rt>とら</rt></ruby>えられるかもしれません。しかし、「批判的」という語はそもそも「何でもかんでも否定しよう」という態度ではありません。批判的になる、ということは、筆者が書いている内容や主張が正しいか、自分の頭で吟味・熟考すること、と定義されます。書かれている内容や主張が正しいか、自分の頭で吟味・熟考すること、それが「批判的」なのです。「なんとなくよさそうだ」ではなく、「こういう理由だから」と判断するような思考を働かせること、これを「批判的」と呼んでいるのです。</p><p>（注1）斜に構えて：ここでは、まともに対応せずに</p><p>（注2）論破する：議論で相手を打ち負かす</p><p>（注3）ネガティブに：否定的に</p></div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-003"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">剣</mark>に構えて論破</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">斜</mark>に構えて論破</pre></div></div><p>The intended idiom matches the printed gloss and the alternate practice spelling.</p><a href="../assets/principals/N1_12_2026.pdf#page=13" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q48, body, quotation following 文句を言うこと</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-003</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-003",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b004",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      13
+    ],
+    "locator": "Q48, body, quotation following 文句を言うこと",
+    "reading": "剣に構えて論破",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "斜に構えて論破",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The intended idiom matches the printed gloss and the alternate practice spelling.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（4）&lt;/p&gt;&lt;p&gt;以下は、批判的に読むことについて書かれた文章である。&lt;/p&gt;&lt;p&gt;「批判的」というと、「文句を言うこと」「斜に構えて論破しようとする態度」のようにネガティブに捉えられるかもしれません。しかし、「批判的」という語はそもそも「何でもかんでも否定しよう」という態度ではありません。批判的になる、ということは、筆者が書いている内容や主張が正しいか、自分の頭で吟味・熟考すること、と定義されます。書かれている内容や主張が正しいか、自分の頭で吟味・熟考すること、それが「批判的」なのです。「なんとなくよさそうだ」ではなく、「こういう理由だから」と判断するような思考を働かせること、これを「批判的」と呼んでいるのです。&lt;/p&gt;&lt;p&gt;（注1）斜に構えて：ここでは、まともに対応せずに&lt;/p&gt;&lt;p&gt;（注2）論破する：議論で相手を打ち負かす&lt;/p&gt;&lt;p&gt;（注3）ネガティブに：否定的に&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-004"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>何もかんでも</pre></div><div><h4>Editorial</h4><pre>何<mark class="diff-new">で</mark>もかんでも</pre></div></div><p>The Japanese distributive expression requires でも; the alternate practice transcription supplies the missing kana.</p><a href="../assets/principals/N1_12_2026.pdf#page=13" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q48, body, second quotation</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-004</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-004",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b004",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      13
+    ],
+    "locator": "Q48, body, second quotation",
+    "reading": "何もかんでも",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "何でもかんでも",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The Japanese distributive expression requires でも; the alternate practice transcription supplies the missing kana.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（4）&lt;/p&gt;&lt;p&gt;以下は、批判的に読むことについて書かれた文章である。&lt;/p&gt;&lt;p&gt;「批判的」というと、「文句を言うこと」「斜に構えて論破しようとする態度」のようにネガティブに捉えられるかもしれません。しかし、「批判的」という語はそもそも「何でもかんでも否定しよう」という態度ではありません。批判的になる、ということは、筆者が書いている内容や主張が正しいか、自分の頭で吟味・熟考すること、と定義されます。書かれている内容や主張が正しいか、自分の頭で吟味・熟考すること、それが「批判的」なのです。「なんとなくよさそうだ」ではなく、「こういう理由だから」と判断するような思考を働かせること、これを「批判的」と呼んでいるのです。&lt;/p&gt;&lt;p&gt;（注1）斜に構えて：ここでは、まともに対応せずに&lt;/p&gt;&lt;p&gt;（注2）論破する：議論で相手を打ち負かす&lt;/p&gt;&lt;p&gt;（注3）ネガティブに：否定的に&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-005"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>（注1）<mark class="diff-old">剣</mark>に構えて</pre></div><div><h4>Editorial</h4><pre>（注1）<mark class="diff-new">斜</mark>に構えて</pre></div></div><p>The headword repeats the corrected expression and is independently constrained by its definition.</p><a href="../assets/principals/N1_12_2026.pdf#page=13" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q48, first definition</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-005</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-005",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b004",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      13
+    ],
+    "locator": "Q48, first definition",
+    "reading": "（注1）剣に構えて",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "（注1）斜に構えて",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The headword repeats the corrected expression and is independently constrained by its definition.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（4）&lt;/p&gt;&lt;p&gt;以下は、批判的に読むことについて書かれた文章である。&lt;/p&gt;&lt;p&gt;「批判的」というと、「文句を言うこと」「斜に構えて論破しようとする態度」のようにネガティブに捉えられるかもしれません。しかし、「批判的」という語はそもそも「何でもかんでも否定しよう」という態度ではありません。批判的になる、ということは、筆者が書いている内容や主張が正しいか、自分の頭で吟味・熟考すること、と定義されます。書かれている内容や主張が正しいか、自分の頭で吟味・熟考すること、それが「批判的」なのです。「なんとなくよさそうだ」ではなく、「こういう理由だから」と判断するような思考を働かせること、これを「批判的」と呼んでいるのです。&lt;/p&gt;&lt;p&gt;（注1）斜に構えて：ここでは、まともに対応せずに&lt;/p&gt;&lt;p&gt;（注2）論破する：議論で相手を打ち負かす&lt;/p&gt;&lt;p&gt;（注3）ネガティブに：否定的に&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s09"><div class="review-group-heading"><h2>reading-s09</h2><a href="../papers/N1_12_2026.html#reading-s09">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題9　次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s09"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題9 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題9 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=14" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題9</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s09</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s09",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s09",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      14
+    ],
+    "locator": "Section opening, border around 問題9",
+    "reading": "問題9 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題9 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題9　次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference unresolved" id="review-reading-b005"><div class="review-group-heading"><h2>reading-b005</h2><a href="../papers/N1_12_2026.html#reading-b005">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（1）</p><p><ruby data-rubi-id="rr26-3cb49dada2434659ed1b" data-rubi-origin="project_rubi_restore">翻訳<rt>ほんやく</rt></ruby>は、原著の読み心地を別の言語に定着させるため、溶剤のようなものであってほしいと思います。溶剤というのは、絵の具を溶かして画面に定着させるための液体で、いま漠然と思い浮かべているのは、透明な揮発性の液体のようなものです。刺激の強い薬品で、作業中はいやなにおいがするかもしれません。しかし役割を終えれば消えて、残らない。できあがった絵には、描き手が描いた風景だけが見える。翻訳もそれと同じでありたい。読み終えた読者の目には、原著のとおりの風景が見える。そういうふうにできないだろうかと思っています。</p><p>そんなことはありえない、と言われれば、確かにありえません。でも翻訳というのは、そもそもありえないことなのではないか、という気もします。ひとの言語でつくられたものを別の言語に「移す」だなんて、どうかしています。できるわけがないという、その<ruby data-rubi-id="rr26-09484257c01a830dd888" data-rubi-origin="project_rubi_restore">諦<rt>あきら</rt></ruby>めの上に立って、単語ごと、文ごとに、互いに相容れない複数のレベルで検討を重ねてひとつひとつ判断を下してゆき、それらの判断の総合的なバランスによって、可能であるはずのないものを曲がりなりにも実現しようとするのが、翻訳の仕事ではないでしょうか。</p><p>（注1）原著：翻訳書の元になっている著作</p><p>（注2）揮発性：ここでは、蒸発する性質</p><p>（注3）溶剤：物質を溶かすために用いる薬品</p><p>（注4）紛れもない：疑いようもない</p><p>（注5）相容れない：一緒に成り立たない</p><p>（注6）曲がりなりにも：不完全ではあるが、何とかして</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-translation-note"><div class="review-label">Unresolved · /content/html · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">An omitted occurrence of </mark>紛れもない<mark class="diff-old"> in the </mark>p<mark class="diff-old">assage</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">&lt;p&gt;（1）&lt;/p&gt;&lt;p&gt;翻訳は、原著の読み心地を別の言語に定着させるため、溶剤のようなものであってほしいと思います。溶剤というのは、絵の具を溶かして画面に定着させるための液体で、いま漠然と思い浮かべているのは、透明な揮発性の液体のようなものです。刺激の強い薬品で、作業中はいやなにおいがするかもしれません。しかし役割を終えれば消えて、残らない。できあがった絵には、描き手が描いた風景だけが見える。翻訳もそれと同じでありたい。読み終えた読者の目には、原著のとおりの風景が見える。そういうふうにできないだろうかと思っています。&lt;/p&gt;&lt;p&gt;そんなことはありえない、と言われれば、確かにありえません。でも翻訳というのは、そもそもありえないことなのではないか、という気もします。ひとの言語でつくられたものを別の言語に「移す」だなんて、どうかしています。できるわけがないという、その諦めの上に立って、単語ごと、文ごとに、互いに相容れない複数のレベルで検討を重ねてひとつひとつ判断を下してゆき、それらの判断の総合的なバランスによって、可能であるはずのないものを曲がりなりにも実現しようとするのが、翻訳の仕事ではないでしょうか。&lt;/p&gt;&lt;p&gt;（注1）原著：翻訳書の元になっている著作&lt;/p&gt;&lt;p&gt;（注2）揮発性：ここでは、蒸発する性質&lt;/p&gt;&lt;p&gt;（注3）溶剤：物質を溶かすために用いる薬品&lt;/p&gt;&lt;p&gt;（注4）</mark>紛れもない<mark class="diff-new">：疑いようもない&lt;/</mark>p<mark class="diff-new">&gt;&lt;p&gt;（注5）相容れない：一緒に成り立たない&lt;/p&gt;&lt;p&gt;（注6）曲がりなりにも：不完全ではあるが、何とかして&lt;/p&gt;</mark></pre></div></div><p>Correct the definitional headword, and leave all six notes in order. No position for an in-text anchor can be identified.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An independently sourced full excerpt with numbered marks could locate the term or establish that the note was extraneous.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q49–50, prose versus definition 4</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=14" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q49–50, prose versus definition 4<p>離れもない：疑いようもない, no matching body term.</p></li><li>Facebook 14.jpg · 14.jpg, Q49–50, prose versus definition 4<p>離れもない：疑いようもない, no matching body term.</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q49, group b499fbc8-18a5-492d-abe9-c2f4c570e166, question b1f2c361-bf20-4be6-aed5-106cc9d5965e<p>Same note without a matching body occurrence.</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q55<p>Describes the solvent analogy without the affected term.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-translation-note</summary><pre>{
+  "case_id": "N1_12_2026-translation-note",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b005",
+  "field": "/content/html",
+  "context": "Q49–50, prose versus definition 4",
+  "alternatives": [
+    {
+      "value": "An omitted occurrence of 紛れもない in the passage",
+      "assessment": "An omitted phrase may have been replaced by the present paraphrase. The note may instead have survived a shortened excerpt."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        14
+      ],
+      "locator": "Q49–50, prose versus definition 4",
+      "reading": "離れもない：疑いようもない, no matching body term."
+    },
+    {
+      "source_label": "Facebook 14.jpg",
+      "sha256": "aa44354ae529791746d2458161fc21ed1a772f4b21179975416a0aee3bc661f4",
+      "physical_pages": [],
+      "locator": "14.jpg, Q49–50, prose versus definition 4",
+      "reading": "離れもない：疑いようもない, no matching body term.",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q49, group b499fbc8-18a5-492d-abe9-c2f4c570e166, question b1f2c361-bf20-4be6-aed5-106cc9d5965e",
+      "reading": "Same note without a matching body occurrence.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q55",
+      "reading": "Describes the solvent analogy without the affected term."
+    }
+  ],
+  "rationale": "Correct the definitional headword, and leave all six notes in order. No position for an in-text anchor can be identified.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q49–50, prose versus definition 4 — 離れもない：疑いようもない, no matching body term.",
+    "Facebook 14.jpg — 14.jpg, Q49–50, prose versus definition 4 — 離れもない：疑いようもない, no matching body term.",
+    "Gokakuya guest practice, December 2026 N1 — Q49, group b499fbc8-18a5-492d-abe9-c2f4c570e166, question b1f2c361-bf20-4be6-aed5-106cc9d5965e — Same note without a matching body occurrence.",
+    "Gokakuya separately ordered recall answers — Written Q55 — Describes the solvent analogy without the affected term.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An independently sourced full excerpt with numbered marks could locate the term or establish that the note was extraneous.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "&lt;p&gt;（1）&lt;/p&gt;&lt;p&gt;翻訳は、原著の読み心地を別の言語に定着させるため、溶剤のようなものであってほしいと思います。溶剤というのは、絵の具を溶かして画面に定着させるための液体で、いま漠然と思い浮かべているのは、透明な揮発性の液体のようなものです。刺激の強い薬品で、作業中はいやなにおいがするかもしれません。しかし役割を終えれば消えて、残らない。できあがった絵には、描き手が描いた風景だけが見える。翻訳もそれと同じでありたい。読み終えた読者の目には、原著のとおりの風景が見える。そういうふうにできないだろうかと思っています。&lt;/p&gt;&lt;p&gt;そんなことはありえない、と言われれば、確かにありえません。でも翻訳というのは、そもそもありえないことなのではないか、という気もします。ひとの言語でつくられたものを別の言語に「移す」だなんて、どうかしています。できるわけがないという、その諦めの上に立って、単語ごと、文ごとに、互いに相容れない複数のレベルで検討を重ねてひとつひとつ判断を下してゆき、それらの判断の総合的なバランスによって、可能であるはずのないものを曲がりなりにも実現しようとするのが、翻訳の仕事ではないでしょうか。&lt;/p&gt;&lt;p&gt;（注1）原著：翻訳書の元になっている著作&lt;/p&gt;&lt;p&gt;（注2）揮発性：ここでは、蒸発する性質&lt;/p&gt;&lt;p&gt;（注3）溶剤：物質を溶かすために用いる薬品&lt;/p&gt;&lt;p&gt;（注4）紛れもない：疑いようもない&lt;/p&gt;&lt;p&gt;（注5）相容れない：一緒に成り立たない&lt;/p&gt;&lt;p&gt;（注6）曲がりなりにも：不完全ではあるが、何とかして&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-006"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">離</mark>れもない</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">紛</mark>れもない</pre></div></div><p>疑いようもない defines 紛れもない. The competing printed headword has no corresponding sense. The missing point of attachment remains separately registered.</p><a href="../assets/principals/N1_12_2026.pdf#page=14" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q49–50, fourth definition</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-006</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-006",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b005",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      14
+    ],
+    "locator": "Q49–50, fourth definition",
+    "reading": "離れもない",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "紛れもない",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "疑いようもない defines 紛れもない. The competing printed headword has no corresponding sense. The missing point of attachment remains separately registered.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（1）&lt;/p&gt;&lt;p&gt;翻訳は、原著の読み心地を別の言語に定着させるため、溶剤のようなものであってほしいと思います。溶剤というのは、絵の具を溶かして画面に定着させるための液体で、いま漠然と思い浮かべているのは、透明な揮発性の液体のようなものです。刺激の強い薬品で、作業中はいやなにおいがするかもしれません。しかし役割を終えれば消えて、残らない。できあがった絵には、描き手が描いた風景だけが見える。翻訳もそれと同じでありたい。読み終えた読者の目には、原著のとおりの風景が見える。そういうふうにできないだろうかと思っています。&lt;/p&gt;&lt;p&gt;そんなことはありえない、と言われれば、確かにありえません。でも翻訳というのは、そもそもありえないことなのではないか、という気もします。ひとの言語でつくられたものを別の言語に「移す」だなんて、どうかしています。できるわけがないという、その諦めの上に立って、単語ごと、文ごとに、互いに相容れない複数のレベルで検討を重ねてひとつひとつ判断を下してゆき、それらの判断の総合的なバランスによって、可能であるはずのないものを曲がりなりにも実現しようとするのが、翻訳の仕事ではないでしょうか。&lt;/p&gt;&lt;p&gt;（注1）原著：翻訳書の元になっている著作&lt;/p&gt;&lt;p&gt;（注2）揮発性：ここでは、蒸発する性質&lt;/p&gt;&lt;p&gt;（注3）溶剤：物質を溶かすために用いる薬品&lt;/p&gt;&lt;p&gt;（注4）紛れもない：疑いようもない&lt;/p&gt;&lt;p&gt;（注5）相容れない：一緒に成り立たない&lt;/p&gt;&lt;p&gt;（注6）曲がりなりにも：不完全ではあるが、何とかして&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-reading-b006"><div class="review-group-heading"><h2>reading-b006</h2><a href="../papers/N1_12_2026.html#reading-b006">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（2）</p><p>生鮮野菜の味に大きく影響するのが、収穫から食べるまでの日数と管理方法だ。つまり<ruby data-rubi-id="rr26-c654cda55f412efc34d8" data-rubi-origin="project_rubi_restore">鮮度<rt>せんど</rt></ruby>です。野菜は生き物です。収穫後も呼吸や蒸散といった生命活動は続きます。呼吸によって<ruby data-rubi-id="rr26-bb2163cca0a82b9671bd" data-rubi-origin="project_rubi_restore">栄養分<rt>えいようぶん</rt></ruby>が消費され、時間が経てば水分も失われます。こうした生命活動に使われるエネルギーは、蓄えた糖を燃やすことで作り出されます。時間の経過による甘みの減少は、そのためです。トウモロコシや枝豆など、甘さが売りの野菜が鮮度にうるさいのはそのためです。</p><p>鮮度を語る際に気をつけなくてはならないのは、見た目がパキパキしているから鮮度がいい、とは限らないことです。近年、コールドチェーンと呼ばれる冷蔵輸送技術が発達し、生産地であらかじめしっかり冷やされた野菜がトラックで冷蔵輸送され、店頭でも冷蔵ショーケースに並べられます。野菜は高温で摘まれると激しく劣化しますので、輸送技術の発達で流通中の変質はずいぶん抑えられるようになりました。</p><p>しかし、こうしたシステムの普及に伴って、野菜の流通はかつてないほど広域化・長時間化しています。たとえば<ruby data-rubi-id="rr26-d9127d74467e006848ae" data-rubi-origin="project_rubi_restore">春菊<rt>しゅんぎく</rt></ruby>は<ruby data-rubi-id="rr26-04e2a5c204cafcb7b029" data-rubi-origin="project_rubi_restore">萎<rt>しお</rt></ruby>れや劣化が早いため、かつては消費地から近いところでしか栽培されませんでしたが、今は北海道の物も東京に運ばれています。この場合、仮に収穫から店頭に並ぶまで3日かかるとすると、途切れない保冷によって見た目はそれなりに保たれても、3日前の春菊であることに変わりはないのです。もちろん、味は落ちています。</p><p>農家が栽培方法にどんなにこだわっても、消費者の口に入るまでに時間がかかっては台無しです。</p><p>（注1）蒸散：水分を水蒸気として放出すること</p><p>（注2）売り：ここでは、商品を売る際に重要な点</p><p>（注3）パキパキしている：ここでは、新鮮そうだ</p><p>（注4）春菊：葉を食用とする野菜の一種</p><p>（注5）萎れ：水分を失って弱ること</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-vegetable-heat"><div class="review-label">Unresolved · /content/html · medium</div><div class="comparison"><div><h4>Alternative</h4><pre>高温<mark class="diff-old">に置か</mark>れると</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">&lt;p&gt;（2）&lt;/p&gt;&lt;p&gt;生鮮野菜の味に大きく影響するのが、収穫から食べるまでの日数と管理方法だ。つまり鮮度です。野菜は生き物です。収穫後も呼吸や蒸散といった生命活動は続きます。呼吸によって栄養分が消費され、時間が経てば水分も失われます。こうした生命活動に使われるエネルギーは、蓄えた糖を燃やすことで作り出されます。時間の経過による甘みの減少は、そのためです。トウモロコシや枝豆など、甘さが売りの野菜が鮮度にうるさいのはそのためです。&lt;/p&gt;&lt;p&gt;鮮度を語る際に気をつけなくてはならないのは、見た目がパキパキしているから鮮度がいい、とは限らないことです。近年、コールドチェーンと呼ばれる冷蔵輸送技術が発達し、生産地であらかじめしっかり冷やされた野菜がトラックで冷蔵輸送され、店頭でも冷蔵ショーケースに並べられます。野菜は</mark>高温<mark class="diff-new">で摘ま</mark>れると<mark class="diff-new">激しく劣化しますので、輸送技術の発達で流通中の変質はずいぶん抑えられるようになりました。&lt;/p&gt;&lt;p&gt;しかし、こうしたシステムの普及に伴って、野菜の流通はかつてないほど広域化・長時間化しています。たとえば春菊は萎れや劣化が早いため、かつては消費地から近いところでし</mark>…</pre></div></div><p>Retain the legible 摘まれる. The pre-exam book summary confirms the source and cold-chain argument but omits precisely this sentence.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>A copy of the corresponding paragraph from 久松達央『キレイゴトぬきの農業論』 or an independent question page would distinguish the verb.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q51–52, middle paragraph, temperature and transport</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=15" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q51–52, middle paragraph, temperature and transport<p>野菜は高温で摘まれると激しく劣化します</p></li><li>Facebook 15.jpg · 15.jpg, Q51–52, middle paragraph, temperature and transport<p>野菜は高温で摘まれると激しく劣化します</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7<p>高温で摘まれると</p></li><li><a href="https://bookvinegar.jp/20208/" rel="noopener" target="_blank">bookvinegar summary, キレイゴトぬきの農業論</a> · passage starting 生鮮野菜の味に大きく影響する<p>Covers harvest, refrigeration, long transport and taste; does not quote the verb in this sentence.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-vegetable-heat</summary><pre>{
+  "case_id": "N1_12_2026-vegetable-heat",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b006",
+  "field": "/content/html",
+  "context": "Q51–52, middle paragraph, temperature and transport",
+  "alternatives": [
+    {
+      "value": "高温に置かれると",
+      "assessment": "Exposure to heat during transport would fit the argument. Harvest in hot conditions is also possible."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        15
+      ],
+      "locator": "Q51–52, middle paragraph, temperature and transport",
+      "reading": "野菜は高温で摘まれると激しく劣化します"
+    },
+    {
+      "source_label": "Facebook 15.jpg",
+      "sha256": "8b305a2b367faf015bbbdca5cd989864cc97ed418e99177a2a5d4bf502f9abea",
+      "physical_pages": [],
+      "locator": "15.jpg, Q51–52, middle paragraph, temperature and transport",
+      "reading": "野菜は高温で摘まれると激しく劣化します",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7",
+      "reading": "高温で摘まれると",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "bookvinegar summary, キレイゴトぬきの農業論",
+      "url": "https://bookvinegar.jp/20208/",
+      "locator": "passage starting 生鮮野菜の味に大きく影響する",
+      "reading": "Covers harvest, refrigeration, long transport and taste; does not quote the verb in this sentence."
+    }
+  ],
+  "rationale": "Retain the legible 摘まれる. The pre-exam book summary confirms the source and cold-chain argument but omits precisely this sentence.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q51–52, middle paragraph, temperature and transport — 野菜は高温で摘まれると激しく劣化します",
+    "Facebook 15.jpg — 15.jpg, Q51–52, middle paragraph, temperature and transport — 野菜は高温で摘まれると激しく劣化します",
+    "Gokakuya guest practice, December 2026 N1 — Q51, group 570c62dd-4db0-4cb8-a74d-e27df1feba3f, question eab3b51f-ee43-44bc-a6d7-2fdd509f36a7 — 高温で摘まれると",
+    "bookvinegar summary, キレイゴトぬきの農業論 — passage starting 生鮮野菜の味に大きく影響する — Covers harvest, refrigeration, long transport and taste; does not quote the verb in this sentence.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "A copy of the corresponding paragraph from 久松達央『キレイゴトぬきの農業論』 or an independent question page would distinguish the verb.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "&lt;p&gt;（2）&lt;/p&gt;&lt;p&gt;生鮮野菜の味に大きく影響するのが、収穫から食べるまでの日数と管理方法だ。つまり鮮度です。野菜は生き物です。収穫後も呼吸や蒸散といった生命活動は続きます。呼吸によって栄養分が消費され、時間が経てば水分も失われます。こうした生命活動に使われるエネルギーは、蓄えた糖を燃やすことで作り出されます。時間の経過による甘みの減少は、そのためです。トウモロコシや枝豆など、甘さが売りの野菜が鮮度にうるさいのはそのためです。&lt;/p&gt;&lt;p&gt;鮮度を語る際に気をつけなくてはならないのは、見た目がパキパキしているから鮮度がいい、とは限らないことです。近年、コールドチェーンと呼ばれる冷蔵輸送技術が発達し、生産地であらかじめしっかり冷やされた野菜がトラックで冷蔵輸送され、店頭でも冷蔵ショーケースに並べられます。野菜は高温で摘まれると激しく劣化しますので、輸送技術の発達で流通中の変質はずいぶん抑えられるようになりました。&lt;/p&gt;&lt;p&gt;しかし、こうしたシステムの普及に伴って、野菜の流通はかつてないほど広域化・長時間化しています。たとえば春菊は萎れや劣化が早いため、かつては消費地から近いところでしか栽培されませんでしたが、今は北海道の物も東京に運ばれています。この場合、仮に収穫から店頭に並ぶまで3日かかるとすると、途切れない保冷によって見た目はそれなりに保たれても、3日前の春菊であることに変わりはないのです。もちろん、味は落ちています。&lt;/p&gt;&lt;p&gt;農家が栽培方法にどんなにこだわっても、消費者の口に入るまでに時間がかかっては台無しです。&lt;/p&gt;&lt;p&gt;（注1）蒸散：水分を水蒸気として放出すること&lt;/p&gt;&lt;p&gt;（注2）売り：ここでは、商品を売る際に重要な点&lt;/p&gt;&lt;p&gt;（注3）パキパキしている：ここでは、新鮮そうだ&lt;/p&gt;&lt;p&gt;（注4）春菊：葉を食用とする野菜の一種&lt;/p&gt;&lt;p&gt;（注5）萎れ：水分を失って弱ること&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-reading-b007"><div class="review-group-heading"><h2>reading-b007</h2><a href="../papers/N1_12_2026.html#reading-b007">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（3）</p><p>マンガ・アニメにおけるキャラクター（登場人物）のコスチューム（衣装）が果たす役割は3つある。1つめは、キャラクターの個性を表現する役割である。髪型や体格のような、キャラクターを特徴的に描きだす効果的なツールである。2つめは、キャラクターの同一性を担保する役割であり、奇抜な格好のキャラクターがいるのは、そのためである。とくに週刊連載のマンガや毎週放送のアニメでは次の話まで1週間と待たなくてはならないので、毎回同じ衣装であることがキャラクターの一貫性と連続性を保証し、読者にとっての同定を容易にする。描き手にとっても毎回異なる衣装で描くのは大変なので、映画（劇場版）のとき以外は基本的に同じ服装で描くのが一般的である。3つめは、キャラクターを商品化する役割である。キャラクターに<ruby data-rubi-id="rr26-65f202017da28cf66555" data-rubi-origin="project_rubi_restore">紐<rt>ひも</rt></ruby>づいた特徴的な衣服は変身グッズやコスプレ衣装として販売されることになり、経済効果を生む。とある経済研究所の調査によれば、コスプレ衣装の市場は340億円以上である。</p><p>マンガ・アニメのキャラクターに<ruby data-rubi-id="rr26-f33fb0cc7a3d39768835" data-rubi-origin="project_rubi_restore">扮<rt>ふん</rt></ruby>するコスプレにおいては、極端に大きな目や重力を無視した髪型など、マンガ・アニメの世界における容姿や髪型を現実世界で再現することは容易ではないが、それに比べると衣装の再現は比較的たやすい。容姿や体型や性別が異なっていても、衣装によって特定のキャラクターであることを同定できる。それがコスプレを世界中ではやらせている理由の1つであると考えられる。</p><p>（注1）担保する：ここでは、保証する</p><p>（注2）斉一性：ここでは、同じであること</p><p>（注3）同定：同一と認識すること</p><p>（注4）紐づく：ここでは、結びつく</p><p>（注5）コスプレ：ここでは、マンガ・アニメのキャラクターなどの格好をまねて楽しむこと</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-costume-identity"><div class="review-label">Unresolved · /content/html · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">斉</mark>一性<mark class="diff-old"> in the later phrase </mark>一貫性と連続性<mark class="diff-old">, or in </mark>p<mark class="diff-old">lace of </mark>同一<mark class="diff-old">性.</mark></pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">&lt;p&gt;（3）&lt;/p&gt;&lt;p&gt;マンガ・アニメにおけるキャラクター（登場人物）のコスチューム（衣装）が果たす役割は3つある。1つめは、キャラクターの個性を表現する役割である。髪型や体格のような、キャラクターを特徴的に描きだす効果的なツールである。2つめは、キャラクターの同</mark>一性<mark class="diff-new">を担保する役割であり、奇抜な格好のキャラクターがいるのは、そのためである。とくに週刊連載のマンガや毎週放送のアニメでは次の話まで1週間と待たなくてはならないので、毎回同じ衣装であることがキャラクターの</mark>一貫性と連続性<mark class="diff-new">を保証し、読者にとっての同定を容易にする。描き手にとっても毎回</mark>…</pre></div></div><p>Retain the two printed expressions and the unmatched definition. The later phrase 1週間と待たなくては also reads awkwardly. No image gives a different particle.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>A differently descended question page or the source author’s passage could identify the term and placement.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q53–54, second costume function, ensuing sentence and note 2</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=16" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q53–54, second costume function, ensuing sentence and note 2<p>同一性を担保する / 一貫性と連続性 / （注2）斉一性</p></li><li>Facebook 16.jpg · 16.jpg, Q53–54, second costume function, ensuing sentence and note 2<p>同一性を担保する / 一貫性と連続性 / （注2）斉一性</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q53, group 86bca2f3-0427-4f46-a21f-5c10e51af7d8, question b44dbc67-a2f7-4386-ad66-07b5fa8ed21f<p>Same two expressions and unmatched definition.</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q51<p>Focuses on the functions of individuality and commercialization without transcribing the disputed words.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-costume-identity</summary><pre>{
+  "case_id": "N1_12_2026-costume-identity",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b007",
+  "field": "/content/html",
+  "context": "Q53–54, second costume function, ensuing sentence and note 2",
+  "alternatives": [
+    {
+      "value": "斉一性 in the later phrase 一貫性と連続性, or in place of 同一性.",
+      "assessment": "The note follows 担保する in the glossary, favoring the later phrase. Both locations fit the author’s argument about consistent appearance."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        16
+      ],
+      "locator": "Q53–54, second costume function, ensuing sentence and note 2",
+      "reading": "同一性を担保する / 一貫性と連続性 / （注2）斉一性"
+    },
+    {
+      "source_label": "Facebook 16.jpg",
+      "sha256": "90e961c860382f75b171c4024c8e75c242d11aedc7c57689fae3c8da68c182f5",
+      "physical_pages": [],
+      "locator": "16.jpg, Q53–54, second costume function, ensuing sentence and note 2",
+      "reading": "同一性を担保する / 一貫性と連続性 / （注2）斉一性",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q53, group 86bca2f3-0427-4f46-a21f-5c10e51af7d8, question b44dbc67-a2f7-4386-ad66-07b5fa8ed21f",
+      "reading": "Same two expressions and unmatched definition.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q51",
+      "reading": "Focuses on the functions of individuality and commercialization without transcribing the disputed words."
+    }
+  ],
+  "rationale": "Retain the two printed expressions and the unmatched definition. The later phrase 1週間と待たなくては also reads awkwardly. No image gives a different particle.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q53–54, second costume function, ensuing sentence and note 2 — 同一性を担保する / 一貫性と連続性 / （注2）斉一性",
+    "Facebook 16.jpg — 16.jpg, Q53–54, second costume function, ensuing sentence and note 2 — 同一性を担保する / 一貫性と連続性 / （注2）斉一性",
+    "Gokakuya guest practice, December 2026 N1 — Q53, group 86bca2f3-0427-4f46-a21f-5c10e51af7d8, question b44dbc67-a2f7-4386-ad66-07b5fa8ed21f — Same two expressions and unmatched definition.",
+    "Gokakuya separately ordered recall answers — Written Q51 — Focuses on the functions of individuality and commercialization without transcribing the disputed words.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "A differently descended question page or the source author’s passage could identify the term and placement.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "&lt;p&gt;（3）&lt;/p&gt;&lt;p&gt;マンガ・アニメにおけるキャラクター（登場人物）のコスチューム（衣装）が果たす役割は3つある。1つめは、キャラクターの個性を表現する役割である。髪型や体格のような、キャラクターを特徴的に描きだす効果的なツールである。2つめは、キャラクターの同一性を担保する役割であり、奇抜な格好のキャラクターがいるのは、そのためである。とくに週刊連載のマンガや毎週放送のアニメでは次の話まで1週間と待たなくてはならないので、毎回同じ衣装であることがキャラクターの一貫性と連続性を保証し、読者にとっての同定を容易にする。描き手にとっても毎回異なる衣装で描くのは大変なので、映画（劇場版）のとき以外は基本的に同じ服装で描くのが一般的である。3つめは、キャラクターを商品化する役割である。キャラクターに紐づいた特徴的な衣服は変身グッズやコスプレ衣装として販売されることになり、経済効果を生む。とある経済研究所の調査によれば、コスプレ衣装の市場は340億円以上である。&lt;/p&gt;&lt;p&gt;マンガ・アニメのキャラクターに扮するコスプレにおいては、極端に大きな目や重力を無視した髪型など、マンガ・アニメの世界における容姿や髪型を現実世界で再現することは容易ではないが、それに比べると衣装の再現は比較的たやすい。容姿や体型や性別が異なっていても、衣装によって特定のキャラクターであることを同定できる。それがコスプレを世界中ではやらせている理由の1つであると考えられる。&lt;/p&gt;&lt;p&gt;（注1）担保する：ここでは、保証する&lt;/p&gt;&lt;p&gt;（注2）斉一性：ここでは、同じであること&lt;/p&gt;&lt;p&gt;（注3）同定：同一と認識すること&lt;/p&gt;&lt;p&gt;（注4）紐づく：ここでは、結びつく&lt;/p&gt;&lt;p&gt;（注5）コスプレ：ここでは、マンガ・アニメのキャラクターなどの格好をまねて楽しむこと&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-b008"><div class="review-group-heading"><h2>reading-b008</h2><a href="../papers/N1_12_2026.html#reading-b008">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>（4）</p><p>今の会社を辞めて、転職や独立をしたいけど、実行に移す勇気がなかなか出ない、という人は多いでしょう。でも実はそれ、勇気の問題ではなく、「<ruby data-rubi-id="rr26-4db580e76771a94507b6" data-rubi-origin="project_rubi_restore">保有<rt>ほゆう</rt></ruby>効果」という心理現象のせいなんです。</p><p>保有効果とは行動経済学の概念で、自分が所有しているものに実際よりも高い<ruby data-rubi-id="rr26-443dd0cf8634711c1c9b" data-rubi-origin="project_rubi_restore">価値<rt>かち</rt></ruby>を感じて、手放したくないと思うことです。古くなった服や靴も、妙な愛着を感じて捨てられないことがありますよね。今いる会社を辞められないのは、基本的にはそれと同じです。</p><p>今の会社の「実際の価値」を知るには、決算書などで業績の推移を見るのが一番手っ取り早いでしょう。右肩下がりで回復の見通しが立たないようなら、働きやすい職場だとしても、いつ会社が傾いてもいいように、転職活動や独立の準備をするのが賢明です。</p><p>理想をいうと、たとえ会社の業績が良くても、常に転職を視野に入れて、エージェントに登録して自分の市場価値を把握しておくべきです。転ばぬ先の<ruby data-rubi-id="rr26-ddb1c7781f822ea4755a" data-rubi-origin="project_rubi_restore">杖<rt>つえ</rt></ruby>として、必ず未来の自分の助けになります。自分の市場価値を常に把握することは、能力やスキルの不足を定期的にチェックすることとイコールです。自己成長を促すきっかけにもなります。</p><p>（注1）保有効果：自分が所有しているものに、実際よりも高い価値を感じる心理</p><p>（注2）右肩下がり：時間の経過とともに数値が下がること</p><p>（注3）エージェント：ここでは、仕事を探している人に就職先を紹介する会社</p><p>（注4）転ばぬ先の杖：ここでは、失敗しないように前もってする準備</p></div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-007"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>手取り早い</pre></div><div><h4>Editorial</h4><pre>手<mark class="diff-new">っ</mark>取り早い</pre></div></div><p>The established adjective meaning quick and simple takes the sokuon. The surrounding 即時 business-advice construction selects it.</p><a href="../assets/principals/N1_12_2026.pdf#page=17" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q55–56, paragraph beginning 今の会社の, before でしょう</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-007</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-007",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b008",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      17
+    ],
+    "locator": "Q55–56, paragraph beginning 今の会社の, before でしょう",
+    "reading": "手取り早い",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "手っ取り早い",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The established adjective meaning quick and simple takes the sokuon. The surrounding 即時 business-advice construction selects it.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;（4）&lt;/p&gt;&lt;p&gt;今の会社を辞めて、転職や独立をしたいけど、実行に移す勇気がなかなか出ない、という人は多いでしょう。でも実はそれ、勇気の問題ではなく、「保有効果」という心理現象のせいなんです。&lt;/p&gt;&lt;p&gt;保有効果とは行動経済学の概念で、自分が所有しているものに実際よりも高い価値を感じて、手放したくないと思うことです。古くなった服や靴も、妙な愛着を感じて捨てられないことがありますよね。今いる会社を辞められないのは、基本的にはそれと同じです。&lt;/p&gt;&lt;p&gt;今の会社の「実際の価値」を知るには、決算書などで業績の推移を見るのが一番手っ取り早いでしょう。右肩下がりで回復の見通しが立たないようなら、働きやすい職場だとしても、いつ会社が傾いてもいいように、転職活動や独立の準備をするのが賢明です。&lt;/p&gt;&lt;p&gt;理想をいうと、たとえ会社の業績が良くても、常に転職を視野に入れて、エージェントに登録して自分の市場価値を把握しておくべきです。転ばぬ先の杖として、必ず未来の自分の助けになります。自分の市場価値を常に把握することは、能力やスキルの不足を定期的にチェックすることとイコールです。自己成長を促すきっかけにもなります。&lt;/p&gt;&lt;p&gt;（注1）保有効果：自分が所有しているものに、実際よりも高い価値を感じる心理&lt;/p&gt;&lt;p&gt;（注2）右肩下がり：時間の経過とともに数値が下がること&lt;/p&gt;&lt;p&gt;（注3）エージェント：ここでは、仕事を探している人に就職先を紹介する会社&lt;/p&gt;&lt;p&gt;（注4）転ばぬ先の杖：ここでは、失敗しないように前もってする準備&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s10"><div class="review-group-heading"><h2>reading-s10</h2><a href="../papers/N1_12_2026.html#reading-s10">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題10　次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s10"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題10 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題10 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題10</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s10</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s10",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s10",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      18
+    ],
+    "locator": "Section opening, border around 問題10",
+    "reading": "問題10 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題10 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題10　次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference provisional_fix" id="review-reading-b009"><div class="review-group-heading"><h2>reading-b009</h2><a href="../papers/N1_12_2026.html#reading-b009">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p>以下は、地域<ruby data-rubi-id="rr26-e0f05be4bee29077164e" data-rubi-origin="project_rubi_restore">発<rt>はつ</rt></ruby>商品の開発にかかわる人に向けて専門家が書いた文章である。</p><p>先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の<ruby data-rubi-id="rr26-6f9190169c3f1427057e" data-rubi-origin="project_rubi_restore">特徴<rt>とくちょう</rt></ruby>（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。</p><p>地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。</p><p>地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。</p><p>実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を<ruby data-rubi-id="rr26-53d31e1406edd8259386" data-rubi-origin="project_rubi_restore">掴<rt>つか</rt></ruby>むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。</p><p>（注1）エビデンス：ここでは、根拠</p><p>（注2）独りよがり：自分の考えだけが良いと思っている状態</p><p>（注3）バイヤー：商品の仕入れを担当する人</p><p>（注4）うのみにする：そのまま信じる</p><p>（注5）ぶれる：ここでは、変わる</p><p>（注6）数字合わせ：都合のいいように、数だけをそろえる</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-survey-needs"><div class="review-label">Provisional fix · /content/html · medium</div><div class="comparison"><div><h4>Before</h4><pre>…特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発…</pre></div><div><h4>Editorial</h4><pre>…特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、<mark class="diff-new">市場のニーズに合っているかどうかを調べるためのものです。</mark>想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発…</pre></div></div><p>The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>The article establishes the lost proposition; a question page from a different lineage could settle its exact adapted wording.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, second prose paragraph after 商品特徴や価値が</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q57–59, second prose paragraph after 商品特徴や価値が<p>商品特徴や価値が、想定している</p></li><li>Facebook 18.jpg · 18.jpg, Q57–59, second prose paragraph after 商品特徴や価値が<p>商品特徴や価値が、想定している</p></li><li><a href="https://www.towada.or.jp/frontier/2016/2802.pdf#page=6" rel="noopener" target="_blank">渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？</a> · p6 middle left, after 商品特徴や価値が<p>The author tests whether the product matches market needs, then evaluates assumptions about the design.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-survey-needs</summary><pre>{
+  "case_id": "N1_12_2026-survey-needs",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "context": "Q57–59, second prose paragraph after 商品特徴や価値が",
+  "alternatives": [
+    {
+      "value": "Keep the retype or remove the first 商品特徴や価値が clause.",
+      "assessment": "Deleting the first clause would remove one of the two investigations explicitly promised."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        18
+      ],
+      "locator": "Q57–59, second prose paragraph after 商品特徴や価値が",
+      "reading": "商品特徴や価値が、想定している"
+    },
+    {
+      "source_label": "Facebook 18.jpg",
+      "sha256": "34dcda52c38f66aec9f7d949ff5b0516ccb05acf94e979cd2496d205f1e36506",
+      "physical_pages": [],
+      "locator": "18.jpg, Q57–59, second prose paragraph after 商品特徴や価値が",
+      "reading": "商品特徴や価値が、想定している",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？",
+      "url": "https://www.towada.or.jp/frontier/2016/2802.pdf#page=6",
+      "locator": "p6 middle left, after 商品特徴や価値が",
+      "reading": "The author tests whether the product matches market needs, then evaluates assumptions about the design."
+    }
+  ],
+  "rationale": "The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q57–59, second prose paragraph after 商品特徴や価値が — 商品特徴や価値が、想定している",
+    "Facebook 18.jpg — 18.jpg, Q57–59, second prose paragraph after 商品特徴や価値が — 商品特徴や価値が、想定している",
+    "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？ — p6 middle left, after 商品特徴や価値が — The author tests whether the product matches market needs, then evaluates assumptions about the design.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "The article establishes the lost proposition; a question page from a different lineage could settle its exact adapted wording.",
+  "status": "provisional_fix",
+  "confidence": "medium",
+  "before": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのようでは、調査の限界を知った上で、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;",
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="unresolved_cases-N1_12_2026-survey-experts"><div class="review-label">Provisional fix · /content/html · medium</div><div class="comparison"><div><h4>Before</h4><pre>…値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。<mark class="diff-old">さら</mark>に<mark class="diff-old">は</mark>、専門家を招くなどして商品化する前に検証しておく必要があります。<mark class="diff-old">取引先</mark>や<mark class="diff-old">バイヤーに加えて、専門家を招く</mark>など<mark class="diff-old">して</mark>、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。…</pre></div><div><h4>Editorial</h4><pre>…値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。<mark class="diff-new">取引先やバイヤー</mark>に<mark class="diff-new">加えて</mark>、専門家を招くなどして商品化する前に検証しておく必要があります。<mark class="diff-new">さらに、そこで確認された特徴</mark>や<mark class="diff-new">優位性</mark>など<mark class="diff-new">が</mark>、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。…</pre></div></div><p>The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>A legible independent sitting transcription could identify the exact exam adaptation at this transition.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, third prose paragraph at the repeated 専門家を招く</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q57–59, third prose paragraph at the repeated 専門家を招く<p>さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、</p></li><li>Facebook 18.jpg · 18.jpg, Q57–59, third prose paragraph at the repeated 専門家を招く<p>さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、</p></li><li><a href="https://www.towada.or.jp/frontier/2016/2802.pdf#page=6" rel="noopener" target="_blank">渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？</a> · p6 middle, transition across the two columns<p>Trade and experts check before commercialization; consumers judge the resulting features or advantages.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-survey-experts</summary><pre>{
+  "case_id": "N1_12_2026-survey-experts",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "context": "Q57–59, third prose paragraph at the repeated 専門家を招く",
+  "alternatives": [
+    {
+      "value": "Retain the two printed references to 招く and supply a generic subject.",
+      "assessment": "The duplicated clause changes who verifies which stage; the author text directly supports their distinct roles."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        18
+      ],
+      "locator": "Q57–59, third prose paragraph at the repeated 専門家を招く",
+      "reading": "さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、"
+    },
+    {
+      "source_label": "Facebook 18.jpg",
+      "sha256": "34dcda52c38f66aec9f7d949ff5b0516ccb05acf94e979cd2496d205f1e36506",
+      "physical_pages": [],
+      "locator": "18.jpg, Q57–59, third prose paragraph at the repeated 専門家を招く",
+      "reading": "さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？",
+      "url": "https://www.towada.or.jp/frontier/2016/2802.pdf#page=6",
+      "locator": "p6 middle, transition across the two columns",
+      "reading": "Trade and experts check before commercialization; consumers judge the resulting features or advantages."
+    }
+  ],
+  "rationale": "The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q57–59, third prose paragraph at the repeated 専門家を招く — さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、",
+    "Facebook 18.jpg — 18.jpg, Q57–59, third prose paragraph at the repeated 専門家を招く — さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、",
+    "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？ — p6 middle, transition across the two columns — Trade and experts check before commercialization; consumers judge the resulting features or advantages.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "A legible independent sitting transcription could identify the exact exam adaptation at this transition.",
+  "status": "provisional_fix",
+  "confidence": "medium",
+  "before": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのようでは、調査の限界を知った上で、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;",
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="unresolved_cases-N1_12_2026-survey-conclusion"><div class="review-label">Provisional fix · /content/html · medium</div><div class="comparison"><div><h4>Before</h4><pre>…です。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのよう<mark class="diff-old">では、</mark>調査<mark class="diff-old">の限界</mark>を<mark class="diff-old">知った上で</mark>、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/…</pre></div><div><h4>Editorial</h4><pre>…です。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのよう<mark class="diff-new">な</mark>調査を<mark class="diff-new">実施し</mark>、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;…</pre></div></div><p>The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>The original establishes the sense, but only an independent exam witness could settle the exact excerpt.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, final paragraph immediately before それに基づいて</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q57–59, final paragraph immediately before それに基づいて<p>数字合わせのようでは、調査の限界を知った上で、</p></li><li>Facebook 18.jpg · 18.jpg, Q57–59, final paragraph immediately before それに基づいて<p>数字合わせのようでは、調査の限界を知った上で、</p></li><li><a href="https://www.towada.or.jp/frontier/2016/2802.pdf#page=6" rel="noopener" target="_blank">渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？</a> · p6 bottom right, penultimate sentence<p>The condition for failure is reliance on a survey undertaken to make reporting figures add up.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-survey-conclusion</summary><pre>{
+  "case_id": "N1_12_2026-survey-conclusion",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "context": "Q57–59, final paragraph immediately before それに基づいて",
+  "alternatives": [
+    {
+      "value": "Keep 調査の限界を知った上で or reconstruct a separate sentence around it.",
+      "assessment": "All same-lineage question witnesses share a broken conditional. An omitted sentence is possible."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        18
+      ],
+      "locator": "Q57–59, final paragraph immediately before それに基づいて",
+      "reading": "数字合わせのようでは、調査の限界を知った上で、"
+    },
+    {
+      "source_label": "Facebook 18.jpg",
+      "sha256": "34dcda52c38f66aec9f7d949ff5b0516ccb05acf94e979cd2496d205f1e36506",
+      "physical_pages": [],
+      "locator": "18.jpg, Q57–59, final paragraph immediately before それに基づいて",
+      "reading": "数字合わせのようでは、調査の限界を知った上で、",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？",
+      "url": "https://www.towada.or.jp/frontier/2016/2802.pdf#page=6",
+      "locator": "p6 bottom right, penultimate sentence",
+      "reading": "The condition for failure is reliance on a survey undertaken to make reporting figures add up."
+    }
+  ],
+  "rationale": "The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q57–59, final paragraph immediately before それに基づいて — 数字合わせのようでは、調査の限界を知った上で、",
+    "Facebook 18.jpg — 18.jpg, Q57–59, final paragraph immediately before それに基づいて — 数字合わせのようでは、調査の限界を知った上で、",
+    "渡辺和博, FRONTIER, February 2016, 第21回 その調査のやり方で大丈夫ですか？ — p6 bottom right, penultimate sentence — The condition for failure is reliance on a survey undertaken to make reporting figures add up.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "The original establishes the sense, but only an independent exam witness could settle the exact excerpt.",
+  "status": "provisional_fix",
+  "confidence": "medium",
+  "before": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのようでは、調査の限界を知った上で、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;",
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-008"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>商品特徴や価値が、想定している</pre></div><div><h4>Editorial</h4><pre>商品特徴や価値が、<mark class="diff-new">市場のニーズに合っているかどうかを調べるためのものです。</mark>想定している</pre></div></div><p>The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction.</p><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, second prose paragraph after 商品特徴や価値が</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-008</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-008",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      18
+    ],
+    "locator": "Q57–59, second prose paragraph after 商品特徴や価値が",
+    "reading": "商品特徴や価値が、想定している",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している",
+  "comparison_confidence": "high",
+  "disposition": "conjectural_repair",
+  "rationale": "The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction.",
+  "linked_case_ids": [
+    "N1_12_2026-survey-needs"
+  ],
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-009"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre><mark class="diff-old">さら</mark>に<mark class="diff-old">は</mark>、専門家を招くなどして商品化する前に検証しておく必要があります。<mark class="diff-old">取引先</mark>や<mark class="diff-old">バイヤーに加えて、専門家を招く</mark>など<mark class="diff-old">して</mark>、</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">取引先やバイヤー</mark>に<mark class="diff-new">加えて</mark>、専門家を招くなどして商品化する前に検証しておく必要があります。<mark class="diff-new">さらに、そこで確認された特徴</mark>や<mark class="diff-new">優位性</mark>など<mark class="diff-new">が</mark>、</pre></div></div><p>The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together.</p><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, third prose paragraph at the repeated 専門家を招く</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-009</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-009",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      18
+    ],
+    "locator": "Q57–59, third prose paragraph at the repeated 専門家を招く",
+    "reading": "さらには、専門家を招くなどして商品化する前に検証しておく必要があります。取引先やバイヤーに加えて、専門家を招くなどして、",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、",
+  "comparison_confidence": "high",
+  "disposition": "conjectural_repair",
+  "rationale": "The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together.",
+  "linked_case_ids": [
+    "N1_12_2026-survey-experts"
+  ],
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-010"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>数字合わせのよう<mark class="diff-old">では、</mark>調査<mark class="diff-old">の限界</mark>を<mark class="diff-old">知った上で</mark>、</pre></div><div><h4>Editorial</h4><pre>数字合わせのよう<mark class="diff-new">な</mark>調査を<mark class="diff-new">実施し</mark>、</pre></div></div><p>The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.</p><a href="../assets/principals/N1_12_2026.pdf#page=18" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q57–59, final paragraph immediately before それに基づいて</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-010</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-010",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b009",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      18
+    ],
+    "locator": "Q57–59, final paragraph immediately before それに基づいて",
+    "reading": "数字合わせのようでは、調査の限界を知った上で、",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "数字合わせのような調査を実施し、",
+  "comparison_confidence": "high",
+  "disposition": "conjectural_repair",
+  "rationale": "The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.",
+  "linked_case_ids": [
+    "N1_12_2026-survey-conclusion"
+  ],
+  "current_value": "&lt;p&gt;以下は、地域発商品の開発にかかわる人に向けて専門家が書いた文章である。&lt;/p&gt;&lt;p&gt;先日、ある地域の資源を活かした産品開発の会議に出席する機会がありました。（中略）そこで、開発中の商品について消費者ニーズのアンケート調査をしようという話が出ていました。その内容を聞いていて「これはちょっと困ったことになったぞ」と思いました。内容は作ろうとしている商品の特徴（差別化ポイント）についてのものですが、設問が誘導尋問のように作られているからです。さらに困ったことに消費者向けと取引先や流通事業者向けの質問が混じっていました。&lt;/p&gt;&lt;p&gt;地域発でヒット商品を開発するためには、調査はとても重要なプロセスです。そこで押さえるべき内容は二つあります。一つは開発する商品の価値や特徴をはっきり説明するためのエビデンスやストーリーの収集です。こうした調査は時間もお金もかかります。もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。いずれの調査も自分たちが狙いを定めている顧客にとって、本当に魅力的な商品になっているかどうかを検証するために必要なものです。&lt;/p&gt;&lt;p&gt;地域発ヒット商品の開発でもっとも典型的な失敗は「良いものを作っているのに売れない」という状態に陥ることです。作り手が「良い」と思っている特徴が、実際には消費者や取引先にとってどれだけ価値があるのか、地域発商品の開発では、地元では価値だと思われている素材や技が最終商品になったときにきちんと市場で競争力を持つようなものなのか、それが客観的に証明できることが重要です。取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。ここまで来たら消費者にアンケート調査を実施しようかという話になります。&lt;/p&gt;&lt;p&gt;実は、大手メーカーや流通のヒット商品開発の事例を取材すると、アンケート結果などのデータをうのみにするのはよくないと分かります。あくまでも傾向を掴むためのものであり、調査の設問設定や方法で結果が大きくぶれることを知っているからです。むしろ、想定したターゲットの個人に対して開発者が直接インタビューしたり、行動観察をしたり、個別に情報を収集する手法をとることが大切なのです。表面的な好き嫌いよりももっと深いところにあるニーズや価値を知るには、質問し合うようなやりとりから個別に真のニーズを探るところが大切なのです。報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。調査は「いかに独善を避けるか」のためにあることを忘れないでください。&lt;/p&gt;&lt;p&gt;（注1）エビデンス：ここでは、根拠&lt;/p&gt;&lt;p&gt;（注2）独りよがり：自分の考えだけが良いと思っている状態&lt;/p&gt;&lt;p&gt;（注3）バイヤー：商品の仕入れを担当する人&lt;/p&gt;&lt;p&gt;（注4）うのみにする：そのまま信じる&lt;/p&gt;&lt;p&gt;（注5）ぶれる：ここでは、変わる&lt;/p&gt;&lt;p&gt;（注6）数字合わせ：都合のいいように、数だけをそろえる&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-reading-q059"><div class="review-group-heading"><h2>reading-q059</h2><a href="../papers/N1_12_2026.html#reading-q059">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">地域発商品の開発のための調査について、筆者が最も言いたいことは何か。<ol><li>どんな手法も消費者の傾向を掴むためにとらわれず、バランス良く取り入れるべきだ。</li><li>消費者の傾向を掴むための調査より、ニーズを把握する調査を優先に行うべきだ。</li><li>独善的な判断を避けるために、幅広いターゲットに対して実施するべきだ。</li><li>目的に応じた手法を用い、商品価値を客観的に判断するために行うべきだ。</li></ol><p>Editorial key: 4</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-survey-distractor"><div class="review-label">Unresolved · /options/0 · medium</div><div class="comparison"><div><h4>Alternative</h4><pre>どんな手法に<mark class="diff-old">も</mark>とらわれず</pre></div><div><h4>Editorial</h4><pre>どんな手法<mark class="diff-new">も消費者の傾向を掴むため</mark>にとらわれず<mark class="diff-new">、バランス良く取り入れるべきだ。</mark></pre></div></div><p>Keep the original choice text. Its cue about balancing methods differs from the author’s goal, and independent reasoning still yields option 4.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>A complete alternative set of all four question choices would establish whether more words or a particle are missing.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q59, distractor 1, before バランス良く取り入れるべきだ</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=19" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q59, distractor 1, before バランス良く取り入れるべきだ<p>どんな手法も消費者の傾向を掴むためにとらわれず</p></li><li>Facebook 19.jpg · 19.jpg, Q59, distractor 1, before バランス良く取り入れるべきだ<p>どんな手法も消費者の傾向を掴むためにとらわれず</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q59, group 40f522e0-91c4-4554-ae57-2f58482b7c71, question 5bd63c6d-9d11-4928-aa8e-52a26178d93e<p>Same distractor wording.</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q64<p>Correct choice concerns objective evaluation, without the distractors.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-survey-distractor</summary><pre>{
+  "case_id": "N1_12_2026-survey-distractor",
+  "unit": "N1_12_2026",
+  "item_id": "reading-q059",
+  "field": "/options/0",
+  "context": "Q59, distractor 1, before バランス良く取り入れるべきだ",
+  "alternatives": [
+    {
+      "value": "どんな手法にもとらわれず",
+      "assessment": "This removes the intrusive phrase but also changes the answer choice. The author’s article is not a witness to the distractor."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        19
+      ],
+      "locator": "Q59, distractor 1, before バランス良く取り入れるべきだ",
+      "reading": "どんな手法も消費者の傾向を掴むためにとらわれず"
+    },
+    {
+      "source_label": "Facebook 19.jpg",
+      "sha256": "957519c543a2075f39ad7eb5777907eb3b14db5ef48a804ca18f0abf2c16afc0",
+      "physical_pages": [],
+      "locator": "19.jpg, Q59, distractor 1, before バランス良く取り入れるべきだ",
+      "reading": "どんな手法も消費者の傾向を掴むためにとらわれず",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q59, group 40f522e0-91c4-4554-ae57-2f58482b7c71, question 5bd63c6d-9d11-4928-aa8e-52a26178d93e",
+      "reading": "Same distractor wording.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q64",
+      "reading": "Correct choice concerns objective evaluation, without the distractors."
+    }
+  ],
+  "rationale": "Keep the original choice text. Its cue about balancing methods differs from the author’s goal, and independent reasoning still yields option 4.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q59, distractor 1, before バランス良く取り入れるべきだ — どんな手法も消費者の傾向を掴むためにとらわれず",
+    "Facebook 19.jpg — 19.jpg, Q59, distractor 1, before バランス良く取り入れるべきだ — どんな手法も消費者の傾向を掴むためにとらわれず",
+    "Gokakuya guest practice, December 2026 N1 — Q59, group 40f522e0-91c4-4554-ae57-2f58482b7c71, question 5bd63c6d-9d11-4928-aa8e-52a26178d93e — Same distractor wording.",
+    "Gokakuya separately ordered recall answers — Written Q64 — Correct choice concerns objective evaluation, without the distractors.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "A complete alternative set of all four question choices would establish whether more words or a particle are missing.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "どんな手法も消費者の傾向を掴むためにとらわれず、バランス良く取り入れるべきだ。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s11"><div class="review-group-heading"><h2>reading-s11</h2><a href="../papers/N1_12_2026.html#reading-s11">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題11　次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s11"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題11 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題11 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=20" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題11</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s11</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s11",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s11",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      20
+    ],
+    "locator": "Section opening, border around 問題11",
+    "reading": "問題11 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題11 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題11　次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference provisional_fix" id="review-reading-q060"><div class="review-group-heading"><h2>reading-q060</h2><a href="../papers/N1_12_2026.html#reading-q060">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">教えすぎることの問題点として、AとBが共通して述べていることは何か。<ol><li>選手が自分の能力不足をコーチのせいにするようになる。</li><li>選手が自分の意志や考えで行動しなくなる。</li><li>選手がコーチのやり方に反発するようになる。</li><li>選手がやる気を失い成長できなくなる。</li></ol><p>Editorial key: 2</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-coaching-option"><div class="review-label">Provisional fix · /options/1 · medium</div><div class="comparison"><div><h4>Before</h4><pre>選手が自分の意志や考え<mark class="diff-old">を捨てて</mark>行動しなくなる。</pre></div><div><h4>Editorial</h4><pre>選手が自分の意志や考え<mark class="diff-new">で</mark>行動しなくなる。</pre></div></div><p>Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An unrelated question page could establish the original particle and whether there was a longer phrase.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q60, option 2, consequence common to A and B</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=21" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q60, option 2, consequence common to A and B<p>自分の意志や考えを捨てて行動しなくなる</p></li><li>Facebook 21.jpg · 21.jpg, Q60, option 2, consequence common to A and B<p>自分の意志や考えを捨てて行動しなくなる</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q60<p>Both accounts say the learner ceases to think independently.</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q60, group 4fe4326b-aa06-43da-ad60-8ded7a867c57, question 6b2cac2c-87ba-41ea-a076-139df2142e56<p>自分の意志や考えを捨てて行動しなくなる</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-coaching-option</summary><pre>{
+  "case_id": "N1_12_2026-coaching-option",
+  "unit": "N1_12_2026",
+  "item_id": "reading-q060",
+  "field": "/options/1",
+  "context": "Q60, option 2, consequence common to A and B",
+  "alternatives": [
+    {
+      "value": "選手が自分の意志や考えを捨てて行動しなくなる。",
+      "assessment": "The repeated local text could be read as two consequences, although neither passage says athletes cease all action."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        21
+      ],
+      "locator": "Q60, option 2, consequence common to A and B",
+      "reading": "自分の意志や考えを捨てて行動しなくなる"
+    },
+    {
+      "source_label": "Facebook 21.jpg",
+      "sha256": "64d244e823b67acfb7ad3bf1e9c3fa5e53148800642fe01f541a384bf46a827c",
+      "physical_pages": [],
+      "locator": "21.jpg, Q60, option 2, consequence common to A and B",
+      "reading": "自分の意志や考えを捨てて行動しなくなる",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q60",
+      "reading": "Both accounts say the learner ceases to think independently."
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q60, group 4fe4326b-aa06-43da-ad60-8ded7a867c57, question 6b2cac2c-87ba-41ea-a076-139df2142e56",
+      "reading": "自分の意志や考えを捨てて行動しなくなる",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    }
+  ],
+  "rationale": "Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q60, option 2, consequence common to A and B — 自分の意志や考えを捨てて行動しなくなる",
+    "Facebook 21.jpg — 21.jpg, Q60, option 2, consequence common to A and B — 自分の意志や考えを捨てて行動しなくなる",
+    "Gokakuya separately ordered recall answers — Written Q60 — Both accounts say the learner ceases to think independently.",
+    "Gokakuya guest practice, December 2026 N1 — Q60, group 4fe4326b-aa06-43da-ad60-8ded7a867c57, question 6b2cac2c-87ba-41ea-a076-139df2142e56 — 自分の意志や考えを捨てて行動しなくなる",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An unrelated question page could establish the original particle and whether there was a longer phrase.",
+  "status": "provisional_fix",
+  "confidence": "medium",
+  "before": "選手が自分の意志や考えを捨てて行動しなくなる。",
+  "current_value": "選手が自分の意志や考えで行動しなくなる。"
+}</pre></details></div><div class="review-record" id="principal_differences-N1_12_2026-PD-012"><div class="review-label">Principal difference · /options/1 · high</div><div class="comparison"><div><h4>Principal</h4><pre>自分の意志や考え<mark class="diff-old">を捨てて</mark>行動しなくなる</pre></div><div><h4>Editorial</h4><pre>自分の意志や考え<mark class="diff-new">で</mark>行動しなくなる</pre></div></div><p>Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.</p><a href="../assets/principals/N1_12_2026.pdf#page=21" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q60, option 2, consequence common to A and B</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-012</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-012",
+  "unit": "N1_12_2026",
+  "item_id": "reading-q060",
+  "field": "/options/1",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      21
+    ],
+    "locator": "Q60, option 2, consequence common to A and B",
+    "reading": "自分の意志や考えを捨てて行動しなくなる",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "自分の意志や考えで行動しなくなる",
+  "comparison_confidence": "high",
+  "disposition": "conjectural_repair",
+  "rationale": "Both coaches say athletes stop thinking and acting on their own initiative, while they can still carry out instructions. Retain the local vocabulary and restore the relation between intent and action.",
+  "linked_case_ids": [
+    "N1_12_2026-coaching-option"
+  ],
+  "current_value": "選手が自分の意志や考えで行動しなくなる。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s12"><div class="review-group-heading"><h2>reading-s12</h2><a href="../papers/N1_12_2026.html#reading-s12">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題12　次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s12"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題12 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題12 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=22" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題12</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s12</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s12",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s12",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      22
+    ],
+    "locator": "Section opening, border around 問題12",
+    "reading": "問題12 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題12 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題12　次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-b012"><div class="review-group-heading"><h2>reading-b012</h2><a href="../papers/N1_12_2026.html#reading-b012">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p><ruby data-rubi-id="rr26-10f0d25eb4e42168d42b" data-rubi-origin="project_rubi_restore">僕<rt>ぼく</rt></ruby>は生成AIについて、楽観的に考えている――生成AIは限定的にしか小説家の仕事を奪うことはなく、むしろ業務を手伝ってくれる存在になるのではないか。原稿用紙に手書きをしていた時代から、PCによって執筆が可能になった。それと同じように、メールの返信やスケジュール管理、資料集めや簡単なプロット作成など、生成AIが仕事を支援してくれるのではないかと期待している。現時点では生成AIがつくる小説の質があまりよくない、という点ももちろん無関係ではない。</p><p>とはいえ、生成AIが生み出す作品の質は、今後もよくなっていくだろうし、特定のジャンルの小説であれば、人間の作家を<ruby data-rubi-id="rr26-610cd17c8ec19035bac2" data-rubi-origin="project_rubi_restore">凌駕<rt>りょうが</rt></ruby>する可能性も出てくるだろう。それでも僕が「小説家の仕事が奪われる」とそこまで心配していないのは、そもそも「小説とはなにか」という点で人間のほうが有利だと考えているからだ。</p><p>たとえば僕たちが米を買う時、絵を買う時になにが違うのかを考えてみたい。多くの場合、僕たちが米を買うのは、米を食べたいからだ。僕たちは米という物質に対して代金を支払っている。一方で、絵を買う時、僕たちはなにに対して代金を支払うのだろうか。絵を構成する物質――つまり額縁や絵の具に対して代金を支払っている、というわけではないように感じる。</p><p>僕たちが絵を買うのは、その絵の背景にある物語を買うからではないか。画家の人生、その作品が生まれるまでの物語、つまり僕たちは絵の背景に、その作品を作り出した人間の人生や苦悩を重ね合わせている。だからこそ、僕たちは絵に感動するのである。</p><p>ゴッホの絵を見て僕たちが感動するのは、もちろん絵の魅力からだろうが、それだけが理由ではないはずだ。神経質な彼の性格のことも、自らの耳を切り落としてしまった話なども、僕たちは知っている。だからこそ、僕たちはその作品をより深く理解できるのだ。つまるところ、僕たちは絵の内容と同時に、その背景にある作家の人生や、その作品を生み出すに至った物語を買っているのだ。</p><p>これは絵に限った話ではなく、音楽や映画、小説についても同じだと思う。（中略）生成AIは作品を生成することはできるが、作品の外部の物語を生成することはできない。人間は日々頭を抱え、何度も失敗を重ねながら、AIからすれば非常に長い時間をかけてひとつの作品を生み出している。僕たちはその苦悩の過程や失敗の<ruby data-rubi-id="rr26-6c73ecda18ba88593e9d" data-rubi-origin="project_rubi_restore">痕跡<rt>こんせき</rt></ruby>を含め、有限の<ruby data-rubi-id="rr26-65bc5c1e047ab814db40" data-rubi-origin="project_rubi_restore">寿命<rt>じゅみょう</rt></ruby>をもった人間が作品を残したことに感動し、その体験に対して代金を支払っているのではないか。</p><p>（注1）生成AI：テキストや画像を生成できる人工知能</p><p>（注2）プロット：筋書き</p><p>（注3）凌駕する：超える</p><p>（注4）額縁：絵を入れるフレーム</p></div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-011"><div class="review-label">Principal difference · /content/html · high</div><div class="comparison"><div><h4>Principal</h4><pre>ホ<mark class="diff-old">ック</mark>の絵</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">ゴッ</mark>ホの絵</pre></div></div><p>The identifiable artist is Van Gogh. Both the same-order practice and differently ordered recall name him.</p><a href="../assets/principals/N1_12_2026.pdf#page=22" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q62–64, fifth paragraph, immediately before the painter’s ear incident</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-011</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-011",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b012",
+  "field": "/content/html",
+  "categories": [
+    "wording"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      22
+    ],
+    "locator": "Q62–64, fifth paragraph, immediately before the painter’s ear incident",
+    "reading": "ホックの絵",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "ゴッホの絵",
+  "comparison_confidence": "high",
+  "disposition": "supported_repair",
+  "rationale": "The identifiable artist is Van Gogh. Both the same-order practice and differently ordered recall name him.",
+  "linked_case_ids": [],
+  "current_value": "&lt;p&gt;僕は生成AIについて、楽観的に考えている――生成AIは限定的にしか小説家の仕事を奪うことはなく、むしろ業務を手伝ってくれる存在になるのではないか。原稿用紙に手書きをしていた時代から、PCによって執筆が可能になった。それと同じように、メールの返信やスケジュール管理、資料集めや簡単なプロット作成など、生成AIが仕事を支援してくれるのではないかと期待している。現時点では生成AIがつくる小説の質があまりよくない、という点ももちろん無関係ではない。&lt;/p&gt;&lt;p&gt;とはいえ、生成AIが生み出す作品の質は、今後もよくなっていくだろうし、特定のジャンルの小説であれば、人間の作家を凌駕する可能性も出てくるだろう。それでも僕が「小説家の仕事が奪われる」とそこまで心配していないのは、そもそも「小説とはなにか」という点で人間のほうが有利だと考えているからだ。&lt;/p&gt;&lt;p&gt;たとえば僕たちが米を買う時、絵を買う時になにが違うのかを考えてみたい。多くの場合、僕たちが米を買うのは、米を食べたいからだ。僕たちは米という物質に対して代金を支払っている。一方で、絵を買う時、僕たちはなにに対して代金を支払うのだろうか。絵を構成する物質――つまり額縁や絵の具に対して代金を支払っている、というわけではないように感じる。&lt;/p&gt;&lt;p&gt;僕たちが絵を買うのは、その絵の背景にある物語を買うからではないか。画家の人生、その作品が生まれるまでの物語、つまり僕たちは絵の背景に、その作品を作り出した人間の人生や苦悩を重ね合わせている。だからこそ、僕たちは絵に感動するのである。&lt;/p&gt;&lt;p&gt;ゴッホの絵を見て僕たちが感動するのは、もちろん絵の魅力からだろうが、それだけが理由ではないはずだ。神経質な彼の性格のことも、自らの耳を切り落としてしまった話なども、僕たちは知っている。だからこそ、僕たちはその作品をより深く理解できるのだ。つまるところ、僕たちは絵の内容と同時に、その背景にある作家の人生や、その作品を生み出すに至った物語を買っているのだ。&lt;/p&gt;&lt;p&gt;これは絵に限った話ではなく、音楽や映画、小説についても同じだと思う。（中略）生成AIは作品を生成することはできるが、作品の外部の物語を生成することはできない。人間は日々頭を抱え、何度も失敗を重ねながら、AIからすれば非常に長い時間をかけてひとつの作品を生み出している。僕たちはその苦悩の過程や失敗の痕跡を含め、有限の寿命をもった人間が作品を残したことに感動し、その体験に対して代金を支払っているのではないか。&lt;/p&gt;&lt;p&gt;（注1）生成AI：テキストや画像を生成できる人工知能&lt;/p&gt;&lt;p&gt;（注2）プロット：筋書き&lt;/p&gt;&lt;p&gt;（注3）凌駕する：超える&lt;/p&gt;&lt;p&gt;（注4）額縁：絵を入れるフレーム&lt;/p&gt;"
+}</pre></details></div></section><section class="review-group" data-kinds="difference" id="review-reading-s13"><div class="review-group-heading"><h2>reading-s13</h2><a href="../papers/N1_12_2026.html#reading-s13">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja">問題13　次のページの案内を見て、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。</div></details><div class="review-record" id="principal_differences-N1_12_2026-PD-layout-reading-s13"><div class="review-label">Principal difference · /heading · high</div><div class="comparison"><div><h4>Principal</h4><pre>問題13 (<mark class="diff-old">e</mark>n<mark class="diff-old">cl</mark>o<mark class="diff-old">s</mark>ed<mark class="diff-old"> in a rectangle</mark>)</pre></div><div><h4>Editorial</h4><pre>問題13 (<mark class="diff-new">u</mark>n<mark class="diff-new">b</mark>o<mark class="diff-new">x</mark>ed)</pre></div></div><p>The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.</p><a href="../assets/principals/N1_12_2026.pdf#page=24" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Section opening, border around 問題13</span><details><summary>Full published record · principal_differences-N1_12_2026-PD-layout-reading-s13</summary><pre>{
+  "format": "principal_difference_v1",
+  "difference_id": "N1_12_2026-PD-layout-reading-s13",
+  "unit": "N1_12_2026",
+  "item_id": "reading-s13",
+  "field": "/heading",
+  "categories": [
+    "boundaries"
+  ],
+  "principal": {
+    "source_label": "2026年12月日语N1真题.pdf, Xianyu reproduction",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "physical_pages": [
+      24
+    ],
+    "locator": "Section opening, border around 問題13",
+    "reading": "問題13 (enclosed in a rectangle)",
+    "reading_status": "legible"
+  },
+  "editorial_reading": "問題13 (unboxed)",
+  "comparison_confidence": "high",
+  "disposition": "retained_variant",
+  "rationale": "The Xianyu reproduction shows a frame. The related Facebook redrawing also frames the label. The examinee recalls no such boxes and explicitly selected the unboxed heading for this edition. The precise original typography remains unconfirmed.",
+  "linked_case_ids": [],
+  "current_value": "問題13　次のページの案内を見て、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。"
+}</pre></details></div></section><section class="review-group" data-kinds="unresolved" id="review-reading-b013"><div class="review-group-heading"><h2>reading-b013</h2><a href="../papers/N1_12_2026.html#reading-b013">Open in paper →</a></div><details class="review-context"><summary>Current editorial context</summary><div lang="ja"><p><strong>雲山市地域センター</strong></p><p><strong>【基本料金】</strong></p><table><tr><th>施設</th><th>定員</th><th>飲食</th><th>① 9:00〜12:00</th><th>② 14:00〜17:00</th><th>③ 17:00〜21:00</th><th>⑤ 9:00〜21:30</th></tr><tr><td>集会室</td><td>150</td><td>飲食不可</td><td>6,000</td><td>7,000</td><td>11,000</td><td>16,000</td></tr><tr><td>研修室A</td><td>100</td><td>飲食可</td><td>3,500</td><td>4,000</td><td>6,500</td><td>9,600</td></tr><tr><td>研修室B</td><td>50</td><td>飲食不可</td><td>1,600</td><td>1,900</td><td>3,000</td><td>4,500</td></tr><tr><td>和室A</td><td>60</td><td>飲食可</td><td>2,000</td><td>2,400</td><td>3,800</td><td>5,700</td></tr><tr><td>和室B</td><td>45</td><td>飲食不可</td><td>1,500</td><td>1,800</td><td>2,800</td><td>4,200</td></tr></table><p><strong>【追加料金】</strong></p><p>以下の1〜3に当てはまる場合、追加料金が加算されます。</p><p>1 代表者が市内に住んでいない場合：基本料金の100%</p><p>2 参加費を徴収するイベントを行う場合：基本料金の50%</p><p>3 代表者が市内に住んでおらず、参加費を徴収するイベントを行う場合：基本料金の150%</p><p><strong>【申し込みについて】</strong></p><p>・申し込みの際は、地域センターの窓口に利用登録証と申請書を提出してください。（初めて利用する団体や個人の方は、利用登録証の作成が必要です）。また、参加費を徴収するイベントの場合、内容を説明していただきます。</p><p>・申し込みは先着順です（受け付け開始：利用希望の月の2か月前の1日）。</p><p>・利用料金は、利用日前日17時までに地域センターの窓口で支払ってください。</p><p>・集会室と研修室Bでは、プロジェクターとスクリーンの貸出が可能です。利用を希望する場合は、申請書に記入してください。</p><p><strong>お問い合わせ</strong></p><p>雲山市地域センター　〒432-0011 雲山市中森町2-23　電話：021-543-0101</p></div></details><div class="review-record" id="unresolved_cases-N1_12_2026-notice-slot"><div class="review-label">Unresolved · /content/html · medium</div><div class="comparison"><div><h4>Alternative</h4><pre><mark class="diff-old">④</mark> 9:00〜21:30</pre></div><div><h4>Editorial</h4><pre><mark class="diff-new">&lt;p&gt;&lt;strong&gt;雲山市地域センター&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;【基本料金】&lt;/strong&gt;&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;施設&lt;/th&gt;&lt;th&gt;定員&lt;/th&gt;&lt;th&gt;飲食&lt;/th&gt;&lt;th&gt;① 9:00〜12:00&lt;/th&gt;&lt;th&gt;② 14:00〜17:00&lt;/th&gt;&lt;th&gt;③ 17:00〜21:00&lt;/th&gt;&lt;th&gt;⑤</mark> 9:00〜21:30<mark class="diff-new">&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;集会室&lt;/td&gt;&lt;td&gt;150&lt;/td&gt;&lt;td&gt;飲食不可&lt;/td&gt;&lt;td&gt;6,000&lt;/td&gt;&lt;td&gt;7,000&lt;/td&gt;&lt;td&gt;11,000&lt;/td&gt;&lt;td&gt;16,000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;研修室A&lt;/t</mark>…</pre></div></div><p>Retain ⑤, all four observed time periods, and all twenty prices. The stated times and fees make both answers determinate.</p><p class="remaining"><strong>Remaining uncertainty</strong><br/>An independent copy of the complete price schedule could establish whether a heading, column, or just its code was altered.</p><a href="../assets/principals/N1_12_2026.pdf" rel="noopener" target="_blank">Source ↗</a> <span class="control-help">Q65–66, rightmost table header after columns ①②③</span><ul class="evidence-list"><li><a href="../assets/principals/N1_12_2026.pdf#page=25" rel="noopener" target="_blank">2026年12月日语N1真题.pdf (Xianyu question PDF)</a> · Q65–66, rightmost table header after columns ①②③<p>⑤ 9:00〜21:30</p></li><li>Facebook 25.jpg · 25.jpg, Q65–66, rightmost table header after columns ①②③<p>⑤ 9:00〜21:30</p></li><li><a href="https://gokakuya.com/en/exams/n1-2026-12" rel="noopener" target="_blank">Gokakuya guest practice, December 2026 N1</a> · Q65, group ea3d6953-baca-46cf-a166-df65d4abea8f, question 514110ba-98e1-493b-aed4-5b7102594db3<p>Same sequence ①②③⑤ and identical fees.</p></li><li><a href="https://gokakuya.com/ja/jlpt-n1-december-2026-answers" rel="noopener" target="_blank">Gokakuya separately ordered recall answers</a> · Written Q65<p>The 5,700-yen all-day rate and 50% supplement independently agree.</p></li></ul><details><summary>Full published record · unresolved_cases-N1_12_2026-notice-slot</summary><pre>{
+  "case_id": "N1_12_2026-notice-slot",
+  "unit": "N1_12_2026",
+  "item_id": "reading-b013",
+  "field": "/content/html",
+  "context": "Q65–66, rightmost table header after columns ①②③",
+  "alternatives": [
+    {
+      "value": "④ 9:00〜21:30",
+      "assessment": "The rightmost header is the fourth visible slot, but it could retain a booking-system code after omission of a period."
+    }
+  ],
+  "evidence": [
+    {
+      "source_label": "2026年12月日语N1真题.pdf (Xianyu question PDF)",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "physical_pages": [
+        25
+      ],
+      "locator": "Q65–66, rightmost table header after columns ①②③",
+      "reading": "⑤ 9:00〜21:30"
+    },
+    {
+      "source_label": "Facebook 25.jpg",
+      "sha256": "1de188450e84487cd36d0f9997ca545e94691b8233c515d6afab80701d643eec",
+      "physical_pages": [],
+      "locator": "25.jpg, Q65–66, rightmost table header after columns ①②③",
+      "reading": "⑤ 9:00〜21:30",
+      "availability": "reference_only"
+    },
+    {
+      "source_label": "Gokakuya guest practice, December 2026 N1",
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "locator": "Q65, group ea3d6953-baca-46cf-a166-df65d4abea8f, question 514110ba-98e1-493b-aed4-5b7102594db3",
+      "reading": "Same sequence ①②③⑤ and identical fees.",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc"
+    },
+    {
+      "source_label": "Gokakuya separately ordered recall answers",
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "locator": "Written Q65",
+      "reading": "The 5,700-yen all-day rate and 50% supplement independently agree."
+    }
+  ],
+  "rationale": "Retain ⑤, all four observed time periods, and all twenty prices. The stated times and fees make both answers determinate.",
+  "decision_basis": "combined",
+  "resolution_attempts": [
+    "2026年12月日语N1真题.pdf (Xianyu question PDF) — Q65–66, rightmost table header after columns ①②③ — ⑤ 9:00〜21:30",
+    "Facebook 25.jpg — 25.jpg, Q65–66, rightmost table header after columns ①②③ — ⑤ 9:00〜21:30",
+    "Gokakuya guest practice, December 2026 N1 — Q65, group ea3d6953-baca-46cf-a166-df65d4abea8f, question 514110ba-98e1-493b-aed4-5b7102594db3 — Same sequence ①②③⑤ and identical fees.",
+    "Gokakuya separately ordered recall answers — Written Q65 — The 5,700-yen all-day rate and 50% supplement independently agree.",
+    "Read in context with all four alternatives and checked whether the proposed wording affected the answer or surrounding passage."
+  ],
+  "remaining_uncertainty": "An independent copy of the complete price schedule could establish whether a heading, column, or just its code was altered.",
+  "status": "unresolved",
+  "confidence": "medium",
+  "before": null,
+  "current_value": "&lt;p&gt;&lt;strong&gt;雲山市地域センター&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;【基本料金】&lt;/strong&gt;&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;施設&lt;/th&gt;&lt;th&gt;定員&lt;/th&gt;&lt;th&gt;飲食&lt;/th&gt;&lt;th&gt;① 9:00〜12:00&lt;/th&gt;&lt;th&gt;② 14:00〜17:00&lt;/th&gt;&lt;th&gt;③ 17:00〜21:00&lt;/th&gt;&lt;th&gt;⑤ 9:00〜21:30&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;集会室&lt;/td&gt;&lt;td&gt;150&lt;/td&gt;&lt;td&gt;飲食不可&lt;/td&gt;&lt;td&gt;6,000&lt;/td&gt;&lt;td&gt;7,000&lt;/td&gt;&lt;td&gt;11,000&lt;/td&gt;&lt;td&gt;16,000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;研修室A&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;td&gt;飲食可&lt;/td&gt;&lt;td&gt;3,500&lt;/td&gt;&lt;td&gt;4,000&lt;/td&gt;&lt;td&gt;6,500&lt;/td&gt;&lt;td&gt;9,600&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;研修室B&lt;/td&gt;&lt;td&gt;50&lt;/td&gt;&lt;td&gt;飲食不可&lt;/td&gt;&lt;td&gt;1,600&lt;/td&gt;&lt;td&gt;1,900&lt;/td&gt;&lt;td&gt;3,000&lt;/td&gt;&lt;td&gt;4,500&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;和室A&lt;/td&gt;&lt;td&gt;60&lt;/td&gt;&lt;td&gt;飲食可&lt;/td&gt;&lt;td&gt;2,000&lt;/td&gt;&lt;td&gt;2,400&lt;/td&gt;&lt;td&gt;3,800&lt;/td&gt;&lt;td&gt;5,700&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;和室B&lt;/td&gt;&lt;td&gt;45&lt;/td&gt;&lt;td&gt;飲食不可&lt;/td&gt;&lt;td&gt;1,500&lt;/td&gt;&lt;td&gt;1,800&lt;/td&gt;&lt;td&gt;2,800&lt;/td&gt;&lt;td&gt;4,200&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;strong&gt;【追加料金】&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;以下の1〜3に当てはまる場合、追加料金が加算されます。&lt;/p&gt;&lt;p&gt;1 代表者が市内に住んでいない場合：基本料金の100%&lt;/p&gt;&lt;p&gt;2 参加費を徴収するイベントを行う場合：基本料金の50%&lt;/p&gt;&lt;p&gt;3 代表者が市内に住んでおらず、参加費を徴収するイベントを行う場合：基本料金の150%&lt;/p&gt;&lt;p&gt;&lt;strong&gt;【申し込みについて】&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;・申し込みの際は、地域センターの窓口に利用登録証と申請書を提出してください。（初めて利用する団体や個人の方は、利用登録証の作成が必要です）。また、参加費を徴収するイベントの場合、内容を説明していただきます。&lt;/p&gt;&lt;p&gt;・申し込みは先着順です（受け付け開始：利用希望の月の2か月前の1日）。&lt;/p&gt;&lt;p&gt;・利用料金は、利用日前日17時までに地域センターの窓口で支払ってください。&lt;/p&gt;&lt;p&gt;・集会室と研修室Bでは、プロジェクターとスクリーンの貸出が可能です。利用を希望する場合は、申請書に記入してください。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;お問い合わせ&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;雲山市地域センター　〒432-0011 雲山市中森町2-23　電話：021-543-0101&lt;/p&gt;"
+}</pre></details></div></section></div></main><footer class="site-footer"><span class="developer-only">Developer mode</span></footer><div class="toast" hidden="" id="toast" role="status"></div><script id="page-data" type="application/json">{"review":true}</script><script defer="" id="theme-data" src="../assets/theme-data.js?v=51fbc3e33c49"></script><script defer="" src="../assets/app.js?v=e79b220c6830"></script></body></html>

@@ -1,6 +1,9 @@
 """Public source links, using the already installed principal bindings."""
 import html
+from pathlib import Path
+from urllib.parse import quote
 from catalog_coverage import OFFICIAL_OMISSIONS
+from package_paths import ROOT
 from public_paths import RENAMED, stem
 
 OFFICIAL_DOWNLOAD = 'https://www.jlpt.jp/samples/sampleindex.html'
@@ -25,14 +28,26 @@ def official_link(unit, css_class=''):
 
 
 def principal_target(row, assets):
-    if row['public_class'] not in PUBLIC_CLASSES:
-        return None
     pdfs = [a for a in assets[row['unit']] if a['path'].lower().endswith('.pdf')]
+    if row['public_class'] not in PUBLIC_CLASSES:
+        # A locally served witness keeps the editorial's Restored classification.
+        return pdfs[0]['path'] if len(pdfs)==1 and (ROOT/'astraJLPT'/pdfs[0]['path']).is_file() else None
     if not pdfs:
         raise ValueError('Public principal has no PDF: ' + row['unit'])
     if len(pdfs) == 1:
         return pdfs[0]['path']
     return 'sources/' + stem(row['unit']) + '.html'
+
+
+def repository_principal_link(assets):
+    for asset in assets:
+        source = Path(asset['path'])
+        if asset['role'] == 'principal' and source.suffix.lower() == '.pdf':
+            path = Path('additional-assets/principals') / source.name
+            if (ROOT / path).is_file():
+                url = 'https://github.com/astraJLPT/astraJLPT-Editorial/blob/main/' + quote(path.as_posix())
+                return f'<a class="start-link" href="{url}" rel="noopener" target="_blank">Open GitHub principal source ↗</a>'
+    return ''
 
 
 def source_pages(catalog, assets, themes, shell, write):

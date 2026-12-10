@@ -1,11 +1,35 @@
 """Human-readable views of the existing registers. Never writes audit data."""
+import base64
+import binascii
 import difflib
+import hashlib
 import html
 import json
+import re
 from collections import defaultdict
+from pathlib import Path
 from public_paths import html_path
 
+SITE = Path(__file__).resolve().parents[2] / 'astraJLPT'
+ILLUSTRATIONS = SITE / 'assets/illustrations'
+IMAGE_DATA=re.compile(r"""data:image/[a-zA-Z0-9.+-]+;base64,([A-Za-z0-9+/=]+)(?=[\s\\"'&<>)]|$)""")
+
+def link_evidence_images(escaped,illustrations=ILLUSTRATIONS):
+    """Replace complete data URLs in escaped evidence text only when the published bytes match."""
+    def link(match):
+        try:
+            data=base64.b64decode(match[1],validate=True)
+        except binascii.Error:
+            return match[0]
+        digest=hashlib.sha256(data).hexdigest()
+        for path in illustrations.glob(digest[:20]+'.*'):
+            if path.is_file() and path.read_bytes()==data:
+                return f'<a href="../assets/illustrations/{html.escape(path.name)}">image SHA-256 {digest}</a>'
+        return match[0]
+    return IMAGE_DATA.sub(link,escaped)
+
 def esc(value):return html.escape(str(value),quote=True)
+def evidence_text(value):return link_evidence_images(esc(value))
 def value_text(value):
     if value is None:return 'Not recorded'
     if isinstance(value,dict) and 'html'in value:return value['html']
@@ -18,13 +42,15 @@ def comparison(before,after):
         text=a if old else b;begin=max(0,first[1 if old else 3]-90);end=min(len(text),first[2 if old else 4]+140)
         out='…' if begin else ''
         for kind,i,j,k,l in ops:
-            start,stop=(i,j) if old else (k,l);s=esc(text[max(begin,start):min(end,stop)]) if min(end,stop)>max(begin,start) else ''
+            start,stop=(i,j) if old else (k,l);s=evidence_text(text[max(begin,start):min(end,stop)]) if min(end,stop)>max(begin,start) else ''
             out+=f'<mark class="diff-{"old"if old else"new"}">{s}</mark>' if kind!='equal' and s else s
         return out+('…' if end<len(text) else '')
     return excerpt(True),excerpt(False)
 
 def registers(m,registers,principal,decorate,source_links=None):
     source_links=source_links or {}
+    english = json.loads((SITE / 'locale/en.json').read_bytes())
+    coverage_note = english.get('review.paperNote.' + m['unit'])
     by_item=defaultdict(list);mapping={};order=[];allitems={}
     for section in m['document']['sections']:
         order.append(section['id']);allitems[section['id']]=section
@@ -43,7 +69,7 @@ def registers(m,registers,principal,decorate,source_links=None):
                 old_label='Alternative'
                 old=next((a['value'] for a in row.get('alternatives',[]) if 'value'in a),None)
             left,right=comparison(old,new);status_label='Principal difference' if difference else status.replace('_',' ').capitalize()
-            if old is None:left='No alternative recorded';right=esc(value_text(new))
+            if old is None:left='No alternative recorded';right=evidence_text(value_text(new))
             where=p.get('locator',row.get('context',''));pages=p.get('physical_pages',[])
             selected=source_links.get(p.get('witness_id'),source_links.get(p.get('path'),principal))
             link=selected+('#page='+str(pages[0]) if pages else '')
@@ -59,10 +85,12 @@ def registers(m,registers,principal,decorate,source_links=None):
                     label=f'<a href="{esc(href)}" target="_blank" rel="noopener">{label}</a>'
                 elif page:
                     label+=' · physical '+('page ' if len(page)==1 else 'pages ')+esc(', '.join(map(str,page)))
-                evidence+=f'<li>{label} · {esc(e.get("locator",""))}<p>{esc(e.get("reading",""))}</p></li>'
+                evidence+=f'<li>{label} · {esc(e.get("locator",""))}<p>{evidence_text(e.get("reading",""))}</p></li>'
             uncertainty=f'<p class="remaining"><strong>Remaining uncertainty</strong><br>{esc(row["remaining_uncertainty"])}</p>' if row.get('remaining_uncertainty') else ''
-            blocks.append(f'<div class="review-record" id="{esc(rid)}"><div class="review-label">{status_label} · {esc(row.get("field",""))} · {esc(row.get("comparison_confidence",row.get("confidence","")))}</div><div class="comparison"><div><h4>{old_label}</h4><pre>{left}</pre></div><div><h4>Editorial</h4><pre>{right}</pre></div></div><p>{esc(row.get("rationale",""))}</p>{uncertainty}<a href="{esc(link)}" target="_blank" rel="noopener">Source ↗</a> <span class="control-help">{esc(where)}</span>'+('<ul class="evidence-list">'+evidence+'</ul>' if evidence else '')+f'<details><summary>Full published record · {esc(rid)}</summary><pre>{esc(json.dumps(row,ensure_ascii=False,indent=2))}</pre></details></div>')
+            blocks.append(f'<div class="review-record" id="{esc(rid)}"><div class="review-label">{status_label} · {esc(row.get("field",""))} · {esc(row.get("comparison_confidence",row.get("confidence","")))}</div><div class="comparison"><div><h4>{old_label}</h4><pre>{left}</pre></div><div><h4>Editorial</h4><pre>{right}</pre></div></div><p>{esc(row.get("rationale",""))}</p>{uncertainty}<a href="{esc(link)}" target="_blank" rel="noopener">Source ↗</a> <span class="control-help">{esc(where)}</span>'+('<ul class="evidence-list">'+evidence+'</ul>' if evidence else '')+f'<details><summary>Full published record · {esc(rid)}</summary><pre>{evidence_text(json.dumps(row,ensure_ascii=False,indent=2))}</pre></details></div>')
         item=allitems.get(target);preview=''
+        if target is None and coverage_note:
+            preview = f'<p class="coverage-notice">{esc(coverage_note)}</p>'
         if item:
             preview=decorate(item.get('stem',item.get('content',item.get('heading',''))))
             if 'stem'in item:preview+='<ol>'+''.join('<li>'+decorate(o)+'</li>' for o in item['options'])+'</ol><p>Editorial key: '+str(item['key'])+'</p>'

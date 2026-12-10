@@ -25,7 +25,7 @@ python -m pip install -r rubi-restore/requirements.txt
 python rubi-restore/replay.py
 ```
 
-The replay checks the frozen data hashes, reproduces all 321,988 candidate scores across 201 owners, reruns the allowance and contextual selection, and validates the installed final sidecars. It reproduces 12,815 new selections plus 719 retained starting annotations (13,534 groups). The later accepted presentation repair adds two groups, giving 13,536 installed final annotations. Typography changes do not change the accepted readings.
+The replay checks the frozen data hashes, reproduces all 321,988 candidate scores across the original 201 owners, reruns the allowance and contextual selection, and validates those owners’ installed sidecars. It reproduces 12,815 new selections plus 719 retained starting annotations (13,534 groups). The November presentation repair added two, bringing that snapshot to 13,536. Later instruction work added 80 groups, and the original 201 owners now have 13,616 installed annotations.
 
 Ranking uses the frozen feature order, centered/scaled inputs clipped to [-8, 8], and a logistic score `sigmoid(intercept + X · coefficients)`. The feature projection preserves the exact numeric inputs and their binding to each ranked row. Print analogy adjusts the score by `0.04 × (positive_lineages − negative_lineages) / (2 + positive_lineages + negative_lineages)`, clipped to [0, 1] and rounded to ten decimal places. These are ranking scores, not calibrated probabilities that a reading was printed at a particular occurrence.
 
@@ -36,6 +36,36 @@ Allowances count covered kanji, not annotation groups. The adopted allocation us
 Contextual review checks reading, attachment and task safety. The final ledger retains both the initial judgment and a separate final reread, reasons and exact field/span bindings. It does not claim independent human evaluation. Rejected readings are not silently edited: corrections have new identities and explicit score/replay reconciliation. The replay uses those frozen judgments; it does not generate new judgments or grant permission to alter current annotations.
 
 `datasets/manifest.json` lists every included research payload and its checksums. `datasets/features/` contains the compact lossless scoring inputs in the exact ranked-file order. Frozen ranked queues, policy versions, allocations, corrections, final context ledger, decisions and coverage records remain under their research run IDs. Large final records use deterministic gzip; `replay.py` reads them directly. Old path strings inside those records are provenance identifiers, not dependencies on another workstation. Historical acquisition and full training experiments are not the regeneration entry point; the supported offline entry point is `replay.py`.
+
+## December 2026 N1 and N2
+
+The December release `rubi-december-20261210-v1` generated fresh candidate spans from the two December editorials. The source auditors found zero written-question ruby groups in the surviving principal and gallery pages. Their private receipts record the examined pages and coverage limits. The regular N2 cover also carries its family’s reading of 欄. The counts below cover written questions.
+
+| Unit | Candidates scored | Occurrences reviewed | Restored groups | Kanji covered | Kanji allowance |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| N1 December 2026 | 2,850 | 38 | 38 | 66 | 69 |
+| N2 December 2026 | 2,287 | 129 | 127 | 212 | 226 |
+
+The scorer uses the historical 58-column model. A print analogy requires an observed occurrence with the same original level, base, proposed reading, task and field role. Section forecasts use approved same-era, same-level donors with lineage weighting. The restricted July 2018 N2 paper remains excluded from full-paper estimation. The remaining allowances were in the two usage sections, where the lexical prompts and alternative example sentences are protected.
+
+The private unit records preserve all candidate vectors, original print-observation identifiers, exact frequency tie inputs, scoped editorial uncertainties, bound occurrence reviews and section coverage. The same reviewer checked each selected occurrence twice, including repeated words. Candidates disputed during review left their section allowance available to the next whole eligible span. [N1 records](../editorial-json/private/N1/N1_12_2026/) · [N2 records](../editorial-json/private/N2/N2_12_2026/)
+
+Run the portable check from the repository root. It recomputes the December scores, allowances and selections from the packaged inputs and checks the two installed overlays.
+
+```sh
+python rubi-restore/december_2026.py verify
+```
+
+To regenerate candidates from the underlying Japanese dictionary and original observed-print data, supply the original research directory with its tools, datasets, Sudachi vendor directory and sibling archival preprocess evidence. The generator first compares the corresponding July 2026 paper against its archived candidate identities, feature vectors, adjusted scores, exact frequency lookups and allocation. The `packet` command shows selections that still require a bound contextual decision. The `install` command checks the source-inspection receipt and the completed reviews for all selected occurrences before writing the overlays.
+
+```sh
+python rubi-restore/december_2026.py generate --research "../rubi-restore"
+python rubi-restore/december_2026.py packet
+python rubi-restore/december_2026.py install
+python rubi-restore/december_2026.py verify
+```
+
+If a public case register changes only its unit-level administrative records, `python rubi-restore/december_2026.py rebind-admin` refreshes its file receipt and replays the decisions. The command checks that every written-owner case record, field projection and occurrence scope still matches.
 
 ## Identity and output contracts
 

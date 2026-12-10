@@ -1559,6 +1559,30 @@
         ],
         "replace_inline_box_wrappers": true
       }
+    },
+    "inline_presentations": {
+      "reading-b005": {
+        "content_sha256": "d1a292800863bcee6d3a733cebedd7f18f5a061b0f5ea3e8f9e1250527e775f2",
+        "evidence": {
+          "kind": "current_semantic_role_v2",
+          "state": "inferred",
+          "historical_claim": false,
+          "role": "current_text_roles",
+          "item_id": "reading-b005",
+          "field": "/content",
+          "canonical": {
+            "path": "editorial-json/N2/N2_12_2020/editorial_N2_12_2020.json"
+          },
+          "value_sha256": "d1a292800863bcee6d3a733cebedd7f18f5a061b0f5ea3e8f9e1250527e775f2",
+          "reason": "The editorial retains a standalone source credit omitted from the principal. Apply the edition’s citation alignment."
+        },
+        "paragraphs": [
+          {
+            "text": "（林望「知性の磨きかた」による）",
+            "role": "citation"
+          }
+        ]
+      }
     }
   },
   "layout": {
@@ -2022,7 +2046,8 @@
           "basis": "Primary reviewed this separate definition tail against the bounded source and audited canonical; keep all definitions, labels, ruby and existing inline anchors.",
           "source_pages": [
             6
-          ]
+          ],
+          "separate_definitions": true
         }
       },
       "reading-q001": {

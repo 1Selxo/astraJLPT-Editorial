@@ -371,6 +371,13 @@ class RichTeX:
    return self.text(raw)
   if not isinstance(n,Tag):return ''
   tag=n.name
+  if tag=='span' and n.has_attr('data-print-note-label'):
+   digits=n['data-print-note-label']
+   if not re.fullmatch(r'[0-9０-９]*',digits):raise ValueError('Invalid prepared note number')
+   raw=n.get_text()
+   leading=raw[:len(raw)-len(raw.lstrip())]
+   return text_tex(leading)+r'\NoteDefinitionLabel{注'+(r'\hspace{.16em}'+digits if digits else '')+'}'
+  if tag=='span' and n.has_attr('data-print-note-continuation'):return ''
   if tag=='span' and n.has_attr('data-wakachi-wide-gap'):
    return r'\hskip 1em\relax ' if getattr(self,'passage_word_flow',False) else r'\hskip 1\zw\relax '
   if tag=='span' and n.has_attr('data-workbook-font'):
@@ -402,7 +409,11 @@ class RichTeX:
    body=''.join(self.node(x,context) for x in n.children)
    inset=getattr(self,'historical_passage_left_inset_em',0)
    if type(inset)not in [int,float]or not 0<=inset<=4:raise ValueError('Invalid historical inline paragraph inset')
-   return r'\Para {\leftskip='+str(1+inset)+r'em\relax\parindent=1em\indent '+body+r'\par}\Para '
+   following=n.find_next_sibling()
+   # A separate opening sentence introduces a stepped exercise. Internal
+   # prose-to-slot transitions continue at the local paragraph baseline.
+   lead=r'\addvspace{17pt}' if following and following.get('data-historical-continuation-slot')=='ア' else ''
+   return r'\Para '+lead+r'{\leftskip='+str(1+inset)+r'em\relax\parindent=1em\indent '+body+r'\par}\Para '
   if getattr(self,'source_target_markers',False) or any(k.startswith('data-historical-')for k in n.attrs):
    from historical_nodes import render as render_historical_node
    native=render_historical_node(self,n,context)
@@ -606,12 +617,12 @@ class RichTeX:
     align=panel.get('title_align','center')
     if align not in ['left','center','right']:raise ValueError('Invalid inset title alignment')
     alignment={'left':r'\raggedright','center':r'\centering','right':r'\raggedleft'}[align]
-    divider=''
+    divider=r'\vspace{4pt}'
     if 'title_rule_pt'in panel:
      weight=panel['title_rule_pt']
      if isinstance(weight,bool)or not isinstance(weight,(int,float))or not .1<=weight<=2:raise ValueError('Invalid inset title rule')
-     divider=r'\par\nobreak\hrule height '+str(weight)+r'pt\relax\nobreak '
-    body=r'{'+alignment+r'\fontsize{'+str(size)+'}{'+str(size*1.5)+r'}\selectfont '+titletex+r'\par}'+divider+r'\vspace{4pt}'+bodytex
+     divider=r'\NoticeHeadingRule{'+str(weight)+'pt}{4pt}'
+    body=r'{'+alignment+r'\fontsize{'+str(size)+'}{'+str(size*1.5)+r'}\selectfont '+titletex+r'\par}'+divider+bodytex
    else:body=self.value({'html':n.decode_contents()},'notice')
    from notice_layout import panel_heading
    self.features.append({'kind':'notice_inset_panel','title':panel_heading(n)})
@@ -818,6 +829,7 @@ class RichTeX:
 
  def answer_cell(self,raw):
   plain=Projection({'html':raw}).text.strip()
+  center=getattr(self,'answer_row_center_em',None)
   if re.fullmatch(r'[（(](?:例|れい)[）)]',plain):
    # The native AnswerLine already owns the cell border. A clipped legacy
    # span around the label must not become a nested paragraph-mode frame.
@@ -826,13 +838,20 @@ class RichTeX:
     if 'border:'in span.get('style','')and Projection({'html':str(span)}).text.strip()==plain:
      span.unwrap();self.features.append({'kind':'answer_label_border_owned_by_native_strip','text':plain})
    raw=str(soup)
-   return r'\AnswerExampleLabel{'+self.value({'html':raw},'option')+'}'
-  if plain in '①②③④' and len(plain)==1:
-   return r'\AnswerBubble{'+str('①②③④'.index(plain)+1)+'}'
-  if plain in '❶❷❸❹' and len(plain)==1:
-   return r'\AnswerBubbleFilledNumber{'+str('❶❷❸❹'.index(plain)+1)+'}'
-  if plain=='●':return r'\AnswerBubbleFilled{}'
-  return self.value({'html':raw},'option')
+   label=self.value({'html':raw},'option')
+   if r'\ruby{例}{れい}' in label:
+    if getattr(self,'historical_n3_answers',False):
+     return r'\HistoricalRubyAnswerLabel{'+label+'}'
+    center=getattr(self,'answer_ruby_center_em',center)
+   cell=r'\AnswerExampleLabel{'+label+'}'
+  elif plain in '①②③④' and len(plain)==1:
+   cell=r'\AnswerBubble{'+str('①②③④'.index(plain)+1)+'}'
+  elif plain in '❶❷❸❹' and len(plain)==1:
+   cell=r'\AnswerBubbleFilledNumber{'+str('❶❷❸❹'.index(plain)+1)+'}'
+  elif plain=='●':cell=r'\AnswerBubbleFilled{}'
+  else:return self.value({'html':raw},'option')
+  if center is None:return cell
+  return rf'\CenteredAnswerCell{{{center:.6f}em}}{{{cell}}}'
 
  def example(self,value,variant,options=None,options_vertical=False):
   """Recognize structural HTML paragraph/table components, never replace their text."""
@@ -1127,7 +1146,7 @@ class RichTeX:
   rawpos=proj.mapping[start][0]
   if any(r['start']<start<r['end']for r in proj.ruby):raise ValueError('Note range splits ruby')
   raw=proj.raw
-  if isinstance(value,dict) and getattr(self,'source_target_markers',False):
+  if isinstance(value,dict):
    # A source-bound Old paragraph role must stay with its paragraph. Cutting
    # after its opening <p> leaves an empty note inside a vertical frame and
    # strips the first exterior definition's role. Move only an immediately
@@ -1146,7 +1165,7 @@ class RichTeX:
  def note_markers(self,before,after,anchors=None):
   """Use exact preceding definitions or explicit validated term/marker spans."""
   bp=Projection(before);ap=Projection(after)
-  from note_definitions import terms_in_confirmed_cluster
+  from note_definitions import MARKER,number_id,terms_in_confirmed_cluster
   definitions=terms_in_confirmed_cluster(ap.text)
   replacements=[];bound={};used=set()
   for a in anchors or []:
@@ -1160,9 +1179,9 @@ class RichTeX:
    if not (0<=ts<te<=len(bp.text) and 0<=ms<me<=len(bp.text) and adjacent) or bp.text[ts:te]!=a['term'] or bp.text[ms:me]!=a['marker']:raise ValueError('Stale inline note anchor')
    if ms in bound:raise ValueError('Duplicate inline note anchor')
    bound[ms]=a
-  for marker in re.finditer(r'[（(]注\s*([0-9０-９]*(?:・[0-9０-９]+)*)[）)]',bp.text):
+  for marker in MARKER.finditer(bp.text):
    anchor=bound.get(marker.start())
-   labels=marker[1].split('・')
+   labels=number_id(marker[1]).split('・')
    if len(labels)>1:
     # Combined references need an explicit reviewed lexical span. Never infer
     # whether the longer definition term should absorb its shorter neighbour.
@@ -1173,7 +1192,7 @@ class RichTeX:
     if anchor['marker_end']!=marker.end():raise ValueError('Stale inline note anchor')
     start,end=anchor['term_start'],anchor['term_end'];term=anchor['term']
    else:
-    term=definitions.get(marker[1]);prefix=bp.text[:marker.start()].rstrip()
+    term=definitions.get(labels[0]);prefix=bp.text[:marker.start()].rstrip()
     if not term or not prefix.endswith(term):continue
     start=len(prefix)-len(term);end=len(prefix)
    crossing=[n for n,r in enumerate(bp.ruby) if any(r['start']<p<r['end'] for p in (start,end))]
@@ -1215,9 +1234,9 @@ class RichTeX:
   # geometry. Do not add the generic minipage and NoteBefore a second time.
   # Vertical notes use vertical(); exterior framed notes retain their wrapper.
   if getattr(self,'source_target_markers',False) and context=='body' and not notes.get('frame_placement') and isinstance(after,dict):
-   tail=BeautifulSoup(after['html'],'html.parser')
-   roots=[n for n in tail.contents if str(n).strip()]
-   if roots and all(isinstance(n,Tag) and n.name=='p' and n.get('data-historical-text-role')=='note' for n in roots):
+   from note_definitions import historical_note_paragraphs
+   roots=historical_note_paragraphs(after)
+   if roots:
     if notes.get('separate_definitions'):raise ValueError('Historical definition paragraphs already own their boundaries')
     self.features.append(dict(kind='historical_bound_note_tail',definitions=len(roots),generic_wrapper=False,canonical_changed=False))
     return body_tex+note_tex
@@ -1225,15 +1244,23 @@ class RichTeX:
 
  def notes_tex(self,after,separate=False):
   """The same definition labels/colons serve horizontal and vertical bodies."""
-  from note_definitions import presentation
+  from note_definitions import presentation,label_runs
   if isinstance(after,str) and not separate:
    # Preserve the established plain-field paragraph policy before adding the
    # semantic separator spans turns the field into rich HTML.
    after='\n'.join(x for x in re.split(r'\n+',after) if x.strip())
-  after,_=presentation(after,separate)
-  note_tex=self.value(after,'notes')
-  note_tex=re.sub(OPEN_PAREN_TEX+r'[ \u3000]*注\s*('+numeric_token()+'|)'+r'[ \u3000]*'+CLOSE_PAREN_TEX,lambda m:r'\NoteDefinitionLabel{'+('注'+(r'\hspace{.16em}'+literal_digits(m[1])if m[1]else''))+'}',note_tex)
-  return note_tex
+  def label(projection,row):
+   start=row['label_start']
+   # A soft source newline attached to text emits a TeX space. Keep it in
+   # the same run; a standalone whitespace node would be discarded.
+   node=projection.mapping[start][2]
+   while start and projection.text[start-1].isspace() and projection.mapping[start-1] and projection.mapping[start-1][2]==node:
+    start-=1
+   for index,(a,b) in enumerate(label_runs(projection,start,row['label_end'])):
+    attr='data-print-note-label="'+row['digits']+'"' if index==0 else 'data-print-note-continuation=""'
+    yield a,b,'<span '+attr+'>'+projection.raw[a:b]+'</span>'
+  after,_=presentation(after,separate,render_label=label)
+  return self.value(after,'notes')
 
  def unbroken_note_markers(self,tex):
   def wrap(m):

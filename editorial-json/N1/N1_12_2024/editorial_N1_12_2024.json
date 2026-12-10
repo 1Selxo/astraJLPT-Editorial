@@ -1436,6 +1436,25 @@
             "occurrences": 1
           }
         ]
+      },
+      "reading-b008": {
+        "content_sha256": "9dc45d8ab7591f6fbc8fd8b0390889be0de998c43562e8659f5ab2e5e7d5abc4",
+        "evidence": {
+          "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道二/N1历年真题/2024.12/2024年12月JLPT-N1真题（完整版）/2024年12月N1真题（完整版）.pdf",
+          "source_sha256": "3c8ee1356b2a8527edef1a9e8bfe241452b3db28c3d883b9e1c266fa2293b053",
+          "physical_pages": [
+            22
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（内山節 『戦争という仕事』による）",
+            "role": "citation"
+          }
+        ]
       }
     },
     "content_frames": {

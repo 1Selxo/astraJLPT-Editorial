@@ -1,6 +1,6 @@
 # Editorial and review records — adapted contract
 
-This adapts `preprocess/editorial_contract.md` to the released v4 layout. The earlier audit used older schema versions and kept its ledger beside the editorial. Here, each unit has one maintained compressed ledger under `editorial-json/private/`; historical entries retain their original content and formats.
+This adapts `preprocess/editorial_contract.md` to the released v4 layout. The earlier audit used older schema versions and kept its ledger beside the editorial. Here, each unit has one maintained JSONL ledger under `editorial-json/private/`; historical entries retain their original content and formats.
 
 ## Current editorial and ruby
 
@@ -38,9 +38,9 @@ Ordinary high-confidence corrections need the change ledger and any principal de
 
 ## Private ledger and audit notes
 
-The maintained ledger is `private/<level>/<unit>/fixlog_<unit>.jsonl.gz`. The current policy, explicitly selected by the project owner on 2026-11-11, is one compressed JSONL history per unit. Before updating it, preserve the exact compressed file and its hash under `gitignored_docs`. Decompress in memory, preserve the historical payload unchanged, append clearly identified records, recompress to a temporary file, validate it, and replace the maintained file atomically. Do not maintain a separate continuation ledger or rewrite old records to match a newer schema or unit spelling.
+Each unit has one plain UTF-8 ledger at `private/<level>/<unit>/fixlog_<unit>.jsonl`. Keep the exact bytes of the original as the prefix, append one JSON object per line in a temporary file, validate the result, and replace the ledger atomically. The existing history retains its original schemas and unit spellings.
 
-New records carry unique edit IDs, the current unit, stable targets/pointers, exact before/after values, confidence, reason, evidence and authorization. Medium-confidence changes identify their public cases. Retrospective entries must say that they were reconstructed from a saved baseline, rather than implying contemporaneous logging. Verify gzip integrity, JSONL parsing, historical-prefix equality and new-ID uniqueness. Refresh package bindings only after these checks. The compressed file hash changes when entries are added; historical evidence hashes remain historical.
+New records carry unique edit IDs, the current unit, stable targets/pointers, exact before/after values, confidence, reason, evidence and authorization. Medium-confidence changes identify their public cases. Retrospective entries must say that they were reconstructed from a saved baseline, rather than implying contemporaneous logging. Verify JSONL parsing, exact historical-prefix equality, and uniqueness of new IDs before refreshing the package bindings. The current ledger hash covers the expanded JSONL bytes. Historical evidence retains its recorded hashes.
 
 The established `editorial_audit_v1` ledger format records granular edits. For newly created items, an empty field with `before: null` and the full item as `after` records creation. Avoid whole-section snapshots that conceal later child edits. The archived `editorial_audit.md` records coverage, unchanged disputes, exclusions, and candidate dispositions; it is not replaced by the edit ledger.
 

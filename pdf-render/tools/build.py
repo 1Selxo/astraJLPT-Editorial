@@ -120,6 +120,9 @@ def generate(model,work):
  conv.embedded_image_styles=configure(doc,style.get('embedded_image_styles',{}))
  from renditions import variant as rendition_variant
  from rendition_assets import illustration_readings
+ # No-rubi output strips readings after TeX emission. Use its plain label
+ # geometry even when the incoming example still carries a reading.
+ conv.historical_n3_answers=source_targets and level=='N3' and rendition_variant(model)=='regular'
  conv.illustration_readings=illustration_readings() if rendition_variant(model)=='regular' else {}
  from example_policy import validate as validate_examples
  validate_examples(style['examples'])
@@ -205,6 +208,16 @@ def generate(model,work):
   target=localfonts/original.name
   if not target.exists() or file_hash(target)!=file_hash(original):shutil.copyfile(original,target)
  size=style['body_pt'];baseline=style['baseline_pt'];m=style['margins_mm']
+ # Ink centers above the baseline, in em. Only a printed れい over （例）
+ # uses these face metrics. The compact historical N3 strip has its own rule.
+ if not source_targets and rendition_variant(model)=='regular':
+  if font.name.endswith('RyuminPr5-Regular.otf'):conv.answer_ruby_center_em=.54408
+  elif font.name.endswith('KyokaICAPro-Regular.otf'):conv.answer_ruby_center_em=.54839
+ if source_targets and level=='N4' and style['examples']['answer_baseline_pt']>2*size:
+  # Tall kana strips share one baseline. Bisect the Gothic （れい） ink
+  # center and the oval center to move all five cells by the same amount.
+  oval_center=style['examples'].get('bubble_height_em',.92)/2-.12
+  conv.answer_row_center_em=(.36564+oval_center)/2
  pullback=style.get('option_continuation_pullback_em',1)
  if isinstance(pullback,bool) or not isinstance(pullback,(int,float)) or not 0<=pullback<=1.5:raise ValueError('Invalid option continuation pullback')
  conv.literal_identifiers={s['text'] for b in style.get('inline_presentations',{}).values() for s in b.get('literal_identifiers',[])}
@@ -1099,6 +1112,10 @@ def generate(model,work):
    conv.features.append(dict(kind='historical_inline_label_width',target=bid,width_em=label_width,scope='current reading context',canonical_changed=False))
   if getattr(conv,'keep_spaced_words',False):lines.append(r'\rightskip=0pt plus 1fil\relax ')
   if 'note_before_pt'in passage_style:lines.append(r'\renewcommand\NoteBefore{'+str(passage_style['note_before_pt'])+'pt}')
+  if letter_body_scope:
+   # The clock diagrams precede the A-D passage. Reclaim display padding
+   # instead of compressing its body lines or displacing the final reference.
+   lines.append(r'\renewcommand\HistoricalCitationBefore{0pt}\renewcommand\HistoricalNotesBefore{0pt}')
   if boundary.get('note_keep_with_previous'):lines.append(r'\NoteKeepWithPrevioustrue')
   for key,macro_name in [('note_before_pt','NoteBefore'),('note_after_pt','NoteAfter'),('intro_after_pt','DocumentIntroAfter')]:
    if key in boundary:lines.append('\\renewcommand\\'+macro_name+'{'+str(boundary[key])+'pt}')
@@ -1184,6 +1201,12 @@ def generate(model,work):
     heading_value,heading_intro=split_heading_intro(heading_value,intro_binding,section['heading'])
     conv.features.append({'kind':'heading_introduction','section_id':section['id'],'text':intro_binding['text'],'role':intro_binding['role']})
    heading_tex=conv.heading(heading_value)
+   from modern_presentation import has_boxed_heading_label
+   label_frame=model['layout']['sections'][section['id']].get('label_frame')
+   if has_boxed_heading_label(unit,section['heading'],label_frame):
+    if heading_tex.count(r'\HeadingLabel{')!=1:raise ValueError('Missing boxed section label')
+    heading_tex=heading_tex.replace(r'\HeadingLabel{',r'\BoxedHeadingLabel{',1)
+    conv.features.append({'kind':'boxed_section_label','section_id':section['id'],'label':label_frame['label']})
    consumers.append({'target':section['id'],'task':task,'role':'heading','word_space_em':conv.word_space_em,'word_space_policy':conv.word_space_policy,'numeral_role':'instruction_latin','tex_sha256':digest(heading_tex)})
   finally:
    conv.keep_spaced_words=saved_keep
@@ -1226,11 +1249,25 @@ def generate(model,work):
   labeled_context=task=='reading' and first_context is not None and re.match(r'^[（(][0-9０-９]{1,2}[）)](?:\s|$)',Projection(first_context['content']).text.strip()) is not None
   if labeled_context:heading_after=task_style.get('heading_after_labeled_pt',heading_after)
   margin_labeled=bool(source_targets and task=='reading' and first_context and any(p['role']=='labeled_paragraph'for p in model['layout']['items'][first_context['id']].get('historical_prose',{}).get('paragraphs',[])))
+  letter_brackets=None
   if source_targets and task=='reading'and first_context:
    from historical_nodes import letter_bracket_parameters
-   margin_labeled=margin_labeled or bool(letter_bracket_parameters(first_context['content'],style))
+   letter_brackets=letter_bracket_parameters(first_context['content'],style)
+   margin_labeled=margin_labeled or bool(letter_brackets)
   if margin_labeled and 'heading_after_margin_labeled_pt'in task_style:
    heading_after=task_style['heading_after_margin_labeled_pt']
+  if source_targets and first_context:
+   first_layout=model['layout']['items'][first_context['id']]
+   if first_layout.get('historical_components',{}).get('bracketed_body_scope')=='passage_only':
+    heading_after=2
+   elif letter_brackets and rendition_variant(model)=='norubi':
+    # The plain A-D text otherwise loses its last two lines to the next page.
+    heading_after=1
+   elif any(p['role']=='labeled_paragraph' for p in first_layout.get('historical_prose',{}).get('paragraphs',[])):
+    # Preserve the heading-to-text distance after switching the bracket's
+    # reference point from the picture top to the first baseline.
+    heading_after=9.6
+  if margin_labeled:
    conv.features.append(dict(kind='historical_margin_labeled_heading_gap',target=section['id'],heading_after_pt=heading_after,canonical_changed=False))
   ordinary_example_entry=bool(source_targets and 'ordinary_heading_after_pt'in style['examples'] and items and items[0].get('type')=='example' and model['layout']['items'][items[0]['id']].get('example_variant','ordinary')=='ordinary')
   if ordinary_example_entry:heading_after=style['examples']['ordinary_heading_after_pt']
@@ -1377,6 +1414,10 @@ def generate(model,work):
          conv.features.append(dict(kind='historical_measured_context_reservation',target=item['id'],independent_passage_reservation=False))
         else:lines.append(reading_start(style['reading_group_start']))
       seen_context=True
+     if previous_question and task=='grammar' and source_targets and model['layout']['items'][item['id']].get('historical_reading_dialogue',{}).get('opening_label'):
+      # A numbered grammar dialogue can follow the preceding answer grid
+      # without the context separation already supplied by reading sections.
+      lines.append(r'\par\addvspace{18pt}')
      if item['id']in historical_context_starts:
       keep_command=r'\HistoricalOpeningContextKeep' if item['id']==opening_context_id else r'\HistoricalContextKeep'
       lines.append(keep_command+'{'+item['id']+'}{')

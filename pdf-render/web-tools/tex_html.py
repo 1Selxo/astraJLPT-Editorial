@@ -192,7 +192,7 @@ def prepare_bound_inline(value,m,context='body',target=None,source_value=None):
     return value
 
 
-def render_inline(value,m,context='body',target=None,*,font_target=None):
+def render_inline(value,m,context='body',target=None,*,font_target=None,passage_indent=None):
     style=m['style']; role='heading' if context=='heading' else 'example' if context=='example' else 'body'
     value=prepare_bound_inline(value,m,context,target)
     if context!='heading':
@@ -238,6 +238,9 @@ def render_inline(value,m,context='body',target=None,*,font_target=None):
             node['class']=[*node.get('class',[]),'source-native-frame']
         kept={k:v for k,v in props.items() if k in ('text-align','border-collapse','overflow-x')}
         node['style']=''.join(k+':'+v+';' for k,v in kept.items())
+    if passage_indent is not None:
+        from passage_html import separate_passage_heading
+        separate_passage_heading(soup,passage_indent,style)
     from historical_html import enabled as old_enabled
     if context=='heading' and not old_enabled(m):
         from selector_html import present as present_selectors
@@ -506,7 +509,18 @@ def render_section_heading(value,m,target):
     parts=['<header class="source-heading">']
     if title is not None:
         parts.append(f'<div class="booklet-title" style="--booklet-title-after-pt:{titles[target].get("after_pt",12)}">'+render_inline(title,m,'body')+'</div>')
-    parts.append('<h2 class="section-heading">'+render_heading(value,m,target,prepared=True)+'</h2>')
+    heading_html = render_heading(value,m,target,prepared=True)
+    from modern_presentation import has_boxed_heading_label
+    binding = m['layout']['sections'][target].get('label_frame')
+    if has_boxed_heading_label(m['unit'], source, binding):
+        fragment = BeautifulSoup(heading_html, 'html.parser')
+        label = fragment.select_one('.heading-label-visual')
+        if label is None:
+            raise ValueError('Missing visual section label')
+        label['style'] = 'border:calc(var(--point) * .55) solid currentColor;padding:calc(var(--point) * 1.15);'
+        label['data-section-label-frame'] = 'box'
+        heading_html = str(fragment)
+    parts.append('<h2 class="section-heading">'+heading_html+'</h2>')
     if intro is not None:
         role=introductions[target]['role']
         parts.append(f'<p class="heading-introduction" data-introduction-role="{role}" style="--heading-intro-after-pt:{m["style"].get(role+"_intro_after_pt",23 if role=="passage" else 6)}">'+render_inline(intro,m,'body')+'</p>')

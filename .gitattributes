@@ -1,5 +1,11 @@
 # Hash-bound release inputs must survive checkout without newline conversion.
 * -text
+# These reader sources retain CRLF, including inside the installed bundle.
+# Treat CR as the line terminator while checking for spaces and tabs as usual.
+pdf-render/web-src/app.js whitespace=trailing-space,space-before-tab,cr-at-eol
+pdf-render/web-src/pdf-typography.css whitespace=trailing-space,space-before-tab,cr-at-eol
+astraJLPT/assets/app.js whitespace=trailing-space,space-before-tab,cr-at-eol
+astraJLPT/assets/pdf-typography.css whitespace=trailing-space,space-before-tab,cr-at-eol
 *.pdf binary
 *.png binary
 *.webp binary

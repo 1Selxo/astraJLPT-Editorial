@@ -12,7 +12,13 @@ def contract():
  value=json.loads(PATH.read_text('utf-8'))
  expected=(PATH.with_suffix('.sha256')).read_text('ascii').strip()
  if digest_file(PATH)!=expected:raise ValueError('Changed accepted release contract')
- if len(value['owners'])!=201:raise ValueError('Changed owner roster')
+ previous={u for u,row in value['owners'].items() if row['release_id']==value['release_id']}
+ additions=value.get('additional_releases',{})
+ admitted=[u for release,units in additions.items() for u in units
+           if value['owners'].get(u,{}).get('release_id')==release]
+ if (len(previous)!=201 or len(admitted)!=sum(map(len,additions.values()))
+     or len(set(admitted))!=len(admitted) or previous|set(admitted)!=set(value['owners'])):
+  raise ValueError('Changed owner roster or release membership')
  for name,digest in value.get('runtime_inputs',{}).items():
   target=ROOT/name
   if not target.is_file() or digest_file(target)!=digest:raise ValueError('Changed accepted renderer input: '+name)

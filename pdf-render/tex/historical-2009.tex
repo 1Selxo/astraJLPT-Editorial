@@ -122,11 +122,12 @@
  \fbox{\raisebox{0pt}[#2em][.08em]{\makebox[#1em]{}}}}}
 % In a tate column positive height is the right side. Ordinary ruby keeps its
 % own luatexja placement; these roles own only notes and reference underlines.
+\newcommand\HistoricalVerticalNoteOffset{0pt}
 \newcommand\HistoricalVerticalNote[2]{\leavevmode\begingroup\sbox\AnnotationTermProbe{#1}%
- \rlap{\raisebox{\dimexpr-\dp\AnnotationTermProbe-7.5pt\relax}[0pt][0pt]{\fontsize{6.5}{7}\selectfont #2}}#1\endgroup}
+ \rlap{\raisebox{\dimexpr-\dp\AnnotationTermProbe-7.5pt+\HistoricalVerticalNoteOffset\relax}[0pt][0pt]{\fontsize{6.5}{7}\selectfont #2}}#1\endgroup}
 \newcommand\HistoricalVerticalUnderline[1]{\OriginalUnderLine[top=.58em,height=\UnderlineThickness]{#1}}
 \newcommand\HistoricalVerticalReference[2]{\leavevmode\begingroup%
- \rlap{\raisebox{.78em}[0pt][0pt]{\fontsize{\ReferenceLabelSize}{\ReferenceLabelBaseline}\selectfont #1}}%
+ \rlap{\raisebox{\dimexpr.78em+2pt\relax}[0pt][0pt]{\fontsize{\ReferenceLabelSize}{\ReferenceLabelBaseline}\selectfont #1}}%
  \HistoricalVerticalUnderline{#2}\endgroup}
 \newcommand\HistoricalNumberedIntroduction[2]{\par\HistoricalInlinePassageLabel{#1}#2\par\nobreak\vspace{\HistoricalIntroductionAfter}}
 \newcommand\HistoricalCitation[1]{\par\nobreak\addvspace{\HistoricalCitationBefore}{\parindent=0pt\raggedleft #1\par}\nobreak\vspace{\HistoricalNotesBefore}}
@@ -243,6 +244,18 @@
 \newcommand\HistoricalExampleExplanationStart{\par\addvspace{\HistoricalExampleExplanationBefore}}
 \newcommand\HistoricalExampleExplanation[1]{\par{\ifdim\HistoricalExampleExplanationTracking>0pt\relax\ltjsetparameter{kanjiskip=\HistoricalExampleExplanationTracking}\fi\parindent=1em\indent #1\par}}
 \renewcommand\AnswerExampleLabel[1]{\makebox[\AnswerLabelWidth][c]{\ltjsetruby{intergap=0,ybaseheight=\AnswerLabelRubyBaseHeight}\HistoricalExampleLabel{#1}}}
+% The historical N3 answer strip uses the ordinary prompt's ruby gap.
+% Keep the compact label's row dimensions and the independent bubble centers.
+% In this face the combined れい + （例） ink center is 8.222 bp above the
+% baseline at 13 pt (0.63484 em). Align it with the center between the rules.
+\makeatletter
+\newsavebox\HistoricalAnswerMetric
+\newcommand\HistoricalRubyAnswerLabel[1]{\begingroup
+ \sbox\HistoricalAnswerMetric{\AnswerExampleLabel{#1}}%
+ \raisebox{\dimexpr(\ht\HistoricalAnswerMetric-\dp\@arstrutbox)/2-.63484em\relax}%
+  [\ht\HistoricalAnswerMetric][\dp\HistoricalAnswerMetric]%
+  {\makebox[\AnswerLabelWidth][c]{\HistoricalExampleLabel{#1}}}\endgroup}
+\makeatother
 \renewcommand\AnswerLine[2]{\par\nointerlineskip\vspace{\AnswerBefore}\noindent\hspace*{\HistoricalExampleAnswerIndent}#1\hspace{1.4em}{\fontsize{\BodySize}{\AnswerBaseline}\selectfont\setlength\tabcolsep{\AnswerColsep}\renewcommand\arraystretch{1.15}\begin{tabular}{|l|llll|}\hline #2\\\hline\end{tabular}}\par}
 \newsavebox\HistoricalComponentBox
 \newcommand\HistoricalFramed[2]{\par\addvspace{\HistoricalFrameBefore}\noindent
@@ -260,19 +273,28 @@
   \draw[line width=.5pt] ($(body.north west)+(-2pt,0)$)--($(body.north west)+(-8pt,0)$)--($(body.south west)+(-8pt,0)$)--($(body.south west)+(-2pt,0)$);
   \node[anchor=east,inner sep=0pt]at($(body.west)+(-12pt,0)$){#1};
  \end{tikzpicture}\par\addvspace{5pt}}
-\newcommand\HistoricalNumberedBracket[2]{\par\addvspace{5pt}\noindent
- \sbox\HistoricalComponentBox{\begin{minipage}{\linewidth}\setlength\parindent{1em}#2\par\end{minipage}}%
- \begin{tikzpicture}[baseline=(body.north)]
+% Align the picture on its first prose baseline. Restore the depth of the last
+% prose line so the next paragraph uses the same local baseline grid.
+\newdimen\HistoricalLastDepth
+\newcommand\HistoricalBracketText[1]{%
+ \sbox\HistoricalComponentBox{\begin{minipage}[t]{\linewidth}\setlength\parindent{1em}%
+   #1\par\global\HistoricalLastDepth=\prevdepth\end{minipage}}}
+\newcommand\HistoricalBracketEnd{\par\prevdepth=\HistoricalLastDepth\relax}
+\newcommand\HistoricalNumberedBracket[2]{\par\noindent
+ \HistoricalBracketText{#2}%
+ \begin{tikzpicture}[baseline=(body.base)]
   \node[inner sep=0pt,outer sep=0pt,anchor=north west](body)at(0,0){\usebox\HistoricalComponentBox};
   \draw[line width=.5pt] ($(body.north west)+(-2pt,0)$)--($(body.north west)+(-8pt,0)$)--($(body.west)+(-8pt,9pt)$);
   \draw[line width=.5pt] ($(body.west)+(-8pt,-9pt)$)--($(body.south west)+(-8pt,0)$)--($(body.south west)+(-2pt,0)$);
   \node[anchor=center,inner sep=0pt]at($(body.west)+(-8pt,0)$){#1};
   \pgfresetboundingbox\path[use as bounding box](body.north west)rectangle(body.south east);
- \end{tikzpicture}\par\addvspace{5pt}}
+ \end{tikzpicture}\HistoricalBracketEnd}
 \newcounter{HistoricalSlot}
 \newcommand\HistoricalSlotBottom{2em}
-\newcommand\HistoricalContinuationSlot[2]{\par\addvspace{7pt}\noindent
- \begin{minipage}{\linewidth}\stepcounter{HistoricalSlot}%
+\newcommand\HistoricalSlotBefore{7pt}
+\newcommand\HistoricalSlotAlignment{c}
+\newcommand\HistoricalContinuationSlot[2]{\par\addvspace{\HistoricalSlotBefore}\noindent
+ \begin{minipage}[\HistoricalSlotAlignment]{\linewidth}\stepcounter{HistoricalSlot}%
   \edef\HistoricalSlotName{historical-slot-\arabic{HistoricalSlot}}%
   \setlength\parindent{1em}#1\tikz[remember picture,overlay]{\coordinate(\HistoricalSlotName);}\par\nointerlineskip\noindent
   \begin{tikzpicture}[remember picture]
@@ -287,6 +309,7 @@
  \end{minipage}\par\addvspace{7pt}}
 \newsavebox\HistoricalVerticalBox
 \newcommand\HistoricalVerticalInset[6]{\par\nobreak\begin{center}%
+ \renewcommand\HistoricalVerticalNoteOffset{1.3pt}%
  \fontsize{\VerticalBodySize}{\VerticalBodySize}\selectfont
  \sbox\HistoricalVerticalBox{\hbox{\tate\vbox{\hsize=#1\zw
   \leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil\parindent=1\zw

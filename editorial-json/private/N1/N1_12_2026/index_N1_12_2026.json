@@ -1,0 +1,1385 @@
+{
+  "unit": "N1_12_2026",
+  "principal": {
+    "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "approval": "unapproved_witness",
+    "classification": "known_reconstruction"
+  },
+  "sources": [
+    {
+      "path": "src/2026_12/facebook download/N1/1_answers.jpg",
+      "sha256": "a54c07d02a62d163679f2d48093668620c2e3690ada62c4ea6f632089f0ca3e7",
+      "bytes": 80433,
+      "manual_number": 1,
+      "dimensions_px": [
+        1103,
+        1426
+      ],
+      "role": "Detached answer grid, Digital Era Education; written and listening sections.",
+      "locator": "1_answers.jpg, 問題1–13 above 聴解",
+      "alignment": "Different question and option order; no answer text. Never transfer its ordinal to the accompanying images."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/2.jpg",
+      "sha256": "80c9e8a0aae4d4651901b1423dfd2b46c1016d41fcc9b51a47167b1b51a5c306",
+      "bytes": 117097,
+      "manual_number": 2,
+      "dimensions_px": [
+        1471,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 2,
+        "printed_folio": 1,
+        "component": "vocabulary",
+        "sections": [
+          "vocab-s01"
+        ],
+        "targets": [
+          "vocab-s01",
+          "vocab-q001",
+          "vocab-q002",
+          "vocab-q003",
+          "vocab-q004",
+          "vocab-q005",
+          "vocab-q006"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "2.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/3.jpg",
+      "sha256": "6c54b62d7a434412f350479945e72c0c1cbc5c4356ce4b6328f9067eb341d545",
+      "bytes": 132792,
+      "manual_number": 3,
+      "dimensions_px": [
+        1466,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 3,
+        "printed_folio": 2,
+        "component": "vocabulary",
+        "sections": [
+          "vocab-s02"
+        ],
+        "targets": [
+          "vocab-s02",
+          "vocab-q007",
+          "vocab-q008",
+          "vocab-q009",
+          "vocab-q010",
+          "vocab-q011",
+          "vocab-q012",
+          "vocab-q013"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "3.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/4.jpg",
+      "sha256": "e654fbf6aadea3272b566a0ee929f4a33b4fe39730ba80b044a00319a4dcf72b",
+      "bytes": 116766,
+      "manual_number": 4,
+      "dimensions_px": [
+        1467,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 4,
+        "printed_folio": 3,
+        "component": "vocabulary",
+        "sections": [
+          "vocab-s03"
+        ],
+        "targets": [
+          "vocab-s03",
+          "vocab-q014",
+          "vocab-q015",
+          "vocab-q016",
+          "vocab-q017",
+          "vocab-q018",
+          "vocab-q019"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "4.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/5.jpg",
+      "sha256": "141c50e8fd613e41d18889bfdb886630d871e681bd27767c74d712be0d5ba0b8",
+      "bytes": 152270,
+      "manual_number": 5,
+      "dimensions_px": [
+        1463,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 5,
+        "printed_folio": 4,
+        "component": "vocabulary",
+        "sections": [
+          "vocab-s04"
+        ],
+        "targets": [
+          "vocab-s04",
+          "vocab-q020",
+          "vocab-q021",
+          "vocab-q022",
+          "vocab-q023"
+        ],
+        "cross_page": "Usage continues on p6.",
+        "facebook_manual_image": "5.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/6.jpg",
+      "sha256": "c52297d2a2c669313e34437b439a763ec65bcf331f1b7053e6d116b0a90aff52",
+      "bytes": 105041,
+      "manual_number": 6,
+      "dimensions_px": [
+        1471,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 6,
+        "printed_folio": 5,
+        "component": "vocabulary",
+        "sections": [
+          "vocab-s04"
+        ],
+        "targets": [
+          "vocab-q024",
+          "vocab-q025"
+        ],
+        "cross_page": "Q24–25 continue 問題4 from p5.",
+        "facebook_manual_image": "6.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/7.jpg",
+      "sha256": "fde4358d17fb64b559168b538fccb22e4ca905b6e5c732db6ce3819b97b5c9d5",
+      "bytes": 135323,
+      "manual_number": 7,
+      "dimensions_px": [
+        1462,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 7,
+        "printed_folio": 6,
+        "component": "grammar",
+        "sections": [
+          "vocab-s05"
+        ],
+        "targets": [
+          "vocab-s05",
+          "vocab-q026",
+          "vocab-q027",
+          "vocab-q028",
+          "vocab-q029",
+          "vocab-q030"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "7.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/8.jpg",
+      "sha256": "27d8d4208812b29dcccb4af2dc24b81ae69f74fb6f1ba9625fc199f1f909b13f",
+      "bytes": 149309,
+      "manual_number": 8,
+      "dimensions_px": [
+        1462,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 8,
+        "printed_folio": 7,
+        "component": "grammar",
+        "sections": [
+          "vocab-s05"
+        ],
+        "targets": [
+          "vocab-q031",
+          "vocab-q032",
+          "vocab-q033",
+          "vocab-q034",
+          "vocab-q035"
+        ],
+        "cross_page": "Q31–35 continue 問題5 from p7.",
+        "facebook_manual_image": "8.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/9.jpg",
+      "sha256": "1462d161dffa3132cfc2cf7a4c963683b3b559731e97a4bc68595ab90b369597",
+      "bytes": 146583,
+      "manual_number": 9,
+      "dimensions_px": [
+        1482,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 9,
+        "printed_folio": 8,
+        "component": "grammar",
+        "sections": [
+          "vocab-s06"
+        ],
+        "targets": [
+          "vocab-s06",
+          "vocab-q036",
+          "vocab-q037",
+          "vocab-q038",
+          "vocab-q039",
+          "vocab-q040"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "9.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/10.jpg",
+      "sha256": "69bb59773ab99eea6d9a98319775958b0308a1e97e4bfaa03eebf6624eef7bb2",
+      "bytes": 227408,
+      "manual_number": 10,
+      "dimensions_px": [
+        1469,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 10,
+        "printed_folio": 9,
+        "component": "grammar",
+        "sections": [
+          "vocab-s07"
+        ],
+        "targets": [
+          "vocab-s07",
+          "vocab-b001"
+        ],
+        "cross_page": "Cloze prose and four boxed numbers, options follow on p11.",
+        "facebook_manual_image": "10.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/11.jpg",
+      "sha256": "55c3131661e1be09d30d5f3ff886fc22a7f38531dc1b6c8445a85007e58a207f",
+      "bytes": 84005,
+      "manual_number": 11,
+      "dimensions_px": [
+        1473,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 11,
+        "printed_folio": 10,
+        "component": "grammar",
+        "sections": [
+          "vocab-s07"
+        ],
+        "targets": [
+          "vocab-q041",
+          "vocab-q042",
+          "vocab-q043",
+          "vocab-q044"
+        ],
+        "cross_page": "Q41–44 choices for the passage on p10.",
+        "facebook_manual_image": "11.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/12.jpg",
+      "sha256": "14cc05f563a6ed608938e24ea3cf913f08c5382fa176a2c76b134de1dd41dc65",
+      "bytes": 205057,
+      "manual_number": 12,
+      "dimensions_px": [
+        1462,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 12,
+        "printed_folio": 1,
+        "component": "reading",
+        "sections": [
+          "reading-s08"
+        ],
+        "targets": [
+          "reading-s08",
+          "reading-b001",
+          "reading-q045",
+          "reading-b002",
+          "reading-q046"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "12.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/13.jpg",
+      "sha256": "fa06190291a0e23fb20d6b54b76ffa047b354c0ae3b6098eaa90f461d4e9c789",
+      "bytes": 230076,
+      "manual_number": 13,
+      "dimensions_px": [
+        1473,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 13,
+        "printed_folio": 2,
+        "component": "reading",
+        "sections": [
+          "reading-s08"
+        ],
+        "targets": [
+          "reading-b003",
+          "reading-q047",
+          "reading-b004",
+          "reading-q048"
+        ],
+        "cross_page": "Short readings 3 and 4 continue 問題8.",
+        "facebook_manual_image": "13.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/14.jpg",
+      "sha256": "aa44354ae529791746d2458161fc21ed1a772f4b21179975416a0aee3bc661f4",
+      "bytes": 249768,
+      "manual_number": 14,
+      "dimensions_px": [
+        1472,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 14,
+        "printed_folio": 3,
+        "component": "reading",
+        "sections": [
+          "reading-s09"
+        ],
+        "targets": [
+          "reading-s09",
+          "reading-b005",
+          "reading-q049",
+          "reading-q050"
+        ],
+        "cross_page": "",
+        "facebook_manual_image": "14.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/15.jpg",
+      "sha256": "8b305a2b367faf015bbbdca5cd989864cc97ed418e99177a2a5d4bf502f9abea",
+      "bytes": 264539,
+      "manual_number": 15,
+      "dimensions_px": [
+        1463,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 15,
+        "printed_folio": 4,
+        "component": "reading",
+        "sections": [
+          "reading-s09"
+        ],
+        "targets": [
+          "reading-b006",
+          "reading-q051",
+          "reading-q052"
+        ],
+        "cross_page": "Second medium passage.",
+        "facebook_manual_image": "15.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/16.jpg",
+      "sha256": "90e961c860382f75b171c4024c8e75c242d11aedc7c57689fae3c8da68c182f5",
+      "bytes": 250276,
+      "manual_number": 16,
+      "dimensions_px": [
+        1476,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 16,
+        "printed_folio": 5,
+        "component": "reading",
+        "sections": [
+          "reading-s09"
+        ],
+        "targets": [
+          "reading-b007",
+          "reading-q053",
+          "reading-q054"
+        ],
+        "cross_page": "Third medium passage.",
+        "facebook_manual_image": "16.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/17.jpg",
+      "sha256": "5b6ae4efe8111f7e6c0e9ef6ad46ddc60b5a4eff91fe1c412c50efce7997a513",
+      "bytes": 229680,
+      "manual_number": 17,
+      "dimensions_px": [
+        1463,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 17,
+        "printed_folio": 6,
+        "component": "reading",
+        "sections": [
+          "reading-s09"
+        ],
+        "targets": [
+          "reading-b008",
+          "reading-q055",
+          "reading-q056"
+        ],
+        "cross_page": "Fourth medium passage.",
+        "facebook_manual_image": "17.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/18.jpg",
+      "sha256": "34dcda52c38f66aec9f7d949ff5b0516ccb05acf94e979cd2496d205f1e36506",
+      "bytes": 324427,
+      "manual_number": 18,
+      "dimensions_px": [
+        1463,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 18,
+        "printed_folio": 7,
+        "component": "reading",
+        "sections": [
+          "reading-s10"
+        ],
+        "targets": [
+          "reading-s10",
+          "reading-b009"
+        ],
+        "cross_page": "Q57–59 choices follow on p19.",
+        "facebook_manual_image": "18.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/19.jpg",
+      "sha256": "957519c543a2075f39ad7eb5777907eb3b14db5ef48a804ca18f0abf2c16afc0",
+      "bytes": 162533,
+      "manual_number": 19,
+      "dimensions_px": [
+        1471,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 19,
+        "printed_folio": 8,
+        "component": "reading",
+        "sections": [
+          "reading-s10"
+        ],
+        "targets": [
+          "reading-q057",
+          "reading-q058",
+          "reading-q059"
+        ],
+        "cross_page": "Questions for the p18 market-research passage.",
+        "facebook_manual_image": "19.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/20.jpg",
+      "sha256": "8b0374dace5907189d036a912753fc0bf1a5edf67f7525bcfcb035bf29554b38",
+      "bytes": 216058,
+      "manual_number": 20,
+      "dimensions_px": [
+        1470,
+        2048
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 20,
+        "printed_folio": 9,
+        "component": "reading",
+        "sections": [
+          "reading-s11"
+        ],
+        "targets": [
+          "reading-s11",
+          "reading-b010",
+          "reading-b011"
+        ],
+        "cross_page": "Two separate authors A and B; questions follow on p21.",
+        "facebook_manual_image": "20.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/21.jpg",
+      "sha256": "64d244e823b67acfb7ad3bf1e9c3fa5e53148800642fe01f541a384bf46a827c",
+      "bytes": 124851,
+      "manual_number": 21,
+      "dimensions_px": [
+        1440,
+        2001
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 21,
+        "printed_folio": 10,
+        "component": "reading",
+        "sections": [
+          "reading-s11"
+        ],
+        "targets": [
+          "reading-q060",
+          "reading-q061"
+        ],
+        "cross_page": "Questions for both p20 passages.",
+        "facebook_manual_image": "21.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/22.jpg",
+      "sha256": "8c4fb09491935ee36cb496fbf9d975fc0f427e3c1814361c52dd5c3bbc0282b0",
+      "bytes": 240234,
+      "manual_number": 22,
+      "dimensions_px": [
+        1433,
+        2006
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 22,
+        "printed_folio": 11,
+        "component": "reading",
+        "sections": [
+          "reading-s12"
+        ],
+        "targets": [
+          "reading-s12",
+          "reading-b012"
+        ],
+        "cross_page": "Long AI passage; options on p23.",
+        "facebook_manual_image": "22.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/23.jpg",
+      "sha256": "4ea7f9783546acbd644093d6cc56e1a073438f5bf8a3699a59743d40a6c38ad7",
+      "bytes": 143227,
+      "manual_number": 23,
+      "dimensions_px": [
+        1434,
+        2008
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 23,
+        "printed_folio": 12,
+        "component": "reading",
+        "sections": [
+          "reading-s12"
+        ],
+        "targets": [
+          "reading-q062",
+          "reading-q063",
+          "reading-q064"
+        ],
+        "cross_page": "Q62–64 answer the p22 passage.",
+        "facebook_manual_image": "23.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/24.jpg",
+      "sha256": "763cb0acfd00486aea3a1718e5451f98b4d225c127938179d48bc0c5052cc000",
+      "bytes": 148371,
+      "manual_number": 24,
+      "dimensions_px": [
+        1440,
+        2004
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 24,
+        "printed_folio": 13,
+        "component": "reading",
+        "sections": [
+          "reading-s13"
+        ],
+        "targets": [
+          "reading-s13",
+          "reading-q065",
+          "reading-q066"
+        ],
+        "cross_page": "Q65–66 refer forward to notice on p25.",
+        "facebook_manual_image": "24.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/25.jpg",
+      "sha256": "1de188450e84487cd36d0f9997ca545e94691b8233c515d6afab80701d643eec",
+      "bytes": 171530,
+      "manual_number": 25,
+      "dimensions_px": [
+        1440,
+        2004
+      ],
+      "role": "Watermarked written question page",
+      "mapping": {
+        "physical_page": 25,
+        "printed_folio": 14,
+        "component": "reading",
+        "sections": [
+          "reading-s13"
+        ],
+        "targets": [
+          "reading-b013"
+        ],
+        "cross_page": "Complete fee notice and table for both p24 questions.",
+        "facebook_manual_image": "25.jpg"
+      },
+      "lineage": "青橙研途. Same pagination, blocks, options, wraps, and characteristic errors as the Xianyu retype. Marking of question numbers and local mastheads differs."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/26_listening.jpg",
+      "sha256": "41cce05dde0510aa4c210ee0af12c8138d701f87998bfa2c9b6fa7589ef5ea1d",
+      "bytes": 194495,
+      "manual_number": 26,
+      "dimensions_px": [
+        1436,
+        2010
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 1,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/27_listening.jpg",
+      "sha256": "399f8d733f3b5756142f9130d08cbcb5cbab70bee3e64f38caaffae2eecccf61",
+      "bytes": 164196,
+      "manual_number": 27,
+      "dimensions_px": [
+        1433,
+        2006
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 2,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/28_listening.jpg",
+      "sha256": "8712632dd7213af54191b576a05b7d0f30933cee1d493915833de83f4dd1da69",
+      "bytes": 181694,
+      "manual_number": 28,
+      "dimensions_px": [
+        1440,
+        2016
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 4,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/29_listening.jpg",
+      "sha256": "7fe98a6581b851fea807e7c7944138939f4eb7b15845c80e45fc5fa157f185c0",
+      "bytes": 204237,
+      "manual_number": 29,
+      "dimensions_px": [
+        1434,
+        2008
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 3,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/30_listening.jpg",
+      "sha256": "56c90957e5749434bc9a0d1edb86337939040000b9a7e0997c7abb990053efc6",
+      "bytes": 197865,
+      "manual_number": 30,
+      "dimensions_px": [
+        1440,
+        2003
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 5,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/31_listening.jpg",
+      "sha256": "841de4e708cbf35846d47badbf79460c883128a1dabdbeb0ca8ef296133fa771",
+      "bytes": 198031,
+      "manual_number": 31,
+      "dimensions_px": [
+        1440,
+        2002
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 7,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/32_listening.jpg",
+      "sha256": "41c94671ba1372b871ca6967fb94d973ccd3fe7ce01cf0414fd5ddd1fdb40e5d",
+      "bytes": 192762,
+      "manual_number": 32,
+      "dimensions_px": [
+        1440,
+        2007
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 9,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/33_listening.jpg",
+      "sha256": "716005fa90c524718d096e932678eebd0e481ae235c54515f804204536a726ce",
+      "bytes": 161455,
+      "manual_number": 33,
+      "dimensions_px": [
+        1435,
+        2009
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 10,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/34_listening.jpg",
+      "sha256": "225ff633f0e8b67225856dfc25876cfd407ae608f3ffe70831851a854391d288",
+      "bytes": 210661,
+      "manual_number": 34,
+      "dimensions_px": [
+        1440,
+        2001
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 8,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/35_listening.jpg",
+      "sha256": "f0f0fb5888b6a9acccd3c86098e6693d601cfe8d7822908c201fd9d7c73f1726",
+      "bytes": 154297,
+      "manual_number": 35,
+      "dimensions_px": [
+        1440,
+        2004
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 11,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/36_listening.jpg",
+      "sha256": "b3cae47769a317fb8fb3b2cd58a9eac1f03929f4e165f5fe482f753ebdca0913",
+      "bytes": 201371,
+      "manual_number": 36,
+      "dimensions_px": [
+        1433,
+        2006
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 13,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/37_listening.jpg",
+      "sha256": "1911c6b6ba7010aa72440b218e20820793f6facda9e3a26ae42b1412b0b1eeab",
+      "bytes": 145098,
+      "manual_number": 37,
+      "dimensions_px": [
+        1440,
+        1994
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 12,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/facebook download/N1/38_listening.jpg",
+      "sha256": "ad310e99d093262e217d080bf987520e7e4bfb845695c46c0798f85f97be59ca",
+      "bytes": 182882,
+      "manual_number": 38,
+      "dimensions_px": [
+        1440,
+        2009
+      ],
+      "role": "Listening transcript; inventoried, excluded from written audit.",
+      "printed_folio": 14,
+      "mapping": "No written content."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月N1听力.mp3",
+      "sha256": "6ce358a1c94ef7454e1c3c8fa986a2c90dc563fea27143d1df71c63582eea2e7",
+      "bytes": 57601330,
+      "role": "Listening only; inventoried and excluded.",
+      "locator": "Member title and opening title / contents; no written question recovery."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月N1听力题目.pdf",
+      "sha256": "46eeb1f51829be3127c4b56ab2b48cc6f4c4f7b0f2b7e98d60152f2ac1d45635",
+      "bytes": 576454,
+      "physical_pages": 9,
+      "role": "Listening only; inventoried and excluded.",
+      "locator": "Member title and opening title / contents; no written question recovery."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月N1真题答案与详解.docx",
+      "sha256": "5132645f6793cf073099584823da35ff1446f067aa98744f97d26d1e40d9c123",
+      "bytes": 37087,
+      "role": "Companion answer explanations",
+      "locator": "第1题 through 第66题 in the written sequence; listening starts after the written explanations.",
+      "lineage": "Reuses the retype question presentation, e.g. Q31. Item comments inform intended meaning, without supplying proof of print."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月N1答案.docx",
+      "sha256": "c34eb9a2d0e617b27c1875395a95e1320711f7da9bc4dad41002d341884584e1",
+      "bytes": 10648,
+      "role": "Companion short key",
+      "locator": "問題1 through 問題13 before 听力; same question sequence as the selected member."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "bytes": 1656572,
+      "physical_pages": 25,
+      "role": "Selected question principal (unapproved retype)",
+      "page_map": [
+        {
+          "physical_page": 1,
+          "printed_folio": null,
+          "component": "cover",
+          "sections": [],
+          "targets": [],
+          "cross_page": "",
+          "facebook_manual_image": null
+        },
+        {
+          "physical_page": 2,
+          "printed_folio": 1,
+          "component": "vocabulary",
+          "sections": [
+            "vocab-s01"
+          ],
+          "targets": [
+            "vocab-s01",
+            "vocab-q001",
+            "vocab-q002",
+            "vocab-q003",
+            "vocab-q004",
+            "vocab-q005",
+            "vocab-q006"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "2.jpg"
+        },
+        {
+          "physical_page": 3,
+          "printed_folio": 2,
+          "component": "vocabulary",
+          "sections": [
+            "vocab-s02"
+          ],
+          "targets": [
+            "vocab-s02",
+            "vocab-q007",
+            "vocab-q008",
+            "vocab-q009",
+            "vocab-q010",
+            "vocab-q011",
+            "vocab-q012",
+            "vocab-q013"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "3.jpg"
+        },
+        {
+          "physical_page": 4,
+          "printed_folio": 3,
+          "component": "vocabulary",
+          "sections": [
+            "vocab-s03"
+          ],
+          "targets": [
+            "vocab-s03",
+            "vocab-q014",
+            "vocab-q015",
+            "vocab-q016",
+            "vocab-q017",
+            "vocab-q018",
+            "vocab-q019"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "4.jpg"
+        },
+        {
+          "physical_page": 5,
+          "printed_folio": 4,
+          "component": "vocabulary",
+          "sections": [
+            "vocab-s04"
+          ],
+          "targets": [
+            "vocab-s04",
+            "vocab-q020",
+            "vocab-q021",
+            "vocab-q022",
+            "vocab-q023"
+          ],
+          "cross_page": "Usage continues on p6.",
+          "facebook_manual_image": "5.jpg"
+        },
+        {
+          "physical_page": 6,
+          "printed_folio": 5,
+          "component": "vocabulary",
+          "sections": [
+            "vocab-s04"
+          ],
+          "targets": [
+            "vocab-q024",
+            "vocab-q025"
+          ],
+          "cross_page": "Q24–25 continue 問題4 from p5.",
+          "facebook_manual_image": "6.jpg"
+        },
+        {
+          "physical_page": 7,
+          "printed_folio": 6,
+          "component": "grammar",
+          "sections": [
+            "vocab-s05"
+          ],
+          "targets": [
+            "vocab-s05",
+            "vocab-q026",
+            "vocab-q027",
+            "vocab-q028",
+            "vocab-q029",
+            "vocab-q030"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "7.jpg"
+        },
+        {
+          "physical_page": 8,
+          "printed_folio": 7,
+          "component": "grammar",
+          "sections": [
+            "vocab-s05"
+          ],
+          "targets": [
+            "vocab-q031",
+            "vocab-q032",
+            "vocab-q033",
+            "vocab-q034",
+            "vocab-q035"
+          ],
+          "cross_page": "Q31–35 continue 問題5 from p7.",
+          "facebook_manual_image": "8.jpg"
+        },
+        {
+          "physical_page": 9,
+          "printed_folio": 8,
+          "component": "grammar",
+          "sections": [
+            "vocab-s06"
+          ],
+          "targets": [
+            "vocab-s06",
+            "vocab-q036",
+            "vocab-q037",
+            "vocab-q038",
+            "vocab-q039",
+            "vocab-q040"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "9.jpg"
+        },
+        {
+          "physical_page": 10,
+          "printed_folio": 9,
+          "component": "grammar",
+          "sections": [
+            "vocab-s07"
+          ],
+          "targets": [
+            "vocab-s07",
+            "vocab-b001"
+          ],
+          "cross_page": "Cloze prose and four boxed numbers, options follow on p11.",
+          "facebook_manual_image": "10.jpg"
+        },
+        {
+          "physical_page": 11,
+          "printed_folio": 10,
+          "component": "grammar",
+          "sections": [
+            "vocab-s07"
+          ],
+          "targets": [
+            "vocab-q041",
+            "vocab-q042",
+            "vocab-q043",
+            "vocab-q044"
+          ],
+          "cross_page": "Q41–44 choices for the passage on p10.",
+          "facebook_manual_image": "11.jpg"
+        },
+        {
+          "physical_page": 12,
+          "printed_folio": 1,
+          "component": "reading",
+          "sections": [
+            "reading-s08"
+          ],
+          "targets": [
+            "reading-s08",
+            "reading-b001",
+            "reading-q045",
+            "reading-b002",
+            "reading-q046"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "12.jpg"
+        },
+        {
+          "physical_page": 13,
+          "printed_folio": 2,
+          "component": "reading",
+          "sections": [
+            "reading-s08"
+          ],
+          "targets": [
+            "reading-b003",
+            "reading-q047",
+            "reading-b004",
+            "reading-q048"
+          ],
+          "cross_page": "Short readings 3 and 4 continue 問題8.",
+          "facebook_manual_image": "13.jpg"
+        },
+        {
+          "physical_page": 14,
+          "printed_folio": 3,
+          "component": "reading",
+          "sections": [
+            "reading-s09"
+          ],
+          "targets": [
+            "reading-s09",
+            "reading-b005",
+            "reading-q049",
+            "reading-q050"
+          ],
+          "cross_page": "",
+          "facebook_manual_image": "14.jpg"
+        },
+        {
+          "physical_page": 15,
+          "printed_folio": 4,
+          "component": "reading",
+          "sections": [
+            "reading-s09"
+          ],
+          "targets": [
+            "reading-b006",
+            "reading-q051",
+            "reading-q052"
+          ],
+          "cross_page": "Second medium passage.",
+          "facebook_manual_image": "15.jpg"
+        },
+        {
+          "physical_page": 16,
+          "printed_folio": 5,
+          "component": "reading",
+          "sections": [
+            "reading-s09"
+          ],
+          "targets": [
+            "reading-b007",
+            "reading-q053",
+            "reading-q054"
+          ],
+          "cross_page": "Third medium passage.",
+          "facebook_manual_image": "16.jpg"
+        },
+        {
+          "physical_page": 17,
+          "printed_folio": 6,
+          "component": "reading",
+          "sections": [
+            "reading-s09"
+          ],
+          "targets": [
+            "reading-b008",
+            "reading-q055",
+            "reading-q056"
+          ],
+          "cross_page": "Fourth medium passage.",
+          "facebook_manual_image": "17.jpg"
+        },
+        {
+          "physical_page": 18,
+          "printed_folio": 7,
+          "component": "reading",
+          "sections": [
+            "reading-s10"
+          ],
+          "targets": [
+            "reading-s10",
+            "reading-b009"
+          ],
+          "cross_page": "Q57–59 choices follow on p19.",
+          "facebook_manual_image": "18.jpg"
+        },
+        {
+          "physical_page": 19,
+          "printed_folio": 8,
+          "component": "reading",
+          "sections": [
+            "reading-s10"
+          ],
+          "targets": [
+            "reading-q057",
+            "reading-q058",
+            "reading-q059"
+          ],
+          "cross_page": "Questions for the p18 market-research passage.",
+          "facebook_manual_image": "19.jpg"
+        },
+        {
+          "physical_page": 20,
+          "printed_folio": 9,
+          "component": "reading",
+          "sections": [
+            "reading-s11"
+          ],
+          "targets": [
+            "reading-s11",
+            "reading-b010",
+            "reading-b011"
+          ],
+          "cross_page": "Two separate authors A and B; questions follow on p21.",
+          "facebook_manual_image": "20.jpg"
+        },
+        {
+          "physical_page": 21,
+          "printed_folio": 10,
+          "component": "reading",
+          "sections": [
+            "reading-s11"
+          ],
+          "targets": [
+            "reading-q060",
+            "reading-q061"
+          ],
+          "cross_page": "Questions for both p20 passages.",
+          "facebook_manual_image": "21.jpg"
+        },
+        {
+          "physical_page": 22,
+          "printed_folio": 11,
+          "component": "reading",
+          "sections": [
+            "reading-s12"
+          ],
+          "targets": [
+            "reading-s12",
+            "reading-b012"
+          ],
+          "cross_page": "Long AI passage; options on p23.",
+          "facebook_manual_image": "22.jpg"
+        },
+        {
+          "physical_page": 23,
+          "printed_folio": 12,
+          "component": "reading",
+          "sections": [
+            "reading-s12"
+          ],
+          "targets": [
+            "reading-q062",
+            "reading-q063",
+            "reading-q064"
+          ],
+          "cross_page": "Q62–64 answer the p22 passage.",
+          "facebook_manual_image": "23.jpg"
+        },
+        {
+          "physical_page": 24,
+          "printed_folio": 13,
+          "component": "reading",
+          "sections": [
+            "reading-s13"
+          ],
+          "targets": [
+            "reading-s13",
+            "reading-q065",
+            "reading-q066"
+          ],
+          "cross_page": "Q65–66 refer forward to notice on p25.",
+          "facebook_manual_image": "24.jpg"
+        },
+        {
+          "physical_page": 25,
+          "printed_folio": 14,
+          "component": "reading",
+          "sections": [
+            "reading-s13"
+          ],
+          "targets": [
+            "reading-b013"
+          ],
+          "cross_page": "Complete fee notice and table for both p24 questions.",
+          "facebook_manual_image": "25.jpg"
+        }
+      ],
+      "identity": "N1, 2026-2, 110 minutes. 25 physical pages. Cover has corrupt English and claims 33 pages."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/N1听力原文2026.12.docx",
+      "sha256": "bfd8a468a6c1d2235b2c248eef24fc98f4f265a279f0343451da83f27f138c38",
+      "bytes": 26220,
+      "role": "Listening only; inventoried and excluded.",
+      "locator": "Member title and opening title / contents; no written question recovery."
+    },
+    {
+      "path": "src/2026_12/xianyu download/2026年12月N1/N1听力原文2026年12月.pdf",
+      "sha256": "5428de6531f6a61a0966f18237a95420c09c9d1b6c6d37684f8722c62eecee3b",
+      "bytes": 239433,
+      "physical_pages": 10,
+      "role": "Listening only; inventoried and excluded.",
+      "locator": "Member title and opening title / contents; no written question recovery."
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://gokakuya.com/en/exams/n1-2026-12",
+      "snapshot_url": "https://gokakuya.com/api/v1/exams/e6eab051-cae5-42ee-a368-2dab72302813/v2/snapshot.json",
+      "snapshot_sha256": "4ff2ab7233973c272605913e07a90bc54d7debb7e93689188848a7082bee18cc",
+      "title": "Gokakuya N1 December guest practice",
+      "retrieved": "2026-12-10",
+      "coverage": "Written questions 1–66, four alternatives each, cloze, short/medium/long/paired passages and final notice. Question numbers and group IDs in the per-item table below.",
+      "ancestry": "Shared reconstruction. Matching exceptional errors, wording, sequence and final schedule ①②③⑤. Some corrected word forms. Blanket teaching furigana. No source-rubi authority."
+    },
+    {
+      "url": "https://gokakuya.com/ja/jlpt-n1-december-2026-answers",
+      "title": "Gokakuya N1 answer article, other order",
+      "locator": "Written sections, 問1–66; match by answer text. Q32 (our Q31), Q48 (our Q47), Q57–59 (our AI block), Q62–64 (our market research), Q65–66 (notice).",
+      "ancestry": "A separate presentation within the same website; unknown common recollection sources."
+    },
+    {
+      "url": "https://gogakueducation.com/2026/12/07/jlpt-n1-december-2026-full-answer-key-all-sections-detailed-review/",
+      "title": "Gogaku Education, December N1 version B",
+      "locator": "Written sections and answer grid, especially 文の組み立て Q39",
+      "ancestry": "Reconstructed answer commentary; content overlaps other coaching sources."
+    },
+    {
+      "url": "https://harujlpt.com/en/jlpt-answers/2026-12/n1",
+      "title": "Haru JLPT N1 answers",
+      "locator": "December 2026 written answer rows, including alternate STAR order",
+      "ancestry": "Carries answer reconstructions. Match actual answer words and not the question position alone."
+    },
+    {
+      "url": "https://unojapano.com/question-papers-jlpt-n1-12-2026/",
+      "title": "UNO, Question Papers – JLPT N1 12/2026",
+      "locator": "Reconstruction disclosure and five editorial preview images",
+      "observations": [
+        {
+          "url": "https://unojapano.com/storage/2026/12/image-14.png",
+          "scope": "Separate private-practice reading cover, dated 2026–12, 55 minutes and 14 reading pages; explicitly labelled unofficial."
+        },
+        {
+          "url": "https://unojapano.com/storage/2026/12/Question-papers-N1-12-2026-1.jpg",
+          "scope": "Vocab Q1–6. 青橙研途 marks and same positions as Facebook 2.jpg."
+        },
+        {
+          "url": "https://unojapano.com/storage/2026/12/Question-papers-N1-12-2026-2.jpg",
+          "scope": "Notice, reading folio 14. Same 青橙研途 marks, time labels, fees and application text as Facebook 25.jpg."
+        },
+        {
+          "url": "https://unojapano.com/storage/2026/12/Question-papers-N1-12-2026-3.jpg",
+          "scope": "Listening transcript opening; outside written scope."
+        },
+        {
+          "url": "https://unojapano.com/storage/2026/12/Question-papers-N1-12-2026.jpg",
+          "scope": "Listening transcript final page; outside written scope."
+        }
+      ],
+      "ancestry": "Direct same-layout witnesses to Facebook 2.jpg and 25.jpg. Public Telegram preview https://t.me/s/jlptn1global contains listening posts."
+    },
+    {
+      "url": "https://www.clearnotebooks.com/zh-TW/questions/1860132",
+      "title": "Pre-exam textbook page on variation, hosted by Clearnote",
+      "locator": "Image/text beginning 生命の継続を可能とした戦略の本質は, Q47 source paragraph.",
+      "ancestry": "Predates the sitting. Content witness to the author passage only."
+    },
+    {
+      "url": "https://www.towada.or.jp/frontier/2016/2802.pdf#page=6",
+      "title": "渡辺和博, その調査のやり方で大丈夫ですか？, FRONTIER February 2016",
+      "locator": "Physical and printed page 6, 第21回, left and right columns, Q57–59.",
+      "ancestry": "Author publication predating the exam. Decisive on conflated propositions, insufficient to determine all exam excerpt adaptations."
+    },
+    {
+      "url": "https://bookvinegar.jp/20208/",
+      "title": "Bookvinegar, キレイゴトぬきの農業論",
+      "locator": "小規模農家 section, paragraph beginning 生鮮野菜の味に, Q51–52.",
+      "ancestry": "Older book summary with matching argument. It omits the disputed high-temperature verb."
+    }
+  ],
+  "source_ruby": "audit_work/source_ruby_inspection_N1_12_2026.json",
+  "underlying_evidence": "OCR, text-layer, public guest JSON and the Facebook versions of the same retypes were aligned and counted as related witnesses.",
+  "question_comparison": "audit_work/item_review_N1_12_2026.json"
+}

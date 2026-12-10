@@ -3,6 +3,20 @@ import re
 from render_scope import ENTRIES
 from model import ROOT, file_hash
 
+
+def has_boxed_heading_label(unit, heading, binding):
+    """Verify an observed frame around the section number and its label."""
+    if binding is None:
+        return False
+    from model import Projection, digest
+    if binding['content_sha256'] != digest(heading):
+        raise ValueError('Stale boxed section heading')
+    label = re.match(r'^\s*((?:問題|もんだい)\s*[0-9０-９]+)', Projection(heading).text)
+    if not label or label[1] != binding['label']:
+        raise ValueError('Boxed section label differs from the heading')
+    source_binding(unit, binding['evidence'])
+    return True
+
 def source_binding(unit, evidence):
     if evidence.get('kind') == 'current_semantic_role_v2':
         from canonical_presentation import verify

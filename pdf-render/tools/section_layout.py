@@ -106,7 +106,7 @@ def render_section(conv,node,context,style):
     weight=line['rule_after_pt']
     if isinstance(weight,bool) or not isinstance(weight,(int,float)) or not .1<=weight<=2:
      raise ValueError('Invalid exact document-line rule')
-    ending=r'\par\nobreak\hrule height '+str(weight)+r'pt\relax\nobreak '+ending
+    ending=r'\NoticeHeadingRule{'+str(weight)+'pt}{'+str(line.get('after_pt',0))+'pt}'
     conv.features.append({'kind':'observed_section_line_rule','text':plain,'width_pt':weight})
    parts.append(r'\par\addvspace{'+str(line.get('before_pt',0))+r'pt}{'+rhythm+align+r'\noindent '+indent+body+r'\par}'+ending)
   elif isinstance(child,Tag) and child.name in ['h1','h2','h3','h4'] and style.get('title_placement')!='preserve':

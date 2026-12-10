@@ -213,7 +213,8 @@ def present(soup,source,style,m):
         if title.get('shape')=='arch':
             text=expected.strip()
             if len(raws)!=1 or '<ruby' in raws[0] or not 3<=len(text)<=30:raise ValueError('Invalid arched title')
-            line=heading.find('div');line.clear();add_style(line,padding_top=pt(title['arch_rise_pt']))
+            line=heading.find('div');line.clear();add_class(line,'notice-arch')
+            add_style(line,padding_top=pt(title['arch_rise_pt']))
             for i,ch in enumerate(text):
                 t=2*i/(len(text)-1)-1;glyph=soup.new_tag('span');glyph.string=ch
                 angle=t*title['arch_sweep_degrees']/2
@@ -289,7 +290,10 @@ def present(soup,source,style,m):
                 if title_node is None or Projection({'html':str(title_node)}).text.strip().splitlines()[0]!=title_text:raise ValueError('Inset title must start with its exact bound heading')
                 size=panels['title_font_pt']
                 add_style(title_node,font_size=f'calc(var(--glyph-point) * {size})',line_height=f'calc(var(--point) * {size*1.5:g} * var(--line-preset) * var(--line-adjust))',text_align=panels.get('title_align','center'),margin_bottom=gap(4))
-                if 'title_rule_pt' in panels:add_style(title_node,border_bottom=f'{pt(panels["title_rule_pt"])} solid currentColor')
+                if 'title_rule_pt' in panels:
+                    add_class(title_node,'notice-heading-rule')
+                    add_style(title_node,border_bottom=f'{pt(panels["title_rule_pt"])} solid currentColor',
+                              padding_bottom=pt(.5),margin_bottom=f'calc({gap(4)} - {pt(.5)})')
             for binding in panels.get('line_styles',[[] for _ in selected])[panel_index]:
                 line_style(soup,select_line(panel,binding['text']),binding)
     if style.get('colon_fields'):

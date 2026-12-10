@@ -1673,6 +1673,28 @@
             "occurrences": 1
           }
         ]
+      },
+      "reading-b004": {
+        "content_sha256": "d57be9af0c6f154d5decea489a33b16c049baeab9acdae529dbefed92d18a7f2",
+        "evidence": {
+          "kind": "current_semantic_role_v2",
+          "state": "inferred",
+          "historical_claim": false,
+          "role": "current_text_roles",
+          "item_id": "reading-b004",
+          "field": "/content",
+          "canonical": {
+            "path": "editorial-json/N1/N1_07_2021/editorial_N1_07_2021.json"
+          },
+          "value_sha256": "d57be9af0c6f154d5decea489a33b16c049baeab9acdae529dbefed92d18a7f2",
+          "reason": "The editorial retains a standalone source credit omitted from the principal. Apply the edition’s citation alignment."
+        },
+        "paragraphs": [
+          {
+            "text": "（御代川貴久夫・関啓子『環境教育を学ぶ人のために』による）",
+            "role": "citation"
+          }
+        ]
       }
     }
   },

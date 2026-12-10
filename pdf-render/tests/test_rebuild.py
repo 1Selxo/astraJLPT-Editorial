@@ -16,6 +16,25 @@ UNITS=('N3_07_2025','N3_12_2023','N3_12_2024','N3_12_2025',
        'N4_12_2025','N5_07_2025','N5_12_2025')
 
 class ScopedRebuild(unittest.TestCase):
+    def test_review_links_require_the_complete_published_image(self):
+        import base64,hashlib
+        from review_ui import link_evidence_images
+        data=bytes(range(128))
+        literal='data:image/png;base64,'+base64.b64encode(data).decode()
+        digest=hashlib.sha256(data).hexdigest()
+        with tempfile.TemporaryDirectory() as folder:
+            directory=Path(folder);path=directory/(digest[:20]+'.png')
+            text='&lt;img src=&quot;'+literal+'&quot;&gt;'
+            self.assertEqual(link_evidence_images(text,directory),text)
+            path.write_bytes(data[:-1])
+            self.assertEqual(link_evidence_images(text,directory),text)
+            path.write_bytes(data)
+            expected=f'<a href="../assets/illustrations/{path.name}">image SHA-256 {digest}</a>'
+            self.assertEqual(link_evidence_images(text,directory),text.replace(literal,expected))
+            self.assertEqual(link_evidence_images(literal.replace('image/png','image/jpeg'),directory),expected)
+            for invalid in (literal[:-16],literal+'%bad',literal+'A'):
+                self.assertEqual(link_evidence_images(invalid,directory),invalid)
+
     def test_review_evidence_keeps_its_own_labels_and_links(self):
         from review_ui import registers
         row={'case_id':'test','status':'unresolved','rationale':'Conflicting witnesses','field':'stem',

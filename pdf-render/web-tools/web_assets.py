@@ -24,7 +24,7 @@ def version_resources(markup, site=SITE):
         name=match[2];path=Path(site)/name
         digest=hashlib.sha256(path.read_bytes()).hexdigest()[:12]
         return match[1]+name+'?v='+digest+'"'
-    return re.sub(r'((?:href|src)="(?:\.\./)*)(assets/(?:[^"?#]+\.(?:css|js)|(?:boar|favicon)\.png))(?:\?v=[0-9a-fA-F]+)?"',version,markup)
+    return re.sub(r'(\b(?:data-src|href|src)="(?:\.\./)*)(assets/(?:[^"?#]+\.(?:css|js)|(?:boar|favicon)\.png))(?:\?v=[0-9a-fA-F]+)?"',version,markup)
 
 
 def local_resource(page, url):
@@ -154,7 +154,7 @@ def assert_embedded_resources(markup):
     """Reject unresolved rendering dependencies; ordinary navigation stays external."""
     for entry in _Tags(markup).tags:
         tag, attrs = entry['tag'], entry['attrs']
-        keys = {'script':('src',),'img':('src','srcset'),'image':('href','xlink:href'),
+        keys = {'script':('src','data-src'),'img':('src','srcset'),'image':('href','xlink:href'),
                 'source':('src','srcset'),'video':('src','poster'),'audio':('src',),
                 'iframe':('src',),'embed':('src',),'object':('data',)}.get(tag, ())
         if tag == 'link' and set(attrs.get('rel','').lower().split()) & {'stylesheet','icon'}:
@@ -200,6 +200,14 @@ def inline_resources(markup, page):
                 return 'url("' + data_uri(local_resource(path, url)) + '")'
             retained = _attributes(attrs, {'href','rel','integrity','crossorigin','referrerpolicy','fetchpriority'})
             changes.append((start, end, '<style'+retained+'>'+CSS_URL.sub(embed_url, css)+'</style>'))
+        elif tag == 'script' and attrs.get('id') == 'rubi-startup' and 'data-src' in attrs:
+            from question_data import embedded_export
+            path = local_resource(page, attrs['data-src'])
+            payload = embedded_export(path.read_text(encoding='utf-8'))
+            version = html.escape(attrs['data-version'],quote=True)
+            embedded = f'<script id="llm-data" type="application/json" data-version="{version}">'+payload+'</script>'
+            retained = _attributes(attrs, {'data-src','data-version'})
+            changes.append((start, end, embedded+'<script'+retained+'>'))
         elif tag == 'script' and 'src' in attrs:
             path = local_resource(page, attrs['src'])
             if 'async' in attrs or attrs.get('type','').lower() == 'module':

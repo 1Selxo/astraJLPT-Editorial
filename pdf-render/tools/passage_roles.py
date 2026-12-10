@@ -153,11 +153,13 @@ def keep_with_previous_tex(conv, value, tex, binding):
 
 def restore_note_links(before, after, anchors):
     """Wrap exact spans; generated marker text comes only from an existing definition."""
-    p=Projection(before);definitions=Projection(after).text;replacements=[]
+    from note_definitions import MARKER,number_id,terms_in_confirmed_cluster
+    p=Projection(before);definitions=terms_in_confirmed_cluster(Projection(after).text);replacements=[]
     for a in anchors:
         start,end=a['term_start'],a['term_end'];term=a['term'];label=a['label']
         if not 0<=start<end<=len(p.text)or p.text[start:end]!=term:raise ValueError('Stale restored note term')
-        if len(re.findall(re.escape(label)+r'\s*'+re.escape(a['definition_term'])+r'\s*[:：]',definitions))!=1:
+        marker=MARKER.fullmatch(label)
+        if not marker or definitions.get(number_id(marker[1]))!=a['definition_term']:
             raise ValueError('Restored note link must name one existing definition')
         if any(r['start']<start<r['end']or r['start']<end<r['end']for r in p.ruby):raise ValueError('Restored note link splits ruby')
         if not p.mapping[start]or not p.mapping[end-1]:raise ValueError('Unmapped restored note term')

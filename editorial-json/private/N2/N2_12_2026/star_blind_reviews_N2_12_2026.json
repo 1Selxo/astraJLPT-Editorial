@@ -1,0 +1,111 @@
+{
+  "reviewers": [
+    "dec26-blind-reader-one",
+    "dec26-blind-reader-two"
+  ],
+  "stage": "initial",
+  "method": "independent_linguistic_review",
+  "conditions": "Each reviewer received only the complete stem and four source-ordered option texts in a separate context, without ★ position, keys, source explanations, web evidence or the other reviewer’s result. Both supplied the same first-choice order.",
+  "items": {
+    "N2-43": {
+      "orders": [
+        [
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          2,
+          4,
+          1
+        ]
+      ],
+      "basis": [
+        "「息子が小さかった」が「ころ」を修飾する。「よく～たものだ」は昔の習慣を振り返る表現で、「が」を挟んで「今では」の状況と対比する。",
+        "息子が小さかったころは establishes when the family often went out. 今では introduces the present-day comparison. An alternative 2,3,4,1 makes 息子が the subject of 出かけた. The preferred order makes explicit whose childhood the speaker recalls."
+      ]
+    },
+    "N2-44": {
+      "orders": [
+        [
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          2
+        ]
+      ],
+      "basis": [
+        "「指導するにあたり」が場面を定める。「最も大切にしていることは」で主題を示し、「一人一人の個性に合わせた」が後続の「指導」を修飾する。",
+        "指導するにあたり sets the context. 最も大切にしていることは introduces the speaker’s principle, and 個性に合わせた modifies 指導."
+      ]
+    },
+    "N2-45": {
+      "orders": [
+        [
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ]
+      ],
+      "basis": [
+        "「誰にでもわかるように」が説明の仕方を示す。「説明することも」を受ける述部は「我々専門家の重要な役割の一つだ」。",
+        "誰にでもわかるように modifies 説明する. The speaker identifies explaining philosophy clearly as 我々専門家の重要な役割の一つ."
+      ]
+    },
+    "N2-46": {
+      "orders": [
+        [
+          4,
+          1,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3,
+          2
+        ]
+      ],
+      "basis": [
+        "「いくら～ても」は譲歩を表す。「その良さ」が「伝わる」の主語で、「相手に伝わらなければ」が「意味がない」の条件になる。",
+        "いくら企画やアイデアが優れていても sets up the concession. その良さ refers back to the merits that the presentation must communicate."
+      ]
+    },
+    "N2-47": {
+      "orders": [
+        [
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          1,
+          2
+        ]
+      ],
+      "basis": [
+        "「生活する場所というより」で別の捉え方を導く。「大学の研究室のような」が「感じ」を修飾し、「感じがする」までが後続の「部屋」を修飾する。",
+        "生活する場所というより introduces the comparison. 大学の研究室のような感じがする describes the room."
+      ]
+    }
+  }
+}

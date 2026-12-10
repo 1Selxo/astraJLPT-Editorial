@@ -77,6 +77,11 @@ def installed_profile(model,site):
     target='assets/fonts-'+hashlib.sha256(signature.encode()).hexdigest()[:16]+'.css'
     rules=[font_face(name,font,site) for name,font in bindings.items()]
     rules.append(font_face('Roboto Mono',installed_asset('assets/fonts/RobotoMono-Regular.woff',site),site))
+    from reader_font_extensions import extension_rules
+    extensions=extension_rules(model,site,source_bindings)
+    if extensions:
+        rules.extend(extensions)
+        target='assets/fonts-'+hashlib.sha256(('\n'.join(rules)).encode()).hexdigest()[:16]+'.css'
     data='\n'.join(rules).encode('utf-8')
     # Preserve the installed order of distinct @font-face rules. Historical
     # workbook profiles used a different role insertion order; reordering those

@@ -1,0 +1,1220 @@
+{
+  "unit": "N1_12_2026",
+  "date": "2026-12-10",
+  "editorial_schema": "4.1.0",
+  "components": {
+    "vocabulary": 25,
+    "grammar": 19,
+    "reading": 22
+  },
+  "section_question_counts": [
+    6,
+    7,
+    6,
+    6,
+    10,
+    5,
+    4,
+    4,
+    8,
+    3,
+    2,
+    3,
+    2
+  ],
+  "scored_items": 66,
+  "supporting_blocks": 14,
+  "options_checked": 264,
+  "verified_star_items": 5,
+  "rubi": {
+    "kanji": 4631,
+    "source_groups": 0,
+    "source_covered_kanji": 0,
+    "additional_allowance": 69,
+    "added_groups": 38,
+    "added_covered_kanji": 66,
+    "unused_allowance": 3
+  },
+  "source_and_editorial_inputs": [
+    {
+      "path": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+      "bytes": 125176,
+      "sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56"
+    },
+    {
+      "path": "editorial-json/N1/N1_12_2026/ruby_N1_12_2026.json",
+      "bytes": 32131,
+      "sha256": "772494c0dd83db54de9e4018a0eb74812c6b20c6695f2d3d2d9b9245d7e5c082"
+    },
+    {
+      "path": "editorial-json/N1/N1_12_2026/unresolved_cases_N1_12_2026.jsonl",
+      "bytes": 74826,
+      "sha256": "b02c233d57fed26c4466741574ccb46ed04d12837c8628dfec824255da6b138e"
+    },
+    {
+      "path": "editorial-json/N1/N1_12_2026/principal_differences_N1_12_2026.jsonl",
+      "bytes": 45414,
+      "sha256": "55910261c3999270006c4a14e79f9385c56f6200fbb986d539f3f8bab765f94d"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/fixlog_N1_12_2026.jsonl",
+      "bytes": 198978,
+      "sha256": "929b9b931fce31dadaf3be6a082981a7ad2a9166a0b1a1d94b05e77602f31f08"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/audit_work/principal_baseline_N1_12_2026.json",
+      "bytes": 68814,
+      "sha256": "54b9054622cce223e3e96dee1cca37ff4fb7fc221d2182c33787dff04e02ab22"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/rubi_review_N1_12_2026.json",
+      "bytes": 40824,
+      "sha256": "66069724bd9af5ea3da00482a2c764aeeddcc283080ae389384e7618ccda1ef1"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/rubi_coverage_N1_12_2026.json",
+      "bytes": 7887,
+      "sha256": "23a8e728224c87de738f119317b5be6ba476349a84df8d57297a5a855b5b0bef"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/index_N1_12_2026.json",
+      "bytes": 46833,
+      "sha256": "ebc95e9c7b587dad9a470a24f6a748695f6555ef2b4b54cfa13c7be1e9b9c97c"
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/audit_work/cover_transcription_N1_12_2026.json",
+      "bytes": 1711,
+      "sha256": "f46ddfc8bd744a755821ee3dfc42bc2afc5bde5081c157ea6997e21183188c2b"
+    }
+  ],
+  "installed_outputs": [
+    {
+      "path": "astraJLPT/papers/N1_12_2026.html",
+      "bytes": 348914,
+      "sha256": "30f97f12bbd4f7e54177c8b655ed7e7b8bd51f88d97ec7ca6c3ac1682fb702bc"
+    },
+    {
+      "path": "astraJLPT/reviews/N1_12_2026.html",
+      "bytes": 266910,
+      "sha256": "dbe7984bbf5b89254051eadbb1c48c09accde952913146e60007c398926c9039"
+    },
+    {
+      "path": "astraJLPT/assets/questions/N1_12_2026.js",
+      "bytes": 55094,
+      "sha256": "202529516e51ae7a4af48e3e8c3cdfb091c90af7bd7f0a26ad6fb8a040cf97da"
+    },
+    {
+      "path": "astraJLPT/assets/principals/N1_12_2026.pdf",
+      "bytes": 1656572,
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7"
+    },
+    {
+      "path": "ai-ready-json/astraJLPT_N1.json",
+      "bytes": 6867992,
+      "sha256": "247751df9f3732c6fe47aeebe22bbda01073f3edde5e703a4c3af29ed762d631"
+    }
+  ],
+  "installed_pdfs": {
+    "regular": {
+      "path": "astraJLPT/assets/pdfs/N1_12_2026.pdf",
+      "sha256": "2ed8ebab5d0bc083d1f933e709516395db29d4364918d2fe4f540536a1703237",
+      "bytes": 970417,
+      "physical_pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "extracted_text_within_media_box_on_every_page": true,
+      "raster_measurements_100_dpi": [
+        {
+          "physical_page": 1,
+          "nonspace_glyphs": 609,
+          "body_ink_bounds": [
+            64,
+            18,
+            783,
+            1087
+          ]
+        },
+        {
+          "physical_page": 2,
+          "nonspace_glyphs": 309,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 3,
+          "nonspace_glyphs": 378,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 4,
+          "nonspace_glyphs": 295,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 5,
+          "nonspace_glyphs": 503,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 6,
+          "nonspace_glyphs": 253,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 7,
+          "nonspace_glyphs": 523,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 8,
+          "nonspace_glyphs": 409,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 9,
+          "nonspace_glyphs": 453,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1077
+          ]
+        },
+        {
+          "physical_page": 10,
+          "nonspace_glyphs": 874,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 11,
+          "nonspace_glyphs": 138,
+          "body_ink_bounds": [
+            75,
+            43,
+            658,
+            1076
+          ]
+        },
+        {
+          "physical_page": 12,
+          "nonspace_glyphs": 387,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 13,
+          "nonspace_glyphs": 405,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 14,
+          "nonspace_glyphs": 455,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 15,
+          "nonspace_glyphs": 497,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 16,
+          "nonspace_glyphs": 692,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 17,
+          "nonspace_glyphs": 354,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1077
+          ]
+        },
+        {
+          "physical_page": 18,
+          "nonspace_glyphs": 775,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 19,
+          "nonspace_glyphs": 307,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 20,
+          "nonspace_glyphs": 741,
+          "body_ink_bounds": [
+            115,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 21,
+          "nonspace_glyphs": 343,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1076
+          ]
+        },
+        {
+          "physical_page": 22,
+          "nonspace_glyphs": 633,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 23,
+          "nonspace_glyphs": 310,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1076
+          ]
+        },
+        {
+          "physical_page": 24,
+          "nonspace_glyphs": 1037,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 25,
+          "nonspace_glyphs": 572,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 26,
+          "nonspace_glyphs": 366,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 27,
+          "nonspace_glyphs": 769,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 28,
+          "nonspace_glyphs": 486,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 29,
+          "nonspace_glyphs": 971,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 30,
+          "nonspace_glyphs": 696,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 31,
+          "nonspace_glyphs": 527,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 32,
+          "nonspace_glyphs": 649,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1077
+          ]
+        }
+      ]
+    },
+    "norubi": {
+      "path": "astraJLPT/assets/pdfs-norubi/N1_12_2026.pdf",
+      "sha256": "1843c85f856d7103644b487469ff53ea2a292d4515e7a67e7adfbda9e089c635",
+      "bytes": 968594,
+      "physical_pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "extracted_text_within_media_box_on_every_page": true,
+      "raster_measurements_100_dpi": [
+        {
+          "physical_page": 1,
+          "nonspace_glyphs": 609,
+          "body_ink_bounds": [
+            64,
+            18,
+            783,
+            1087
+          ]
+        },
+        {
+          "physical_page": 2,
+          "nonspace_glyphs": 306,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 3,
+          "nonspace_glyphs": 371,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 4,
+          "nonspace_glyphs": 292,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 5,
+          "nonspace_glyphs": 503,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 6,
+          "nonspace_glyphs": 253,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 7,
+          "nonspace_glyphs": 515,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 8,
+          "nonspace_glyphs": 408,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 9,
+          "nonspace_glyphs": 441,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1077
+          ]
+        },
+        {
+          "physical_page": 10,
+          "nonspace_glyphs": 860,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 11,
+          "nonspace_glyphs": 138,
+          "body_ink_bounds": [
+            75,
+            43,
+            658,
+            1076
+          ]
+        },
+        {
+          "physical_page": 12,
+          "nonspace_glyphs": 387,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 13,
+          "nonspace_glyphs": 405,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 14,
+          "nonspace_glyphs": 445,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 15,
+          "nonspace_glyphs": 490,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 16,
+          "nonspace_glyphs": 685,
+          "body_ink_bounds": [
+            115,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 17,
+          "nonspace_glyphs": 354,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1077
+          ]
+        },
+        {
+          "physical_page": 18,
+          "nonspace_glyphs": 759,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 19,
+          "nonspace_glyphs": 307,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 20,
+          "nonspace_glyphs": 737,
+          "body_ink_bounds": [
+            115,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 21,
+          "nonspace_glyphs": 343,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1076
+          ]
+        },
+        {
+          "physical_page": 22,
+          "nonspace_glyphs": 626,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 23,
+          "nonspace_glyphs": 310,
+          "body_ink_bounds": [
+            75,
+            43,
+            704,
+            1076
+          ]
+        },
+        {
+          "physical_page": 24,
+          "nonspace_glyphs": 1028,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 25,
+          "nonspace_glyphs": 572,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 26,
+          "nonspace_glyphs": 366,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 27,
+          "nonspace_glyphs": 763,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 28,
+          "nonspace_glyphs": 486,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 29,
+          "nonspace_glyphs": 965,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 30,
+          "nonspace_glyphs": 687,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 31,
+          "nonspace_glyphs": 527,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 32,
+          "nonspace_glyphs": 649,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1077
+          ]
+        }
+      ]
+    }
+  },
+  "raster_inspection": "Poppler pdftoppm rendered every physical page at 100 dpi. Both variants were read as ordered proof sheets. Each extracted word was checked against its physical page boundary.",
+  "layout_observations": [
+    "Physical p1 carries the native cover and the 31-body-folio instruction.",
+    "All thirteen section labels are unboxed. Six source-frame differences are recorded for the reading headings.",
+    "On physical p8, Q35 uses the dialogue layout from N2 Q36. The setting （リビングで） occupies its own line, followed by separate turns for 母 and たかし. The four choices keep their order and option 3 remains the key.",
+    "The library cloze, A/B texts, reading notes, underlined references, four-slot STAR rows and answer blanks retain their distinct layouts.",
+    "The framed meeting-room fee notice, all five facility rows, all twenty charges, four period labels, conditions and contact details are together on physical p32.",
+    "At 390 px the complete seven-column table is reachable by scrolling inside its own container. The surrounding page fits the viewport."
+  ],
+  "practice_and_review_reader": {
+    "engine": "Chromium",
+    "viewports": [
+      {
+        "unit": "N1_12_2026",
+        "width": 1280,
+        "questions": 66,
+        "four_option_groups_checked": 66,
+        "star_orders": 5,
+        "observed_heading_frames": 0,
+        "q35_layout": {
+          "scene": "（リビングで）",
+          "speakers": [
+            "母",
+            "たかし"
+          ],
+          "row_bounds": [
+            [
+              5502.15625,
+              5540.984375
+            ],
+            [
+              5540.984375,
+              5579.8125
+            ],
+            [
+              5579.8125,
+              5618.640625
+            ]
+          ],
+          "visible_answer_blanks": 1
+        },
+        "reading_labels": [
+          [
+            "問題8",
+            "0px"
+          ],
+          [
+            "問題9",
+            "0px"
+          ],
+          [
+            "問題10",
+            "0px"
+          ],
+          [
+            "問題11",
+            "0px"
+          ],
+          [
+            "問題12",
+            "0px"
+          ],
+          [
+            "問題13",
+            "0px"
+          ]
+        ],
+        "rubi": 38,
+        "rubi_modes": {
+          "show": {
+            "rt_visible": 38,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          },
+          "hide": {
+            "rt_visible": 0,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          }
+        },
+        "table": [
+          [
+            "施設",
+            "定員",
+            "飲食",
+            "① 9:00〜12:00",
+            "② 14:00〜17:00",
+            "③ 17:00〜21:00",
+            "⑤ 9:00〜21:30"
+          ],
+          [
+            "集会室",
+            "150",
+            "飲食不可",
+            "6,000",
+            "7,000",
+            "11,000",
+            "16,000"
+          ],
+          [
+            "研修室A",
+            "100",
+            "飲食可",
+            "3,500",
+            "4,000",
+            "6,500",
+            "9,600"
+          ],
+          [
+            "研修室B",
+            "50",
+            "飲食不可",
+            "1,600",
+            "1,900",
+            "3,000",
+            "4,500"
+          ],
+          [
+            "和室A",
+            "60",
+            "飲食可",
+            "2,000",
+            "2,400",
+            "3,800",
+            "5,700"
+          ],
+          [
+            "和室B",
+            "45",
+            "飲食不可",
+            "1,500",
+            "1,800",
+            "2,800",
+            "4,200"
+          ]
+        ],
+        "table_scroll": {
+          "needed": false,
+          "reachable": true
+        },
+        "principal_page_links": 36,
+        "review_width": {
+          "width": 1280,
+          "body": 1280
+        },
+        "runtime_errors": []
+      },
+      {
+        "unit": "N1_12_2026",
+        "width": 390,
+        "questions": 66,
+        "four_option_groups_checked": 66,
+        "star_orders": 5,
+        "observed_heading_frames": 0,
+        "q35_layout": {
+          "scene": "（リビングで）",
+          "speakers": [
+            "母",
+            "たかし"
+          ],
+          "row_bounds": [
+            [
+              7979.921875,
+              8012.5625
+            ],
+            [
+              8012.5625,
+              8110.484375
+            ],
+            [
+              8110.484375,
+              8143.125
+            ]
+          ],
+          "visible_answer_blanks": 1
+        },
+        "reading_labels": [
+          [
+            "問題8",
+            "0px"
+          ],
+          [
+            "問題9",
+            "0px"
+          ],
+          [
+            "問題10",
+            "0px"
+          ],
+          [
+            "問題11",
+            "0px"
+          ],
+          [
+            "問題12",
+            "0px"
+          ],
+          [
+            "問題13",
+            "0px"
+          ]
+        ],
+        "rubi": 38,
+        "rubi_modes": {
+          "show": {
+            "rt_visible": 38,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          },
+          "hide": {
+            "rt_visible": 0,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          }
+        },
+        "table": [
+          [
+            "施設",
+            "定員",
+            "飲食",
+            "① 9:00〜12:00",
+            "② 14:00〜17:00",
+            "③ 17:00〜21:00",
+            "⑤ 9:00〜21:30"
+          ],
+          [
+            "集会室",
+            "150",
+            "飲食不可",
+            "6,000",
+            "7,000",
+            "11,000",
+            "16,000"
+          ],
+          [
+            "研修室A",
+            "100",
+            "飲食可",
+            "3,500",
+            "4,000",
+            "6,500",
+            "9,600"
+          ],
+          [
+            "研修室B",
+            "50",
+            "飲食不可",
+            "1,600",
+            "1,900",
+            "3,000",
+            "4,500"
+          ],
+          [
+            "和室A",
+            "60",
+            "飲食可",
+            "2,000",
+            "2,400",
+            "3,800",
+            "5,700"
+          ],
+          [
+            "和室B",
+            "45",
+            "飲食不可",
+            "1,500",
+            "1,800",
+            "2,800",
+            "4,200"
+          ]
+        ],
+        "table_scroll": {
+          "needed": true,
+          "reachable": true
+        },
+        "principal_page_links": 36,
+        "review_width": {
+          "width": 390,
+          "body": 390
+        },
+        "runtime_errors": []
+      }
+    ],
+    "checks": [
+      "Compared every ordered choice and correct choice with the authored JSON",
+      "Checked all five four-fragment STAR rows and scored answers",
+      "Exercised correct and incorrect selections, reveal, both ruby display modes and invariant base text",
+      "Traversed level, paper, review and principal page links and checked both PDF downloads",
+      "Measured the complete paper and review for viewport overflow and checked the final table",
+      "Expanded review details and checked for missing resources or uncaught runtime errors"
+    ]
+  },
+  "historical_controls": {
+    "previous_installed_pdf_bytes_matching_pre_release": 402,
+    "existing_authored_release_bindings_unchanged": 201,
+    "july_2026_same_level_regenerated_pdf_variants_matching_pre_release": 2
+  },
+  "reproduction": "See pdf-render/README.md, rubi-restore/README.md and editorial-json/audit-method/verify_transcription.py.",
+  "presentation_revision": {
+    "prior_editorial_sha256": "44bb7f727ea999a0ffec274956db1423850b40ddecacbf14774b0166ea0c5081",
+    "prior_practice_html_sha256": "72875309b253175629cf550b3a78cc702f6b70ad86469d024ef84a2550c82e28",
+    "visually_reinspected_changed_physical_pages_in_each_pdf": [
+      8,
+      12,
+      16,
+      24,
+      27,
+      29,
+      31
+    ],
+    "raster_identical_physical_pages_in_each_pdf": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      28,
+      30,
+      32
+    ],
+    "previous_edition_selections_restored_after_reload": [
+      {
+        "width": 1280,
+        "old_saved_answers_restored": 66,
+        "retained_q35_key": 3,
+        "turns": [
+          "母",
+          "たかし"
+        ],
+        "retained_scene": "（リビングで）",
+        "unboxed_section_labels": 13,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "old_saved_answers_restored": 66,
+        "retained_q35_key": 3,
+        "turns": [
+          "母",
+          "たかし"
+        ],
+        "retained_scene": "（リビングで）",
+        "unboxed_section_labels": 13,
+        "errors": []
+      }
+    ],
+    "unchanged_n2_installed_source_and_audit_files": 25
+  }
+}

@@ -18,6 +18,7 @@ from richtex import RichTeX, remove_number
 from example_layout import slice_inline
 from tex_html import source_html, bind_ruled_punctuation
 from passage_roles import restore_note_links
+from passage_html import present_annotations, citation_breaks, glossary_breaks, glossary_label
 from document_roles import resolve as resolve_document_role
 from bs4 import BeautifulSoup, NavigableString
 import fitz
@@ -81,13 +82,28 @@ def ruby_diagnostics(m):
     return {'original': m['preservation']['existing_ruby_groups'],
             'restored': m['preservation']['project_ruby_groups'],
             'kanji': kanji, 'annotated_kanji': annotated}
-def clean(v):
+def clean(v, *, glossary=False, separate=False):
+    if glossary:
+        from note_definitions import presentation
+        v,_=presentation(v,separate,render_label=glossary_label)
     soup = BeautifulSoup(raw(v), 'html.parser')
+    if glossary:
+        # Preserve the same authored newline that native ReadingNotes treats as a paragraph.
+        for line in soup.select('span[data-authored-plain-break="line"]'):
+            if line.string != '\n' or line.find(True):
+                raise ValueError('Invalid preserved glossary line break')
+            line.replace_with(soup.new_tag('br'))
     allowed = {'p','div','section','center','caption','br','hr','u','ruby','rt','rp','h1','h2','h3','h4','table','thead','tbody','tr','th','td','ul','ol','li','strong','b','em','i','small','sup','sub','span','a'}
     for tag in soup.find_all():
         if tag.name not in allowed: raise ValueError('Unsupported content element: '+tag.name)
-        for attr in list(tag.attrs):
+        glossary_attrs=set()
+        if glossary and tag.get('class') in (['glossary-label'],['glossary-label-source','sr-only']):
+            glossary_attrs={'class','aria-hidden','data-number','data-word-gap','data-bound-definition'}
+        for attr in set(tag.attrs)-glossary_attrs:
             if attr not in {'colspan','rowspan','data-rubi-origin','data-rubi-id','data-note-label','data-note-term','data-note-definition','data-note-definition-colon','lang'}: del tag[attr]
+    if glossary:
+        glossary_breaks(soup)
+        for label in soup.select('[data-bound-definition]'):del label['data-bound-definition']
     return str(soup)
 
 def decorate(v, cloze=False):
@@ -198,19 +214,23 @@ def prepare_block(m, item, task):
     if any(f['owner']==bid and f['slot']=='content' and f.get('source_plain_text') for f in m['field_manifest']) and isinstance(value,dict):
         from plain_rich_breaks import prepare as preserve_plain_breaks
         value=preserve_plain_breaks(value)
+    if meta.get('shared_note_anchors') or meta.get('notes'):
+        from historical_html import enabled
+        conv=RichTeX(SITE/'work/assets')
+        conv.source_target_markers=enabled(m)
     if meta.get('shared_note_anchors'):
         from shared_note_anchors import prepare as prepare_shared_notes
-        value=prepare_shared_notes(RichTeX(SITE/'work/assets'),m,item,value,meta['shared_note_anchors'])
+        value=prepare_shared_notes(conv,m,item,value,meta['shared_note_anchors'])
     notes=''
     if meta.get('notes'):
-        conv=RichTeX(SITE/'work/assets')
         before, after=conv.split_notes(value,meta['notes'])
         if meta['notes'].get('restored_anchors'): before=restore_note_links(before,after,meta['notes']['restored_anchors'])
         before=conv.note_markers(before,after,meta['notes'].get('inline_anchors'))
         value=before
-        from note_definitions import presentation as prepare_notes
-        after,_=prepare_notes(after,meta['notes'].get('separate_definitions',False))
-        notes='<div class="reading-notes">'+clean(after)+'</div>'
+        from historical_html import bound_notes
+        notes=bound_notes(after,m,meta)
+        if notes is None:
+            notes='<div class="reading-notes">'+clean(after,glossary=True,separate=meta['notes'].get('separate_definitions',False))+'</div>'
     document_role,section_style=resolve_document_role(item,meta,task,style,style.get('section_styles',{}).get(bid))
     if document_role and document_role['role']=='email' and not meta.get('structured_document'):
         from email_family import prepare_padding
@@ -220,10 +240,19 @@ def prepare_block(m, item, task):
         from section_html import prepare as prepare_section
         value=prepare_section(value,item['content'],section_style)
     value=prepare_table_values(value,style,bid)
+    mode=meta.get('writing_mode',{})
+    mode=mode.get('value',mode.get('mode','horizontal')) if isinstance(mode,dict) else mode
+    from historical_html import enabled as historical
+    # Bound introductions, vertical frames and Old readings place their own labels.
+    passage_indent=None
+    if (task=='reading' and item.get('type')!='example' and not historical(m)
+            and mode not in ('vertical','vertical-rl') and not meta.get('introduction',{}).get('allow_inline_label')):
+        passage_indent=(document_role['parameters']['first_line_indent_em'] if document_role and document_role['role']=='email'
+                        else style['paragraph_indent_em'])
     if meta.get('historical_reading_dialogue'):
         from historical_html import reading_dialogue
         markup=reading_dialogue(value,m,meta['historical_reading_dialogue'],item['content'])
-    else:markup=render_inline(value,m,context,font_target=bid)
+    else:markup=render_inline(value,m,context,font_target=bid,passage_indent=passage_indent)
     soup=BeautifulSoup(markup,'html.parser')
     # Classify structural lines without rewriting their contents.
     for p in soup.find_all(['p','h3','h4'],recursive=False):
@@ -267,11 +296,8 @@ def prepare_block(m, item, task):
     from document_html import apply_reference_spacing, reference_bindings
     reference=reference_bindings().get(m['unit'],{}).get(bid)
     document_frame=bool(reference and reference.get('document_frame'))
-    mode=meta.get('writing_mode',{})
-    mode=mode.get('value',mode.get('mode','horizontal')) if isinstance(mode,dict) else mode
     if mode in ('vertical','vertical-rl'):
-        from historical_html import enabled
-        if enabled(m):
+        if historical(m):
             from historical_flow_html import vertical
             vertical(soup,m,item,meta)
         else:
@@ -390,23 +416,25 @@ def prepare_block(m, item, task):
             # its linear canonical reading and independently verify the diagram.
             canonical='<div class="source-literal sr-only">'+clean(item['content'])+'</div>'
             soup=BeautifulSoup(canonical+'<div class="example-rendered visual-only" aria-hidden="true">'+str(soup)+'</div>','html.parser')
-    for n in soup.select('[data-note-label]'):
-        label=n['data-note-label'];n['class']=[*n.get('class',[]),'annotated-term']
-        base=soup.new_tag('span',attrs={'class':'annotation-base'})
-        for child in list(n.contents):base.append(child.extract())
-        n.append(base);note=soup.new_tag('span',attrs={'class':'annotation-label'});note.string=label;n.append(note)
+    references=style.get('underline_references',{}).get(bid,{}).get('markers',[])
+    present_annotations(soup,horizontal=mode not in ('vertical','vertical-rl'),references=references)
     from historical_html import present_block,state as old_state,block_geometry
     present_block(soup,m,item)
     from document_html import normalize_document_breaks, captured_frame_paragraphs
     if task=='reading' and not section_style and not meta.get('horizontal_frame') and not old_state(m):
         captured_frame_paragraphs(soup)
     normalize_document_breaks(soup)
+    if not old_state(m) and task in ('reading','paired_reading','cloze') and item.get('type')!='example':
+        from passage_html import split_passage_paragraphs
+        for container in [*soup.find_all('p',recursive=False), *soup.select('.cloze-frame, .cloze-frame > p')]:
+            split_passage_paragraphs(container)
     custom+=block_geometry(m,item,task)
     old=old_state(m)
     if old and old['numbering'] and bid in old['numbering']['contexts'] and plain(value)!=plain(item['content']):
         soup=BeautifulSoup('<div class="source-literal sr-only">'+source_html(item['content'])+'</div><div class="visual-only" aria-hidden="true">'+str(soup)+'</div>','html.parser')
     if reference:
         apply_reference_spacing(soup,reference,item.get('reference_source',item['content']))
+    citation_breaks(soup)
     return f'<div id="{bid}" class="{" ".join(classes)}" style="{custom}" data-source-id="{bid}">{soup}{opts}{notes}</div>'
 
 def question(m,q,task,orders):
@@ -498,6 +526,7 @@ def question(m,q,task,orders):
 
 def paper(m,orders):
     from wakachi import spaced_task
+    from reader_note_html import reflow_note_markup, mark_original_note_lines
     spaced_model={**m,'modern_wakachi':True}
     parts=[];nav=[];questions=[];current=''
     for s in m['document']['sections']:
@@ -513,7 +542,7 @@ def paper(m,orders):
         for it in physical_items(s,task):
             if 'stem'in it:section.append(question(field_model,it,task,orders));questions.append({'id':it['id'],'key':it['key'],'binding':model.digest(it)})
             else:section.append(prepare_block(field_model,it,task))
-        body=''.join(section)
+        body=section[0]+''.join(mark_original_note_lines(reflow_note_markup(fragment),m['web_metrics'].get('original_note_lines',())) for fragment in section[1:])
         css=ptvars(style,cloze_frames='data-cloze-label=' in body)
         from historical_flow_html import group_figures
         parts.append(group_figures(f'<section id="{s["id"]}" class="exam-section" data-task="{task}" style="{css}">{body}</section>',m))
@@ -613,7 +642,7 @@ def font_assets(models):
     cachepath.write_text(json.dumps(cache,sort_keys=True),encoding='utf8')
     return unit_profiles
 
-def reviews(m,entry,themes,font_stylesheet,assessment):
+def reviews(m,entry,themes,font_stylesheet,assessment,writer=write):
     unit=m['unit'];root=HUB/'editorial-json'/unit[:2]/unit;date=date_info(unit)
     counts={kind:sum(bool(l.strip()) for l in track(root/f'{kind}_{unit}.jsonl').read_text(encoding='utf-8-sig').splitlines()) for kind in ['unresolved_cases','principal_differences']}
     from review_sources import bundle
@@ -626,7 +655,7 @@ def reviews(m,entry,themes,font_stylesheet,assessment):
     breakdown_html=breakdown(assessment)
     history='<details><summary>Assessment evidence and original source scores</summary><pre>'+esc(json.dumps(assessment,ensure_ascii=False,indent=2))+'</pre></details>'
     body=f'<main id="content" class="review-page"><div class="review-content"><a href="../levels/{date['catalog_level']}.html">← {date['level']} papers</a><h1>{date['level']} · {date['sitting']}</h1><p>Uncertainty index: <strong>{score}</strong> · {counts["principal_differences"]} differences · {statuses["unresolved"]} unresolved · {statuses["provisional_fix"]} provisional fixes</p>{breakdown_html}<p>This is an editorial evidence assessment, not a probability, an error rate or a practice score.</p>{history}<a href="../{target}" target="_blank" rel="noopener">Open principal source ↗</a>{source_list}{content}</div></main>'
-    write(f'reviews/{unit}.html',shell('Developer review · '+unit,body,themes,'../',data={'review':True},font_stylesheet=font_stylesheet));return counts
+    writer(f'reviews/{unit}.html',shell('Developer review · '+unit,body,themes,'../',data={'review':True},font_stylesheet=font_stylesheet));return counts
 
 def paper_navigation(unit,date):
     from source_links import official_link

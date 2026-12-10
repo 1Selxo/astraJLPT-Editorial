@@ -14,7 +14,16 @@ RUBI_INPUTS=('<input class="sr-only" id="rubi-show" type="radio" name="rubi" val
              '<input class="sr-only" id="rubi-hide" type="radio" name="rubi" value="hide" aria-label="Hide furigana" tabindex="-1">')
 
 # Run before the reader header and paper can paint, including in standalone HTML.
-RUBI_STARTUP = """<script id="rubi-startup">try{const p=JSON.parse(localStorage.getItem('astraJLPT:web:v1:preferences'));if(p?.remember===true&&p.values?.rubi==='hide'){document.body.dataset.rubi='hide';document.getElementById('rubi-hide').checked=true}}catch{}</script>"""
+RUBI_STARTUP = """<script id="rubi-startup">try{
+const p=JSON.parse(localStorage.getItem('astraJLPT:web:v1:preferences')),prefs=p?.remember===true?p.values:null;
+if(prefs?.rubi==='hide'){document.body.dataset.rubi='hide';document.getElementById('rubi-hide').checked=true}
+const source=document.currentScript;
+if(source.dataset.src && prefs?.llmEnabled!==false){
+  const script=document.createElement('script');
+  source.loading=new Promise(done=>{script.onload=script.onerror=done});
+  script.src=source.dataset.src;document.head.append(script);
+}
+}catch{}</script>"""
 
 
 def install_rubi_controls(markup):
@@ -22,7 +31,7 @@ def install_rubi_controls(markup):
     if not header:
         return markup
     before = re.sub(r'<input\b[^>]*\bid="rubi-(?:show|hide)"[^>]*>', '', before)
-    before = re.sub(r'<script id="rubi-startup">.*?</script>', '', before, flags=re.S)
+    before = re.sub(r'<script\b[^>]*\bid="rubi-startup"[^>]*>.*?</script>', '', before, flags=re.S)
     return before + RUBI_INPUTS + RUBI_STARTUP + header + after
 
 

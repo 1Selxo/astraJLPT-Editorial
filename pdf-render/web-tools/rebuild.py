@@ -36,7 +36,7 @@ def install_runtime_assets():
     from llm_figures import install_corrected_figures
     install_corrected_figures(web.compose)
     from theme_colors import install_theme_assets
-    install_theme_assets(web.SITE)
+    return install_theme_assets(web.SITE)
 
 def refresh_asset_versions():
     from web_assets import version_resources
@@ -61,14 +61,27 @@ def parse_html(markup):
     return soup
 
 
-def content(node):
+def content(node, *, standalone_headings=()):
     """Compare authored text/ruby once, excluding generated visual duplicates."""
     clone=copy.copy(node)
     for element in list(clone.select('a.developer-note, .star-solution, .star-unavailable, .visual-only')):
         if element.parent is not None:element.decompose()
-    for wrapper in clone.select('.wakachi,.cloze-punctuation'):
+    for wrapper in clone.select('.wakachi,.cloze-punctuation,.glossary-label,.glossary-label-source,.passage-marker-start,.literal-note-label,.old-reference-start'):
         wrapper.unwrap()
+    # Older glossaries serialized this entry boundary as a literal newline
+    # inside a text node. A real <br> contributes no text to stripped_strings.
+    boundary = re.compile(r'\r?\n(?=[（(][ \u3000]*注[ \u3000]*[0-9０-９]+[ \u3000]*[）)])')
+    for notes in clone.select('.reading-notes'):
+        for text in notes.find_all(string=boundary):
+            text.replace_with(boundary.sub('', text))
     clone.smooth()
+    # An older reader can have horizontal separator spaces inside the same
+    # text node as the number and opening sentence. A paragraph break absorbs them.
+    if standalone_headings:
+        for opening in clone.select('[data-task="reading"] > .source-block > p:first-child'):
+            if opening.parent.get('id') in standalone_headings:
+                text=''.join(opening.stripped_strings)
+                opening.string=re.sub(r'^([（(][0-9０-９]{1,2}[）)])[ \t]+(?=\S)',r'\1',text)
     return ''.join(clone.stripped_strings)
 
 
@@ -81,7 +94,7 @@ def version_selected(markup,outputs):
     def version(match):
         name=match[2];data=outputs[name] if name in outputs else (web.SITE/name).read_bytes()
         return match[1]+name+'?v='+hashlib.sha256(data).hexdigest()[:12]+'"'
-    return re.sub(r'((?:href|src)="(?:\.\./)*)(assets/[^"?#]+\.(?:css|js))(?:\?v=[0-9a-fA-F]+)?"',version,markup)
+    return re.sub(r'(\b(?:data-src|href|src)="(?:\.\./)*)(assets/[^"?#]+\.(?:css|js))(?:\?v=[0-9a-fA-F]+)?"',version,markup)
 
 
 def prepare(units,refresh_reviews=False):
@@ -91,7 +104,7 @@ def prepare(units,refresh_reviews=False):
     from review_refresh import prepare as prepare_review, reader as refresh_reader, page as refresh_review
     from renditions import select
     from image_html import artwork,inventory
-    from question_data import asset_path,question_script,read_page_data,bind_question_script
+    from question_data import asset_path,export_asset,read_page_data,reader_page_data
     outputs={};results=[]
     for unit in units:
         m=select(web.compose(unit),'regular');orders=web.star_data([m])
@@ -116,13 +129,15 @@ def prepare(units,refresh_reviews=False):
         installed=page.read_text('utf-8')
         # Rebuild the clipboard material together with its reader, retaining the validated answer bindings.
         saved_questions=read_page_data(installed)['questions']
-        outputs[asset_path(unit)]=question_script(unit,saved_questions).encode('utf-8')
+        export_version,script=export_asset(unit,saved_questions)
+        outputs[asset_path(unit)]=script.encode('utf-8')
         soup=parse_html(installed);old=soup.select_one('.paper.editorial')
         if old is None:raise ValueError('Missing installed reader body: '+name)
         for note in old.select('a.developer-note'):
             parent=note.parent
             if parent.get('id') and (target:=fresh.find(id=parent['id'])):target.append(copy.copy(note))
-        if content(old)!=content(fresh):raise ValueError('Reader text changed: '+unit)
+        headings={p.parent['id'] for p in fresh.select('[data-task="reading"] > .source-block[id] > p.passage-label:first-child')}
+        if content(old,standalone_headings=headings)!=content(fresh):raise ValueError('Reader text changed: '+unit)
         if [n['id'] for n in old.select('[id]')]!=[n['id'] for n in fresh.select('[id]')]:
             raise ValueError('Reader IDs changed: '+unit)
         old.clear()
@@ -137,9 +152,9 @@ def prepare(units,refresh_reviews=False):
         data['paper']['pdf_path']=site_pdf(unit)
         data['paper']['release_sha256']=web.sha(pdf)
         data['paper']['norubi_pdf_sha256']=web.sha(web.SITE/site_pdf(unit,'norubi'))
-        node.string=web.safe_json(data)
+        data['questions']=saved_questions
         result=reuse_site_styles(web.SITE,name,str(soup))
-        outputs[name]=version_selected(bind_question_script(result,unit,saved_questions),outputs).encode('utf-8')
+        outputs[name]=version_selected(reader_page_data(result,data,export_version),outputs).encode('utf-8')
         results.append({'unit':unit,'questions':len(questions),'status':'pass'})
         if review:
             name='reviews/'+unit+'.html';page=web.SITE/name

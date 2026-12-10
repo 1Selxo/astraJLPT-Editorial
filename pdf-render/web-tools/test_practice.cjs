@@ -1,12 +1,11 @@
 /* Public behavior: away-time, pause/edit, grading history, historical scoring. */
-const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 require('../web-src/practice-model.js');require('../web-src/theme-colors.js');
 const P=AstraPractice;let checks=0;
 function check(name,fn){fn();checks++;console.log('PASS '+name);}
-function paperQuestions(unit){
-  const context={};
-  vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../../astraJLPT/assets/questions',unit+'.js'),'utf8'),context);
-  return context.AstraQuestions;
+function paperData(unit){
+  const html=fs.readFileSync(path.join(__dirname,'../../astraJLPT/papers',unit+'.html'),'utf8');
+  return JSON.parse(/<script[^>]*id="page-data"[^>]*>(.*?)<\/script>/s.exec(html)[1]);
 }
 check('a revised key preserves selected options and regrades only recoverable first choices',()=>{
   const question={id:'q',key:1,binding:'new',previous:{key:2,binding:'old'}};
@@ -31,10 +30,7 @@ check('the two corrected historical questions count once in the linear website s
     ['N1_12_2009','reading-q008',1,'reading_grammar',59,200,197],
     ['N2_2004','vocab-q044',4,'vocabulary',65,100,98],
   ]){
-    const site=path.join(__dirname,'../../astraJLPT');
-    const html=fs.readFileSync(path.join(site,'papers',unit+'.html'),'utf8');
-    const paper=JSON.parse(/<script[^>]*id="page-data"[^>]*>(.*?)<\/script>/s.exec(html)[1]).paper;
-    const {questions}=paperQuestions(unit);
+    const {paper,questions}=paperData(unit);
     const answers=Object.fromEntries(questions.filter(q=>q.id!==id).map(q=>[q.id,{selected:q.key}]));
     const score=()=>P.score(questions,answers,paper).sections.find(s=>s.id===section);
     const blank=score();
@@ -257,10 +253,8 @@ check('missing sections are unavailable; historical estimates keep /100 + /200',
 check('all verified historical tables cover stable question IDs and reproduce their maximum',()=>{
   const registry=JSON.parse(fs.readFileSync(path.join(__dirname,'../web-src/historical-scoring.json'),'utf8'));
   for(const [unit,profile]of Object.entries(registry.profiles)){
-    const html=fs.readFileSync(path.join(__dirname,'../../astraJLPT/papers',unit+'.html'),'utf8');
-    const data=JSON.parse(/<script[^>]*id="page-data"[^>]*>(.*?)<\/script>/s.exec(html)[1]);
-    const shared=paperQuestions(unit);
-    assert.equal(shared.unit,unit);data.questions=shared.questions;
+    const data=paperData(unit);
+    assert.equal(data.paper.unit,unit);
     const all=Object.fromEntries(data.questions.map(q=>[q.id,{selected:q.key}]));
     const score=P.score(data.questions,all,data.paper);
     for(const [id,section]of Object.entries(profile.sections)){

@@ -1,4 +1,4 @@
-"""One question payload per unit, shared by both reader editions."""
+"""Keep grading with its reader and publish export text as an optional local asset."""
 from pathlib import Path
 import hashlib,json,re
 
@@ -6,7 +6,9 @@ SITE=Path(__file__).resolve().parents[2]/'astraJLPT'
 PAGE_DATA=re.compile(r'(<script\b[^>]*\bid="page-data"[^>]*>)(.*?)(</script>)',re.S)
 QUESTION_SCRIPT=re.compile(r'<script\b[^>]*\bid="question-data"[^>]*>.*?</script>',re.S)
 VERSION_SCRIPT=re.compile(r'<script\b[^>]*\bid="question-version"[^>]*>.*?</script>',re.S)
+STARTUP_SCRIPT=re.compile(r'<script\b[^>]*\bid="rubi-startup"[^>]*>.*?</script>',re.S)
 PREFIX='globalThis.AstraQuestions = '
+EXPORT_PREFIX='globalThis.AstraPaperExport = '
 VERSION_CHECK=Path(__file__).resolve().parents[1]/'web-src/question-version.js'
 
 
@@ -43,16 +45,21 @@ def read_playable_editorial(unit):
     return document
 
 
-def question_version(unit,questions):
-    # Bind the cached shell to the ordered answer identities, choices and keys.
-    tokens=[[q['id'],q['binding'],q['key']] for q in questions]
-    return hashlib.sha256(encode([unit,tokens]).encode('utf-8')).hexdigest()
-
-
-def question_script(unit,questions):
+def export_asset(unit,questions):
     from llm_paper import export_sections
-    shared={'unit':unit,'version':question_version(unit,questions),'questions':questions,'sections':export_sections(unit,questions)}
-    return PREFIX+encode(shared)+';\n'+VERSION_CHECK.read_text('utf-8')
+    sections=export_sections(unit,questions)
+    version=hashlib.sha256(encode([unit,sections]).encode('utf-8')).hexdigest()[:20]
+    payload=encode({'unit':unit,'version':version,'sections':sections})
+    # An older cached shell may still request this URL for grading. Its guard
+    # must offer a reload before the old application can accept any answers.
+    return version, EXPORT_PREFIX+payload+';\n'+VERSION_CHECK.read_text('utf-8')
+
+
+def embedded_export(script):
+    line=script.partition('\n')[0]
+    if not line.startswith(EXPORT_PREFIX) or not line.endswith(';'):
+        raise ValueError('Invalid paper export asset')
+    return line[len(EXPORT_PREFIX):-1]
 
 
 def read_page_data(markup,site=SITE):
@@ -72,18 +79,12 @@ def read_page_data(markup,site=SITE):
     return data
 
 
-def bind_question_script(markup,unit,questions):
-    version=question_version(unit,questions)
-    def bind(match):
-        script=re.sub(r' data-question-version="[^"]*"', '', match[0])
-        script=script.replace('id="question-data"', f'id="question-data" data-question-version="{version}"',1)
-        return script+'<script defer="" id="question-version" src="../assets/question-version.js"></script>'
-    return QUESTION_SCRIPT.sub(bind,VERSION_SCRIPT.sub('',markup))
-
-
-def shared_page_data(markup,data):
-    local={key:value for key,value in data.items() if key!='questions'}
-    script='<script id="question-data" src="../'+asset_path(data['paper']['unit'])+'" defer></script>'
-    markup=QUESTION_SCRIPT.sub('',markup)
-    return bind_question_script(PAGE_DATA.sub(lambda m:m[1]+encode(local)+m[3]+script,markup),
-                                data['paper']['unit'],data['questions'])
+def reader_page_data(markup,data,export_version):
+    from settings_ui import RUBI_STARTUP
+    path=asset_path(data['paper']['unit'])
+    startup=RUBI_STARTUP.replace('id="rubi-startup"',f'id="rubi-startup" data-version="{export_version}" data-src="../{path}"',1)
+    for element in (QUESTION_SCRIPT,VERSION_SCRIPT):
+        markup=element.sub('',markup)
+    markup,count=STARTUP_SCRIPT.subn(lambda _:startup,markup)
+    if count!=1:raise ValueError('Expected one reader startup script: '+path)
+    return PAGE_DATA.sub(lambda m:m[1]+encode(data)+m[3],markup,count=1)

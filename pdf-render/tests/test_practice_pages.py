@@ -1,20 +1,37 @@
 """Era boundaries, sample text counts, and reader metadata and PDF bindings."""
 from pathlib import Path
-import hashlib,json,re,sys,unittest
+import hashlib,json,re,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'pdf-render/web-tools'))
 from practice_pages import Content,PAGE_DATA,minutes,timer_metadata,reader,catalog,catalog_timer_example,dialogs
-from question_data import read_page_data,asset_path,question_version
+from question_data import read_page_data,asset_path,embedded_export
 from web_assets import inline_resources,theme_data
 from bs4 import BeautifulSoup
 
+RELEASE_OWNERS = json.loads((ROOT/'pdf-render/contracts/accepted-release.json').read_text('utf8'))['owners']
+
 class PracticePages(unittest.TestCase):
+    def test_theme_assets_rebuild_without_published_adaptation_tables(self):
+        from theme_colors import install_theme_assets,MODES
+        with tempfile.TemporaryDirectory() as directory:
+            site=Path(directory)
+            (site/'assets').mkdir()
+            themes=install_theme_assets(site)
+            self.assertTrue(all(t['adaptedColors'] is True for t in themes['monkeytype']))
+            self.assertTrue(all('adaptedColors' not in t for t in themes['originals']))
+            for theme in themes['originals']+themes['monkeytype']:
+                self.assertEqual(set(theme['editorColors']),set(MODES),theme['id'])
+            install_theme_assets(site)
+            for name in ('theme-data.js','themes.css','themes-no-script.css'):
+                self.assertEqual((site/'assets'/name).read_bytes(),(ROOT/'astraJLPT/assets'/name).read_bytes(),name)
+
     def assert_reader_controls(self, markup, unit, label):
         soup=BeautifulSoup(markup,'html.parser')
-        scripts=soup.select('script#question-data')
+        scripts=soup.select('script#rubi-startup')
         self.assertEqual(len(scripts),1,label)
-        self.assertIn('defer',scripts[0].attrs,label)
-        script=scripts[0].get('src','')
+        self.assertFalse(scripts[0].has_attr('type'),label)
+        self.assertFalse(scripts[0].has_attr('src'),label)
+        script=scripts[0].get('data-src','')
         expected='../'+asset_path(unit)
         digest=hashlib.sha256((ROOT/'astraJLPT'/asset_path(unit)).read_bytes()).hexdigest()[:12]
         self.assertEqual(script,expected+'?v='+digest,label)
@@ -26,20 +43,23 @@ class PracticePages(unittest.TestCase):
         unit='N5_sample_2009';asset=asset_path(unit)
         digest=hashlib.sha256((ROOT/'astraJLPT'/asset).read_bytes()).hexdigest()[:12]
         source='../'+asset+'?v='+digest
-        for attribute in ('defer','defer=""',"defer='defer'"):
-            markup=f'<script {attribute} src="{source}" id="question-data"></script><span id="timer-display"></span><button data-grade></button><button data-grade=""></button><dialog id="score-dialog"></dialog>'
+        for attribute in ('id="rubi-startup"',"id='rubi-startup'"):
+            markup=f'<script {attribute} data-src="{source}"></script><span id="timer-display"></span><button data-grade></button><button data-grade=""></button><dialog id="score-dialog"></dialog>'
             self.assert_reader_controls(markup,unit,attribute)
-        for bad in [markup.replace('id="question-data"','id="missing"'),markup.replace("defer='defer'",''),markup.replace(digest,'0'*12),markup.replace('N5_sample_2009.js','N4_sample_2009.js'),markup.replace('<button data-grade></button>',''),markup+'<button data-grade></button>']:
+        for bad in [markup.replace('rubi-startup','missing'),markup.replace('data-src=','src='),markup.replace(digest,'0'*12),markup.replace('N5_sample_2009.js','N4_sample_2009.js'),markup.replace('<button data-grade></button>',''),markup+'<button data-grade></button>']:
             with self.assertRaises(AssertionError):self.assert_reader_controls(bad,unit,'invalid fixture')
     def test_standalone_scripts_accept_bare_and_serialized_defer_attributes(self):
         page=ROOT/'astraJLPT/papers/N5_sample_2009.html'
         for attribute in ('defer','defer=""'):
-            markup=f'<script id="question-data" src="../assets/questions/N5_sample_2009.js" {attribute}></script><script {attribute} id="theme-data" src="../assets/theme-data.js"></script><script src="../assets/app.js" {attribute}></script>'
+            markup=f'<script id="rubi-startup" data-version="fixture" data-src="../assets/questions/N5_sample_2009.js"></script><script {attribute} id="theme-data" src="../assets/theme-data.js"></script><script src="../assets/app.js" {attribute}></script>'
             soup=BeautifulSoup(inline_resources(markup,page),'html.parser')
             scripts=soup.select('script')
-            self.assertEqual(len(scripts),3)
+            self.assertEqual(len(scripts),4)
             self.assertTrue(all(not s.has_attr('src') and not s.has_attr('defer') for s in scripts))
-            self.assertIn('globalThis.AstraQuestions = ',scripts[0].get_text())
+            self.assertFalse(scripts[0].has_attr('data-src'))
+            export=json.loads(scripts[0].string)
+            self.assertEqual(export['unit'],'N5_sample_2009')
+            self.assertTrue(export['sections'])
             self.assertEqual(len(theme_data(soup,page)['monkeytype']),187)
     def test_result_titles_keep_full_catalog_names_and_historical_levels(self):
         for unit,title in {
@@ -66,7 +86,7 @@ class PracticePages(unittest.TestCase):
                 unit=Path(link['href']).stem
                 label=link.get_text().replace('↗','').strip().removeprefix(level+' · ')
                 titles[unit]=level+' '+label
-        self.assertEqual(len(titles),201)
+        self.assertEqual(set(titles), set(RELEASE_OWNERS))
         for unit,title in titles.items():
             markup=(ROOT/'astraJLPT/papers'/(unit+'.html')).read_text('utf8')
             heading=re.search(r'<h2 id="score-title">(.*?)</h2>',markup,re.S)[1]
@@ -129,7 +149,7 @@ class PracticePages(unittest.TestCase):
                 self.assertNotIn('style=',label,page.name)
                 self.assertRegex(label,r'\bps-[0-9a-z]+\b',page.name)
                 cards+=1
-        self.assertEqual(pages,417)  # Home, nine levels, 201 papers, 201 reviews and five sources.
+        self.assertEqual(pages, 1 + 9 + 2 * len(RELEASE_OWNERS) + 5)  # Home, levels, papers, reviews and sources.
         self.assertEqual(cards,pages*(3+187))
         themes=json.loads((ROOT/'astraJLPT/assets/theme-data.js').read_text('utf8').removeprefix('globalThis.AstraThemes = ').rstrip().removesuffix(';'))
         self.assertEqual(len(themes['monkeytype']),187)
@@ -139,8 +159,9 @@ class PracticePages(unittest.TestCase):
         markup=(ROOT/'astraJLPT/papers/N1_1996.html').read_text('utf8')
         data=read_page_data(markup)
         registry=json.loads((ROOT/'pdf-render/web-src/historical-scoring.json').read_text('utf8'))
-        once=reader(markup,data,data['paper']['timer'],registry)
-        self.assertEqual(reader(once,data,data['paper']['timer'],registry),once)
+        version=BeautifulSoup(markup,'html.parser').select_one('#rubi-startup')['data-version']
+        once=reader(markup,data,data['paper']['timer'],registry,version)
+        self.assertEqual(reader(once,data,data['paper']['timer'],registry,version),once)
     def test_december_2020_boundary_and_old_level_identity(self):
         p={'generation':'modern-2010','level':'N4','year':2020,'month':7}
         self.assertEqual(sum(minutes(p)),90)
@@ -161,18 +182,22 @@ class PracticePages(unittest.TestCase):
         self.assertEqual(result['ratios'],[.5,.5])
     def test_all_readers_share_answer_bindings_and_link_both_pdfs(self):
         from public_paths import html_path,site_pdf
-        owners=json.loads((ROOT/'pdf-render/contracts/accepted-release.json').read_text('utf8'))['owners']
+        owners=RELEASE_OWNERS
         site=ROOT/'astraJLPT'
         readers=set()
         for page in (site/'papers').glob('*.html'):
             markup=page.read_text('utf8');match=PAGE_DATA.search(markup)
             if not match:continue  # Redirect from a former unit ID.
             data=read_page_data(markup);paper=data['paper'];unit=paper['unit']
-            self.assertNotIn('questions',json.loads(match[2]),page.name)
+            self.assertTrue(json.loads(match[2])['questions'],page.name)
             self.assert_reader_controls(markup,unit,page.name)
             scripts=BeautifulSoup(markup[match.end():],'html.parser').select('script')
-            self.assertEqual([s.get('id') for s in scripts[:2]],['question-data','question-version'],page.name)
-            self.assertEqual(scripts[0]['data-question-version'],question_version(unit,data['questions']),page.name)
+            self.assertEqual(scripts[0].get('id'),'theme-data',page.name)
+            payload=json.loads(embedded_export((site/asset_path(unit)).read_text('utf8')))
+            self.assertEqual(payload['unit'],unit,page.name)
+            self.assertIn('data-version="'+payload['version']+'"',markup[:markup.index('<header')],page.name)
+            self.assertEqual({q['id']:q['key'] for s in payload['sections'] for g in s['groups'] for q in g['questions']},
+                             {q['id']:q['key'] for q in data['questions']},page.name)
             self.assertGreater(paper['timer']['seconds'],0)
             self.assertTrue(all(q['domain'] in {'vocab','grammar','reading'} for q in data['questions']))
             tokens=[{k:v for k,v in q.items() if k!='domain'} for q in data['questions']]
@@ -187,6 +212,6 @@ class PracticePages(unittest.TestCase):
             self.assertNotIn('2020–2026 collection',markup.split('<main',1)[0])
             readers.add(unit)
         self.assertEqual(readers,set(owners))
-        self.assertEqual(len(list((site/'assets/questions').glob('*.js'))),201)
+        self.assertEqual({p.stem for p in (site/'assets/questions').glob('*.js')}, set(owners))
 
 if __name__=='__main__':unittest.main()

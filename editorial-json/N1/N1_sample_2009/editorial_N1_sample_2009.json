@@ -1303,6 +1303,104 @@
           "baseline_pt": 13.2
         }
       }
+    },
+    "inline_presentations": {
+      "vocab-b002": {
+        "content_sha256": "10becbde35c0c785e870f1731ef7a137ec38cd665d0333386556bf9dcf6c9acf",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
+          "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
+          "physical_pages": [
+            6
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（岡本太郎『自分の中に毒を持て』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b001": {
+        "content_sha256": "5f0cd6a08a15b46ef15548ed89bb85ba111363dc61ec30f98b473c2f49835296",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
+          "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
+          "physical_pages": [
+            8
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（日野原重明『いのちの言葉』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b002": {
+        "content_sha256": "2a5ef73601ad5d89cd50f6ac1a607378bd58b606339502c0477a0fe91227b45f",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
+          "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
+          "physical_pages": [
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（星野博美『迷子の自由』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b003": {
+        "content_sha256": "939875691d0565fe313e39365d3bdb7b1806d2168448ead71fa63e83d5766166",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
+          "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
+          "physical_pages": [
+            11,
+            12
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（柴田佳秀『カラスの常識』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b007": {
+        "content_sha256": "82c7540a8a61ab7366655092b7c0daf6959f345cec2ea9b54c8771a66e5c19e9",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
+          "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
+          "physical_pages": [
+            16
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（養老孟司『いちばん大事なこと』による）",
+            "role": "citation"
+          }
+        ]
+      }
     }
   },
   "provenance": {

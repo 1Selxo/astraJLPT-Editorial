@@ -4,12 +4,11 @@ from catalog_coverage import question_summary
 from collection import CONFIG, HISTORICAL
 from practice_rankings import sort_key
 from public_paths import html_path
-from source_links import official_link, principal_target
+from source_links import official_link, principal_target, repository_principal_link
 
-COLLECTION_NOTE='Written components are available, listening is excluded. Partial papers are labelled.'
-QUALITY_NOTE=('Ordered with higher quality papers presented first.\n'
-              'Principal source PDF available here for good units, also in GitHub additional-assets/')
-OLD_NOTE='The old level label is preserved; it is not a modern N-level equivalence.'
+COLLECTION_NOTE='Written components only, check GitHub README for Listening.'
+QUALITY_NOTE='Ordered with higher quality papers presented first.'
+OLD_NOTE='The old 級-level system, different from the modern N-levels.'
 
 # Full painted frames in the two original 1983 x 793 hanafuda atlases.
 # Each level and colour variant has its own bounds; no raster is altered.
@@ -59,13 +58,15 @@ def cards(rows, level, principal_assets):
         u = c['unit']
         regular=html_path(u)
         title = (c['level'] + ' · ' if c['content_kind'] == 'sample' else '') + c['sitting']
-        badge = 'Partial practice' if c['partial'] else 'Modern sample' if c['content_kind'] == 'sample' else 'Old written paper' if c['generation'] == HISTORICAL else 'Written paper'
+        badge = 'Partial paper' if c['partial'] else 'Modern official sample' if c['content_kind'] == 'sample' else 'Old written paper' if c['generation'] == HISTORICAL else 'Written paper'
         uncertainty = c['uncertainty'] if c['uncertainty'] is not None else 'Unassessed'
         ruby = c['ruby']
         target = principal_target(c, principal_assets)
         source_links = official_link(u, 'start-link')
         if target:
             source_links += f'<a class="start-link" href="../{html.escape(target, quote=True)}" target="_blank" rel="noopener">Open principal source ↗</a>'
+        else:
+            source_links += repository_principal_link(principal_assets[u])
         diagnostics = (
             '<p class="ruby-diagnostics">'
             f'<span data-ruby-stat="original" title="Original source/editorial ruby groups">rubi: {ruby["original"]:,}</span><br>'
@@ -90,7 +91,8 @@ def level_pages(catalog, themes, shell, write, principal_assets):
         content = cards(rows, level, principal_assets)
         if not content:
             content = '<div class="empty-state"><h2>No available written papers.</h2><a href="../index.html">Choose another level →</a></div>'
+        historical_note = '<br>' + html.escape(OLD_NOTE) if group.startswith('old-') else ''
         body = (f'<main id="content" class="catalog"><div class="catalog-navigation"><a class="back-link" href="../index.html">← All levels</a>'+SORT+f'</div><div class="catalog-heading"><div><h1>{level}</h1></div><p>{scope}</p></div>'
-                + '<p class="collection-note"><span id="catalog-order-note">Ordered with higher quality papers presented first.</span><br>'+html.escape(OLD_NOTE if group.startswith('old-') else QUALITY_NOTE.split('\n',1)[1]).replace('\n','<br>')+'</p>'
+                + f'<p class="collection-note"><span id="catalog-order-note">{QUALITY_NOTE}</span>{historical_note}</p>'
                 + f'<div class="paper-grid">{content}</div>' + historical_section(catalog, '../') + '</main>')
         write(f'levels/{group}.html', shell(level + ' papers', body, themes, '../', catalog=True, data=catalog_timer_example(rows)))

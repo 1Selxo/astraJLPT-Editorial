@@ -388,8 +388,8 @@
         "unit": "N1_07_2021",
         "editorial": {
           "path": "editorial-json/N1/N1_07_2021/editorial_N1_07_2021.json",
-          "sha256": "cc075224bdc0aa25b330242e62d19091c85c1d6f3411ba7274d0c61475d8de93",
-          "bytes": 124928
+          "sha256": "94a55f51d0a12e482cf4c7fb2ffc52c0db466e2d074009a1500f6718f17f1eb1",
+          "bytes": 125882
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_07_2021/ruby_N1_07_2021.json",
@@ -408,7 +408,7 @@
         "unit": "N1_07_2021",
         "canonical_editorial": "preprocess/N1/N1_07_2021/editorial_N1_07_2021.json",
         "canonical_sha256": "5d1f69ee90db72e363263b8f7ded60a6fced944b8b118e9942ec07a32db7afd2",
-        "canonical_current_sha256": "cc075224bdc0aa25b330242e62d19091c85c1d6f3411ba7274d0c61475d8de93",
+        "canonical_current_sha256": "94a55f51d0a12e482cf4c7fb2ffc52c0db466e2d074009a1500f6718f17f1eb1",
         "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2021/2021年7月N1真题｜bản nhỏ.pdf",
         "source_sha256": "508ba27527b80fce69f7c06dc771ac4a186220e54b3818f7308f791ed7de3811",
         "scored_questions": 69,
@@ -1183,8 +1183,8 @@
         "unit": "N1_12_2021",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2021/editorial_N1_12_2021.json",
-          "sha256": "c3606220678be3671e851091be614ab752b4c44388651ee1f361c48f65009282",
-          "bytes": 121888
+          "sha256": "6a89baec66cd432f033818550591d65853ca4ad06940dc2b51187481029c25f2",
+          "bytes": 124225
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2021/ruby_N1_12_2021.json",
@@ -1203,7 +1203,7 @@
         "unit": "N1_12_2021",
         "canonical_editorial": "preprocess/N1/N1_12_2021/editorial_N1_12_2021.json",
         "canonical_sha256": "fb85fe517b26586515d634f20be10f544eb291ff54897107bb84ea02cbb534bb",
-        "canonical_current_sha256": "c3606220678be3671e851091be614ab752b4c44388651ee1f361c48f65009282",
+        "canonical_current_sha256": "6a89baec66cd432f033818550591d65853ca4ad06940dc2b51187481029c25f2",
         "source_path": "src/日语JLPT历年真题/N1真题（2010-2026.07）/2021/2021.12/2021年12月N1真题.pdf",
         "source_sha256": "7d687d0187781fa4da90d688e7ffe9cf7cd07dce6217374206894a82b822edfb",
         "scored_questions": 69,
@@ -1592,8 +1592,8 @@
         "unit": "N1_12_2024",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2024/editorial_N1_12_2024.json",
-          "sha256": "d5d5e5fafe635557cc9ca79eeb5a65a0fd0abd089175f887daf6f365322e70af",
-          "bytes": 117921
+          "sha256": "a74f5c2d053d9b510fba6c1a8e6c38f37f563137af0ab7413dd9092754d76e49",
+          "bytes": 118768
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2024/ruby_N1_12_2024.json",
@@ -1612,7 +1612,7 @@
         "unit": "N1_12_2024",
         "canonical_editorial": "preprocess/N1/N1_12_2024/editorial_N1_12_2024.json",
         "canonical_sha256": "193c71debe5a86d10b7d4e21a0fae0e439e1c5762836c1a02b46343039257a36",
-        "canonical_current_sha256": "d5d5e5fafe635557cc9ca79eeb5a65a0fd0abd089175f887daf6f365322e70af",
+        "canonical_current_sha256": "a74f5c2d053d9b510fba6c1a8e6c38f37f563137af0ab7413dd9092754d76e49",
         "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道二/N1历年真题/2024.12/2024年12月JLPT-N1真题（完整版）/2024年12月N1真题（完整版）.pdf",
         "source_sha256": "3c8ee1356b2a8527edef1a9e8bfe241452b3db28c3d883b9e1c266fa2293b053",
         "scored_questions": 66,
@@ -2490,8 +2490,8 @@
         "unit": "N2_12_2020",
         "editorial": {
           "path": "editorial-json/N2/N2_12_2020/editorial_N2_12_2020.json",
-          "sha256": "cd5fd5608c1d939b9ce2359f5ac1212af993b9c5af3a9af4f7a9bc1cf3bfe276",
-          "bytes": 120624
+          "sha256": "912a6c27a3caec2b4ccae2442fd0e597cdd5523be273c5265762a141ebfef079",
+          "bytes": 121618
         },
         "sidecar": {
           "path": "editorial-json/N2/N2_12_2020/ruby_N2_12_2020.json",
@@ -2510,7 +2510,7 @@
         "unit": "N2_12_2020",
         "canonical_editorial": "preprocess/N2/N2_12_2020/editorial_N2_12_2020.json",
         "canonical_sha256": "d21cb63bbceac47196d2da63fdea4d847106c0a2d91fe9937ac5b59d0f0250dd",
-        "canonical_current_sha256": "cd5fd5608c1d939b9ce2359f5ac1212af993b9c5af3a9af4f7a9bc1cf3bfe276",
+        "canonical_current_sha256": "912a6c27a3caec2b4ccae2442fd0e597cdd5523be273c5265762a141ebfef079",
         "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道二/N2历年真题/2020.12（7月没考）/2020年12月N2试卷_解析_听力原文_高清扫描.PDF",
         "source_sha256": "808ac3d1369806424bb8c0b3ed432a6f21b65b99c961ec8246d06643c627ac0f",
         "scored_questions": 72,
@@ -6683,8 +6683,8 @@
         "unit": "N1_07_2010",
         "editorial": {
           "path": "editorial-json/N1/N1_07_2010/editorial_N1_07_2010.json",
-          "sha256": "8c1b3e8f4d4fcc9fdb0dee2b2f4da20c4ea224faf53b7c633398537ee89bde0f",
-          "bytes": 124297
+          "sha256": "00a631ea1808fd7805bea607df67ab578ebd19e75b439d6a134ca3074cf25f74",
+          "bytes": 132298
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_07_2010/ruby_N1_07_2010.json",
@@ -6737,7 +6737,7 @@
         "written_region_limits": "Compact retype; written 2–13, key 16 upper only; 14–15 and lower 16 listening excluded. Recovered STAR example and selective native ruby remain protected.",
         "intake_manifest": "pdf-render/evidence/handoff9/intake/N1_07_2010.json",
         "h11_ruby_route": "existing_frozen_sidecar",
-        "canonical_current_sha256": "8c1b3e8f4d4fcc9fdb0dee2b2f4da20c4ea224faf53b7c633398537ee89bde0f",
+        "canonical_current_sha256": "00a631ea1808fd7805bea607df67ab578ebd19e75b439d6a134ca3074cf25f74",
         "active_editorial": "editorial-json/N1/N1_07_2010/editorial_N1_07_2010.json"
       },
       "public_output": {
@@ -6786,8 +6786,8 @@
         "unit": "N1_set_2011_2012",
         "editorial": {
           "path": "editorial-json/N1/N1_set_2011_2012/editorial_N1_set_2011_2012.json",
-          "sha256": "51d077871f93afbdb88a8942edb546fc1fd0d65ab4b6575401098301f4e9bdb0",
-          "bytes": 142403
+          "sha256": "edb7b43df265b7bf79a83c399dd15020e41b4829e614d917431ca6c1b601d45d",
+          "bytes": 147336
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_set_2011_2012/ruby_N1_set_2011_2012.json",
@@ -6806,7 +6806,7 @@
         "unit": "N1_set_2011_2012",
         "canonical_editorial": "preprocess/N1/N1_07_2011/editorial_N1_07_2011.json",
         "canonical_sha256": "c233e6e48a2cc1c1df81db39cd9f76e893944eb47d9e07b2cad5ba2c91bf021c",
-        "canonical_current_sha256": "51d077871f93afbdb88a8942edb546fc1fd0d65ab4b6575401098301f4e9bdb0",
+        "canonical_current_sha256": "edb7b43df265b7bf79a83c399dd15020e41b4829e614d917431ca6c1b601d45d",
         "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 7-2011/Đề N1 7-2011.pdf",
         "source_sha256": "31a1fba54612c9c33a157eec8c9fda8397f2ad777aedf7b4af9ea171d9306113",
         "scored_questions": 72,
@@ -9333,8 +9333,8 @@
         "unit": "N2_07_2010",
         "editorial": {
           "path": "editorial-json/N2/N2_07_2010/editorial_N2_07_2010.json",
-          "sha256": "2cebf93004cce891e42d71d9ca1bb1a673ffa217f7fb6b4dadf68707a8100e6e",
-          "bytes": 124150
+          "sha256": "2a6d69e03e09b364c8efb3585f6c689cb5a46aa2584604527fbbaf0a4c4e151d",
+          "bytes": 130589
         },
         "sidecar": {
           "path": "editorial-json/N2/N2_07_2010/ruby_N2_07_2010.json",
@@ -9387,7 +9387,7 @@
         ],
         "written_region_limits": "Written 2–14, cover 1, key 17 upper separate; 15–16 and lower 17 listening excluded. Eight cloze boxes share five question labels. Selective native ruby retained.",
         "intake_manifest": "pdf-render/evidence/handoff9/intake/N2_07_2010.json",
-        "canonical_current_sha256": "2cebf93004cce891e42d71d9ca1bb1a673ffa217f7fb6b4dadf68707a8100e6e",
+        "canonical_current_sha256": "2a6d69e03e09b364c8efb3585f6c689cb5a46aa2584604527fbbaf0a4c4e151d",
         "active_editorial": "editorial-json/N2/N2_07_2010/editorial_N2_07_2010.json"
       },
       "public_output": {
@@ -36702,8 +36702,8 @@
         "unit": "N1_sample_2009",
         "editorial": {
           "path": "editorial-json/N1/N1_sample_2009/editorial_N1_sample_2009.json",
-          "sha256": "07780980aad78efcb8e9209c1b5fe49bfd8c425e237bae2335bcdc36ee4ed3a1",
-          "bytes": 66398
+          "sha256": "a0c82087f293763d062f8783cbee23b3e54e30dbfc9fa0511b3006c3f7656857",
+          "bytes": 70006
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_sample_2009/ruby_N1_sample_2009.json",
@@ -36724,7 +36724,7 @@
         "canonical_editorial": "preprocess/N1/N1_sample_2009/editorial_N1_sample_2009.json",
         "active_editorial": "editorial-json/N1/N1_sample_2009/editorial_N1_sample_2009.json",
         "canonical_sha256": "42ff678d5f46890b1b1b0f6a082479bd9ff476cc7715d9dbd9cf968212e21b82",
-        "canonical_current_sha256": "07780980aad78efcb8e9209c1b5fe49bfd8c425e237bae2335bcdc36ee4ed3a1",
+        "canonical_current_sha256": "a0c82087f293763d062f8783cbee23b3e54e30dbfc9fa0511b3006c3f7656857",
         "source_path": "src/OfficialWorkbooks/2009/N1/N1-mondai.pdf",
         "source_sha256": "07900df7db706fc1c276edbf7625ceb596be89d8c9844d10c69671a790ca4855",
         "approved_written_physical_pages": [],
@@ -36820,8 +36820,8 @@
         "unit": "N2_sample_2009",
         "editorial": {
           "path": "editorial-json/N2/N2_sample_2009/editorial_N2_sample_2009.json",
-          "sha256": "fd0de55ee155f7fc9df148c1220323044c2ef1b59a6e8de15fff5dc0766acdfb",
-          "bytes": 58216
+          "sha256": "a48b2d06bd4456e68658c596ca4da23dfd25a11c863eeedd0e9f49ebf08a2c76",
+          "bytes": 60535
         },
         "sidecar": {
           "path": "editorial-json/N2/N2_sample_2009/ruby_N2_sample_2009.json",
@@ -36842,7 +36842,7 @@
         "canonical_editorial": "preprocess/N2/N2_sample_2009/editorial_N2_sample_2009.json",
         "active_editorial": "editorial-json/N2/N2_sample_2009/editorial_N2_sample_2009.json",
         "canonical_sha256": "28d605c4829b8fcf75e4ec086248a70785426c76ef5db1f418216bfa7a23b901",
-        "canonical_current_sha256": "fd0de55ee155f7fc9df148c1220323044c2ef1b59a6e8de15fff5dc0766acdfb",
+        "canonical_current_sha256": "a48b2d06bd4456e68658c596ca4da23dfd25a11c863eeedd0e9f49ebf08a2c76",
         "source_path": "src/OfficialWorkbooks/2009/N2/N2-mondai.pdf",
         "source_sha256": "f7457d5b2fc9774fa80d9d2346f527cb6a65e85608244bc155911192fffc0369",
         "approved_written_physical_pages": [],
@@ -37271,10 +37271,232 @@
           "answer_tokens_sha256": "95658fba4dcd8287aa9695bda34dc11c8d0aa7a50ecc42101e66b9ca5fbbebb5"
         }
       }
+    },
+    "N1_12_2026": {
+      "unit": "N1_12_2026",
+      "release_id": "rubi-december-20261210-v1",
+      "selection": {
+        "unit": "N1_12_2026",
+        "editorial": {
+          "path": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+          "sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
+          "bytes": 125176
+        },
+        "sidecar": {
+          "path": "editorial-json/N1/N1_12_2026/ruby_N1_12_2026.json",
+          "sha256": "772494c0dd83db54de9e4018a0eb74812c6b20c6695f2d3d2d9b9245d7e5c082",
+          "bytes": 32131
+        },
+        "defaults": {
+          "path": "pdf-render/schema/N1/defaults.json",
+          "sha256": "cd628957d680727be14d2c8228d5e4d4f08b059acabb76bb4470597d3cb6a9a2"
+        },
+        "accepted": 38,
+        "render_edition": "restored",
+        "public_filename": "N1_12_2026.restored.pdf"
+      },
+      "admission": {
+        "unit": "N1_12_2026",
+        "role": "new_written_editorial",
+        "existing_pilot": false,
+        "new_staging_required": false,
+        "canonical_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+        "active_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+        "canonical_current_sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
+        "edition": "restored",
+        "scored_questions": 66,
+        "publication_identity": {
+          "kind": "sitting",
+          "unit": "N1_12_2026",
+          "registry_check": "no workbook ownership or alias match",
+          "registry_path": "editorial-json/publication_registry.json",
+          "registry_sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+        "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+        "presentation_source_role": "unapproved_retype",
+        "permitted_written_physical_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "scope_note": "December 2026 written reconstruction from the Xianyu question member, with separate Facebook and public witness review."
+      },
+      "public_output": {
+        "class": "restored",
+        "basis": "no_approved_exact_reference",
+        "historical_appearance": "editorial_restoration_not_authenticated",
+        "unit": "N1_12_2026",
+        "internal_render_edition": "restored",
+        "approval_registry": {
+          "path": "editorial-json/user_approved_reference_scans.md",
+          "sha256": "98661749da64e054152b5a99925cb0c2b7f1ac6aec656ae816ca3ed85bc30040"
+        },
+        "publication_registry": {
+          "path": "editorial-json/publication_registry.json",
+          "sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "complete_path": "output/N1_12_2026.restored.pdf",
+        "body_path": "diagnostics/bodies/N1_12_2026.restored.body-only.pdf",
+        "public_title": "N1_12_2026"
+      },
+      "allowed_annotation_releases": [
+        "rubi-december-20261210-v1"
+      ],
+      "annotations_sha256": "38b4f9027ca6138bfde5465ded2e503b2342f38e5c5efaaba5a5404cf67579da",
+      "annotation_count": 38,
+      "question_count": 66,
+      "source_ruby_groups": 0,
+      "style_rebindings": [],
+      "reader_binding_format": "authored-question-v1",
+      "reader_semantics": {
+        "regular": {
+          "questions_sha256": "da6c918a7ea05232b2061522d320918c1b473d67f5227a1b1ec579f760fdc241",
+          "answer_tokens_sha256": "c21059bbf63160ab05da5892b8ef4df1261adf6d959401d8e5c8fe79b88a5b64"
+        },
+        "norubi": {
+          "questions_sha256": "da6c918a7ea05232b2061522d320918c1b473d67f5227a1b1ec579f760fdc241",
+          "answer_tokens_sha256": "c21059bbf63160ab05da5892b8ef4df1261adf6d959401d8e5c8fe79b88a5b64"
+        }
+      }
+    },
+    "N2_12_2026": {
+      "unit": "N2_12_2026",
+      "release_id": "rubi-december-20261210-v1",
+      "selection": {
+        "unit": "N2_12_2026",
+        "editorial": {
+          "path": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+          "sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
+          "bytes": 127611
+        },
+        "sidecar": {
+          "path": "editorial-json/N2/N2_12_2026/ruby_N2_12_2026.json",
+          "sha256": "e1a25ab95bd28e517070004db1c4bb394ccae218bf3313a0078860faac71d5ed",
+          "bytes": 106869
+        },
+        "defaults": {
+          "path": "pdf-render/schema/N2/defaults.json",
+          "sha256": "fdb8be36fdf26b78d541941606437abdcfebd85ea66fb2f30f46c7959e1faa28"
+        },
+        "accepted": 127,
+        "render_edition": "restored",
+        "public_filename": "N2_12_2026.restored.pdf"
+      },
+      "admission": {
+        "unit": "N2_12_2026",
+        "role": "new_written_editorial",
+        "existing_pilot": false,
+        "new_staging_required": false,
+        "canonical_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+        "active_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+        "canonical_current_sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
+        "edition": "restored",
+        "scored_questions": 71,
+        "publication_identity": {
+          "kind": "sitting",
+          "unit": "N2_12_2026",
+          "registry_check": "no workbook ownership or alias match",
+          "registry_path": "editorial-json/publication_registry.json",
+          "registry_sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "source_path": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
+        "source_sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+        "presentation_source_role": "unapproved_retype",
+        "permitted_written_physical_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "scope_note": "December 2026 written reconstruction from the Xianyu question member, with separate Facebook and public witness review."
+      },
+      "public_output": {
+        "class": "restored",
+        "basis": "no_approved_exact_reference",
+        "historical_appearance": "editorial_restoration_not_authenticated",
+        "unit": "N2_12_2026",
+        "internal_render_edition": "restored",
+        "approval_registry": {
+          "path": "editorial-json/user_approved_reference_scans.md",
+          "sha256": "98661749da64e054152b5a99925cb0c2b7f1ac6aec656ae816ca3ed85bc30040"
+        },
+        "publication_registry": {
+          "path": "editorial-json/publication_registry.json",
+          "sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "complete_path": "output/N2_12_2026.restored.pdf",
+        "body_path": "diagnostics/bodies/N2_12_2026.restored.body-only.pdf",
+        "public_title": "N2_12_2026"
+      },
+      "allowed_annotation_releases": [
+        "rubi-december-20261210-v1"
+      ],
+      "annotations_sha256": "12dc773d7d47e0dbd0c5c4a1b292735de23f8428f6f91693f4f311b4e9cce0a1",
+      "annotation_count": 127,
+      "question_count": 71,
+      "source_ruby_groups": 0,
+      "style_rebindings": [],
+      "reader_binding_format": "authored-question-v1",
+      "reader_semantics": {
+        "regular": {
+          "questions_sha256": "00f9ec04faa8ae5c78f84edcaf515e8a6615f2c3a794369254624d8bb4166011",
+          "answer_tokens_sha256": "c381ad6fec2160da285d8f1fbdd75dd15343c918c8b9ac12330fc025df680e05"
+        },
+        "norubi": {
+          "questions_sha256": "00f9ec04faa8ae5c78f84edcaf515e8a6615f2c3a794369254624d8bb4166011",
+          "answer_tokens_sha256": "c381ad6fec2160da285d8f1fbdd75dd15343c918c8b9ac12330fc025df680e05"
+        }
+      }
     }
   },
   "modern_scope": {
-    "scope_id": "handoff28-verified-modern-owners",
+    "scope_id": "accepted-modern-written-20261210",
     "authority": {
       "path": "preprocess/user_approved_reference_scans.md",
       "sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384"
@@ -44894,9 +45116,109 @@
           "sha256": "bc45ff0eff920a7d9064b4e3361c5bd30986a14171f5d41b73fb88fde15720c2",
           "bytes": 34577
         }
+      },
+      {
+        "unit": "N1_12_2026",
+        "role": "new_written_editorial",
+        "existing_pilot": false,
+        "new_staging_required": false,
+        "canonical_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+        "active_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
+        "canonical_current_sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
+        "edition": "restored",
+        "scored_questions": 66,
+        "publication_identity": {
+          "kind": "sitting",
+          "unit": "N1_12_2026",
+          "registry_check": "no workbook ownership or alias match",
+          "registry_path": "editorial-json/publication_registry.json",
+          "registry_sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "source_path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+        "source_sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+        "presentation_source_role": "unapproved_retype",
+        "permitted_written_physical_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "scope_note": "December 2026 written reconstruction from the Xianyu question member, with separate Facebook and public witness review."
+      },
+      {
+        "unit": "N2_12_2026",
+        "role": "new_written_editorial",
+        "existing_pilot": false,
+        "new_staging_required": false,
+        "canonical_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+        "active_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+        "canonical_current_sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
+        "edition": "restored",
+        "scored_questions": 71,
+        "publication_identity": {
+          "kind": "sitting",
+          "unit": "N2_12_2026",
+          "registry_check": "no workbook ownership or alias match",
+          "registry_path": "editorial-json/publication_registry.json",
+          "registry_sha256": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
+        },
+        "source_path": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
+        "source_sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+        "presentation_source_role": "unapproved_retype",
+        "permitted_written_physical_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "scope_note": "December 2026 written reconstruction from the Xianyu question member, with separate Facebook and public witness review."
       }
     ],
-    "canonical_questions": 8219,
+    "canonical_questions": 8356,
     "source_style_limits": "Exact inherited permissions plus the explicit H15 file/page/member/region guard. Mixed pages remain denied without a bound crop. No new scan approval inferred.",
     "expansion_authority": {
       "path": "pdf-render/evidence/handoff28/ADMISSION.json",
@@ -45231,10 +45553,16 @@
       "N3_07_2018"
     ],
     "coverage_counts": {
-      "complete": 116,
+      "complete": 118,
       "partial": 1
     },
-    "release_status": "working_intake_visual_and_release_checks_pending"
+    "release_status": "local_release_with_documented_uncertainties",
+    "intake_scope_id": "handoff28-verified-modern-owners",
+    "intake_release_status": "working_intake_visual_and_release_checks_pending",
+    "additional_release_units": [
+      "N1_12_2026",
+      "N2_12_2026"
+    ]
   },
   "sources": {
     "pdf-render/cover-restore/output/N1_07_2025.combined_written.cover.pdf": {
@@ -46859,6 +47187,20 @@
       "bytes": 7861,
       "packaged_path": null,
       "role": "frozen_evidence_reference"
+    },
+    "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf": {
+      "source_id": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "bytes": 1656572,
+      "packaged_path": "astraJLPT/assets/principals/N1_12_2026.pdf",
+      "role": "available_source"
+    },
+    "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf": {
+      "source_id": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
+      "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+      "bytes": 19634563,
+      "packaged_path": "astraJLPT/assets/principals/N2_12_2026.pdf",
+      "role": "available_source"
     }
   },
   "runtime_inputs": {
@@ -46869,10 +47211,10 @@
     "pdf-render/config/norubi-cover-spans.json": "251327bb9f0185b1660ca8833503864d73a60325b18fa097a54366b66c60031a",
     "pdf-render/config/norubi-raster-assets.json": "2cc80a9ff72242b0b45984a225fc455cede41cea30b33c1d55faec3c4b32e058",
     "pdf-render/config/norubi-retained-image-exceptions.json": "e41576dc5bc599252ec39d89487dbfd5f0e7559bc19db5cd2f10115b62cc2f5d",
-    "pdf-render/config/typography_policy.json": "ac0846492357b9563be5dbbface1fce519bd05ec1ac074cfcd269195ee96063f",
+    "pdf-render/config/typography_policy.json": "d245b891a331a65bf6dbdc6d7048af66e61f8bfcefea80980435221fa39d414b",
     "pdf-render/config/workbook_typography.json": "20f35528f9aaa3f9eff5ec71d7cf47fa509b5528d0496e2d70912ef6a097667d",
     "pdf-render/contracts/reference-approvals.json": "70ed8d41a9ca84eaffe039789b551cf8c1cd2d10cba48260a4f448b27dce3cb6",
-    "pdf-render/contracts/resource-map.json": "b73059efc44aee47eeb117261e26f0be1ab2a3cce67eab82936e45a677355728",
+    "pdf-render/contracts/resource-map.json": "86133b17af5489520813ad8ac414032f3ead072c47339e0e2c687b42e2d8a2c4",
     "pdf-render/editorial-tools/workbook_transition.py": "e3961f5314187697754cbb88a40a094d5c424dcb81840cea4d325259ceacf701",
     "pdf-render/fonts/05817e8ecde2-NotoSansJP-Regular.ttf": "05817e8ecde2662112f922ec6c4d9f49f417ec70b631f04a46b1b6392a64fbdb",
     "pdf-render/fonts/0a314d5e5f29-shingo_pro_bold.otf": "0a314d5e5f29d41a1c6633d6637a05b9c32e9d95abc79414541fb8eafa5f1bd7",
@@ -46964,7 +47306,7 @@
     "pdf-render/schema/N5/evidence/schema_discovery.json": "117b3c44b16a0fc5eab9501ef654aaf67423b3c779c1a6012ec6c6798f7b3a6b",
     "pdf-render/schema/N5/evidence/shared-observations.json": "4a7d12f778a0b432e8dc3cf5edfc556300143358783af16226011759052c0409",
     "pdf-render/schema/defaults.schema.json": "f22c45025f2f95a0f9d97e4db8391a0db9d447f19f4a522cea28ed37168d1bf6",
-    "pdf-render/schema/editorial.schema.json": "5ceed5446d146b80a5a730ae5713a630ffcc98ff4347fe16ffa138282125cabd",
+    "pdf-render/schema/editorial.schema.json": "4389bce29f4beec32fc3363b22dacd62fa88a3701868f9a23a72cd045f4613a2",
     "pdf-render/schema/historical-1991-2009/defaults.schema.json": "7e7fbba6a3595eb51e8352a19288f4e450d6c90888f8e02430a5c0c746f4df8d",
     "pdf-render/schema/historical-1991-2009/editorial.schema.json": "3b395d0c5a9fbe48ff59a497760c0cdea909dc0c3216d96d98d03e4dff14b5b9",
     "pdf-render/schema/historical-1991-2009/level1/defaults.json": "a744fc605c68fd17e30a32123b6a2e4b553272402f9db370e7d395d346bbdd3d",
@@ -46976,14 +47318,15 @@
     "pdf-render/schema/historical-1991-2009/shared/defaults.json": "7f06deaf48aed837331c1b8d07d33fdee72fe899b419a27bd2f9e56138ba1597",
     "pdf-render/schema/historical-1991-2009/shared/title-page.json": "5c18b57e9e657c43c8faeddd2c8c6a0f1088c375782e5ea5812c64f618d6ea0d",
     "pdf-render/schema/shared/defaults.json": "0501059d1a33e6d046ddc04676dea0d67370aff0c661a7d94496a415c249f0f4",
-    "pdf-render/tex/components.tex": "5353cf8d69035077e0593b35f89beb85e04872df3356b54c4898efae854c8292",
+    "pdf-render/tex/components.tex": "4d506d40d91b1272b85a8f80b6866cb4be7048e6d1fafe9abd3dca1dbfbcc57a",
     "pdf-render/tex/cover-components.tex": "2dbfb74bf4788355c4aff94c8836144a9857e2f7207dd84c580adf3fced85bc5",
     "pdf-render/tex/font-cache.lua": "e069c80661d7cc45f496d112919a6f5a544c2b5c4c39a66d17cde5a5d760b059",
-    "pdf-render/tex/historical-2009.tex": "38dffa07efb93667d69bb1eec435ffbd851e8d3f39944c84b9850807f4d55369",
+    "pdf-render/tex/historical-2009.tex": "4e3dec0d75fc56ac72082e88f4cb4a1ca25f98ff40d8827cc61d713ba8750bc6",
+    "pdf-render/tex/line-clearance.lua": "52d9e47e01943173d4d531b5dfe124ee893f6deff6d8355c1037d9a42bd22197",
     "pdf-render/tools/answer_blanks.py": "e7fc19001891c03029a62cb5a9fc0c4e591c05ff39391eaa65ce7ee6570e2140",
     "pdf-render/tools/assemble.py": "59b293cdb8d480fac9e3f1e63da910d3623f910b38def7554b10b4bbafae2dbf",
     "pdf-render/tools/booklet_titles.py": "4824f3f04fdb495ff7020676b4585fbc222b556cae35e8851c31aa4701b2251f",
-    "pdf-render/tools/build.py": "13d894ff6fcfb7bc6f62c38a5e4d1db2d936c32588c4be16fd96446d82ccab39",
+    "pdf-render/tools/build.py": "91fd04694ee8a49435e4f06aadb5c00343dcbe60425ecec9019ac74e81efd5cd",
     "pdf-render/tools/canonical_presentation.py": "5c5c0917652714d6366229c0fc9a19e0a368c37fdf3da0f31a2ada9d798074a2",
     "pdf-render/tools/cloze_panels.py": "f8c22ad66b66f89d50417ef09039f5752bfd44a4767b56b4afcd608e8976679e",
     "pdf-render/tools/contact_lines.py": "ebb78ccde6f390b3d2cda1d4a983165779413b5572f2954daca78d14548764f2",
@@ -47002,7 +47345,7 @@
     "pdf-render/tools/document_rules.py": "31217ed8e993744998028d1f58c70540b78cb3e48282a92189ecf2771d9ff305",
     "pdf-render/tools/email_family.py": "5b102b276c998f7c899cda88dfc53c9366e4a2792976b54ac77fa2158cb6892e",
     "pdf-render/tools/embedded_documents.py": "2e6d647b3d02268d73bedbbfafb9af7ae8b874ce85905117d842913259bc62e8",
-    "pdf-render/tools/embedded_email_lines.py": "9e287962a6c2f3bbb648687b9cd2dc909d8073b9e56924a1a2a1220aaa3b10d9",
+    "pdf-render/tools/embedded_email_lines.py": "e5fcac021c2c2d7489ae328e8aa04ae49722873f9073a87efc032a1444950f25",
     "pdf-render/tools/embedded_images.py": "db0b5b1e60c1f1a48c32fa2d7ba54bd2455444554bcacb7133370f50cbafeaf8",
     "pdf-render/tools/era_registry.py": "ed3ca6c34751df5a178e05d1f517ea63727fd8568f330bbae8add274abb65de9",
     "pdf-render/tools/example_layout.py": "66edc6ab835e5b8557b6a706332ec4438dbdcd41d8dfc2c73ecbe0795b0b503d",
@@ -47024,7 +47367,7 @@
     "pdf-render/tools/historical_cover_fields.py": "20c8da6b33fe5f6a928ee27706e0eb9677af80f59805ededfe489cd9eb763726",
     "pdf-render/tools/historical_cover_native.py": "40874ab1cdbafffdbc1e9970be92b587b2f0f1b7cc0cc9ef100bbd55a7533892",
     "pdf-render/tools/historical_cover_reconstruction.py": "48cfc74f8e2e5bf64aaf5a15af6d09870908f82af1d7896f2baae409de4bb5bf",
-    "pdf-render/tools/historical_diagrams.py": "5dd9c480fa4458d1f3eec1ae3f32ff585760da371a886982943c0bdf8f8f465a",
+    "pdf-render/tools/historical_diagrams.py": "dec19da936c1c280c341c2f95452665ed39504a69a64052903c0d900398d993f",
     "pdf-render/tools/historical_dialogue_questions.py": "5bb8afe4364f2ba22de8e584f49e2b163dcecfc77aaccf480bb423dfa60fc521",
     "pdf-render/tools/historical_document_frame.py": "146b0e591642e43789e78998696cfd9ff0c2880aef2fba2ed8c33da4fc185724",
     "pdf-render/tools/historical_earlier_statistical_charts.py": "d90b9dcc89230c1ac728ac3260fa51ca2d45ec43227c642ed9c72dd768ec483a",
@@ -47046,17 +47389,17 @@
     "pdf-render/tools/historical_listening_artwork.py": "b3d3ae1d351e3fe6a157792b7c0f3e2d162cc45e7c075dcdb714cd40aa7ac891",
     "pdf-render/tools/historical_listening_contract.py": "c86e010160d24d32e067178307e702851928050dc0cc8d80a8dab2246c5ce5dd",
     "pdf-render/tools/historical_metrics.py": "314b0267a4c0c3d4ed571c88d42a480d6dacfdeab0cb800c2f0be6040fb74468",
-    "pdf-render/tools/historical_nodes.py": "f46df94ce870b30be4b6b0ed150b1a4f11f015c40f712dbf8bd794ec9219147f",
+    "pdf-render/tools/historical_nodes.py": "f217047f180c81fe758d56c14d6ea9ea5a00a93bdc1cbbbb272d2fb4dccddfd0",
     "pdf-render/tools/historical_numbering.py": "047cdcdbd762cf1260f10501504bdc07faa53739f72133f461b148cac5131b87",
     "pdf-render/tools/historical_page_relationships.py": "4405aec27d2a0f528c81b1b1285a838b8ec222d9bb4d1f627e095f98ef92e322",
     "pdf-render/tools/historical_picture_example.py": "672d786bb86e62a0d65f8a911b9cabe6826c04d7e0faf86f37abaebf378cc22a",
-    "pdf-render/tools/historical_prose.py": "a56bc5dcba46cf0cf0a33bd5bb1a2777aa80dc71401df699463536a5aa890306",
+    "pdf-render/tools/historical_prose.py": "0948ff3a9b750b461a3fb6e8bc7404623f3a6784f80d9cfa7f15b93c0dccfe7b",
     "pdf-render/tools/historical_reading_dialogue.py": "1ae6e0015618fa44887ee76cc2f2b960165a7fe10a2eef28ff9e47ddefe444c0",
     "pdf-render/tools/historical_section_measures.py": "97cd0f7efb36ef7cc14a5d7b04796d96595b543040980be4f4627539be9df7b7",
     "pdf-render/tools/historical_sleep_distribution.py": "ee49da363e539b7f88d489be3d33ade886e5db8b388fc652430b76694763a6b2",
     "pdf-render/tools/historical_source_pixels.py": "03069122d7a6b5644751a414b40218cee3b1e1f968fc06a57960589d872a6120",
     "pdf-render/tools/historical_spatial.py": "2551b6b799ee5e87b9922326e5e8762f733d9281cae648085a5e79f39bba996b",
-    "pdf-render/tools/historical_stacked_bars.py": "50b616b76b06fd01c505917b849e28d512009d3e8588156a84babd3e09f62f00",
+    "pdf-render/tools/historical_stacked_bars.py": "4b0ebad7c25ff17c603e6e0581dd243dff7d56ec2b854fdc0963ca493612cd49",
     "pdf-render/tools/historical_statistical_charts.py": "f5bf8e44a07f9e8f041cbf2e4809382ecfd4be848b192a7cd57e71e580f02d69",
     "pdf-render/tools/historical_target_rows.py": "0bc82275cc178e53a8a1a0ec1242ea736cab86f91597343f6f7db20c19d1b42e",
     "pdf-render/tools/historical_typography.py": "c04d646a9a63f9b3ecf315678c5b27844aed2c659b4bf24558bc97a85d6fe9c9",
@@ -47070,13 +47413,14 @@
     "pdf-render/tools/intake_roles.py": "3914b9cc8a2f5df79603bf9493407764bb25bbe291e79ed5294d249474fc52a0",
     "pdf-render/tools/label_separators.py": "873e64ba010bf7a2dff59aeaff74b0db92d010209a6510ae7ed8e29afa72a4fd",
     "pdf-render/tools/label_values.py": "0542a979640a03f606a1f8318a7a40d8753ab0cf167999cbda1db6e19b55ee43",
+    "pdf-render/tools/line_clearance.py": "7d37ab38860060b74df7618ffe2b6e9c98af2594bb02d86fe9d4ca9612482750",
     "pdf-render/tools/model.py": "f5907734d6114cb85220acfb0ce355aa65d969ea573f87b3fd89a13176d12255",
     "pdf-render/tools/modern_era.py": "c1e0c510a4abdf7306ebd0985ed131963a1b527269fa59f9bbf10064bd2dfbe7",
-    "pdf-render/tools/modern_presentation.py": "f8463c096fdfdcbc26bc4837b2b2b01c8f17f552ae710804b020e05ff44a6670",
+    "pdf-render/tools/modern_presentation.py": "0905126e8d069bd11026f92257ac739f4a8edc5ff4013ec505bcada97d993935",
     "pdf-render/tools/modern_public_output.py": "a99342e7fa6f9db75d565343171222c32bc18bcb933d8d9749008925a15354b9",
     "pdf-render/tools/modern_running_matter.py": "a19f693f021d57959548afb305f0984e7c08a4baa28775b206377dbbbd374845",
     "pdf-render/tools/norubi_covers.py": "2b1af49e04175cc6fb2cc628963c0794a2cc13546193e75c2209be91251b5823",
-    "pdf-render/tools/note_definitions.py": "07b099f6c875719e639c69e8303e5cc89e9b701766280c078dffb53d78d1fa2b",
+    "pdf-render/tools/note_definitions.py": "4f50ad23a9ff8831fb3a43e3bd60bfb6fa76b7411fb2c0425dbaf31eec88fa10",
     "pdf-render/tools/note_markup.py": "beee5cb5837d8f826d86d27a3ad63b17d8b8583c7f8b68bc12158462526118f5",
     "pdf-render/tools/notice.py": "874d10e536197c066a2882338b4337c51f81358528b9e2ed2c90b83f6fc62510",
     "pdf-render/tools/notice_documents.py": "51177575a327fe3ced2c37717f2ed752e474491e78c6101fe3e8d91bb6950dd3",
@@ -47094,7 +47438,7 @@
     "pdf-render/tools/paragraph_indent_ownership.py": "803bc9802aa280c6ff813093318602e427ddd0dc7dd206ffd8b96311da570d32",
     "pdf-render/tools/paragraph_layout.py": "1c4a8ab59494344d553d43ed2f8045431c87f8f07360794912c9ce033e15c433",
     "pdf-render/tools/passage_boundaries.py": "315f9d72651053765a016808fb491c90c4cf652c4631c66169b2c333df277528",
-    "pdf-render/tools/passage_roles.py": "debe7254ed89937ba28170ec18350c4282fef19fe53b39d9e5a81d7f80d251c5",
+    "pdf-render/tools/passage_roles.py": "c14e68cc70c8fb5c81b6bdc0eea4bfbeaf7cd96baa420fc49fc80b08b4842086",
     "pdf-render/tools/passage_spacing.py": "f2458907f7ff80159abdfe15456091da44bde8765d86c748c134265a7d843b15",
     "pdf-render/tools/plain_rich_breaks.py": "116054609b312e5643f3f4d587f84e09423f28d5e99ed561cc8bfb7e9847b718",
     "pdf-render/tools/presentation.py": "b137b8e1bc345f712ae4096233e21ed86ae6402c8e46b5cc0d8b6275d4e46982",
@@ -47105,15 +47449,15 @@
     "pdf-render/tools/range_tokens.py": "d12c1d56299e6845e4751cd2bcd8eafc5524539736c1c3f27b2e880cada16de1",
     "pdf-render/tools/reference_approvals.py": "d05d2af983d7730b99686b1237c1b294cec76b1f62f8f2455b8ddb77485f72ad",
     "pdf-render/tools/registered_notice.py": "9399607c99d081da98327ed64d32f578d7b779e99b003f065324951c5e44a0a4",
-    "pdf-render/tools/release_contract.py": "8c9bdf6fa6fce597e2fd73213fb950f669405cc36e7dc18e6711455fa03fb4a9",
+    "pdf-render/tools/release_contract.py": "9eb366d1789b45b48bc80de241586c46c49cb615c21b36cd05f769968cb9a4b3",
     "pdf-render/tools/render_scope.py": "065a85c550196c7d60e2e6e6500f6fff8a5a24ecfbdf2c33da650ca6879f8668",
     "pdf-render/tools/rendition_assets.py": "0ab2c1f60ccd05e0efe33d2efb79cd2ec329c863ac269060132f45805fe9e91a",
     "pdf-render/tools/renditions.py": "2c3446bca859ea753ccda08332791a48b897c29be3d62cdbd6f4814430585055",
-    "pdf-render/tools/richtex.py": "f2300f65357f44187a5d7d050610e45bbe42ca2af55fdbe75f363b8d4f16972f",
+    "pdf-render/tools/richtex.py": "3e701157cd0735cff0fb638f51d4654ccd63f7e1caf2169a748d6a5ca913a868",
     "pdf-render/tools/rules.py": "1aec33f7fdcf7a2ed203c997ac3bfc79fefcf4ebdc310f2a101846c699c45b98",
     "pdf-render/tools/running_matter.py": "91d391a4d2f87b67ea140fc9525857c0b1ec96cda7d36a0d019e3466aab5ec95",
     "pdf-render/tools/section_flow.py": "bee542639422813a0c0a62573f55790a7a9dc28cb2b6deddf289d8c028bc2584",
-    "pdf-render/tools/section_layout.py": "4c9a86f42da85f8ee2b81508a8c5ca83fcf4ce1f0edff4e82049a97dc45f9dda",
+    "pdf-render/tools/section_layout.py": "5ae09eaec5f824be3045332867652ca60122dc7181bc62f113835d2d028d4959",
     "pdf-render/tools/section_lists.py": "a0f292c0e5d5a993e0fb20d41190c6fd1ec97495403289571c533021602cb0e9",
     "pdf-render/tools/section_metadata.py": "6fbf1e9010181dc8b6486d3a6ee83b6911f7a1c8f6d746ec18c4aaca0cf7da6b",
     "pdf-render/tools/semantic_lines.py": "bab3a76b19085a18ebd5b3ba63f415e54352d7a954300e783f1c7f0a1ab67e7e",
@@ -47134,9 +47478,9 @@
     "pdf-render/tools/workbook_duration.py": "92e2078b709e41330bfca7ac1e1b60f737ce59313213352a56e0c6f94afe532a",
     "pdf-render/tools/workbook_typography.py": "dc628ce0be042022d890f12b035c334defd70efb3213dd67bb2ba9330682ad16",
     "rubi-restore/tools/ruby2_scope.py": "be7f53eec6e08428e599f5f7b5befe5b74d0334f7c5816a6d83520036d2163f0",
-    "rubi-restore/tools/ruby2_selection.py": "1369f532b38040d8390f447c2f1e9cbbd7c4973525fd4aad060e0a2389ea6ca6",
+    "rubi-restore/tools/ruby2_selection.py": "7168accd26a3cd3153116ecfb9ea3dd050319c43fd702e81b5bbc86a8a1e34ef",
     "rubi-restore/tools/ruby_core.py": "574c9ff58034b437f4fe7067c75b9897d45de9e9b771909d465366c70477f15b",
-    "rubi-restore/tools/ruby_release_policy.py": "3895607952e0c722d870597503a6ceef55fdda602872faef1f4d8120fd47d9fd",
+    "rubi-restore/tools/ruby_release_policy.py": "b566e2ba7b7d1f94b77a1018c12ce943ba29516c24eaf978c4380cf6e2193666",
     "pdf-render/tools/unit_identity.py": "d8727df3b836dae3f5f725285fe78b91af89e95f4693a079adbbc205525432c0",
     "editorial-json/unit_aliases.json": "5177fedfe16dc914a536cf705cb78817092ce2c5b91073c3b72a284b3c286619",
     "pdf-render/schema/star-answer.schema.json": "4f78f42b6cae377161768a3b472386d4cd5a2bbdc8aca3f5cfe4897484d8c664",
@@ -47144,7 +47488,12 @@
     "pdf-render/fonts/791b31aa1db8-cmex10.pfb": "791b31aa1db8608d0144b3a40fc0fe53383a60f6b00d0e8fd9f06ac4a11df8cb",
     "pdf-render/fonts/503d59829700-lcircle1.pfb": "503d59829700006b46d6ddf4f90b045ee7f08350f89544b302e7d73711c4b68f",
     "pdf-render/fonts/AMS-OFL.txt": "a2875081d2e54c189dd204d857fb02d5250fcc77c9c1138ecc13e8d07c36fa15",
-    "pdf-render/tools/wakachi.py": "41bde087fc6e738699cc3af7a45ef00fa76a794852c8be746297fb1bd0372cdd"
+    "pdf-render/tools/wakachi.py": "41bde087fc6e738699cc3af7a45ef00fa76a794852c8be746297fb1bd0372cdd",
+    "pdf-render/contracts/reader-font-extensions.json": "59a656451de6db37394a3572442f081cc6211caa134acd8347d53fad512ccd4e",
+    "pdf-render/web-tools/reader_font_extensions.py": "236382b9405c5fd19818dfb13e3f74af93cbb1ef32ae30f27b8a2a4c79a1c919",
+    "pdf-render/web-tools/reader_contract.py": "1e665e869bc1655a3b18d3bc94ff51c4325d554a3ca8cae6c6578dd5dc1ecb76",
+    "pdf-render/web-tools/first_reader.py": "99dd3c360eb4d2c70df2d76ed1f61e27bd594eb5451cdf75b57ba3adadfb9100",
+    "pdf-render/web-tools/font_profiles.py": "d232c86937b4817413f6c9a927ffc45434dced30b32a7835460072f2fe2a1bee"
   },
   "editorial_schema_version": "4.1.0",
   "schema_migration_baseline": "321b9a3dcb39ba995131b77605c40411dd71d69e",
@@ -47225,6 +47574,12 @@
         },
         "other_question_bindings_unchanged": true
       }
+    ]
+  },
+  "additional_releases": {
+    "rubi-december-20261210-v1": [
+      "N1_12_2026",
+      "N2_12_2026"
     ]
   }
 }

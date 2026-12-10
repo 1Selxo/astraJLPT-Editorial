@@ -1,0 +1,269 @@
+{
+  "unit": "N2_12_2026",
+  "release": "rubi-december-20261210-v1",
+  "fields": [
+    {
+      "owner": "vocab-b001",
+      "pointer": "/sections/8/items/0/content",
+      "field_sha256": "fc78bb0502a8edb7e65f98444e1fbd59b3db6b16659d61fbf402e547549d8352",
+      "cases": {
+        "N2_12_2026-D022": "cccefdc2701b11862020a13fd3767e70b8f3436c8237aca7068fd6eb1402dd37"
+      },
+      "review": "The principal difference concerns the native boxes for the four numbered response positions. All four literal parenthetical labels remain masked. The surrounding station-melody words retain their original readings regardless of the visual treatment of those positions.",
+      "risk_spans": [
+        [
+          213,
+          217,
+          "（48）"
+        ],
+        [
+          298,
+          302,
+          "（49）"
+        ],
+        [
+          505,
+          509,
+          "（50）"
+        ],
+        [
+          592,
+          596,
+          "（51）"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b007",
+      "pointer": "/sections/10/items/3/content",
+      "field_sha256": "e7901913aa06160af9707384efbcb436458502fd62f07f241e888e44b886fe64",
+      "cases": {
+        "N2_12_2026-C002": "30fdb1892ccccba8dd1ca2c10049dfc131255ed3a8ad6f5bd8bc1badf5babcda",
+        "N2_12_2026-D010": "a1da919254d823ee442c8ff623fb86471b858c04c64a16240c4f11fd189198cc"
+      },
+      "review": "The disputed object of 失う is in the first closing-paragraph sentence. Mask the complete contrast, including the following 興味. Earlier preparation and later interview aims are independent; this rule makes no choice between the competing objects.",
+      "risk_spans": [
+        [
+          524,
+          582,
+          "そんなプロセスを踏んでいくうちに、相手への興味を失うどころか、さらなる（注6）興味をかきたてる（注7）ことができる。"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b009",
+      "pointer": "/sections/10/items/9/content",
+      "field_sha256": "ce29f5dacd919c76640365b20c2357a5dcea009f3208edf5ad7d2857f2cb7a70",
+      "cases": {
+        "N2_12_2026-C003": "75a78a673b5d55d02e139cf63edfd58210211c773de9a609f957734b0a957868",
+        "N2_12_2026-D013": "0567caa1fc05c610102689542f31dec0f1d13d43081dc7e7b4801b3869c10480"
+      },
+      "review": "The provisional 子どもはいる reading and its alternatives occur in the sentence about a child retaining the memory of being scolded. Mask its entire sentence. Other acts of scolding, the closing explanation, and the glossary definition each have their own written context.",
+      "risk_spans": [
+        [
+          137,
+          183,
+          "それに、成長の段階や思考力によっては叱られた記憶だけでもほしいという子どもはいると思います。"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b012",
+      "pointer": "/sections/12/items/0/content",
+      "field_sha256": "8e055f2938fb5a3fd6362ab1fcb3c1b09938fd5e678d04da7b45d7e2ca4d2d9e",
+      "cases": {
+        "N2_12_2026-C007": "970aef6775964af1491f4ee90a049008feb72aab43798e70498901c4f81312e9"
+      },
+      "review": "The unplaced loss suggested by glossary entries 6 and 7 has unknown location and length. Keep both glossary entries and the unenumerated body masked. These explicitly checked phrases are complete in the supplied paper. Each fixes the reading and attachment of its visible word locally, independently of where additional historical prose may have occurred. No missing sentence or glossary anchor is reconstructed.",
+      "risk_spans": [
+        [
+          0,
+          11,
+          "おもに大学生を対象に「"
+        ],
+        [
+          16,
+          23,
+          "、自分が接した"
+        ],
+        [
+          40,
+          73,
+          "はなんですか？」というアンケート調査をおこなったことがあります。\n"
+        ],
+        [
+          78,
+          90,
+          "「印象に残っていること」"
+        ],
+        [
+          99,
+          100,
+          "、"
+        ],
+        [
+          109,
+          175,
+          "「先生の雑談」というのがけっこうありました。\n（中略）\nもともと勉強が大好きでたまらない生徒などほとんどいないわけで、授業中、彼らは"
+        ],
+        [
+          189,
+          274,
+          "。そこへ先生が雑談をはじめると、生徒たちはほっと一息ついて（注1）、心が解放され、リラックスできるでしょう。雑談なら集中して聴く必要もないからです。それにもまして、先生が"
+        ],
+        [
+          284,
+          285,
+          "、"
+        ],
+        [
+          297,
+          313,
+          "を見せるところが、生徒にとっては"
+        ],
+        [
+          324,
+          347,
+          "。そんなわけで、先生の意に反して、雑談のほうが"
+        ],
+        [
+          360,
+          388,
+          "しまうのでしょう。\nこのように、意図せざること（注3）が"
+        ],
+        [
+          399,
+          505,
+          "いるものなのです。アンケートを見ると、当の（注4）先生はまったく覚えていないであろう、生徒へのちょっとした声かけ、かけられた側の生徒にとってはいつまでも心に残っていたりします。\n「自分が落ち込んでいたときに、ふと"
+        ],
+        [
+          516,
+          566,
+          "くれた。もちろん先生は私の事情など知らないのだが、自分を気にかけてくれる人がいると思うと、それだけで"
+        ],
+        [
+          579,
+          731,
+          "」\nおそらくこの先生は、この生徒に限らず、気軽に生徒に声をかける人なのでしょう。数え切れないくらいいろいろな声かけをしてきたそのひとつを覚えているはずもないでしょう。しかし、生徒にとっては、教師は数少ない対象なのです。\nこうした事実はたいへん興味深いものです。教育の成果というものは、かたちのあるものなら"
+        ],
+        [
+          744,
+          770,
+          "がでます。しかし、目に見えないものの成果というのは、"
+        ],
+        [
+          779,
+          867,
+          "、10年、20年経っても心に残っているかどうかというところで量られるのかもしれません。\n先生の雑談も校長先生の話も、ひょっとしたら数十年後に成果があらわれるものかもしれません。"
+        ],
+        [
+          877,
+          883,
+          "を大切にする"
+        ],
+        [
+          892,
+          899,
+          "、ある意味では"
+        ],
+        [
+          912,
+          1059,
+          "生徒にしっかり伝わっているのだと思います。\n（注1）一息つく：作業を止めて、少し休む\n（注2）仮面を脱いだ：ここでは、ありのままの\n（注3）意図せざること：意図しないこと\n（注4）当の：ここでは、その\n（注5）励み：心や体に力を与えるもの\n（注6）スパン：時間的な間隔\n（注7）性急に：急いで\n"
+        ]
+      ],
+      "explicitly_checked_intact_windows": [
+        [
+          11,
+          16,
+          "幼稚園以降"
+        ],
+        [
+          23,
+          40,
+          "先生について記憶に残っている思い出"
+        ],
+        [
+          73,
+          78,
+          "その結果、"
+        ],
+        [
+          90,
+          99,
+          "という項目の中には"
+        ],
+        [
+          100,
+          109,
+          "授業中に聞かされた"
+        ],
+        [
+          175,
+          189,
+          "我慢と緊張を強いられています"
+        ],
+        [
+          274,
+          284,
+          "教師という役割を離れ"
+        ],
+        [
+          285,
+          297,
+          "仮面を脱いだ（注2）自分"
+        ],
+        [
+          313,
+          324,
+          "すごく興味深いわけです"
+        ],
+        [
+          347,
+          360,
+          "授業内容よりも記憶に残って"
+        ],
+        [
+          388,
+          399,
+          "案外と人の心には残って"
+        ],
+        [
+          505,
+          516,
+          "先生が廊下で声をかけて"
+        ],
+        [
+          566,
+          579,
+          "とても励み（注5）になった"
+        ],
+        [
+          731,
+          744,
+          "試験の点数などで明快な結果"
+        ],
+        [
+          770,
+          779,
+          "すぐには評価されず"
+        ],
+        [
+          867,
+          877,
+          "先生の態度や「対話」"
+        ],
+        [
+          883,
+          892,
+          "真面目さ、真剣さが"
+        ],
+        [
+          899,
+          912,
+          "数字にはならない教育として"
+        ]
+      ]
+    }
+  ]
+}

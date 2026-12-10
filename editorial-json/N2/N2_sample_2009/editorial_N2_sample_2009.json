@@ -1218,6 +1218,66 @@
           }
         ]
       }
+    },
+    "inline_presentations": {
+      "reading-b001": {
+        "content_sha256": "9d11528021fabe308c6b23a765c2898f6684e2f68684b52b5014df5f07340446",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N2/N2-mondai.pdf",
+          "source_sha256": "f7457d5b2fc9774fa80d9d2346f527cb6a65e85608244bc155911192fffc0369",
+          "physical_pages": [
+            9
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（和田秀樹『頭をよくする　ちょっとした「習慣術」』による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b002": {
+        "content_sha256": "181cd8cd79e557be9e79545710cfd30646a89d890d544e42c81bb392ac2c04fd",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N2/N2-mondai.pdf",
+          "source_sha256": "f7457d5b2fc9774fa80d9d2346f527cb6a65e85608244bc155911192fffc0369",
+          "physical_pages": [
+            10
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（柴田昌治「リーダーシップからスポンサーシップへ」『フォーブス』2007年9月号による）",
+            "role": "citation"
+          }
+        ]
+      },
+      "reading-b006": {
+        "content_sha256": "d0ec307aee07632b616daaa5dde4c61ef9b27497504ba73cbafb39f30226c0c7",
+        "evidence": {
+          "source_path": "src/OfficialWorkbooks/2009/N2/N2-mondai.pdf",
+          "source_sha256": "f7457d5b2fc9774fa80d9d2346f527cb6a65e85608244bc155911192fffc0369",
+          "physical_pages": [
+            14,
+            15
+          ],
+          "state": "inferred",
+          "historical_claim": false,
+          "region": "The passage attribution ends at the right margin."
+        },
+        "paragraphs": [
+          {
+            "text": "（三好隆宏「私の視点」2008年3月12日付け朝日新聞朝刊による）",
+            "role": "citation"
+          }
+        ]
+      }
     }
   },
   "provenance": {

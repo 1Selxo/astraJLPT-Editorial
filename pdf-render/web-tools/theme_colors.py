@@ -5,8 +5,10 @@ Monkeytype data; fixtures are used by verification, never by this generator.
 """
 import copy
 import importlib.util
+import json
 import math
 import re
+from pathlib import Path
 from theme_editor import color_roles, editor_css, editor_markup, FILL_CONTROLS
 
 MODES = ('auto', 'sub', 'text')
@@ -142,7 +144,7 @@ def adapt(theme, mode):
                 wrongSource=wrong_source)
 
 
-def prepare(themes, vendor, track):
+def prepare(themes, vendor, track=Path):
     themes = copy.deepcopy(themes)
     # One permanent surface. Native paper colors replace the old outer background.
     for theme in themes['originals']:
@@ -213,11 +215,17 @@ def theme_css(themes, no_script=False):
 
 
 def install_theme_assets(site):
-    import json
     from web_assets import native_reader_options
-    source = (site/'assets/theme-data.js').read_text(encoding='utf-8')
-    themes = json.loads(source.removeprefix('globalThis.AstraThemes = ').rstrip().removesuffix(';'))
+    vendor = Path(__file__).resolve().parents[1]/'web-vendor/design-lab'
+    themes = prepare(json.loads((vendor/'data/themes.json').read_bytes()), vendor)
     for name, no_script in [('themes.css', False), ('themes-no-script.css', True)]:
         css=theme_css(themes,no_script)
         if no_script:css+='\n'+native_reader_options()
         (site/'assets'/name).write_text(css, encoding='utf-8', newline='\n')
+    # CSS and editorColors now contain the adapted colors. The reader only
+    # uses this flag to show the Monkeytype text-source controls.
+    for theme in themes['monkeytype']:
+        theme['adaptedColors'] = True
+    payload = json.dumps(themes, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+    (site/'assets/theme-data.js').write_text('globalThis.AstraThemes = '+payload+';\n', encoding='utf-8', newline='\n')
+    return themes

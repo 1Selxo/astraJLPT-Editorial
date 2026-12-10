@@ -1,0 +1,983 @@
+{
+  "unit": "N2_12_2026",
+  "date": "2026-12-10",
+  "editorial_schema": "4.1.0",
+  "components": {
+    "vocabulary": 30,
+    "grammar": 21,
+    "reading": 20
+  },
+  "section_question_counts": [
+    5,
+    5,
+    3,
+    7,
+    5,
+    5,
+    12,
+    5,
+    4,
+    5,
+    8,
+    2,
+    3,
+    2
+  ],
+  "scored_items": 71,
+  "supporting_blocks": 14,
+  "options_checked": 284,
+  "verified_star_items": 5,
+  "rubi": {
+    "kanji": 3443,
+    "source_groups": 0,
+    "source_covered_kanji": 0,
+    "additional_allowance": 226,
+    "added_groups": 127,
+    "added_covered_kanji": 212,
+    "unused_allowance": 14
+  },
+  "source_and_editorial_inputs": [
+    {
+      "path": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
+      "bytes": 127611,
+      "sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1"
+    },
+    {
+      "path": "editorial-json/N2/N2_12_2026/ruby_N2_12_2026.json",
+      "bytes": 106869,
+      "sha256": "e1a25ab95bd28e517070004db1c4bb394ccae218bf3313a0078860faac71d5ed"
+    },
+    {
+      "path": "editorial-json/N2/N2_12_2026/unresolved_cases_N2_12_2026.jsonl",
+      "bytes": 28985,
+      "sha256": "89f35f153f9533660c4a78501f88d8bb8c245291f839d1a83e7ef4e202116dff"
+    },
+    {
+      "path": "editorial-json/N2/N2_12_2026/principal_differences_N2_12_2026.jsonl",
+      "bytes": 46697,
+      "sha256": "35ab0b8793af6fc90cce8b47d465429a4b1a60f3d162ffc0f7b0d869316b85ad"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/fixlog_N2_12_2026.jsonl",
+      "bytes": 74231,
+      "sha256": "2cbec1b90f8ab193c79b5adacd8ea7a19d51d24ba889eaadb7e2fa17ac9aad0d"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/principal_baseline_N2_12_2026.json",
+      "bytes": 60419,
+      "sha256": "929564638cfece49b8e2c415e5db71acacd41e6b032ca0b330465ed3e57d3a85"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/rubi_review_N2_12_2026.json",
+      "bytes": 126682,
+      "sha256": "a4b7c4de02eece194a8c8e1586afc05e586db561e7201b8c48d86cc91ce2e647"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/rubi_coverage_N2_12_2026.json",
+      "bytes": 7755,
+      "sha256": "04955fe3fdd69ff1426ede30f7c71fe19c2381873ae962be27fde67ea18bcb1e"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/index_N2_12_2026.json",
+      "bytes": 24935,
+      "sha256": "f9eeee69fc6b75ff7bb256a9235d72e5ba4aa84a11996c7d927a24a36fd0e288"
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/cover_transcription_N2_12_2026.json",
+      "bytes": 1916,
+      "sha256": "882535fe4cfc22f15dd49e6a6f2e6523f3a701bac5251a6943fd749341ae8638"
+    }
+  ],
+  "installed_outputs": [
+    {
+      "path": "astraJLPT/papers/N2_12_2026.html",
+      "bytes": 360742,
+      "sha256": "de8df68081d15f87afef3b374821daabcdfc477de73b8ad8ef19dfcf6109a7f8"
+    },
+    {
+      "path": "astraJLPT/reviews/N2_12_2026.html",
+      "bytes": 197969,
+      "sha256": "d8e11021e018df7cb8d0209b84f994a925ddff7bd3e14fbb47cdb089a2f4f53a"
+    },
+    {
+      "path": "astraJLPT/assets/questions/N2_12_2026.js",
+      "bytes": 50620,
+      "sha256": "da54c07d1327d00875a787576bf9d210622a4bcca47c7d8dfd0f1ae3f1bf37b0"
+    },
+    {
+      "path": "astraJLPT/assets/principals/N2_12_2026.pdf",
+      "bytes": 19634563,
+      "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd"
+    },
+    {
+      "path": "ai-ready-json/astraJLPT_N2.json",
+      "bytes": 8431511,
+      "sha256": "6926e6fa08616fb5c34f7a0f88d43a70c1be7a763d20c9718fdd42a23b0dbbdc"
+    }
+  ],
+  "installed_pdfs": {
+    "regular": {
+      "path": "astraJLPT/assets/pdfs/N2_12_2026.pdf",
+      "sha256": "f8f052a06f91fb73fa61bfb454dbf1833500b0ace6072091b3d31d81a8b9b8a9",
+      "bytes": 933579,
+      "physical_pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "extracted_text_within_media_box_on_every_page": true,
+      "raster_measurements_100_dpi": [
+        {
+          "physical_page": 1,
+          "nonspace_glyphs": 611,
+          "body_ink_bounds": [
+            64,
+            18,
+            783,
+            1087
+          ]
+        },
+        {
+          "physical_page": 2,
+          "nonspace_glyphs": 238,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 3,
+          "nonspace_glyphs": 238,
+          "body_ink_bounds": [
+            75,
+            43,
+            697,
+            1076
+          ]
+        },
+        {
+          "physical_page": 4,
+          "nonspace_glyphs": 154,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 5,
+          "nonspace_glyphs": 435,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 6,
+          "nonspace_glyphs": 246,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 7,
+          "nonspace_glyphs": 417,
+          "body_ink_bounds": [
+            75,
+            43,
+            699,
+            1077
+          ]
+        },
+        {
+          "physical_page": 8,
+          "nonspace_glyphs": 227,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 9,
+          "nonspace_glyphs": 592,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 10,
+          "nonspace_glyphs": 505,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 11,
+          "nonspace_glyphs": 399,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 12,
+          "nonspace_glyphs": 669,
+          "body_ink_bounds": [
+            115,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 13,
+          "nonspace_glyphs": 121,
+          "body_ink_bounds": [
+            75,
+            43,
+            666,
+            1076
+          ]
+        },
+        {
+          "physical_page": 14,
+          "nonspace_glyphs": 540,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 15,
+          "nonspace_glyphs": 479,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 16,
+          "nonspace_glyphs": 464,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 17,
+          "nonspace_glyphs": 344,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 18,
+          "nonspace_glyphs": 486,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 19,
+          "nonspace_glyphs": 678,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 20,
+          "nonspace_glyphs": 233,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 21,
+          "nonspace_glyphs": 783,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 22,
+          "nonspace_glyphs": 371,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 23,
+          "nonspace_glyphs": 790,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 24,
+          "nonspace_glyphs": 341,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 25,
+          "nonspace_glyphs": 669,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 26,
+          "nonspace_glyphs": 322,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 27,
+          "nonspace_glyphs": 689,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 28,
+          "nonspace_glyphs": 376,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 29,
+          "nonspace_glyphs": 931,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 30,
+          "nonspace_glyphs": 708,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 31,
+          "nonspace_glyphs": 456,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 32,
+          "nonspace_glyphs": 776,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1077
+          ]
+        }
+      ]
+    },
+    "norubi": {
+      "path": "astraJLPT/assets/pdfs-norubi/N2_12_2026.pdf",
+      "sha256": "b00a0154101d3b53dfd3dce0d60c89715a22abde24576e8f8c6fbc3d22895ae1",
+      "bytes": 928611,
+      "physical_pages_visually_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "extracted_text_within_media_box_on_every_page": true,
+      "raster_measurements_100_dpi": [
+        {
+          "physical_page": 1,
+          "nonspace_glyphs": 609,
+          "body_ink_bounds": [
+            64,
+            18,
+            783,
+            1087
+          ]
+        },
+        {
+          "physical_page": 2,
+          "nonspace_glyphs": 234,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 3,
+          "nonspace_glyphs": 236,
+          "body_ink_bounds": [
+            75,
+            43,
+            697,
+            1076
+          ]
+        },
+        {
+          "physical_page": 4,
+          "nonspace_glyphs": 145,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 5,
+          "nonspace_glyphs": 406,
+          "body_ink_bounds": [
+            75,
+            43,
+            711,
+            1076
+          ]
+        },
+        {
+          "physical_page": 6,
+          "nonspace_glyphs": 230,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 7,
+          "nonspace_glyphs": 417,
+          "body_ink_bounds": [
+            75,
+            43,
+            699,
+            1077
+          ]
+        },
+        {
+          "physical_page": 8,
+          "nonspace_glyphs": 227,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 9,
+          "nonspace_glyphs": 586,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 10,
+          "nonspace_glyphs": 491,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 11,
+          "nonspace_glyphs": 390,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 12,
+          "nonspace_glyphs": 662,
+          "body_ink_bounds": [
+            115,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 13,
+          "nonspace_glyphs": 121,
+          "body_ink_bounds": [
+            75,
+            43,
+            666,
+            1076
+          ]
+        },
+        {
+          "physical_page": 14,
+          "nonspace_glyphs": 493,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 15,
+          "nonspace_glyphs": 465,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 16,
+          "nonspace_glyphs": 436,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 17,
+          "nonspace_glyphs": 343,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 18,
+          "nonspace_glyphs": 471,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 19,
+          "nonspace_glyphs": 645,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 20,
+          "nonspace_glyphs": 229,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 21,
+          "nonspace_glyphs": 765,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 22,
+          "nonspace_glyphs": 359,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1076
+          ]
+        },
+        {
+          "physical_page": 23,
+          "nonspace_glyphs": 769,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 24,
+          "nonspace_glyphs": 341,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 25,
+          "nonspace_glyphs": 656,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 26,
+          "nonspace_glyphs": 306,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 27,
+          "nonspace_glyphs": 668,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 28,
+          "nonspace_glyphs": 376,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
+          ]
+        },
+        {
+          "physical_page": 29,
+          "nonspace_glyphs": 880,
+          "body_ink_bounds": [
+            75,
+            43,
+            713,
+            1076
+          ]
+        },
+        {
+          "physical_page": 30,
+          "nonspace_glyphs": 696,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1077
+          ]
+        },
+        {
+          "physical_page": 31,
+          "nonspace_glyphs": 454,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1077
+          ]
+        },
+        {
+          "physical_page": 32,
+          "nonspace_glyphs": 765,
+          "body_ink_bounds": [
+            114,
+            43,
+            751,
+            1077
+          ]
+        }
+      ]
+    }
+  },
+  "raster_inspection": "Poppler pdftoppm rendered every physical page at 100 dpi. Both variants were read as ordered proof sheets. Each extracted word was checked against its physical page boundary.",
+  "layout_observations": [
+    "Physical p1 carries the native cover and the 31-body-folio instruction. All 14 section labels are unboxed.",
+    "Physical p11 carries the five STAR rows, p12 the centered melody title and four cloze markers, and p27 both unframed discussion texts. Six glossary tails retain 26 glosses and 24 surviving inline anchors.",
+    "The four-column contest table, eligibility rules, application details and contact line fit in the framed notice on physical p32. The reader fits the four columns at 390 px."
+  ],
+  "practice_and_review_reader": {
+    "engine": "Chromium",
+    "viewports": [
+      {
+        "unit": "N2_12_2026",
+        "width": 1280,
+        "questions": 71,
+        "four_option_groups_checked": 71,
+        "star_orders": 5,
+        "observed_heading_frames": 0,
+        "rubi": 127,
+        "rubi_modes": {
+          "show": {
+            "rt_visible": 127,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          },
+          "hide": {
+            "rt_visible": 0,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          }
+        },
+        "table": [
+          [
+            "部門",
+            "テーマ",
+            "長さ",
+            "募集人数"
+          ],
+          [
+            "青少年部門",
+            "日本の生活や経験を通して感じたこと",
+            "5分以内",
+            "6名"
+          ],
+          [
+            "一般部門",
+            "同上",
+            "7分以内",
+            "6名"
+          ]
+        ],
+        "table_scroll": {
+          "needed": false,
+          "reachable": true
+        },
+        "principal_page_links": 30,
+        "review_width": {
+          "width": 1280,
+          "body": 1280
+        },
+        "runtime_errors": []
+      },
+      {
+        "unit": "N2_12_2026",
+        "width": 390,
+        "questions": 71,
+        "four_option_groups_checked": 71,
+        "star_orders": 5,
+        "observed_heading_frames": 0,
+        "rubi": 127,
+        "rubi_modes": {
+          "show": {
+            "rt_visible": 127,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          },
+          "hide": {
+            "rt_visible": 0,
+            "fit": {
+              "clipped": [],
+              "panels": [],
+              "pan": 0
+            }
+          }
+        },
+        "table": [
+          [
+            "部門",
+            "テーマ",
+            "長さ",
+            "募集人数"
+          ],
+          [
+            "青少年部門",
+            "日本の生活や経験を通して感じたこと",
+            "5分以内",
+            "6名"
+          ],
+          [
+            "一般部門",
+            "同上",
+            "7分以内",
+            "6名"
+          ]
+        ],
+        "table_scroll": {
+          "needed": false,
+          "reachable": true
+        },
+        "principal_page_links": 30,
+        "review_width": {
+          "width": 390,
+          "body": 390
+        },
+        "runtime_errors": []
+      }
+    ],
+    "checks": [
+      "Compared every ordered choice and correct choice with the authored JSON",
+      "Checked all five four-fragment STAR rows and scored answers",
+      "Exercised correct and incorrect selections, reveal, both ruby display modes and invariant base text",
+      "Traversed level, paper, review and principal page links and checked both PDF downloads",
+      "Measured the complete paper and review for viewport overflow and checked the final table",
+      "Expanded review details and checked for missing resources or uncaught runtime errors"
+    ]
+  },
+  "historical_controls": {
+    "previous_installed_pdf_bytes_matching_pre_release": 402,
+    "existing_authored_release_bindings_unchanged": 201,
+    "july_2026_same_level_regenerated_pdf_variants_matching_pre_release": 2
+  },
+  "reproduction": "See pdf-render/README.md, rubi-restore/README.md and editorial-json/audit-method/verify_transcription.py."
+}

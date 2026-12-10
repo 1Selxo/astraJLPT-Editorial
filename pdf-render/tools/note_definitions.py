@@ -5,14 +5,23 @@ an immediately preceding, sequential definition may use whitespace instead.
 Separator-free tails require explicit author review and a bound notes range.
 """
 import re
+from itertools import groupby
 
-LABEL=re.compile(r'^[ \u3000]*[（(][ \u3000]*注[ \u3000]*([0-9０-９]*)[ \u3000]*[)）][ \u3000]*(.*)$')
+DIGITS = r'[0-9０-９]'
+LABEL = re.compile(r'^[ \u3000]*(?P<literal>[（(][ \u3000]*注[ \u3000]*(?P<number>'
+                   + DIGITS + r'*)[ \u3000]*[)）])(?P<gap>[ \u3000]*)(?P<body>.*)$')
+MARKER = re.compile(r'[（(][ \u3000]*注\s*(' + DIGITS + r'*(?:・' + DIGITS + r'+)*)[ \u3000]*[)）]')
+NUMBER_TRANSLATION = str.maketrans('０１２３４５６７８９', '0123456789')
+
+
+def number_id(digits):
+    return digits.translate(NUMBER_TRANSLATION)
 
 
 def definition(line,allow_space=False,allow_label_colon=False):
     match=LABEL.fullmatch(line.rstrip('\r\n'))
     if not match:return None
-    label,body=match.groups()
+    label,body=number_id(match['number']),match['body']
     # A reviewed definition can retain a redundant colon after its label.
     # Automatic discovery remains conservative; only a bound tail opts in.
     if allow_label_colon and body.startswith((':','：')):body=body[1:].lstrip(' \u3000')
@@ -45,7 +54,8 @@ def cluster_start(text):
 def terms_in_confirmed_cluster(text):
     # Only called after an explicit, projection-bound definition tail is selected.
     # Some audited tails serialize several complete definitions on one line.
-    pieces=re.split(r'(?=[（(][ \u3000]*注[ \u3000]*[0-9０-９]*[ \u3000]*[)）])',text)
+    starts=[m.start() for m in MARKER.finditer(text)]
+    pieces=(text[a:b] for a,b in zip(starts,starts[1:]+[len(text)]))
     result={}
     for piece in pieces:
         for line in piece.splitlines():
@@ -64,14 +74,39 @@ def separate_lines(value):
     raw=value['html']if isinstance(value,dict)else html.escape(value).replace('\n','<br/>')
     from notice_layout import html_lines
     fragments=html_lines(raw)
-    labels=re.findall(r'[（(][ \u3000]*注[ \u3000]*[0-9０-９]*[ \u3000]*[)）]',Projection(value).text)
+    labels=[m[0] for m in MARKER.finditer(Projection(value).text)]
     if len(labels)!=len(set(labels)):raise ValueError('Ambiguous merged definition labels')
     terms=terms_in_confirmed_cluster(Projection(value).text)
     if len(labels)!=len(terms):raise ValueError('Merged note tail contains a non-definition')
     return {'html':'<br/>'.join(split_before(fragments,labels))}
 
 
-def presentation(value, separate=False):
+def label_runs(projection, start, end):
+    """Raw text runs for a bound label that may cross formatting elements."""
+    for _, group in groupby(projection.mapping[start:end], key=lambda entry: entry[2]):
+        run = list(group)
+        yield run[0][0], run[-1][1]
+
+
+def historical_note_paragraphs(value):
+    """A complete, explicitly bound Old note tail owns its paragraph geometry."""
+    if not isinstance(value,dict) or 'data-historical-text-role' not in value['html']:
+        return []
+    from bs4 import BeautifulSoup, Tag
+    roots=[node for node in BeautifulSoup(value['html'],'html.parser').contents if str(node).strip()]
+    return roots if all(isinstance(node,Tag) and node.name=='p' and
+                        node.get('data-historical-text-role')=='note' for node in roots) else []
+
+
+def historical_definition_parts(text):
+    match=LABEL.fullmatch(text)
+    separator=re.search('[:：]',match['body']) if match else None
+    if not separator:raise ValueError('Historical note definition changed')
+    end=match.start('body')+separator.end()
+    return match['number'],((0,match.end('literal')),(match.end('literal'),end),(end,len(text)))
+
+
+def presentation(value, separate=False, *, render_label=None):
     """Prepare only definition-role colons in an already bound note tail.
 
     Explicit line splitting is validated by separate_lines. Within each line,
@@ -89,8 +124,8 @@ def presentation(value, separate=False):
     for line in projection.text.splitlines(keepends=True):
         match = LABEL.fullmatch(line.rstrip('\r\n'))
         if match:
-            body = match[2]
-            body_start = offset + match.start(2)
+            body = match['body']
+            body_start = offset + match.start('body')
             # A redundant separator after the label is an explicitly supported
             # bound-tail convention. It does not authorize rewriting the rest.
             label_colon = body_start if body.startswith((':', '：')) else None
@@ -108,23 +143,34 @@ def presentation(value, separate=False):
             row = definition(line, True, True)
             if literal:
                 space = re.fullmatch(r'(\S+)[ \u3000]+(\S.*)', rest)
-                row = dict(label=match[1],term=space[1],definition=space[2],separator='space') if space else None
+                row = dict(label=number_id(match['number']),term=space[1],definition=space[2],separator='space') if space else None
+            # Keep label identity, exact source spelling and printed whitespace
+            # separate. All spans refer to the original, ruby-aware projection.
+            record = dict(label=number_id(match['number']),digits=match['number'],literal=match['literal'],gap=match['gap'],
+                          start=offset,label_start=offset+match.start('literal'),label_end=offset+match.end('literal'),
+                          body_start=body_start,end=offset+len(line.rstrip('\r\n')))
             if row:
-                records.append(dict(label=row['label'],term=row['term'],definition=row['definition'],
-                                    start=offset+match.start(),end=offset+len(line.rstrip('\r\n')),
-                                    colon=colon,label_colon=label_colon))
+                term_start=body_start+body.index(row['term'],skip)
+                meaning_start=body_start+body.index(row['definition'],term_start-body_start+len(row['term']))
+                record.update(row,term_start=term_start,term_end=term_start+len(row['term']),
+                              definition_start=meaning_start,definition_end=meaning_start+len(row['definition']),
+                              colon=colon,label_colon=label_colon)
                 for point in (label_colon, colon):
                     if point is None: continue
                     if projection.overlaps_ruby(point, point+1):
                         raise ValueError('Definition separator overlaps ruby')
                     a,b = projection.raw_span(point, point+1)
                     edits.append((a,b,'<span data-note-definition-colon="true">：</span>'))
+            if body:
+                records.append(record)
+                if render_label and not projection.overlaps_ruby(offset,body_start):
+                    edits.extend(render_label(projection,record))
         offset += len(line)
-    for a,b,replacement in reversed(edits):
+    for a,b,replacement in sorted(edits,reverse=True):
         raw = raw[:a]+replacement+raw[b:]
     result = {'html':raw}
     final = Projection(result)
-    points = {p for row in records for p in (row['colon'],row['label_colon']) if p is not None}
+    points = {p for row in records for p in (row.get('colon'),row.get('label_colon')) if p is not None}
     expected = ''.join('：' if n in points else c for n,c in enumerate(projection.text))
     if final.text != expected or final.ruby != projection.ruby:
         raise ValueError('Note presentation changed unrelated text or ruby')

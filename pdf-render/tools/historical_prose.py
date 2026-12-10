@@ -215,11 +215,13 @@ def render(conv,node,context):
         conv.features.append(dict(kind='historical_margin_bracket',label=label,bracket='angled_caps',canonical_changed=False))
         # The source has a straight spine with sloping caps, not a curly
         # answer brace. Draw around the naturally measured paragraph box.
-        return (r'\par\noindent\begin{tikzpicture}[baseline=(body.north)]'
-            +r'\node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=\dimexpr\linewidth-3em\relax,align=left](body)at(3em,0){\hspace*{1em}'+body+r'};'
+        return (r'\par\noindent\begin{tikzpicture}[baseline=(body.base)]'
+            +r'\node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=\dimexpr\linewidth-3em\relax,align=left](body)at(3em,0){\hspace*{1em}'+body+r'\par\global\HistoricalLastDepth=\prevdepth};'
             +r'\draw[line width=.5pt]([xshift=-.4em]body.north west)--([xshift=-.8em,yshift=-.3em]body.north west)--([xshift=-.8em,yshift=.3em]body.south west)--([xshift=-.4em]body.south west);'
             +r'\node[anchor=east,inner sep=0pt,font=\TaskLabelLatin\TaskLabelJapanese\bfseries\fontsize{10}{11}\selectfont]at([xshift=-1.2em]body.west){\shortstack{'+vertical+r'}};'
-            +r'\end{tikzpicture}\par\addvspace{7pt}')
+            +r'\coordinate(leftedge)at(current bounding box.west);\coordinate(rightedge)at(current bounding box.east);'
+            +r'\pgfresetboundingbox\path[use as bounding box](leftedge|-body.north)rectangle(rightedge|-body.south);'
+            +r'\end{tikzpicture}\HistoricalBracketEnd')
     if role=='question_instruction':
         if node.get('data-historical-page-boundary')!='source_question_group_start':
             raise ValueError('Question-group instruction lost its semantic boundary')
@@ -258,21 +260,20 @@ def render(conv,node,context):
     if role=='numbered_introduction':
         match=re.match(r'^[（(][0-9０-９]+[）)]',plain)
         return r'\HistoricalNumberedIntroduction{'+value(0,match.end())+'}{'+value(match.end(),len(plain))+'}'
-    match=re.match(r'^([（(]注[0-9０-９]*[）)])(.*?[:：])(.*)$',plain,re.S)
-    if not match:raise ValueError('Historical note definition changed')
+    from note_definitions import historical_definition_parts
+    number,(_,head,meaning)=historical_definition_parts(plain)
     # Label typography owns its visible spaces; the exact canonical label remains
     # recorded, and the term/ruby/colon and description are emitted intact.
-    number=re.fullmatch(r'[（(]注([0-9０-９]*)[）)]',match[1])[1]
     label=r'\HistoricalDefinitionLabel{'+conv.text(number)+'}'
     # The colon is presentation furniture in this exact Old definition role.
     # Preserve the canonical glyph and all term/ruby and description content.
-    term=value(match.start(2),match.end(2)-1)
+    term=value(head[0],head[1]-1)
     boundary=r'\par\newpage 'if node.has_attr('data-historical-page-boundary')else''
     if boundary:conv.features.append(dict(kind='historical_note_source_continuation',text=plain))
     if node.get('data-historical-definition-arrangement')=='continuation_at_term':
         # The first description follows its term on the same line. Subsequent
         # lines align at the term, retaining every ruby and literal character.
-        description=value(match.start(3),match.end(3))
+        description=value(*meaning)
         tex=(r'\par{\fontsize{\NoteSize}{\NoteBaseline}\selectfont'
              r'\setlength\parindent{0pt}\hangindent=3.6em\hangafter=1'
              r'\noindent\makebox[3.6em][l]{'+label+'}'+term
@@ -283,7 +284,7 @@ def render(conv,node,context):
     if node.get('data-historical-definition-arrangement')=='description_next_line':
         macro='HistoricalLongDefinition'
         conv.features.append(dict(kind='historical_definition_next_line',text=plain,continuation_anchor='term_start'))
-    tex='\\'+macro+'{'+label+'}{'+term+r'\HistoricalDefinitionColon{}}{'+value(match.start(3),match.end(3))+'}'
+    tex='\\'+macro+'{'+label+'}{'+term+r'\HistoricalDefinitionColon{}}{'+value(*meaning)+'}'
     return boundary+with_numbered_note_inset(conv,tex)
 
 

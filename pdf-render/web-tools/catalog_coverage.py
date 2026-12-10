@@ -44,10 +44,7 @@ def question_summary(unit, count, description, root=ROOT):
     official = ""
     if source_omissions := OFFICIAL_OMISSIONS.get(unit):
         description += "."
-        official = warning_paragraph(
-            f"Official Download does not have {source_omissions}",
-            "You can find the principal source in GitHub additional-assets/",
-        )
+        official = warning_paragraph(f"Official Download does not have {source_omissions}")
     ordinary = f"<p>{count} questions · {description}</p>{official}"
     totals = ORIGINAL_PART_TOTALS.get(unit)
     if totals is None:

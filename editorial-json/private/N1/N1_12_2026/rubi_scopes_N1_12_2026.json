@@ -1,0 +1,275 @@
+{
+  "unit": "N1_12_2026",
+  "release": "rubi-december-20261210-v1",
+  "fields": [
+    {
+      "owner": "vocab-q035",
+      "pointer": "/sections/4/items/9/stem",
+      "field_sha256": "30e72766ab2985b65d29f65b55e7cb7bbc39d5be37ace0b06e68a5e66873a421",
+      "cases": {
+        "N1_12_2026-PD-layout-vocab-q035": "9411bd4ae787c749f69b1b7fd051c5392ef073afd2e44537f76a1ded0a0c5518"
+      },
+      "review": "The new case records the line breaks around the living-room direction and the two speakers, plus the location of the single answer blank. The printed kanji, speaker labels and complete replies have identical wording. Mask the scene direction, blank and speaker-switch punctuation. Other words retain their own pronunciations regardless of these layout choices.",
+      "risk_spans": [
+        [
+          0,
+          7,
+          "（リビングで）"
+        ],
+        [
+          21,
+          24,
+          "（　）"
+        ],
+        [
+          36,
+          42,
+          "。」たかし「"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b001",
+      "pointer": "/sections/7/items/0/content",
+      "field_sha256": "ea36260230cdd2a9dc93509aca2bfab71e5fb46ecb17ef7cca73a904061f6b7e",
+      "cases": {
+        "N1_12_2026-art-subject": "5f0e5906e36b03ef0911d817e472fd69a3ed40c6838c1e9523e7e4d1ca44e576"
+      },
+      "review": "The disputed missing referent occurs in the last two sentences. The earlier sentences about buying and living with art contain separate, complete comparisons. The word 対極 and its definition also remain inside the risk.",
+      "risk_spans": [
+        [
+          116,
+          175,
+          "そうしたものとは対極にありそうな人間の根源的な感情を喚起する。極めて興味深い現象である。\n（注）対極：ここでは、反対側"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b005",
+      "pointer": "/sections/8/items/0/content",
+      "field_sha256": "f6ebafeabbd63b428c70d9c89fbd7ed9e809470cd7e574d66893ae60b0d0fa8a",
+      "cases": {
+        "N1_12_2026-translation-note": "27257bfc5f79118d87d7f805ab287f55b013b37de10268bfc1fc811413083e9b"
+      },
+      "review": "The witnesses do not locate a body anchor for note 4. Only the listed, locally complete phrases in the visible prose may supply candidates. Each independently fixes the reading of its existing words; inserting an unlocated note elsewhere cannot change the pronunciation of the translation, liquid, paint, reader, or resignation phrases. The remaining text, all notes and the missing anchor remain masked.",
+      "risk_spans": [
+        [
+          0,
+          4,
+          "（1）\n"
+        ],
+        [
+          15,
+          16,
+          "を"
+        ],
+        [
+          28,
+          29,
+          "、"
+        ],
+        [
+          41,
+          58,
+          "ほしいと思います。溶剤というのは、"
+        ],
+        [
+          71,
+          97,
+          "させるための液体で、いま漠然と思い浮かべているのは、"
+        ],
+        [
+          106,
+          115,
+          "のようなものです。"
+        ],
+        [
+          122,
+          204,
+          "で、作業中はいやなにおいがするかもしれません。しかし役割を終えれば消えて、残らない。できあがった絵には、描き手が描いた風景だけが見える。翻訳もそれと同じでありたい。"
+        ],
+        [
+          213,
+          370,
+          "には、原著のとおりの風景が見える。そういうふうにできないだろうかと思っています。\nそんなことはありえない、と言われれば、確かにありえません。でも翻訳というのは、そもそもありえないことなのではないか、という気もします。ひとの言語でつくられたものを別の言語に「移す」だなんて、どうかしています。できるわけがないという、"
+        ],
+        [
+          380,
+          412,
+          "、単語ごと、文ごとに、互いに相容れない複数のレベルで検討を重ねて"
+        ],
+        [
+          424,
+          427,
+          "ゆき、"
+        ],
+        [
+          442,
+          622,
+          "によって、可能であるはずのないものを曲がりなりにも実現しようとするのが、翻訳の仕事ではないでしょうか。\n（注1）原著：翻訳書の元になっている著作\n（注2）揮発性：ここでは、蒸発する性質\n（注3）溶剤：物質を溶かすために用いる薬品\n（注4）紛れもない：疑いようもない\n（注5）相容れない：一緒に成り立たない\n（注6）曲がりなりにも：不完全ではあるが、何とかして\n"
+        ]
+      ],
+      "explicitly_checked_intact_windows": [
+        [
+          4,
+          15,
+          "翻訳は、原著の読み心地"
+        ],
+        [
+          16,
+          28,
+          "別の言語に定着させるため"
+        ],
+        [
+          29,
+          41,
+          "溶剤のようなものであって"
+        ],
+        [
+          58,
+          71,
+          "絵の具を溶かして画面に定着"
+        ],
+        [
+          97,
+          106,
+          "透明な揮発性の液体"
+        ],
+        [
+          115,
+          122,
+          "刺激の強い薬品"
+        ],
+        [
+          204,
+          213,
+          "読み終えた読者の目"
+        ],
+        [
+          370,
+          380,
+          "その諦めの上に立って"
+        ],
+        [
+          412,
+          424,
+          "ひとつひとつ判断を下して"
+        ],
+        [
+          427,
+          442,
+          "それらの判断の総合的なバランス"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b006",
+      "pointer": "/sections/8/items/3/content",
+      "field_sha256": "fc416bebfe80f80caeda9e8dfe28d877231711d4e3d30710418f149b88fe0784",
+      "cases": {
+        "N1_12_2026-vegetable-heat": "ba215bf064b735976ff34bfd436b85cb0c97a87f63d678fb48171c52f43a807d"
+      },
+      "review": "The uncertain verb appears in the sentence about harvesting hot vegetables and deterioration during transport. Its full sentence remains masked. The freshness definition, loss of nutrients and the separate example of wilted chrysanthemum greens have intact local readings.",
+      "risk_spans": [
+        [
+          342,
+          397,
+          "野菜は高温で摘まれると激しく劣化しますので、輸送技術の発達で流通中の変質はずいぶん抑えられるようになりました。"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b007",
+      "pointer": "/sections/8/items/6/content",
+      "field_sha256": "0901613b82cdac834e5ab14c7e6504be80f194123b62097b51d4f6325a746faa",
+      "cases": {
+        "N1_12_2026-costume-identity": "00925363e323e0031c9407c8c3282f36f1867e25a85d790e2f170ed50b2e0c69"
+      },
+      "review": "The second function, weekly-episode phrasing and unmatched glossary headword are uncertain. The complete second-function discussion and its neighboring related glossary entries remain masked. The third function (merchandise) and the later cosplay discussion provide separate statements.",
+      "risk_spans": [
+        [
+          111,
+          313,
+          "2つめは、キャラクターの同一性を担保する役割であり、奇抜な格好のキャラクターがいるのは、そのためである。とくに週刊連載のマンガや毎週放送のアニメでは次の話まで1週間と待たなくてはならないので、毎回同じ衣装であることがキャラクターの一貫性と連続性を保証し、読者にとっての同定を容易にする。描き手にとっても毎回異なる衣装で描くのは大変なので、映画（劇場版）のとき以外は基本的に同じ服装で描くのが一般的である。"
+        ],
+        [
+          614,
+          670,
+          "（注1）担保する：ここでは、保証する\n（注2）斉一性：ここでは、同じであること\n（注3）同定：同一と認識すること"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b009",
+      "pointer": "/sections/9/items/0/content",
+      "field_sha256": "36a99ab117c17285bff5f6c55c8a5c63fd574e02ee9145e883b183a9ca47506a",
+      "cases": {
+        "N1_12_2026-PD-008": "cdffb362df14441b15b748cfca65ef34707b67ba4aeae2b103a2013a5d948fbe",
+        "N1_12_2026-survey-needs": "50da8ad7b9e375a82de382d0d89e1f61e1e28067f9ef198fddc2db5fcd20c1b4"
+      },
+      "review": "The adapted wording of the needs/design distinction is unsettled. Mask both complete linked sentences from the second type of survey through the target-market check. The interview, descriptive and opening sentences are independent.",
+      "risk_spans": [
+        [
+          371,
+          499,
+          "もう一つの調査は、こうした調査によって得られた情報を基に作った商品特徴や価値が、市場のニーズに合っているかどうかを調べるためのものです。想定している商品の価値設計が、思いつきや独りよがりに陥っていないか、ターゲットを間違えていないかを調べるためのものです。"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b009",
+      "pointer": "/sections/9/items/0/content",
+      "field_sha256": "36a99ab117c17285bff5f6c55c8a5c63fd574e02ee9145e883b183a9ca47506a",
+      "cases": {
+        "N1_12_2026-PD-009": "3163f211bf036ab3ad0183e8109d36fbb148660955fdc71900c2529f560d7015",
+        "N1_12_2026-survey-experts": "bc52908ea320fe304af532806487c56b2b70cbdf98bac402fedd48c734d3fc45"
+      },
+      "review": "The displaced expert/buyer phrase and added subject affect this pair of verification sentences. Keep both complete sentences masked, including the transition to hearing from consumers.",
+      "risk_spans": [
+        [
+          744,
+          857,
+          "取引先やバイヤーに加えて、専門家を招くなどして商品化する前に検証しておく必要があります。さらに、そこで確認された特徴や優位性などが、分かりやすく有効な形で最終商品に反映されているかを知るには、実際に消費者に聞くしかありません。"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b009",
+      "pointer": "/sections/9/items/0/content",
+      "field_sha256": "36a99ab117c17285bff5f6c55c8a5c63fd574e02ee9145e883b183a9ca47506a",
+      "cases": {
+        "N1_12_2026-PD-010": "b4563fb86cc139cd26023c134ccda96383ce605520bfa9dcef0daef185c64c0a",
+        "N1_12_2026-survey-conclusion": "7078657f6b869b841cc8e34dc13799c6365547f54bccad34d6e6bc0246a7e2ce"
+      },
+      "review": "The provisional survey-consequence clause is contained in the complete sentence starting 報告書作成. The note for 数字合わせ is also masked. Separate earlier descriptions of trends and product features do not depend on that repair.",
+      "risk_spans": [
+        [
+          1148,
+          1206,
+          "報告書作成のための数字合わせのような調査を実施し、それに基づいて商品開発をすると必ず失敗すると言ってもいいでしょう。"
+        ],
+        [
+          1346,
+          1373,
+          "（注6）数字合わせ：都合のいいように、数だけをそろえる"
+        ]
+      ]
+    },
+    {
+      "owner": "reading-b013",
+      "pointer": "/sections/12/items/2/content",
+      "field_sha256": "8466b32b61a6b20021e2594c932faa2cfd18f57c1aa54ae404fbaf29bef84485",
+      "cases": {
+        "N1_12_2026-notice-slot": "cf3a38aea7c5cedec98bd1e01f8ee2438d6c2aef97117bb8343d503c47346c88"
+      },
+      "review": "The uncertainty concerns a missing or misnumbered column. Mask the complete fee grid and its title, through the final amount. The separately paragraphed application instructions and surcharges do not depend on a column label.",
+      "risk_spans": [
+        [
+          10,
+          263,
+          "【基本料金】\n施設\n定員\n飲食\n① 9:00〜12:00\n② 14:00〜17:00\n③ 17:00〜21:00\n⑤ 9:00〜21:30\n集会室\n150\n飲食不可\n6,000\n7,000\n11,000\n16,000\n研修室A\n100\n飲食可\n3,500\n4,000\n6,500\n9,600\n研修室B\n50\n飲食不可\n1,600\n1,900\n3,000\n4,500\n和室A\n60\n飲食可\n2,000\n2,400\n3,800\n5,700\n和室B\n45\n飲食不可\n1,500\n1,800\n2,800\n4,200"
+        ]
+      ]
+    }
+  ]
+}

@@ -115,7 +115,9 @@ def enhance(soup,m,q,s):
         if str(index) in s.get('text_horizontal_scales',{}):
             scale=s['text_horizontal_scales'][str(index)];wrapper=soup.new_tag('span')
             for child in list(text.contents):wrapper.append(child.extract())
-            text.append(wrapper);add_style(wrapper,display='inline-block',transform=f'scaleX({scale})',transform_origin='left',width=f'{100/scale}%')
+            # An inline block exposes its last baseline to the grid. In WebKit
+            # the preceding lines can then paint over the previous choice.
+            text.append(wrapper);add_style(wrapper,display='block',transform=f'scaleX({scale})',transform_origin='left',width=f'{100/scale}%')
         if s.get('paired_fragments') or s.get('aligned_pairs'):
             raw=render_inline(q['options'][index-1],m,'option');value=Projection(q['options'][index-1]).text;at=value.index('　')
             from presentation_slice import slice_inline

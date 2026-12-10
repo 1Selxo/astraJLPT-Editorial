@@ -7,6 +7,7 @@ import hashlib,json,re,sys
 from build_ai_ready_json import check_exports
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / 'pdf-render/web-tools'))
+sys.path.insert(0, str(ROOT / 'pdf-render/tools'))
 from practice_rankings import ranking_changes
 SITE=ROOT/'astraJLPT'
 MANIFEST=ROOT/'pdf-render/contracts/package-files.json'
@@ -44,7 +45,7 @@ class Links(HTMLParser):
     def __init__(self):super().__init__(convert_charrefs=True);self.targets=[]
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
-        for key in ('src','href'):
+        for key in ('src','href','data-src'):
             if attrs.get(key):self.targets.append(attrs[key])
 def main():
     manifest=json.loads(MANIFEST.read_text('utf-8'))
@@ -60,9 +61,20 @@ def main():
         if not target.is_file() or target.stat().st_size!=record['bytes'] or digest(target)!=record['sha256']:
             failures.append('Changed/missing package file: '+name)
     installed=json.loads((ROOT/'pdf-render/contracts/installed-pdfs.json').read_text('utf-8'))
-    if len(installed)!=402:failures.append('Expected 402 installed PDFs')
+    from public_paths import site_pdf
+    from release_contract import contract
+    expected={'astraJLPT/'+site_pdf(unit,mode) for unit in contract()['owners']
+              for mode in ('regular','norubi')}
+    present={path.relative_to(ROOT).as_posix() for directory in ('pdfs','pdfs-norubi')
+             for path in (SITE/'assets'/directory).glob('*.pdf')}
+    if len(expected)!=406:failures.append('Expected 406 distinct written PDF paths from the accepted roster')
+    for label,names in [('inventory',set(installed)),('installation',present)]:
+        if names!=expected:
+            failures.append(f'PDF {label} differs from the roster: missing={sorted(expected-names)}, extra={sorted(names-expected)}')
     for name,record in installed.items():
-        if digest(ROOT/name)!=record['sha256']:failures.append('Installed PDF differs: '+name)
+        path=ROOT/name
+        if not path.is_file() or path.stat().st_size!=record['bytes'] or digest(path)!=record['sha256']:
+            failures.append('Installed PDF differs: '+name)
     links=0
     for path in SITE.rglob('*.html'):
         parser=Links();parser.feed(path.read_text('utf-8'))

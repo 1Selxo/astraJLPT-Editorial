@@ -1,0 +1,109 @@
+{
+  "conditions": "Each reviewer received only the complete stem and four source-ordered option texts in a separate context, without ★ position, keys, source explanations, web evidence or the other reviewer’s result. Both supplied the same first-choice order.",
+  "reviewers": [
+    "dec26-blind-reader-one",
+    "dec26-blind-reader-two"
+  ],
+  "items": {
+    "N1-36": {
+      "orders": [
+        [
+          2,
+          4,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          1,
+          3
+        ]
+      ],
+      "basis": [
+        "「支障が出る」が「おそれ」の内容を示す。「おそれがある以上」が判断の根拠になり、「やむをえない」が後続の「判断」を修飾する。",
+        "支障が出るおそれがある以上 gives the risk to passenger safety as the reason for calling the decision やむをえない."
+      ]
+    },
+    "N1-37": {
+      "orders": [
+        [
+          3,
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          2,
+          1
+        ]
+      ],
+      "basis": [
+        "「笑えないどころか」で、さらに強い反応へ進む。「怒りすら覚えた」は、怒りまで感じたという意味。",
+        "笑えないどころか introduces a stronger reaction. 怒りすら覚えた supplies it."
+      ]
+    },
+    "N1-38": {
+      "orders": [
+        [
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          1,
+          2
+        ]
+      ],
+      "basis": [
+        "「召し上がれない」が「食材」を修飾する。「その旨」は該当する食材があることを指し、「お伝えいただければ」が「対応いたします」の条件になる。",
+        "召し上がれない食材がある場合は establishes the condition. その旨 refers back to the dietary restriction the guest should report."
+      ]
+    },
+    "N1-39": {
+      "orders": [
+        [
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ]
+      ],
+      "basis": [
+        "「あきらめない限り」は可能性が残る条件。「と」が自分に言い聞かせた内容を受け、「ながら」がそれと並行して続けた努力につなぐ。",
+        "自分があきらめない限り、可能性はゼロではない is what the speaker kept telling themselves. 努力し続けて connects their sustained effort to achieving the dream. The secondary 3,2,1,4 puts 努力し続けて inside the self-reminder and attaches 言い聞かせながら to achieving the dream. Sustained effort is the more natural concurrent action."
+      ]
+    },
+    "N1-40": {
+      "orders": [
+        [
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          2
+        ]
+      ],
+      "basis": [
+        "「かかる」が「コスト」を修飾し、「上昇により」が経営圧迫の原因を示す。「経営が圧迫されている」が「状況」の内容で、市はそれを踏まえて支援する。",
+        "燃料や肥料などにかかる modifies コスト. Rising costs put pressure on farm businesses, and 状況を踏まえ connects that situation to the city’s decision."
+      ]
+    }
+  }
+}

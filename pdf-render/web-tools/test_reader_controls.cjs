@@ -520,6 +520,14 @@ async function checkHeadingWordPositions(page, selector, description) {
 async function checkWorkbookFurigana(page, description) {
   const heading = page.locator('#vocab-s07 h2');
   const ruby = heading.locator('ruby').filter({hasText: '一ひと'});
+  // A previous size change can leave the heading behind the fixed toolbar.
+  // Its blue timer controls must not enter the base-glyph pixel mask.
+  await heading.evaluate(el => el.scrollIntoView({block: 'center', behavior: 'instant'}));
+  await settle(page);
+  assert.ok(await heading.evaluate(el => {
+    const b = el.getBoundingClientRect();
+    return el.contains(document.elementFromPoint(b.left + b.width / 2, b.top + 2));
+  }), description + ' unobscured instruction');
   await ruby.evaluate(el => el.setAttribute('data-check-ruby', ''));
   // Color only the ink. Wrapping the ruby in a reference box changes its layout in WebKit.
   const shot = await heading.screenshot({scale: 'css', style:

@@ -2,7 +2,7 @@
  * Optional ASTRA_LAYOUT_BASELINE compares geometry with a local Git checkpoint.
  * Resources and browser storage are isolated from the user's browsing profile.
  */
-const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),cp=require('node:child_process');
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
 const browsers=require('playwright'),engine=process.env.ASTRA_ENGINE||'chromium';
 const root=path.resolve(__dirname,'../..'),site=path.join(root,'astraJLPT'),origin='http://runtime.test',prefix='astraJLPT:web:v1:';
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.woff2':'font/woff2','.png':'image/png','.svg':'image/svg+xml'};
@@ -25,6 +25,36 @@ async function settle(page){
 async function setRubi(page,mode){
   await page.locator('[name=rubi][value='+mode+']').evaluate(input=>input.click());
   await settle(page);
+}
+async function checkNumberedPassageHeadings(browser){
+  const page=await browser.newPage(),errors=await route(page);
+  try{
+    await page.goto(origin+'/papers/N1_07_2013.html');
+    for(const [width,mode] of [[1280,'original'],[390,'standard'],[390,'compact']]){
+      await page.setViewportSize({width,height:844});
+      await page.evaluate(mode=>{
+        document.querySelector(mode==='original'?'#source-text':'#auto-text').click();
+        document.querySelector('[data-zoom='+(mode==='original'?'reference':'auto')+']').click();
+        document.querySelector('[name=spacing][value='+mode+']').click();
+      },mode);
+      await settle(page);
+      for(const id of ['reading-b002','reading-b003']){
+        const geometry=await page.locator('#'+id).evaluate(block=>{
+          const heading=block.querySelector(':scope > .passage-label'),opening=heading.nextElementSibling;
+          function firstGlyph(p){
+            const range=document.createRange();range.setStart(p.firstChild,0);range.setEnd(p.firstChild,1);
+            return range.getBoundingClientRect();
+          }
+          const number=firstGlyph(heading),body=firstGlyph(opening),style=getComputedStyle(opening);
+          return {pitch:body.top-number.top,line:parseFloat(style.lineHeight),
+            inset:body.left-block.getBoundingClientRect().left,indent:parseFloat(style.textIndent)};
+        });
+        assert.ok(Math.abs(geometry.pitch-geometry.line)<1,mode+' line after '+id);
+        assert.ok(geometry.indent>0&&Math.abs(geometry.inset-geometry.indent)<1,mode+' opening indent '+id);
+      }
+    }
+    assert.deepEqual(errors,[]);
+  }finally{await page.close();}
 }
 async function checkReaderLineEnds(browser){
   const page=await browser.newPage({viewport:{width:390,height:844}}),errors=await route(page);
@@ -85,19 +115,17 @@ async function checkReaderLineEnds(browser){
       await page.setViewportSize({width,height:844});await settle(page);
       const note=page.locator('#reading-b006 [data-note-label="（注 4）"]');
       const fits=await note.evaluate(term=>{
-        const label=term.querySelector('.annotation-label'),base=label.parentElement.firstElementChild;
-        const range=document.createRange();range.selectNodeContents(label);
-        const ink=range.getBoundingClientRect(),line=term.closest('p').getBoundingClientRect();
-        range.selectNodeContents(base);const word=range.getBoundingClientRect();
+        const label=term.querySelector('.annotation-label'),ink=label.getBoundingClientRect();
+        const range=document.createRange(),line=term.closest('p').getBoundingClientRect();
+        range.selectNodeContents(term.querySelector('.passage-marker-start').lastChild);const word=range.getBoundingClientRect();
         return ink.left>=line.left-1&&ink.right<=line.right+1&&ink.left<word.right&&ink.right>word.left;
       });
       assert.ok(fits,'Glossary note 4 must fit under its word at '+width+'px');
     }
     await page.goto(origin+'/papers/N2_07_2022.html');await textSize(150);await setRubi(page,'hide');
     const separate=await page.locator('#reading-b005 .annotation-label').evaluateAll(labels=>{
-      const range=document.createRange();
-      const [first,second]=labels.slice(0,2).map(label=>{range.selectNodeContents(label);return range.getBoundingClientRect();});
-      return first.bottom<=second.top||first.right<=second.left;
+      const [first,second]=labels.slice(0,2).map(label=>label.getBoundingClientRect());
+      return first.width>0&&second.width>0&&(first.bottom<=second.top||first.right<=second.left+.1);
     });
     assert.ok(separate,'Adjacent glossary notes must remain distinct near a line end');
     await page.goto(origin+'/papers/N2_07_2012.html');
@@ -112,7 +140,7 @@ async function checkReaderLineEnds(browser){
             return {stacked:body.top>=label.bottom-1,fits:body.width>0&&body.left>=box.left-1&&body.right<=box.right+1};
           });
           const term=rows[0].querySelector('.annotated-term'),range=document.createRange(),line=rows[0].getBoundingClientRect();
-          const label=term.querySelector('.annotation-label');range.selectNodeContents(label);const note=range.getBoundingClientRect();
+          const note=term.querySelector('.annotation-label').getBoundingClientRect();
           const fits=r=>r.width>0&&r.left>=line.left-1&&r.right<=line.right+1;
           const walker=document.createTreeWalker(term.querySelector('.annotation-base'),NodeFilter.SHOW_TEXT),letters=[];
           while(walker.nextNode())if(walker.currentNode.length&&!walker.currentNode.parentElement.closest('.annotation-label'))letters.push(walker.currentNode);
@@ -134,6 +162,469 @@ async function checkReaderLineEnds(browser){
     });
     assert.ok(printedWidths,'Reference-size A4 must keep the printed STAR column proportions');
     assert.deepEqual(errors,[]);
+  }finally{await page.close();}
+}
+async function checkPassageMarkersAndCredits(browser){
+  const page=await browser.newPage({viewport:{width:430,height:844}}),errors=await route(page);
+  const click=async selector=>{await page.locator(selector).evaluate(node=>node.click());await settle(page);};
+  try{
+    await page.goto(origin+'/papers/N1_workbook_2018.html');await settle(page);
+    // Printed p. 20 uses one normal baseline after 要, even with its reading
+    // above and （注2） below. The credit separates title, URL and attribution.
+    for(const mode of ['standard','compact','original']){
+      if(mode==='original'){
+        await page.setViewportSize({width:1280,height:900});await click('#source-text');await click('[data-zoom=reference]');
+      }
+      await click('[name=spacing][value='+mode+']');
+      const geometry=await page.evaluate(()=>{
+        const range=document.createRange();
+        function glyph(text,offset){
+          range.setStart(text,offset);range.setEnd(text,offset+1);return range.getBoundingClientRect();
+        }
+        const note=document.querySelector('#reading-b007 [data-note-label="（注2）"]');
+        const base=note.querySelector('.passage-marker-start').lastChild,first=glyph(base,0);
+        const style=getComputedStyle(note.closest('p')),nextText=note.nextSibling;
+        let next;
+        for(let i=0;i<nextText.length;i++){
+          const box=glyph(nextText,i);
+          if(box.bottom>first.bottom+8){next=box;break;}
+        }
+        const ref=document.querySelector('#reading-b006 .reference-label[data-label="②"]');
+        const underline=ref.closest('u'),preceding=underline.previousSibling;
+        const end=glyph(preceding,preceding.length-1),start=glyph(ref.parentElement.nextSibling,0);
+        const tail=glyph(underline.lastChild,underline.lastChild.length-1);
+        const credit=document.querySelector('#reading-b007 [data-paragraph-role=citation]');
+        const [title,online]=credit.querySelectorAll('.tex-latin'),url=credit.querySelector('[data-citation-url]');
+        range.selectNodeContents(url.querySelector('.tex-latin'));
+        const urlRects=[...range.getClientRects()].filter(box=>box.width>.1);
+        const selection=window.getSelection();
+        function copied(node){
+          range.selectNodeContents(node);selection.removeAllRanges();selection.addRange(range);
+          const text=selection.toString().replace(/\s/g,'');selection.removeAllRanges();return text;
+        }
+        return {pitch:parseFloat(style.lineHeight),measured:next.bottom-first.bottom,
+          literal:note.textContent,copy:copied(note),rubyCopy:copied(note.querySelector('ruby')),
+          bodyAlign:style.textAlign,attached:Math.abs(ref.getBoundingClientRect().left-start.left)<1,
+          wraps:tail.top>start.top+8,joins:Math.abs(start.left-end.right)<1&&Math.abs(start.top-end.top)<1,
+          wordSpace:online.getBoundingClientRect().left-title.getBoundingClientRect().right,
+          em:parseFloat(style.fontSize),titleRight:credit.getBoundingClientRect().right-online.getBoundingClientRect().right,
+          url:url.textContent,urlLines:new Set(urlRects.map(box=>Math.round(box.top))).size};
+      });
+      assert.equal(geometry.bodyAlign,'justify');assert.ok(geometry.attached);
+      assert.ok(Math.abs(geometry.measured-geometry.pitch)<1,mode+' note pitch '+JSON.stringify(geometry));
+      assert.equal(geometry.literal,'要かなめ（注2）');assert.equal(geometry.copy,geometry.rubyCopy+'（注2）');
+      assert.equal(geometry.url,'<http://www.yomiuri.co.jp/column/science/20090513-OYT8T00319.htm>');
+      assert.ok(geometry.wordSpace>0&&geometry.wordSpace<geometry.em*.65);
+      assert.ok(Math.abs(geometry.titleRight)<1);
+      if(mode==='original'){
+        assert.ok(Math.abs(geometry.pitch-23.11*96/72)<.2);assert.equal(geometry.urlLines,1);
+      }else{
+        assert.ok(geometry.wraps&&geometry.joins,'The underlined sentence shares the preceding line on a phone');
+        assert.ok(geometry.urlLines>1);
+      }
+    }
+    await page.setViewportSize({width:320,height:844});await click('[data-zoom=auto]');
+    await page.locator('#text-size').evaluate(node=>{node.value=200;node.dispatchEvent(new Event('input',{bubbles:true}));});
+    await click('[name=spacing][value=compact]');
+    for(const rubi of ['hide','show']){
+      await setRubi(page,rubi);
+      const fits=await page.locator('#reading-b007 [data-citation-url]').evaluate(url=>{
+        const line=url.closest('[data-paragraph-role]').getBoundingClientRect(),range=document.createRange();
+        range.selectNodeContents(url);return [...range.getClientRects()].every(box=>box.left>=line.left-1&&box.right<=line.right+1);
+      });
+      assert.ok(fits,'Enlarged source URL fits the column with rubi '+rubi);
+      const pitch=await page.locator('#reading-b006 .reference-label[data-label="②"]').evaluate(mark=>{
+        const range=document.createRange();range.selectNodeContents(mark.parentElement.nextSibling);
+        const first=range.getBoundingClientRect();
+        range.selectNodeContents(mark.closest('u').lastChild);
+        const next=[...range.getClientRects()].find(r=>r.width&&r.top>first.top+5);
+        return {actual:next.bottom-first.bottom,normal:parseFloat(getComputedStyle(mark.closest('p')).lineHeight)};
+      });
+      assert.ok(Math.abs(pitch.actual-pitch.normal)<1,'Enlarged ② above small っ with rubi '+rubi);
+    }
+    await page.setViewportSize({width:375,height:844});
+    await page.goto(origin+'/papers/N3_set_2011_2012.html');await setRubi(page,'hide');
+    const descent=await page.locator('#reading-b006 .reference-label[data-label="①"]').evaluate(mark=>
+      parseFloat(mark.parentElement.style.getPropertyValue('--marker-depth'))||0);
+    assert.ok(descent>0,'Enlarged ① clears the dakuten on が in 広い庭がある');
+    await page.setViewportSize({width:430,height:844});
+    await page.goto(origin+'/papers/N1_set_2011_2012.html');await click('#auto-text');
+    for(const mode of ['standard','compact']){
+      await click('[name=spacing][value='+mode+']');
+      for(const rubi of ['show','hide','show']){
+        await setRubi(page,rubi);
+        const geometry=await page.locator('#reading-b007 [data-note-label="（注2）"]').evaluate(term=>{
+          const label=term.querySelector('.annotation-label').getBoundingClientRect();
+          const reading=term.nextElementSibling.querySelector('rt'),r=document.createRange();
+          r.selectNodeContents(reading);const box=r.getBoundingClientRect(),font=getComputedStyle(reading);
+          const canvas=document.createElement('canvas').getContext('2d');
+          canvas.font=font.fontWeight+' '+font.fontSize+' '+font.fontFamily;
+          const m=canvas.measureText(reading.textContent);
+          return {visible:label.width>0,rubyVisible:box.width>0,reading:reading.textContent,
+            intersects:box.left<label.right&&label.left<box.right,
+            gap:box.top+(m.fontBoundingBoxAscent-m.actualBoundingBoxAscent)-label.bottom};
+        });
+        assert.ok(geometry.visible);assert.equal(geometry.rubyVisible,rubi==='show');
+        assert.equal(geometry.reading,'いがた');
+        if(rubi==='show'&&geometry.intersects)assert.ok(geometry.gap>=-.25,mode+' ruby clearance '+geometry.gap);
+      }
+    }
+    await page.goto(origin+'/papers/N1_12_2013.html');await settle(page);
+    const signature=await page.locator('#vocab-b001 [data-paragraph-role=signature]').evaluate(node=>{
+      const r=document.createRange();r.selectNodeContents(node.previousSibling);
+      const last=[...r.getClientRects()].at(-1);r.selectNodeContents(node);
+      const text=r.getBoundingClientRect(),box=node.parentElement.getBoundingClientRect();
+      return {ownLine:text.top>last.top+5,end:box.right-text.right,parent:getComputedStyle(node.parentElement).textAlign};
+    });
+    assert.ok(signature.ownLine&&Math.abs(signature.end)<1);assert.equal(signature.parent,'justify');
+    await page.goto(origin+'/papers/N2_07_2018.html');
+    for(const mode of ['standard','compact']){
+      await click('[name=spacing][value='+mode+']');
+      const {positions,pitch}=await page.locator('#reading-b002 .reading-notes').evaluate(notes=>{
+        const positions=[...notes.querySelectorAll('.glossary-label')].map(label=>label.getBoundingClientRect().top);
+        return {positions,pitch:parseFloat(getComputedStyle(notes).lineHeight)};
+      });
+      assert.equal(positions.length,4);
+      for(let i=1;i<positions.length;i++){
+        const gap=positions[i]-positions[i-1];
+        assert.ok(gap>=pitch-1&&gap<pitch*1.5,mode+' glossary row '+(i+1)+' pitch '+gap);
+      }
+    }
+    assert.deepEqual(errors,[]);
+  }finally{await page.close();}
+  const staticPage=await browser.newPage({javaScriptEnabled:false,viewport:{width:430,height:844}});
+  try{
+    const errors=await route(staticPage);
+    await staticPage.goto(origin+'/papers/N1_workbook_2018.html',{waitUntil:'networkidle'});
+    // With scripting disabled Firefox exposes the loaded fonts but never
+    // delivers a page-side promise callback. Poll the synchronous font state.
+    const deadline=Date.now()+10000;
+    while(await staticPage.evaluate(()=>document.fonts.status)!=='loaded'&&Date.now()<deadline){
+      await new Promise(resolve=>setTimeout(resolve,50));
+    }
+    const fit=await staticPage.locator('#reading-b007 .inline-note').evaluateAll(terms=>{
+      return document.fonts.status==='loaded'&&terms.length===4&&terms.every(term=>{
+        const label=term.querySelector('.annotation-label').getBoundingClientRect();
+        const line=term.closest('p').getBoundingClientRect();
+        return label.width>0&&label.left>=line.left-1&&label.right<=line.right+1;
+      });
+    });
+    assert.ok(fit,'Printed notes must fit the column when JavaScript is disabled');
+    for(const unit of ['N1_2000','N2_2000']){
+      await staticPage.goto(origin+'/papers/'+unit+'.html',{waitUntil:'networkidle'});
+      const sample=unit==='N1_2000'?['reading-b001','②']:['reading-b002','①'];
+      const clear=await staticPage.locator('#'+sample[0]+' u[data-reference-label="'+sample[1]+'"] .annotation-label').evaluate(mark=>{
+        const range=document.createRange(),box=mark.getBoundingClientRect();
+        range.selectNodeContents(mark.closest('u').querySelector('.old-reference-label'));
+        const circle=range.getBoundingClientRect();
+        return box.top>=circle.bottom-.5||box.left>=circle.right-.5||box.right<=circle.left+.5;
+      });
+      assert.ok(clear,unit+' glossary note clears its circled reference without scripting');
+    }
+    assert.deepEqual(errors,[]);
+  }finally{await staticPage.close();}
+}
+const {checkPassageInk}=require('./test_reader_note_reflow.cjs');
+function measurePassageNotes(){
+  const range=document.createRange(),canvas=document.createElement('canvas').getContext('2d');
+  const transform=getComputedStyle(document.querySelector('.paper')).transform;
+  const zoom=transform==='none'?1:new DOMMatrixReadOnly(transform).a;
+  const failures=[],candidates=[],counts={notes:0,references:0,vertical:0,clearance:0};
+  for(const term of document.querySelectorAll('[data-note-label]')){
+    const vertical=Boolean(term.closest('.vertical-frame'));
+    if(vertical)counts.vertical++;
+    const label=term.querySelector('.annotation-label');
+    if(!label||label.classList.contains('passage-marker-text')===vertical)failures.push('placement '+term.dataset.noteLabel);
+  }
+  for(const block of document.querySelectorAll('.source-block:has(.passage-marker)')){
+    const markers=[...block.querySelectorAll('.passage-marker>.passage-marker-text')];
+    const frames=[...block.querySelectorAll('.cloze-slot[data-cloze-label]>.visual-only')].map(el=>{
+      const {top,bottom,left,right}=el.getBoundingClientRect();
+      return {top,bottom,left,right,name:'blank '+el.parentElement.dataset.clozeLabel,frame:true};
+    });
+    if(frames.length)counts.noteFrames=(counts.noteFrames||0)+frames.length;
+    const readings=[...block.querySelectorAll('rt')].filter(rt=>!rt.closest('.sr-only')).flatMap(rt=>{
+      const font=getComputedStyle(rt);
+      canvas.font=font.fontWeight+' '+font.fontSize+' '+font.fontFamily;
+      const ink=canvas.measureText(rt.textContent);
+      range.selectNodeContents(rt);
+      return [...range.getClientRects()].filter(r=>r.width>0&&r.height>0).map(r=>({
+        left:r.left,right:r.right,top:r.top+(ink.fontBoundingBoxAscent-ink.actualBoundingBoxAscent)*zoom,
+        bottom:r.bottom-(ink.fontBoundingBoxDescent-ink.actualBoundingBoxDescent)*zoom,name:rt.textContent
+      }));
+    });
+    const boxes=[];
+    for(const label of markers){
+      const slot=label.parentElement,box=label.getBoundingClientRect(),name=block.id+' '+label.dataset.label;
+      if(label.matches('.annotation-label'))counts.notes++;else counts.references++;
+      if(!box.width||!box.height){failures.push(name+' empty');continue;}
+      const clearance=parseFloat(getComputedStyle(label).paddingBottom);
+      if(clearance){
+        counts.clearance++;
+        if(box.bottom>slot.getBoundingClientRect().bottom+.5)failures.push(name+' lost explicit clearance');
+      }
+      for(const other of [...readings,...boxes,...frames]){
+        const x=Math.min(box.right,other.right)-Math.max(box.left,other.left);
+        const y=Math.min(box.bottom,other.bottom)-Math.max(box.top,other.top);
+        if(other.frame?x>0&&y>-zoom:x>.35&&y>.35){
+          candidates.push({id:block.id,index:markers.indexOf(label),name:name+' near '+other.name});
+          break;
+        }
+      }
+      boxes.push({left:box.left,top:box.top,right:box.right,bottom:box.bottom,name});
+    }
+  }
+  function checkPitch(mark,wordStart){
+    const anchor=mark.parentElement.nextSibling,paragraph=mark.closest('p');
+    if(wordStart&&anchor.textContent!==wordStart)failures.push(mark.dataset.label+' wrong first character');
+    range.selectNodeContents(anchor);
+    const first=range.getBoundingClientRect(),pitch=parseFloat(getComputedStyle(paragraph).lineHeight)*zoom;
+    if(Math.abs(mark.getBoundingClientRect().left-first.left)>1)failures.push(mark.dataset.label+' first glyph anchor');
+    const walker=document.createTreeWalker(paragraph.parentElement,NodeFilter.SHOW_TEXT);
+    walker.currentNode=anchor;
+    while(walker.nextNode()){
+      const node=walker.currentNode;
+      if(node.parentElement.closest('.sr-only,rt,rp')||!node.data.trim())continue;
+      range.selectNodeContents(node);
+      const next=[...range.getClientRects()].find(r=>r.width&&r.bottom>first.bottom+pitch*.6);
+      if(!next)continue;
+      const distance=next.bottom-first.bottom;
+      if(Math.abs(distance-pitch)>1){
+        // A narrow wrap can put a reference directly over the next body
+        // glyph. Prove the collision at ordinary pitch in a separate mask.
+        const block=mark.closest('.source-block');
+        if(innerWidth<=650&&distance>pitch&&mark.parentElement.style.getPropertyValue('--marker-depth')&&
+           !parseFloat(getComputedStyle(mark).paddingBottom)){
+          candidates.push({id:block.id,index:[...block.querySelectorAll('.passage-marker>.passage-marker-text')].indexOf(mark),
+            name:mark.dataset.label,proveReserve:true});
+        }else failures.push(mark.dataset.label+' changed line pitch');
+      }
+      return;
+    }
+    failures.push(mark.dataset.label+' missing next line');
+  }
+  const unit=location.pathname.split('/').pop();
+  if(unit==='N1_2000.html'||unit==='N2_2000.html'){
+    // Physical pp. 12 and 14 print one circle per underline. In N2 the
+    // glossary anchor is three characters after the reference anchor.
+    const [id,circles,ref,first,n,word]=unit==='N1_2000.html'?
+      ['reading-b001','①②③④⑤','②','ラ','（注1）','ラ']:['reading-b002','①②','①','こ','（注3）','正'];
+    const block=document.getElementById(id),marks=[...block.querySelectorAll('u .old-reference-label')];
+    if(marks.map(m=>m.textContent).join('')!==circles)failures.push(id+' printed reference count or order');
+    const circle=marks.find(m=>m.textContent===ref),u=circle.closest('u');
+    const note=u.querySelector('.annotation-label[data-label="'+n+'"]');
+    if(note?.parentElement.nextSibling?.textContent!==word)failures.push(id+' glossary note lost its first glyph');
+    const walker=document.createTreeWalker(u,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode()){
+      const node=walker.currentNode;
+      if(!node.data.trim()||node.parentElement.closest('.visual-only,.sr-only,rt,rp'))continue;
+      range.setStart(node,0);range.setEnd(node,1);const glyph=range.getBoundingClientRect();
+      range.selectNodeContents(circle);const ink=range.getBoundingClientRect();
+      if(node.data[0]!==first||Math.abs(glyph.left-ink.left)>1||ink.top<=glyph.top||ink.top>glyph.bottom+1)
+        failures.push(id+' circled reference lost its first glyph');
+      break;
+    }
+  }
+  for(const note of document.querySelectorAll('u[data-reference-label] .inline-note .annotation-label,.shared-reference-note')){
+    const slot=note.parentElement,anchor=slot.nextSibling,box=note.getBoundingClientRect();
+    if(note.closest('[aria-hidden=true].old-reference-label')||anchor?.nodeType!==Node.TEXT_NODE||
+      !anchor.textContent.trim())failures.push('glossary note on a decorative reference');
+    for(const circle of note.closest('p').querySelectorAll('.old-reference-label')){
+      range.selectNodeContents(circle);
+      const c=range.getBoundingClientRect();
+      if(Math.min(c.right,box.right)-Math.max(c.left,box.left)>.5&&
+        Math.min(c.bottom,box.bottom)-Math.max(c.top,box.top)>.5)failures.push('glossary note over a circled reference');
+    }
+  }
+  if(unit==='N3_07_2012.html'){
+    const rows=document.querySelector('#reading-q033 .embedded-document-frame').children;
+    if(rows.length!==7||!rows[0].textContent.endsWith('欠席の人'))failures.push('authored email lines');
+    const [phone,fax]=[...rows].slice(-2);
+    for(const column of [1,2]){
+      const left=row=>{range.selectNodeContents(row.children[column]);return range.getBoundingClientRect().left;};
+      if(Math.abs(left(phone)-left(fax))>.5)failures.push('unaligned email metadata column '+column);
+    }
+    if(document.body.dataset.spacing==='original'){
+      const width=phone.children[2].getBoundingClientRect().left-phone.getBoundingClientRect().left;
+      if(Math.abs(width-30.88*96/72)>1)failures.push('printed email metadata width '+width);
+    }
+  }
+  if(unit==='N1_workbook_2018.html'){
+    checkPitch(document.querySelector('#reading-b006 .reference-label[data-label="②"]'),'こ');
+    checkPitch(document.querySelector('#reading-b006 [data-note-label="（注2）"] .annotation-label'),'気');
+  }
+  if(unit==='N1_2003.html'||unit==='N2_2003.html'){
+    let first;
+    for(const id of ['reading-b001','reading-b002','reading-b004']){
+      const row=document.querySelector('#'+id+' .old-note-definition');
+      if(!row){failures.push(id+' missing historical definition');continue;}
+      const term=row.children[1].getBoundingClientRect(),label=row.children[0];
+      range.selectNodeContents(label.querySelector('.old-note-parenthesis span'));
+      const offset=term.left-range.getBoundingClientRect().left;
+      first??=offset;
+      if(Math.abs(offset-first)>.5)failures.push(id+' historical headword column');
+      if(document.body.dataset.spacing==='original'&&Math.abs(offset-45.94*96/72)>1)
+        failures.push(id+' printed historical headword offset '+offset);
+    }
+  }
+  if(unit==='N1_12_2019.html'){
+    for(const n of [4,5,6])checkPitch(document.querySelector('#reading-b008 [data-note-label="（注'+n+'）"] .annotation-label'));
+  }
+  return {counts,failures,candidates};
+}
+function measureWorkbookColumns(){
+  const failures=[],range=document.createRange();
+  // On printed pp. 12 and 29 the final entry starts one word space earlier.
+  for(const [id,count] of [['vocab-b001',4],['reading-b011',5]]){
+    const labels=[...document.querySelectorAll('#'+id+' .glossary-label')];
+    assertColumns(labels,count,id);
+  }
+  for(const id of ['reading-b007','reading-b008']){
+    const rows=[...document.querySelectorAll('#'+id+' .glossary-label')];
+    if(rows.length!==(id==='reading-b007'?4:2))failures.push(id+' missing definition labels');
+    const first=rows[0].getBoundingClientRect();
+    let headColumn;
+    for(const label of rows){
+      const box=label.getBoundingClientRect(),head=label.nextElementSibling.nextSibling;
+      if(head.nodeType===Node.TEXT_NODE){range.setStart(head,0);range.setEnd(head,1);}
+      else range.selectNode(head); // Hidden rubi can leave a display:contents wrapper.
+      const left=range.getBoundingClientRect().left;
+      headColumn??=left;
+      // Some engines round the first glyph's range to a device pixel.
+      if(Math.abs(box.left-first.left)>.5||Math.abs(left-headColumn)>.5||Math.abs(left-box.right)>1)
+        failures.push(id+' misaligned headword '+label.dataset.number);
+    }
+    // The published workbook has a 39.57 pt column on physical p. 21
+    // and a 43.31 pt column (with its printed word space) on p. 24.
+    const printedWidth=id==='reading-b007'?39.57:43.31;
+    if(document.body.dataset.spacing==='original'&&Math.abs(first.width-printedWidth*96/72)>1)
+      failures.push(id+' printed definition column '+first.width);
+  }
+  function assertColumns(labels,count,id){
+    if(labels.length!==count){failures.push(id+' missing glossary rows');return;}
+    const last=labels.at(-1).getBoundingClientRect();
+    for(const [index,label] of labels.entries()){
+      const box=label.getBoundingClientRect(),hasSpace=index<count-1;
+      const padding=parseFloat(getComputedStyle(label).paddingInlineEnd);
+      if(label.hasAttribute('data-word-gap')!==hasSpace||Math.abs(box.left-last.left)>.5||
+        (hasSpace&&padding<=0)||Math.abs(box.width-last.width-padding)>.5)
+        failures.push(id+' printed word space on row '+(index+1));
+      if(document.body.dataset.spacing==='original'&&Math.abs(box.width-(hasSpace?43.32:39.58)*96/72)>1)
+        failures.push(id+' printed glossary width '+box.width);
+    }
+  }
+  return failures;
+}
+async function passageLayout(page,width,mode,text,height=900){
+  await page.setViewportSize({width,height});
+  await page.evaluate(({mode,text})=>{
+    document.querySelector('[data-zoom='+(mode==='original'?'reference':'auto')+']').click();
+    if(typeof text==='number'&&text!==100){const el=document.querySelector('#text-size');el.value=text;el.dispatchEvent(new Event('input',{bubbles:true}));}
+    else document.querySelector(text==='auto'?'#auto-text':'#source-text').click();
+    document.querySelector('[name=spacing][value='+mode+']').click();
+  },{mode,text});
+}
+function measureDefinition(row){
+  const label=row.firstElementChild;
+  const [head,meaning]=row.children.length===3?[...row.children].slice(1):[...label.nextElementSibling.children];
+  const range=document.createRange(),cs=getComputedStyle(row);
+  function lines(element){
+    const walker=document.createTreeWalker(element,NodeFilter.SHOW_TEXT),result=[];
+    while(walker.nextNode()){
+      const node=walker.currentNode;
+      if(!node.data.trim()||node.parentElement.closest('rt,rp,.sr-only'))continue;
+      range.selectNodeContents(node);
+      for(const r of range.getClientRects()){
+        if(!r.width||!r.height)continue;
+        const prior=result.at(-1);
+        const left=r.left-(node.parentElement.matches('.mixed-before')?parseFloat(getComputedStyle(node.parentElement).marginLeft):0);
+        if(prior&&Math.abs(r.bottom-prior.bottom)<parseFloat(cs.lineHeight)/2)prior.left=Math.min(prior.left,left);
+        else result.push({left,bottom:r.bottom});
+      }
+    }
+    return result;
+  }
+  const probe=document.createElement('span');
+  probe.style.lineHeight='max(1.5em,calc(var(--point) * var(--note-baseline-pt) * var(--line-preset) * var(--line-adjust)))';
+  row.append(probe);const expected=parseFloat(getComputedStyle(probe).lineHeight);probe.remove();
+  return {head:lines(head),meaning:lines(meaning),pitch:parseFloat(cs.lineHeight),expected};
+}
+async function checkGlossaryLayouts(browser){
+  const page=await browser.newPage(),errors=await route(page);
+  try{
+    const references=['N1_2000','N2_2000','N2_1994','N2_2004','N2_2005'];
+    for(const unit of [...references,'N1_2004','N2_2001','N1_1999','N2_1995','N1_workbook_2018']){
+      await page.goto(origin+'/papers/'+unit+'.html');
+      for(const [width,mode,text] of [[1280,'original',100],[375,'standard','auto'],[320,'compact',200],[1280,'original',100]]){
+        await passageLayout(page,width,mode,text);
+        for(const rubi of ['show','hide']){
+          await setRubi(page,rubi);
+          const context=[unit,width,mode,rubi].join(' ');
+          if(references.includes(unit)){
+            assert.deepEqual((await checkPassageInk(page,unit,measurePassageNotes)).failures,[],context);continue;
+          }
+          if(unit==='N1_workbook_2018'){
+            assert.deepEqual(await page.evaluate(measureWorkbookColumns),[],context);continue;
+          }
+          const continuation=unit==='N1_1999',nextLine=unit==='N2_1995';
+          const rows=continuation||nextLine?page.locator('[data-historical-definition-arrangement]'):
+            page.locator(unit==='N1_2004'?'#reading-b001 .old-note-definition':'#reading-b008 .old-note-definition')
+              .filter({hasText:unit==='N1_2004'?'外部から':'検証する'});
+          assert.equal(await rows.count(),continuation?2:1,context);
+          for(const row of await rows.all()){
+            const {pitch,expected,head,meaning}=await row.evaluate(measureDefinition);
+            assert.ok(Math.abs(pitch-expected)<.1,context+' line spacing');
+            const below=meaning[0].bottom-head.at(-1).bottom>pitch/2;
+            if(continuation){
+              if(width===1280)assert.ok(!below&&meaning[0].left>head[0].left&&meaning.length>1,context+' first line');
+              const wrapped=meaning.slice(below?0:1);
+              assert.ok(wrapped.length&&wrapped.every(line=>Math.abs(line.left-head[0].left)<1),context+' continuation at term');
+            }else if(nextLine||width===320||(unit==='N2_2001'&&width===375)){
+              assert.ok(below&&Math.abs(meaning[0].left-head[0].left)<1,context+' meaning below headword');
+              if(!nextLine)assert.ok(meaning.length<=(unit==='N1_2004'?4:3),context+' narrow definition');
+            }else{
+              assert.ok(!below&&meaning[0].left>head[0].left,context+' hanging columns');
+              if(width===1280)assert.equal(meaning.length,1,context);
+            }
+          }
+        }
+        if(unit==='N1_2004'&&width===320){
+          const row=page.locator('#reading-b001 .old-note-definition').filter({hasText:'外部から'});
+          const compact=await row.evaluate(measureDefinition);
+          await page.locator('#line-adjust').evaluate(el=>{el.value=150;el.dispatchEvent(new Event('input',{bubbles:true}));});
+          await settle(page);
+          const wide=await row.evaluate(measureDefinition);
+          assert.ok(wide.pitch>compact.pitch&&Math.abs(wide.meaning[1].bottom-wide.meaning[0].bottom-wide.expected)<1,
+            'Changing line spacing must change the actual baseline pitch in a standalone glossary');
+        }
+      }
+    }
+    assert.deepEqual(errors,[]);
+  }finally{await page.close();}
+}
+async function checkPassageNoteCorpus(browser,units){
+  const page=await browser.newPage({viewport:{width:1280,height:900}}),errors=await route(page);
+  const totals={notes:0,references:0,vertical:0,clearance:0},failures=[];
+  try{
+    for(const unit of units){
+      await page.goto(origin+'/papers/'+unit+'.html');
+      for(const preset of ['original','standard','compact']){
+        const desktop=preset==='original';
+        await passageLayout(page,desktop?1280:430,preset,desktop?100:'auto',desktop?900:844);
+        for(const rubi of ['show','hide']){
+          await setRubi(page,rubi);
+          const {counts,failures:found}=await checkPassageInk(page,unit,measurePassageNotes);
+          if(unit==='N1_workbook_2018')found.push(...await page.evaluate(measureWorkbookColumns));
+          if(preset==='original'&&rubi==='show'){
+            for(const key of Object.keys(totals))totals[key]+=counts[key];
+          }
+          for(const issue of found)failures.push(unit+' '+preset+' '+rubi+' '+issue);
+        }
+      }
+    }
+    console.log('Passage corpus',units.length,'readers in six configurations',totals);
+    assert.deepEqual(errors,[]);assert.deepEqual(failures,[]);
+    return totals;
   }finally{await page.close();}
 }
 async function checkPrintedColumns(browser){
@@ -244,10 +735,14 @@ async function checkExampleBubbles(browser){
         await page.goto(origin+'/papers/'+unit+'.html');await setRubi(page,rubi);
         const offsets=await page.locator('.example-answer-table:has(.answer-example-label)').evaluateAll(tables=>
           tables.map(table=>{
-            const row=table.getBoundingClientRect();
+            const row=table.getBoundingClientRect(),line=table.closest('.example-answer-line');
+            const label=table.querySelector('.answer-example-label');
+            const tall=label.dataset.labelScript==='kana'&&parseFloat(getComputedStyle(label).getPropertyValue('--example-answer-baseline-pt'))>=26;
+            const groupShift=tall?parseFloat(line.style.getPropertyValue('--row-center'))||0:0;
             return [...table.querySelectorAll('.answer-bubble')].map(bubble=>{
               const rect=bubble.getBoundingClientRect();
-              return rect.y+rect.height/2-(row.y+row.height/2);
+              if(rect.top<row.top||rect.bottom>row.bottom||Math.abs(groupShift)>rect.height*.15)return Infinity;
+              return rect.y+rect.height/2-(row.y+row.height/2)-groupShift;
             });
           }));
         assert.ok(offsets.length>0&&offsets.every(row=>row.length===4&&row.every(d=>Math.abs(d)<0.1)),
@@ -658,7 +1153,10 @@ function spacingReference(stable,printed,actual,label){
   });
   return {...stable,paper:[stable.paper[0],stable.paper[1]+shift],nodes};
 }
-function questions(unit){const context={};vm.runInNewContext(asset('assets/questions/'+unit+'.js',false).toString(),context);return context.AstraQuestions.questions;}
+function questions(unit){
+  const html=asset('papers/'+unit+'.html',false).toString();
+  return JSON.parse(/<script[^>]*id="page-data"[^>]*>(.*?)<\/script>/s.exec(html)[1]).questions;
+}
 async function checkCachedGrading(browser){
   const stable='4d31c8bd', unit='N1_07_2014', id='vocab-q022', path='assets/questions/'+unit+'.js';
   const url=origin+'/papers/'+unit+'.html';
@@ -684,7 +1182,8 @@ async function checkCachedGrading(browser){
       assert.deepEqual(errors,[]);
     }finally{await context.close();}
   }
-  for(const [reader,payload,runtime] of [[stable,false,stable],[false,stable,false],[false,stable,stable]]){
+  // These shells grade from an external script and must reject a mismatched response.
+  for(const [reader,payload,runtime] of [[stable,false,stable],['a90c3d9d',stable,false],['a90c3d9d',stable,stable]]){
     await visit(reader,payload,async({page,choose,record,score,fresh,errors})=>{
       assert.equal(await page.getByRole('button',{name:'Reload paper'}).isVisible(),true);
       assert.equal(await page.locator('#'+id+'-2').isDisabled(),true);
@@ -701,7 +1200,8 @@ async function checkCachedGrading(browser){
       assert.deepEqual(await record(),{selected:1,firstSelected:2,firstCorrect:false,binding:currentBinding});
     },runtime);
   }
-  await visit(false,false,async({choose,score,record})=>{
+  // Current shells own their keys, even if a stale export asset is returned.
+  for(const payload of [false,stable])await visit(false,payload,async({choose,score,record})=>{
     await choose(1);await score(1,'1/1');
     assert.deepEqual(await record(),{selected:1,firstSelected:1,firstCorrect:true,binding:currentBinding});
   });
@@ -961,13 +1461,13 @@ async function checkPendingBookmark(browser){
     const select=q=>reader.locator('#'+q.id+'-'+q.key).evaluate(input=>input.click());
     await select(first);await peer.goto(url);await settle(peer);
     await fillStorage(reader,0);await select(second);
-    assert.match(await reader.locator('#save-status').textContent(),/could not be saved/);
+    assert.match(await reader.locator('#save-status').textContent(),/couldn't be saved/);
     const durable=()=>reader.evaluate(key=>JSON.parse(localStorage.getItem(key)),key);
     assert.equal((await durable()).answers[second.id],undefined);
     await reader.evaluate(()=>localStorage.removeItem('quota-test-filler'));
     await peer.evaluate(()=>scrollTo(0,700));
     await reader.waitForFunction(key=>JSON.parse(localStorage.getItem(key)).position===700,key);
-    assert.match(await reader.locator('#save-status').textContent(),/could not be saved/);
+    assert.match(await reader.locator('#save-status').textContent(),/couldn't be saved/);
     assert.equal((await durable()).answers[second.id],undefined);
     await reader.evaluate(()=>scrollTo(0,1200));
     await reader.waitForFunction(key=>JSON.parse(localStorage.getItem(key)).position===1200,key);
@@ -978,7 +1478,7 @@ async function checkPendingBookmark(browser){
     assert.deepEqual(errors.flat(),[]);
   }finally{await context.close();}
 }
-async function checkNearQuotaTimer(browser,legacyOffset=0,headroom=150,version=1,reopened=false){
+async function checkNearQuotaTimer(browser,legacyOffset=0,headroom=64,version=1,reopened=false){
   const unit='N1_1999',legacyKey=prefix+(version===2?'timer2:':'timer:')+unit,currentKey=prefix+'timer3:'+unit;
   const now=Date.now(),timer={version,limit:8100000,elapsed:12000,startedAt:now-legacyOffset,
     running:true,direction:'down',expired:false,notified:false,revision:now};
@@ -1660,6 +2160,59 @@ async function checkHistoricalScoring(browser){
     assert.deepEqual(errors,[]);
   }finally{await page.close();}
 }
+async function checkLlmLoading(browser){
+  const context=await browser.newContext(),page=await context.newPage(),errors=await route(page);
+  const requests=[];
+  page.on('request',r=>{if(r.url().includes('/assets/questions/'))requests.push(new URL(r.url()).pathname);});
+  const visit=unit=>page.goto(origin+'/papers/'+unit+'.html');
+  const click=selector=>page.locator(selector).evaluate(node=>node.click());
+  const toggle=value=>click('[name=llm-enabled][value='+value+']');
+  const first='N5_sample_2009',second='N3_workbook_2018',file=unit=>'/assets/questions/'+unit+'.js';
+  await context.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>{window.copiedExport=text;}}}));
+  let release;
+  try{
+    // A saved/default enabled reader starts the export while the main bundle is still downloading.
+    const appGate=new Promise(resolve=>{release=resolve;});
+    await page.route('**/assets/app.js?*',async r=>{await appGate;await r.fallback();});
+    const early=page.waitForRequest(r=>new URL(r.url()).pathname===file(first));
+    const opened=visit(first);
+    await early;release();await opened;await page.unroute('**/assets/app.js?*');
+    assert.deepEqual(requests,[file(first)]);
+    await toggle('no');await visit(second);await page.reload();
+    assert.deepEqual(requests,[file(first)]);
+    assert.equal(await page.locator('#llm-export').isHidden(),true);
+    const q=questions(second)[0];
+    await click('#'+q.id+'-'+q.key);
+    assert.match(await page.locator('#progress-count').textContent(),/^1 \/ /);
+    const gate=new Promise(resolve=>{release=resolve;});
+    await page.route('**'+file(second)+'?*',async r=>{await gate;await r.fallback();});
+    const started=page.waitForRequest(r=>new URL(r.url()).pathname===file(second));
+    await toggle('yes');await started;
+    await toggle('no');await toggle('yes');await click('#llm-export');
+    release();await page.waitForFunction(()=>window.copiedExport);
+    assert.deepEqual(requests,[file(first),file(second)]);
+
+    await page.unroute('**'+file(second)+'?*');
+    // A stale same-unit export and a failed retry must leave grading available.
+    let attempt=0;
+    await page.route('**'+file(first)+'?*',r=>{
+      attempt++;
+      if(attempt===1)return r.fulfill({contentType:types['.js'],body:'globalThis.AstraPaperExport={unit:"'+first+'",version:"stale",sections:[]};'});
+      if(attempt===2)return r.abort();
+      return r.fallback();
+    });
+    await visit(first);
+    assert.equal(attempt,1,'A saved enabled preference starts the download at page load');
+    await click('#llm-export');await page.getByText(/Could not load this paper’s export text/).waitFor();
+    assert.equal(attempt,2);assert.equal(await page.evaluate(()=>!!window.copiedExport),false);
+    assert.equal(await page.locator('.answer-radio').first().isEnabled(),true);
+    await click('#llm-export');await page.waitForFunction(()=>window.copiedExport);
+    assert.equal(attempt,3);
+    await page.goto(origin+'/index.html');
+    assert.equal(requests.length,5,'Non-reader pages have no paper export to load');
+    assert.deepEqual(errors,[]);
+  }finally{release?.();await context.close();}
+}
 async function checkLlmPromptVisits(browser){
   const first=origin+'/papers/N1_07_2022.html',second=origin+'/papers/N3_workbook_2018.html';
   const legacy=prefix+'llm-prompt:',template='Study {unit_name}';
@@ -1860,7 +2413,7 @@ async function checkLlmExport(browser){
     assert.match(await peer.locator('#llm-paper-prompt').inputValue(),/^Review N4 2018/);
     await peer.locator('#llm-paper-prompt').fill('Keep this other paper’s prompt');
     await click('#llm-reset-paper');
-    assert.equal(await page.locator('#llm-confirm-text').textContent(),"Restore the prompt from settings for this paper? This won't reset the default website's global prompt and it won't change your saved prompt in settings. This action cannot be undone.");
+    assert.equal(await page.locator('#llm-confirm-text').textContent(),"Replace this paper’s prompt with the one saved in Settings? Your saved prompt stays the same.");
     await click('#llm-confirm .warning-cancel');
     assert.equal(await editor.inputValue(),'This paper only');
     await click('#llm-reset-paper');
@@ -1970,15 +2523,67 @@ async function checkLlmExport(browser){
 (async()=>{
   const browser=await browsers[engine].launch({headless:true,...(process.env.ASTRA_BROWSER?{executablePath:process.env.ASTRA_BROWSER}:{})});let checks=0;
   try{
+    if(process.argv.includes('--circle-spacing')||process.argv.includes('--clearance')){
+      const circleRoute=process.argv.includes('--circle-spacing')&&baseline?page=>route(page,true):route;
+      await require('./test_reader_circles.cjs').checkCircleSpacing(browser,{origin,route:circleRoute,setRubi});
+      if(process.argv.includes('--circle-spacing'))return;
+    }
+    if(process.argv.includes('--settling')){
+      return await require('./test_reader_components.cjs').checkSettling(browser,{origin,route,passageLayout,setRubi,settle});
+    }
+    if(process.argv.includes('--quota')){
+      await checkNearQuotaTimer(browser);await checkNearQuotaTimer(browser,54000,16);
+      await checkNearQuotaTimer(browser,0,16,2);return await checkNearQuotaTimer(browser,0,0,2,true);
+    }
+    if(process.argv.includes('--clearance')||process.argv.includes('--examples')){
+      const tests=require('./test_reader_components.cjs');
+      return await (process.argv.includes('--clearance')?tests.checkClearance:tests.checkExamples)(browser,{origin,route,passageLayout,setRubi});
+    }
+    if(process.argv.includes('--transitions')){
+      return await require('./test_reader_components.cjs').checkTransitions(browser,{origin,route,passageLayout,setRubi});
+    }
+    if(process.argv.includes('--components')){
+      return await require('./test_reader_components.cjs').checkComponents(browser,{origin,route,passageLayout,setRubi});
+    }
+    if(process.argv.includes('--vertical-notes')){
+      const {checkVerticalNotes}=require('./test_reader_fit.cjs'),{checkPrintedInk}=require('./test_reader_note_reflow.cjs');
+      const units=Object.keys(JSON.parse(fs.readFileSync(path.join(root,'pdf-render/contracts/accepted-release.json'))).owners)
+        .filter(u=>asset('papers/'+u+'.html').includes('class="vertical-frame'));
+      return await checkVerticalNotes(browser,units,{origin,route,passageLayout,setRubi,checkPrintedInk});
+    }
+    if(process.argv.includes('--reader-fit')){
+      const {checkDesktopFit}=require('./test_reader_fit.cjs'),{checkPrintedInk}=require('./test_reader_note_reflow.cjs');
+      return await checkDesktopFit(browser,{origin,route,passageLayout,setRubi,checkPrintedInk});
+    }
+    if(process.argv.some(a=>['--note-reflow','--note-reflow-corpus','--component-matrix'].includes(a))){
+      const {focus,families,checkReaderReflow}=require('./test_reader_note_reflow.cjs');
+      const roster=Object.keys(JSON.parse(fs.readFileSync(path.join(root,'pdf-render/contracts/accepted-release.json'))).owners);
+      const requested=process.argv.flatMap((arg,index)=>arg==='--unit'?[process.argv[index+1]]:[]);
+      for(const unit of requested)assert.ok(roster.includes(unit),'Unknown reader '+unit);
+      const units=requested.length?[...new Set(requested)]:process.argv.includes('--note-reflow-corpus')
+        ?roster.sort():process.argv.includes('--component-matrix')?families:focus;
+      return await checkReaderReflow(browser,units,{origin,route,passageLayout,setRubi,measurePassageNotes});
+    }
+    if(process.argv.includes('--passage-note-corpus')){
+      const units=fs.readdirSync(path.join(site,'papers')).filter(name=>name.endsWith('.html')&&
+        /data-note-label=|passage-marker-text reference-label/.test(asset('papers/'+name).toString())).map(name=>name.slice(0,-5));
+      return await checkPassageNoteCorpus(browser,units);
+    }
     if(process.argv.includes('--cloze-punctuation')){
       const units=fs.readdirSync(path.join(site,'assets/questions')).filter(name=>name.endsWith('.js')).map(name=>name.slice(0,-3));
       await checkStarPunctuation(browser);await checkClozePunctuation(browser,units);
       return await checkReviewPunctuation(browser);
     }
     await checkReaderLineEnds(browser);checks++;console.log('PASS worked STAR choices, punctuation, glossary notes, currency and passage references');
+    await checkPassageMarkersAndCredits(browser);checks++;console.log('PASS passage note pitch, reference wrapping, citation lines and signatures');
+    await checkNumberedPassageHeadings(browser);checks++;console.log('PASS numbered passage heading pitch and first-line indentation');
+    await checkGlossaryLayouts(browser);checks++;console.log('PASS printed reference anchors, glossary columns, continuations and line spacing at 1280, 375 and 320 px');
+    await checkPassageNoteCorpus(browser,['N1_workbook_2018','N1_12_2019','N1_2000','N2_2000','N1_2003','N2_2003','N2_07_2025','N3_07_2012']);checks++;
+    if(process.argv.includes('--passages'))return;
     await checkPrintedColumns(browser);checks++;console.log('PASS printed rows and answer choices at Auto and enlarged text');
     await checkChronologyChoices(browser);checks++;console.log('PASS historical chronology glyphs, scrolling and answer selection');
     if(baseline){await checkCachedGrading(browser);checks++;console.log('PASS cached grading, corrected first tries and genuine pre-correction saves');}
+    await checkLlmLoading(browser);checks++;console.log('PASS conditional export requests, grading, preference persistence and retries');
     await checkLlmPromptVisits(browser);checks++;console.log('PASS visit-only paper prompts, legacy cleanup, navigation and JSON-only exports');
     await checkLlmExport(browser);checks++;console.log('PASS LLM settings, paper prompts, clipboard contents and report snapshots');
     if(process.argv.includes('--llm-export'))return;

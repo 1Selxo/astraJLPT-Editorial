@@ -69,7 +69,9 @@ def main():
         raise ValueError(json.dumps({'missing':sorted(expected_new-actual)[:15],'extra':sorted(actual-expected_new)[:15],'unreviewed':unreviewed[:15]}))
     from release_contract import checked_owner,contract
     annotation_count=0
-    for unit in contract()['owners']:
+    frozen_release=contract()['release_id']
+    for unit,selection in contract()['owners'].items():
+        if selection['release_id']!=frozen_release:continue
         row=checked_owner(unit);sidecar=load(ROOT/row['selection']['sidecar']['path'])
         from ruby_release_policy import validate_derivative_overlay
         validate_derivative_overlay(sidecar);annotation_count+=len(sidecar['annotations'])

@@ -13,9 +13,7 @@ from html.parser import HTMLParser
 import copy,json,re,statistics,sys
 from bs4 import BeautifulSoup
 from settings_ui import install_rubi_controls,settings
-from theme_editor import color_roles,editor_markup,FILL_CONTROLS
-from theme_colors import install_theme_assets
-from question_data import PAGE_DATA,encode,read_page_data,shared_page_data,asset_path,question_script
+from question_data import PAGE_DATA,encode,read_page_data,reader_page_data,asset_path,export_asset
 
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'pdf-render/tools'))
@@ -106,7 +104,7 @@ def dialogs(unit):
                  '<span class="sr-only"> · </span><span class="score-title-subtitle">'+subtitle+'</span>')
     return DIALOGS.replace('Your practice score',heading)
 
-def reader(markup,data,timing,registry):
+def reader(markup,data,timing,registry,export_version):
     paper=data['paper'];paper['timer']=timing
     markup=install_rubi_controls(markup)
     content=Content(markup)
@@ -127,7 +125,7 @@ def reader(markup,data,timing,registry):
     markup=markup.replace('</body>',dialogs(paper['unit'])+'</body>')
     markup=re.sub(r'<span class="progress-(?:completed|correct)">.*?</span>',
                   '<span class="progress-correct">correct</span>',markup)
-    return shared_page_data(markup,data)
+    return reader_page_data(markup,data,export_version)
 
 def catalog_timer_example(papers,timings=None):
     sittings=(p for p in papers if p['content_kind'] in ('calendar','historical'))
@@ -169,12 +167,8 @@ def catalog(markup,reference,timings=None):
     return str(soup)
 
 def refresh():
-    themes_path=SITE/'assets/theme-data.js'
-    themes=json.loads(themes_path.read_text('utf8').removeprefix('globalThis.AstraThemes = ').rstrip().removesuffix(';'))
-    themes['colorRoles']=color_roles();themes['fillControls']=FILL_CONTROLS
-    themes['editorMarkup']=editor_markup()
-    themes_path.write_text('globalThis.AstraThemes = '+json.dumps(themes,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8',newline='\n')
-    install_theme_assets(SITE)
+    from rebuild import install_runtime_assets,refresh_asset_versions
+    themes=install_runtime_assets()
     registry=json.loads((ROOT/'pdf-render/web-src/historical-scoring.json').read_text('utf8'))
     reference={}
     for path in sorted((SITE/'papers').glob('*.html')):
@@ -191,7 +185,7 @@ def refresh():
     for is_reader in (True,False):
         fresh=settings(themes,reader=is_reader,labelled=True)
         settings_cache[is_reader]=replace_styles(fresh,Tags(fresh).rows,classes)[0]
-    changed=0;shared_questions={};updates={}
+    changed=0;exports={};updates={}
     for path in sorted(SITE.rglob('*.html')):
         markup=path.read_text('utf8');match=PAGE_DATA.search(markup)
         if not match:continue
@@ -199,18 +193,20 @@ def refresh():
         new=replace_settings(markup,settings_cache[is_reader])
         if is_reader:
             unit=data['paper']['unit']
-            new=reader(new,data,timings[unit],registry)
-            if shared_questions.setdefault(unit,data['questions'])!=data['questions']:
-                raise ValueError('Reader editions have different question data: '+unit)
+            export_version,script=export_asset(unit,data['questions'])
+            target=SITE/asset_path(unit)
+            if exports.setdefault(target,script)!=script:
+                raise ValueError('Reader editions have different export text: '+unit)
+            new=reader(new,data,timings[unit],registry,export_version)
         elif path.parent.name=='levels':new=catalog(new,reference,timings)
         if new!=markup:updates[path]=new
-    for unit,questions in shared_questions.items():
-        target=SITE/asset_path(unit);target.parent.mkdir(parents=True,exist_ok=True)
-        target.write_text(question_script(unit,questions),encoding='utf8',newline='\n')
+    for target,script in exports.items():
+        target.parent.mkdir(parents=True,exist_ok=True)
+        payload=script.encode('utf-8')
+        if not target.is_file() or target.read_bytes()!=payload:target.write_bytes(payload)
     for path,new in updates.items():
         path.write_text(new,encoding='utf8',newline='\n');changed+=1
-    from rebuild import install_runtime_assets,refresh_asset_versions
-    install_runtime_assets();refresh_asset_versions()
+    refresh_asset_versions()
     print(json.dumps({'practice_pages_refreshed':changed,'papers':len(reference),'sample_minutes':{u:t['seconds']//60 for u,t in timings.items() if t['basis']=='sample-moji-estimate'}},ensure_ascii=False),flush=True)
 
 if __name__=='__main__':refresh()
