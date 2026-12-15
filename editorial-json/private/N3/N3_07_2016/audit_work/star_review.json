@@ -1,0 +1,72 @@
+[
+  {
+    "item_id": "reading-q014",
+    "source_page": 5,
+    "option_sequence": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "star_position": 2,
+    "key": 1,
+    "assembled_sentence": "今日は、久しぶりに家族5人 で 楽しい休日 を過ごした。",
+    "explanation_matches": true
+  },
+  {
+    "item_id": "reading-q015",
+    "source_page": 5,
+    "option_sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "star_position": 2,
+    "key": 3,
+    "assembled_sentence": "駅前の店のラーメンは、濃い味が 好きな人には いい かもしれないが私はちょっと苦手だ。",
+    "explanation_matches": true
+  },
+  {
+    "item_id": "reading-q016",
+    "source_page": 6,
+    "option_sequence": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "久しぶりにふるさとに帰ったが、昔は何もなかった駅の周りが すっかり 変わっている のを見て驚いた。",
+    "explanation_matches": true
+  },
+  {
+    "item_id": "reading-q017",
+    "source_page": 6,
+    "option_sequence": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "これまでの人生の中で自分の子供が 生まれた 日ほど うれしかった日はない。",
+    "explanation_matches": true
+  },
+  {
+    "item_id": "reading-q018",
+    "source_page": 6,
+    "option_sequence": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "今回の彼の新曲は、友情がテーマになっているという点で これまでに 発表されてきた 彼の曲と大きく違う。",
+    "explanation_matches": true
+  }
+]

@@ -622,6 +622,72 @@
       "editorial-json/private/N2/N2_12_2026"
     ],
     "reader_source": "pdf-render/web-tools/first_reader.py",
-    "pdf_installation": "pdf-render/install.py"
+    "pdf_installation": "pdf-render/install.py",
+    "supplementary_review_20261212": {
+      "editorial": "N1_12_2026",
+      "answer_review": [
+        "N1_12_2026",
+        "N2_12_2026"
+      ],
+      "keys_changed": 0,
+      "supplementary_source": "N1_2026-12-1.pdf",
+      "principal_changed": false,
+      "n1_physical_pages": 34
+    },
+    "principal_directory": "additional-assets/principals/"
+  },
+  "historical_written_evidence_20261212": {
+    "scope": "Optional written-exam evidence under editorial-json/private/<level>/<unit>/audit_work/",
+    "authority": "Current public editorials determine grading. Historical files preserve earlier decisions and the original identifiers.",
+    "source": "preprocess/<level>/<original-unit>/audit_work/ with subdirectories preserved. Publication mappings come from the parent unit directory.",
+    "identity": "editorial-json/unit_aliases.json",
+    "publication_mappings": "editorial-json/publication_registry.json",
+    "written_reviews": 258,
+    "publication_mapping_files": 15,
+    "units": 102,
+    "original_bytes": 12718031
+  },
+  "review_json_20261213": {
+    "scope": "Assessment and full published JSON text in review disclosures",
+    "serialization": "UTF-8 with two-space indentation and literal quotes in HTML text. Attribute and script escaping are unchanged.",
+    "check": "python -B pdf-render/web-tools/review_json.py --check",
+    "installation": "python -B pdf-render/web-tools/review_json.py --write"
+  },
+  "review_reader_20261213": {
+    "evidence": "Match packaged evidence by digest. Retain unbound citations as text with recorded page numbers.",
+    "vertical": "Open overflowing Japanese passages at the right edge.",
+    "export": "Capture learner answers, scope and prompt before awaiting export text."
+  },
+  "shared_font_roles_20261213": {
+    "scope": "Shared web derivatives only. Retain non-Han characters, generated text, and the union of reader and review roles.",
+    "check": "node pdf-render/web-tools/test_font_performance.cjs"
+  },
+  "workbook_downloads_20261214": {
+    "baseline_git": "5c6374ad3c974da3f9fd6a7b2862aeabb2e862f1",
+    "public_classes": {
+      "restored": 120,
+      "base": 68,
+      "workbook": 10,
+      "sample": 5
+    },
+    "expanded_practice_sets": [
+      "N1_set_2011_2012",
+      "N3_set_2011_2012"
+    ],
+    "principals": "Eight direct workbook editions use site assets. Both expanded sets retain their repository principals.",
+    "official_downloads": "Temporary written workbook mirrors in additional-assets/OfficialDownloads, outside the deployed website.",
+    "switch": "Set MIRROR_WORKBOOKS in pdf-render/web-tools/source_links.py and run python -B pdf-render/web-tools/practice_pages.py --workbook-links."
+  },
+  "pdf_and_sample_timers_20261215": {
+    "baseline_git": "e75c7c992a74dde5fffbd404b6627d1de6749397",
+    "pdfs": "Reconciled earlier grammar frames with the background-first paint order introduced in 483cf304. Both renditions retain their original text, positions, page counts and filenames.",
+    "reproducibility": "Compile all units in both variants, then run python -B pdf-render/install.py --all to verify all 406 outputs.",
+    "sample_timers": "pdf-render/web-src/sample-timers.json records approved sample minutes and original per-section character counts. Use practice_pages.py --estimate-sample-timers for a read-only comparison with current markup.",
+    "browser_storage": "Keys and timer defaults are unchanged. Saved practice data stays in the same browser profile and origin."
+  },
+  "sample_defaults_20261215": {
+    "baseline_git": "b7eda990ce74a7b3711e962131c5a07b71f9d11e",
+    "sample_timers": "The 2009 N1 and N2 samples default to 63 and 56 minutes. Each sample records the revision used for its character counts.",
+    "browser_storage": "Existing timers keep their saved limits. Choosing “use exam limit” applies the current default and preserves elapsed time."
   }
 }

@@ -95,7 +95,7 @@
   const saved = storage.preferences();
   let preferences=normalizePreferences(saved.values),remember=saved.remember,answers={},restoring=false;
   let previousPreferences=null,observedPreferences=JSON.stringify(saved),sessionEpoch=saved.epoch;
-  const rubiControls=data.paper?$$('[name=rubi]'):[],readerTitle=document.title;
+  const rubiControls=$$('[name=rubi]'),readerTitle=document.title;
   // The native reader uses sibling selectors. In the enhanced reader keep
   // the radios in the settings panel's normal tab order and focus trap.
   for(const input of rubiControls){
@@ -106,10 +106,11 @@
   }
   function displayRubi(mode){
     document.body.dataset.rubi=mode;
+    if(!data.paper)return;
     const title=mode==='hide'?readerTitle.replace(/ · astraJLPT$/,' · no rubi · astraJLPT'):readerTitle;
     if(document.title!==title)document.title=title;
   }
-  if(data.paper)displayRubi(rubiControls.length?preferences.rubi:'show');
+  if(rubiControls.length)displayRubi(preferences.rubi);
   function status() {
     setText($('#save-status'),remember&&paperRecord?.unsaved?"Current paper progress couldn't be saved. Free up some browser storage and try again.":!storage.available?'Browser storage is unavailable. You can still read and answer though.':remember?'Saved on this browser. Settings are shared across pages. Your answers and position are saved in each paper.':'Saving is off. This visit stays in memory and your progress will reset when you reload the page.');
   }
@@ -440,6 +441,7 @@
   function percentage(key,value,mode){
     const control=percentageControls.get(key);if(!control)return;
     control.value=String(value);if(!control.dirty)control.field.value=control.value;
+    if(!paper)control.field.placeholder=value===''?'—':'';
     setText(control.mode,mode);
   }
   function sizing(){
@@ -1697,9 +1699,36 @@
       for(const [slot,name,value] of changes){slot.style.setProperty(name,value+'px');spacedClozes.add(slot);}
     }
   }
+  // Auto and fit resolve against an actual paper. Outside the reader leave
+  // their percentage blank, while keeping manual inputs and presets live.
+  function reflectSizing(available=sizingPolicy.A4,scale,metrics){
+    const zoomControl=$('#paper-zoom');
+    if(!zoomControl)return; // Older cached catalogs have no paper controls.
+    const {width:layout,zoom,responsive}=metrics||{};
+    const width=sizingPolicy.A4,auto=preferences.text==='auto';
+    const text=auto?(metrics?Math.round(scale*100):''):preferences.text;
+    percentage('text',text,auto?'auto · ':'');
+    $('#text-size').value=text||100;
+    const percent=metrics?Math.round(zoom*100):preferences.zoom==='reference'?100:Number(preferences.zoom)||'';
+    // Fit width is a shortcut, not a lower bound on manual magnification.
+    zoomControl.min=Math.max(1,Math.min(25,Math.floor(available/width*100),percent||100));
+    zoomControl.max=Math.max(500,Math.ceil(available/width*100),percent);
+    zoomControl.value=percent||100;
+    const mode=metrics?(responsive?'screen · ':'A4 · '):'';
+    percentage('zoom',percent,(preferences.zoom==='auto'?'auto · ':preferences.zoom==='fit'?'fit · ':'')+mode);
+    if(!metrics){
+      $('#text-size').setAttribute('aria-valuetext',auto?'Auto':text+'%');
+      zoomControl.setAttribute('aria-valuetext',percent?percent+'%':preferences.zoom==='fit'?'Fit width':'Auto');
+    }else zoomControl.setAttribute('aria-valuetext',(preferences.zoom==='auto'?'Auto, ':'')+percent+'% of '+(responsive?'screen layout':'A4')+(preferences.zoom==='fit'?', fit to screen width':''));
+    for(const button of $$('[data-zoom]'))button.setAttribute('aria-pressed',String(button.dataset.zoom===preferences.zoom||(button.dataset.zoom==='reference'&&(!metrics||!responsive&&Math.abs(layout-width)<.01)&&Number(preferences.zoom)===100)));
+    $('#auto-text').setAttribute('aria-pressed',String(preferences.text==='auto'));
+    $('#source-text').setAttribute('aria-pressed',String(Number(preferences.text)===100));
+    $('#line-adjust').value=preferences.line;$('#block-adjust').value=preferences.block;
+    setText($('#line-output'),preferences.line+'%');setText($('#block-output'),preferences.block+'%');
+  }
   function applySizing(layoutOnly=false){
     cancelAnimationFrame(sizingFrame);sizingFrame=0;
-    if(!paper)return;
+    if(!paper)return reflectSizing();
     const width=sizingPolicy.A4,available=Math.max(1,stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight));
     const mobile=window.innerWidth<=650;
     const marginLayout=preferences.marking==='margin'?(preferences.autoSpoil?'pair':'single'):null;
@@ -1729,21 +1758,7 @@
     const margins=currentLayout.margins;
     ['Right','Bottom','Left'].forEach((side,i)=>{paper.style['padding'+side]=margins[i+1]+'px';});
     paper.style.setProperty('--reader-left',margins[3]+'px');paper.style.setProperty('--reader-right',margins[1]+'px');
-    percentage('text',preferences.text==='auto'?Math.round(scale*100):preferences.text,preferences.text==='auto'?'auto · ':'');
-    $('#text-size').value=preferences.text==='auto'?Math.round(scale*100):preferences.text;
-    const percent=Math.round(zoom*100),zoomControl=$('#paper-zoom');
-    // Fit width is a shortcut, not a lower bound on manual magnification.
-    zoomControl.min=Math.max(1,Math.min(25,Math.floor(available/width*100),percent));
-    zoomControl.max=Math.max(500,Math.ceil(available/width*100),percent);
-    zoomControl.value=percent;
-    const mode=responsive?'screen':'A4';
-    percentage('zoom',percent,(preferences.zoom==='auto'?'auto · ':preferences.zoom==='fit'?'fit · ':'')+mode+' · ');
-    zoomControl.setAttribute('aria-valuetext',(preferences.zoom==='auto'?'Auto, ':'')+percent+'% of '+(responsive?'screen layout':'A4')+(preferences.zoom==='fit'?', fit to screen width':''));
-    for(const button of $$('[data-zoom]'))button.setAttribute('aria-pressed',String(button.dataset.zoom===preferences.zoom||(button.dataset.zoom==='reference'&&!responsive&&Math.abs(layout-width)<.01&&Number(preferences.zoom)===100)));
-    $('#auto-text').setAttribute('aria-pressed',String(preferences.text==='auto'));
-    $('#source-text').setAttribute('aria-pressed',String(Number(preferences.text)===100));
-    $('#line-adjust').value=preferences.line;$('#block-adjust').value=preferences.block;
-    setText($('#line-output'),preferences.line+'%');setText($('#block-output'),preferences.block+'%');
+    reflectSizing(available,scale,currentLayout);
     if(layoutOnly)return;
     const marks=resetAnnotationClearance();
     // Magnification trims spare margins without changing the text measure.
@@ -1786,8 +1801,12 @@
     }
   }
   function reflectReaderOptions(){
-    if(!paper)return;
     const body=document.body;
+    for(const [name,key] of questionMarkControls)body.toggleAttribute('data-'+name,preferences[key]);
+    if(!paper){
+      if(rubiControls.length)displayRubi(preferences.rubi);
+      return;
+    }
     const mode=rubiControls.length?preferences.rubi:'show';
     if(body.dataset.rubi!==mode){
       if(body.dataset.rubi&&window.scrollY>0&&!rubiAnchor){
@@ -1801,7 +1820,6 @@
       body.dataset.marking=marking;
       prepareAnswerMarks(paper,marking);
     }
-    for(const [name,key] of questionMarkControls)body.toggleAttribute('data-'+name,preferences[key]);
     body.dataset.spacing=preferences.spacing;
     body.toggleAttribute('data-show-star-order',Boolean(preferences.star));
     body.toggleAttribute('data-visible-paper',Boolean(preferences.border));
@@ -1839,7 +1857,7 @@
   function changeSizing(key,value){
     // Detach Auto from the layout already on screen. Never make the first
     // slider movement replace a narrow page with a full A4 sheet.
-    if(key==='zoom'&&preferences.zoom==='auto'){
+    if(paper&&key==='zoom'&&preferences.zoom==='auto'){
       // Resolve a pending Auto layout before detaching, but measure text only
       // once, at the final magnification, to retain identical glyph placement.
       if(!currentLayout||sizingFrame)applySizing(true);

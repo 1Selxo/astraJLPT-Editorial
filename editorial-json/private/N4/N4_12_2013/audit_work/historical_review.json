@@ -1,0 +1,52 @@
+[
+  {
+    "row": 1,
+    "scope": "listening",
+    "decision": "Excluded from written audit, preserved byte-for-byte."
+  },
+  {
+    "row": 2,
+    "target": "reading-q002/options/0",
+    "decision": "Keep階段; principal8 and staircase passage corroborate. Compact/munja段階 rejected."
+  },
+  {
+    "row": 3,
+    "target": "reading-b008/content",
+    "decision": "Keep removal of empty underline; no source text is lost."
+  },
+  {
+    "row": 4,
+    "target": "reading-b008/content",
+    "decision": "Keep dog/loud-laughter clauses visible in principal9; compact8/munja omit them and leave an explicit referent gap."
+  },
+  {
+    "row": 5,
+    "target": "reading-q009/options/0",
+    "decision": "Keep printed thousands separator; principal10 and hotel rate tables confirm."
+  },
+  {
+    "row": 6,
+    "target": "reading-q009/options/1",
+    "decision": "Keep printed thousands separator; principal10 and hotel rate tables confirm."
+  },
+  {
+    "row": 7,
+    "target": "reading-q009/options/2",
+    "decision": "Keep printed thousands separator; principal10 and hotel rate tables confirm."
+  },
+  {
+    "row": 8,
+    "target": "reading-q009/options/3",
+    "decision": "Keep printed thousands separator; principal10 and hotel rate tables confirm."
+  },
+  {
+    "row": 9,
+    "target": "vocab-q054/stem",
+    "decision": "Keep principal7 comma, with compact no-comma rival public."
+  },
+  {
+    "row": 10,
+    "target": "vocab-b056/content",
+    "decision": "Keep写真クラブ; principal7 and full discourse support it; do not restore derivativeグラブ."
+  }
+]

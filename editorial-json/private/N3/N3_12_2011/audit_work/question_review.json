@@ -1,0 +1,1647 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "printed_question": 1,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "過去=かこ",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "printed_question": 2,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "到着=とうちゃく",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q003",
+    "printed_question": 3,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "折って=おって",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "printed_question": 4,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "情報=じょうほう",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "printed_question": 5,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "値段=ねだん",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "printed_question": 6,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 1,
+    "key_basis": "深い=ふかい",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "printed_question": 7,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "返しました=かえしました",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "printed_question": 8,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "表面=ひょうめん",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "printed_question": 9,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "げんざい=現在",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "printed_question": 10,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "ごじゆう=ご自由",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "printed_question": 11,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "ほうりつ=法律",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "printed_question": 12,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 1,
+    "key_basis": "かんこう=観光",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "printed_question": 13,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "けん=券",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "printed_question": 14,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "なみだ=涙",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "printed_question": 15,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "病気にかかる",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "printed_question": 16,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "掃除されていて清潔",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "printed_question": 17,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "力をあわせる",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "printed_question": 18,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 3,
+    "key_basis": "一週間海外へ出張",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "printed_question": 19,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 1,
+    "key_basis": "冗談を言う",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "printed_question": 20,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "教わってさっそく食べに行った",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "printed_question": 21,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "道にカーブが多い",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "printed_question": 22,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "ドルを円に両替",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "printed_question": 23,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 1,
+    "key_basis": "1000個前後",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "printed_question": 24,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "台風の影響",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "printed_question": 25,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 1,
+    "key_basis": "ふたをしっかりしめる",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "printed_question": 26,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "欠点=わるいところ",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "printed_question": 27,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "翌年=次の年",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "printed_question": 28,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "スケジュール=予定",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "printed_question": 29,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 3,
+    "key_basis": "らくな=かんたんな",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "printed_question": 30,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "さっき=少し前に",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "printed_question": 31,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "誘いを断る; other objects deliberately wrong, 働いた is preserved",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-013"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "printed_question": 32,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "ズボンがゆるい; crowded train/luggage quantity/house size uses fail",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "printed_question": 33,
+    "principal_physical_pages": [
+      3,
+      4
+    ],
+    "key": 1,
+    "key_basis": "Human personality 性格; ground condition, vehicle feature and mood uses fail. Preserve printed短気の andグランド.",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-015"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "printed_question": 34,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "Accept overseas students; accepting pamphlet/reservations/technology are lexical distractors",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-014"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-vocab-q034-target-boundaries"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-003"
+    ]
+  },
+  {
+    "item_id": "vocab-q035",
+    "printed_question": 35,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "そろそろ12時なので; negative arrival, yesterday failure, completed discovery do not fit imminent-time use",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "printed_question": 1,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "通訳として",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "printed_question": 2,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "丸い形をしている",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "printed_question": 3,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "とか…などという理由; preserve買い始める as possible buying, not automatic飼い correction",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "printed_question": 4,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "おなかがすいているなら; offered food conditional",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "printed_question": 5,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "今までのものにくらべて",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "printed_question": 6,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "持って行ったところ; already delivered to the manager",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "printed_question": 7,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "質問させてください; permission request",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "printed_question": 8,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "遅刻するな; quoted prohibition. Topic練習は preserved, not polished.",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q009",
+    "printed_question": 9,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "先生にさしあげる; humble giving",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q010",
+    "printed_question": 10,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "怒らせるようなことを言う",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "printed_question": 11,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 3,
+    "key_basis": "午前中だけでよければ; only morning available",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "printed_question": 12,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 3,
+    "key_basis": "先生にお目にかかる; humble meeting",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-057"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "printed_question": 13,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 2,
+    "key_basis": "しないようになった; gradual non-volitional change, not decision or rule",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-058"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-reading-q013-school-start-time"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-005"
+    ]
+  },
+  {
+    "item_id": "reading-q014",
+    "printed_question": 14,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 4,
+    "key_basis": "3–1–4–2:これほどおもしろい仕事は; star4",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-061"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q015",
+    "printed_question": 15,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 4,
+    "key_basis": "2–1–4–3:画家たちによって描かれた絵が; star4",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-062"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "printed_question": 16,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 3,
+    "key_basis": "2–4–3–1:何も食べないうちに終わってしまって; star3",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-059",
+      "N3_12_2011-AUD-063"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "printed_question": 17,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 4,
+    "key_basis": "3–2–4–1:働くというのがどういうことか考える; star4",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-064"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q018",
+    "printed_question": 18,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 1,
+    "key_basis": "4–2–1–3:毎朝しているジョギングのおかげだ; star1",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-060",
+      "N3_12_2011-AUD-065"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "printed_question": 19,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 1,
+    "key_basis": "そこで; decision follows desire for a shared Japanese song",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q020",
+    "printed_question": 20,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 2,
+    "key_basis": "歌い出したからです; explains why worry was unnecessary",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "printed_question": 21,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 4,
+    "key_basis": "同じアニメ; shared rather than distinct shows opened conversation",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "printed_question": 22,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 1,
+    "key_basis": "親しくなることができたのです; friendship already achieved. Repaired desire distractor2 still fails context.",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-068"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-reading-q022-desire-distractor"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-009"
+    ]
+  },
+  {
+    "item_id": "reading-q023",
+    "printed_question": 23,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 3,
+    "key_basis": "ものだったのだと思っています; narrator currently recognizes prior value, not question/hearsay/speculation",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "printed_question": 24,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 3,
+    "key_basis": "First notify the date available to visit restaurant for consultation; approximate date/headcount already known and final count later",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q025",
+    "printed_question": 25,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 4,
+    "key_basis": "Increase chewing through steak and unpeeled apples; not merely sugar avoidance/brushing or less time",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-016",
+      "N3_12_2011-AUD-017",
+      "N3_12_2011-AUD-018",
+      "N3_12_2011-AUD-019"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q026",
+    "printed_question": 26,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 1,
+    "key_basis": "Buy three stationery types and get receipt; copy from box not envelopes, borrow one volume, ask inspection not repair",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-020",
+      "N3_12_2011-AUD-021",
+      "N3_12_2011-AUD-022",
+      "N3_12_2011-AUD-023"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q027",
+    "printed_question": 27,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 1,
+    "key_basis": "Short speeches require more preparation; unlimited length can be improvised",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-024",
+      "N3_12_2011-AUD-025",
+      "N3_12_2011-AUD-026",
+      "N3_12_2011-AUD-027"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q028",
+    "printed_question": 28,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 2,
+    "key_basis": "27.0% increased fish consumption exceeds15.0% decreased; image82.7% health exceeds72.1%taste",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-028",
+      "N3_12_2011-AUD-029",
+      "N3_12_2011-AUD-030",
+      "N3_12_2011-AUD-031"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q029",
+    "printed_question": 29,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 1,
+    "key_basis": "The rejected belief is that liking fish increases monotonically with age",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-032",
+      "N3_12_2011-AUD-033",
+      "N3_12_2011-AUD-034",
+      "N3_12_2011-AUD-035"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q030",
+    "printed_question": 30,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 4,
+    "key_basis": "Whole theme: increased fish consumption",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q031",
+    "printed_question": 31,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 4,
+    "key_basis": "Fond childhood time chatting/reading by the tree; shrine small, tree already large, visitors seasonal",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-036",
+      "N3_12_2011-AUD-037",
+      "N3_12_2011-AUD-038",
+      "N3_12_2011-AUD-039",
+      "N3_12_2011-AUD-056"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q032",
+    "printed_question": 32,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 2,
+    "key_basis": "Reason for roping off tree to prevent approach; not reason why it declined",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-040",
+      "N3_12_2011-AUD-041",
+      "N3_12_2011-AUD-042",
+      "N3_12_2011-AUD-043"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q033",
+    "printed_question": 33,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 4,
+    "key_basis": "Disappointed but hopes for future blossom; flowers reduced, not absent",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-044",
+      "N3_12_2011-AUD-045",
+      "N3_12_2011-AUD-046",
+      "N3_12_2011-AUD-047"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q034",
+    "printed_question": 34,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 2,
+    "key_basis": "People who quit soon after starting",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q035",
+    "printed_question": 35,
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "key": 3,
+    "key_basis": "A slightly higher target than the previous one",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q036",
+    "printed_question": 36,
+    "principal_physical_pages": [
+      9
+    ],
+    "key": 4,
+    "key_basis": "Begin2km at walking-like pace; then speed up and gradually extend distance",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-048",
+      "N3_12_2011-AUD-049",
+      "N3_12_2011-AUD-050",
+      "N3_12_2011-AUD-051"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q037",
+    "printed_question": 37,
+    "principal_physical_pages": [
+      9
+    ],
+    "key": 2,
+    "key_basis": "How to enjoy jogging, not rules or difficulty",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q038",
+    "printed_question": 38,
+    "principal_physical_pages": [
+      9
+    ],
+    "key": 2,
+    "key_basis": "Nonresident Sunday daytime1200円 minus January/February outdoor discount200円 =1000円/hour; key2. No four-hour multiplication: question explicitly asks per hour.",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q039",
+    "printed_question": 39,
+    "principal_physical_pages": [
+      9
+    ],
+    "key": 2,
+    "key_basis": "Applicant must be18+. Registration opens one month before, payment by use day, address evidence at payment.",
+    "reviewed_fields": [
+      "full stem",
+      "all four ordered choices",
+      "answer/passage fit",
+      "underline endpoints",
+      "punctuation",
+      "context dependencies",
+      "optional explanation if present"
+    ],
+    "current_edit_ids": [
+      "N3_12_2011-AUD-052",
+      "N3_12_2011-AUD-053",
+      "N3_12_2011-AUD-054",
+      "N3_12_2011-AUD-055"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  }
+]

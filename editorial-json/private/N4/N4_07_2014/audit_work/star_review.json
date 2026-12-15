@@ -1,0 +1,72 @@
+{
+  "scored": [
+    {
+      "item_id": "reading-q016",
+      "sequence": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "star_position": 3,
+      "key": 2,
+      "assembled_fragments": "駅でだれか",
+      "explanation_matches": true
+    },
+    {
+      "item_id": "reading-q017",
+      "sequence": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "帰るのが遅くなる",
+      "explanation_matches": true
+    },
+    {
+      "item_id": "reading-q018",
+      "sequence": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "star_position": 3,
+      "key": 4,
+      "assembled_fragments": "住める家を建てるために",
+      "explanation_matches": true
+    },
+    {
+      "item_id": "reading-q019",
+      "sequence": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "star_position": 3,
+      "key": 1,
+      "assembled_fragments": "といけないのですが早起きできる",
+      "explanation_matches": true
+    },
+    {
+      "item_id": "reading-q020",
+      "sequence": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "形の赤くてあまい",
+      "explanation_matches": true
+    }
+  ],
+  "source0_analysis_physical_page": 19,
+  "original_STAR_example": "unrecovered; no borrowed example",
+  "Q16": "First-speaker missingの repaired provisionally; explanatory assembled reply and key already correct."
+}

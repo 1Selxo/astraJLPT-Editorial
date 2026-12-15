@@ -1,0 +1,28 @@
+{
+  "unit": "N3_12_2014",
+  "principal_source_index": 3,
+  "principal_sha256": "6871032f4d9465a230bee8a13e78d9b7a8eb66466dd4ccd00dca13b914a45a09",
+  "full_visual_pages": "2-9",
+  "printed_pages": "146-153",
+  "additional_scope": "Cover and listening/ad boundaries characterized; all12-page contacts inspected.",
+  "comparison": "All74 stems,296 scored options,12 operative headings,9 contexts and complete worked example compared with frozen/current output. Every candidate and written historical row reviewed; targeted underline endpoints, reference circles, exact sentence stops, glossary placement, STAR order/solution and all notice table relationships checked. Full alternate8written2-9 compared; Word20 full written text and its actual embedded notice inspected.",
+  "meaningful_current_departures": "11 public rows cover three heading scaffold/command variants, three retained/restored underlines absent in the principal, corrected example labels, Q16グラフ, Q25 option label3, right-page heading and notice wording/contact variants.",
+  "refuted_leads": [
+    "Principal grammar Q11 printsが、, notがら.",
+    "Principal clothes note1 already has terminal。; no phantom difference.",
+    "Principal memo already includesたかしへand母; no missing greeting/signature.",
+    "Principal V34option2,V35option2 andV29 really lack the target underline.",
+    "Principal V31options1/4 underline onlyたまり.",
+    "Principal notice isたいへん, notだいへん; a larger direct crop settled it.",
+    "Source17 grammar Q10 printsなど何も, notなど何でも; enlarged question inspection refutes that lead.",
+    "Fullつin grammar Q9ずつと is retained from the question witnesses; the normalized analysis spellingずっとis not authority to repair a deliberate wrong distractor.",
+    "The principal and Word notice both preserve phone98760and paymentまで; no conjectural digit deletion orにinsertion."
+  ],
+  "exclusions": [
+    "Listening",
+    "Decorative frames, logos, cover furniture and equivalent glyph width/linework",
+    "Harmless wrap spacing and numeric grouping with identical values",
+    "Editorial explanations, IDs and immutable import metadata"
+  ],
+  "remaining_coverage_gap": null
+}

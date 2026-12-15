@@ -1,0 +1,1531 @@
+[
+  {
+    "row": 1,
+    "sequence": 289,
+    "locator": null,
+    "original_record": {
+      "sequence": 289,
+      "source_line": 327,
+      "format": "legacy_plaintext",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "scope": "classic",
+        "unit": "2013_07_N2_reading",
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": null,
+        "old": "„„",
+        "new": "…",
+        "expected": 2,
+        "basis": "invalid OCR punctuation; verified against munjaJLPT",
+        "confidence": null,
+        "effect": null
+      },
+      "raw": "[classic] dethitiengnhat_N2/reading/N2_07_2013_reading.html | „„ -> … | occurrences=2 | invalid OCR punctuation; verified against munjaJLPT"
+    },
+    "targets": [],
+    "current_assessment": "Replacement of invalid „ glyphs was sound; later history/current principal has two ellipsis characters at each hesitation. Compact/structured single ellipsis remains public, without undoing the valid OCR repair.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 2,
+    "sequence": 371,
+    "locator": null,
+    "original_record": {
+      "sequence": 371,
+      "source_line": 417,
+      "format": "legacy_plaintext",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "scope": "classic",
+        "unit": "2013_07_N2_reading",
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": null,
+        "old": "キャリゕ教育",
+        "new": "キャリア教育",
+        "expected": 1,
+        "basis": "mixed-script OCR; verified against munjaJLPT",
+        "confidence": null,
+        "effect": null
+      },
+      "raw": "[classic] dethitiengnhat_N2/reading/N2_07_2013_reading.html | キャリゕ教育 -> キャリア教育 | occurrences=1 | mixed-script OCR; verified against munjaJLPT"
+    },
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "キャリア教育 is directly legible in the citation; small ゕ was an OCR corruption and remains repaired.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal note placements and citation dash pair. Compact and structured versions put the three note anchors after words; structured citation uses one hyphen. The restored reference underline is supported by both printed question editions and is not itself uncertain."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 3,
+    "sequence": 6003,
+    "locator": "passage 1 note position",
+    "original_record": {
+      "sequence": 6003,
+      "source_line": 7360,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p6: The printed note marker precedes 汽笛. Candidate 2013-07-N2-R-001.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 1 note position",
+        "new": "小鳥の鳴き声や（注）汽笛や飛行機",
+        "old": "小鳥の鳴き声や汽笛（注）や飛行機",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p6: The printed note marker precedes 汽笛. Candidate 2013-07-N2-R-001.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 1 note position\", \"new\": \"小鳥の鳴き声や（注）汽笛や飛行機\", \"old\": \"小鳥の鳴き声や汽笛（注）や飛行機\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b001"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain the principal preposed 汽笛 annotation and un-rubied glossary. Compact places the marker after 汽笛, while structured text additionally serializes readings き/てき. Those reading aids may be later teaching additions; exact original note placement is not established."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b001-content-html"
+    ]
+  },
+  {
+    "row": 4,
+    "sequence": 6004,
+    "locator": "passage 2 submission deadline",
+    "original_record": {
+      "sequence": 6004,
+      "source_line": 7361,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p6: The printed particle is まで; the live copy has the OCR substitution まだ. Candidate 2013-07-N2-R-002.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 2 submission deadline",
+        "new": "当日10時までに原田までご提出ください",
+        "old": "当日10時までに原田まだご提出ください",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p6: The printed particle is まで; the live copy has the OCR substitution まだ. Candidate 2013-07-N2-R-002.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 2 submission deadline\", \"new\": \"当日10時までに原田までご提出ください\", \"old\": \"当日10時までに原田まだご提出ください\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 5,
+    "sequence": 6005,
+    "locator": "passage 2 sender alignment",
+    "original_record": {
+      "sequence": 6005,
+      "source_line": 7362,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p6: The sender is right-aligned at the bottom of the printed internal email. Candidate 2013-07-N2-R-003.",
+        "confidence": "high",
+        "effect": "rendered document layout",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 2 sender alignment",
+        "new": "<div style=\"text-align:right\">会議担当　原田</div> </div>",
+        "old": "会議担当　原田 </div>",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p6: The sender is right-aligned at the bottom of the printed internal email. Candidate 2013-07-N2-R-003.\", \"confidence\": \"high\", \"effect\": \"rendered document layout\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 2 sender alignment\", \"new\": \"<div style=\\\"text-align:right\\\">会議担当　原田</div> </div>\", \"old\": \"会議担当　原田 </div>\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "The historical alignment/closing-word repair is supported, but conversion lost meaningful layout. New native email/office blocks restore right alignment and framing while preserving以上.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 6,
+    "sequence": 6006,
+    "locator": "passage 3 department-head alignment",
+    "original_record": {
+      "sequence": 6006,
+      "source_line": 7363,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The department-head line is right-aligned in the printed notice. Candidate 2013-07-N2-R-004.",
+        "confidence": "high",
+        "effect": "rendered document layout",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 3 department-head alignment",
+        "new": "担当者各位</br><div style=\"text-align:right\">総務課長</div>",
+        "old": "担当者各位</br>総務課長</br>",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The department-head line is right-aligned in the printed notice. Candidate 2013-07-N2-R-004.\", \"confidence\": \"high\", \"effect\": \"rendered document layout\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 3 department-head alignment\", \"new\": \"担当者各位</br><div style=\\\"text-align:right\\\">総務課長</div>\", \"old\": \"担当者各位</br>総務課長</br>\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "The historical alignment/closing-word repair is supported, but conversion lost meaningful layout. New native email/office blocks restore right alignment and framing while preserving以上.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Keep the notice without an introductory sentence, as in both complete printed layouts. Expanded text adds 以下はビジネス文書である and structured text adds 以下は、ある会社の社内文書である。 The additions are plausible framing, but neither establishes a missing original line. Preserve 事務用品: structured 専務用品 is an inconsistent transcription error, not a viable subject here."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b003-content-html"
+    ]
+  },
+  {
+    "row": 7,
+    "sequence": 6007,
+    "locator": "passage 3 omitted 以上",
+    "original_record": {
+      "sequence": 6007,
+      "source_line": 7364,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The printed notice ends with the omitted, right-aligned word 以上. Candidate 2013-07-N2-R-005.",
+        "confidence": "high",
+        "effect": "rendered text and document layout",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 3 omitted 以上",
+        "new": "よろしくお願いいたします。</br><div style=\"text-align:right\">以上</div> </div>",
+        "old": "よろしくお願いいたします。 </div>",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The printed notice ends with the omitted, right-aligned word 以上. Candidate 2013-07-N2-R-005.\", \"confidence\": \"high\", \"effect\": \"rendered text and document layout\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 3 omitted 以上\", \"new\": \"よろしくお願いいたします。</br><div style=\\\"text-align:right\\\">以上</div> </div>\", \"old\": \"よろしくお願いいたします。 </div>\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "The historical alignment/closing-word repair is supported, but conversion lost meaningful layout. New native email/office blocks restore right alignment and framing while preserving以上.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Keep the notice without an introductory sentence, as in both complete printed layouts. Expanded text adds 以下はビジネス文書である and structured text adds 以下は、ある会社の社内文書である。 The additions are plausible framing, but neither establishes a missing original line. Preserve 事務用品: structured 専務用品 is an inconsistent transcription error, not a viable subject here."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b003-content-html"
+    ]
+  },
+  {
+    "row": 8,
+    "sequence": 6008,
+    "locator": "passage 5 note 1 position",
+    "original_record": {
+      "sequence": 6008,
+      "source_line": 7365,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The printed marker precedes 引き合いに出す. Candidate 2013-07-N2-R-006.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 5 note 1 position",
+        "new": "器と言えばよく（注1）引き合いに出される",
+        "old": "器と言えばよく引き合い（注1）に出される",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The printed marker precedes 引き合いに出す. Candidate 2013-07-N2-R-006.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 5 note 1 position\", \"new\": \"器と言えばよく（注1）引き合いに出される\", \"old\": \"器と言えばよく引き合い（注1）に出される\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b005"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content",
+        "rationale": "Retain principal note anchors before the annotated words and retain first 汁椀, while restoring the independently verified second 汁碗. Structured text uses 碗 for both and omits は after うどんに; postposed markers appear in compact and expanded versions. These spelling and anchoring alternatives do not alter the analogy, but remain unresolved historical readings."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b005-content"
+    ]
+  },
+  {
+    "row": 9,
+    "sequence": 6009,
+    "locator": "passage 5 汁椀",
+    "original_record": {
+      "sequence": 6009,
+      "source_line": 7366,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The source consistently uses 汁椀; the later live occurrence substitutes 碗. Candidate 2013-07-N2-R-007.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 5 汁椀",
+        "new": "汁椀に入ったステーキ",
+        "old": "汁碗に入ったステーキ",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The source consistently uses 汁椀; the later live occurrence substitutes 碗. Candidate 2013-07-N2-R-007.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 5 汁椀\", \"new\": \"汁椀に入ったステーキ\", \"old\": \"汁碗に入ったステーキ\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b005"
+    ],
+    "current_assessment": "Historical claim that both occurrences use椀 was false. Principal/compact/expanded pixels show first椀 and second碗. Append a new reversal for the second occurrence; preserve this historical record as evidence of the earlier error.",
+    "field_findings": [
+      {
+        "field": "/content",
+        "rationale": "Retain principal note anchors before the annotated words and retain first 汁椀, while restoring the independently verified second 汁碗. Structured text uses 碗 for both and omits は after うどんに; postposed markers appear in compact and expanded versions. These spelling and anchoring alternatives do not alter the analogy, but remain unresolved historical readings."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b005-content"
+    ]
+  },
+  {
+    "row": 10,
+    "sequence": 6010,
+    "locator": "passage 5 note 2 position",
+    "original_record": {
+      "sequence": 6010,
+      "source_line": 7367,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The printed marker precedes 制約される. Candidate 2013-07-N2-R-008.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 5 note 2 position",
+        "new": "器によって中身が（注2）制約される",
+        "old": "器によって中身が制約される（注2）",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The printed marker precedes 制約される. Candidate 2013-07-N2-R-008.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 5 note 2 position\", \"new\": \"器によって中身が（注2）制約される\", \"old\": \"器によって中身が制約される（注2）\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b005"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content",
+        "rationale": "Retain principal note anchors before the annotated words and retain first 汁椀, while restoring the independently verified second 汁碗. Structured text uses 碗 for both and omits は after うどんに; postposed markers appear in compact and expanded versions. These spelling and anchoring alternatives do not alter the analogy, but remain unresolved historical readings."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b005-content"
+    ]
+  },
+  {
+    "row": 11,
+    "sequence": 6011,
+    "locator": "passage 5 note 3 position",
+    "original_record": {
+      "sequence": 6011,
+      "source_line": 7368,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p7: The printed marker precedes 歪められる. Candidate 2013-07-N2-R-009.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 5 note 3 position",
+        "new": "住み手の生活が（注3）歪められること",
+        "old": "住み手の生活が歪められる（注3）こと",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p7: The printed marker precedes 歪められる. Candidate 2013-07-N2-R-009.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 5 note 3 position\", \"new\": \"住み手の生活が（注3）歪められること\", \"old\": \"住み手の生活が歪められる（注3）こと\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b005"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content",
+        "rationale": "Retain principal note anchors before the annotated words and retain first 汁椀, while restoring the independently verified second 汁碗. Structured text uses 碗 for both and omits は after うどんに; postposed markers appear in compact and expanded versions. These spelling and anchoring alternatives do not alter the analogy, but remain unresolved historical readings."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b005-content"
+    ]
+  },
+  {
+    "row": 12,
+    "sequence": 6012,
+    "locator": "passage 7 note 1 position",
+    "original_record": {
+      "sequence": 6012,
+      "source_line": 7369,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p8: The printed marker precedes 就寝直前. Candidate 2013-07-N2-R-010.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 note 1 position",
+        "new": "内藤誼人さんも、（注1）就寝直前の勉強",
+        "old": "内藤誼人さんも、就寝（注1）直前の勉強",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p8: The printed marker precedes 就寝直前. Candidate 2013-07-N2-R-010.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 note 1 position\", \"new\": \"内藤誼人さんも、（注1）就寝直前の勉強\", \"old\": \"内藤誼人さんも、就寝（注1）直前の勉強\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 13,
+    "sequence": 6013,
+    "locator": "passage 7 first quotation",
+    "original_record": {
+      "sequence": 6013,
+      "source_line": 7370,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p8: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-011.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 first quotation",
+        "new": "「そんなことはありません」",
+        "old": "｢そんなことはありません｣",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p8: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-011.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 first quotation\", \"new\": \"「そんなことはありません」\", \"old\": \"｢そんなことはありません｣\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 14,
+    "sequence": 6014,
+    "locator": "passage 7 note 2 position",
+    "original_record": {
+      "sequence": 6014,
+      "source_line": 7371,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p8: The printed marker precedes 効率的な. Candidate 2013-07-N2-R-012.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 note 2 position",
+        "new": "記憶をするのに（注2）効率的な時間帯",
+        "old": "記憶をするのに効率的（注2）な時間帯",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p8: The printed marker precedes 効率的な. Candidate 2013-07-N2-R-012.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 note 2 position\", \"new\": \"記憶をするのに（注2）効率的な時間帯\", \"old\": \"記憶をするのに効率的（注2）な時間帯\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 15,
+    "sequence": 6015,
+    "locator": "passage 7 アメリカ",
+    "original_record": {
+      "sequence": 6015,
+      "source_line": 7372,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p8 and munja: The small katakana is an OCR substitution for ア. Candidate 2013-07-N2-R-013.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 アメリカ",
+        "new": "以前、アメリカの教育心理学者",
+        "old": "以前、ゕメリカの教育心理学者",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p8 and munja: The small katakana is an OCR substitution for ア. Candidate 2013-07-N2-R-013.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 アメリカ\", \"new\": \"以前、アメリカの教育心理学者\", \"old\": \"以前、ゕメリカの教育心理学者\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 16,
+    "sequence": 6016,
+    "locator": "passage 7 second quotation",
+    "original_record": {
+      "sequence": 6016,
+      "source_line": 7373,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary pp8-9: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-014.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 second quotation",
+        "new": "「午前と午後に一度ずつ効率の上がる時間帯に、最も集中して勉強すれば効果的。もちろん個人差はあるので、自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯を見つけることが大切です」",
+        "old": "｢午前と午後に一度ずつ効率の上がる時間帯に、最も集中して勉強すれば効果的。もちろん個人差はあるので、自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯を見つけることが大切です｣",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary pp8-9: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-014.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 second quotation\", \"new\": \"「午前と午後に一度ずつ効率の上がる時間帯に、最も集中して勉強すれば効果的。もちろん個人差はあるので、自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯を見つけることが大切です」\", \"old\": \"｢午前と午後に一度ずつ効率の上がる時間帯に、最も集中して勉強すれば効果的。もちろん個人差はあるので、自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯を見つけることが大切です｣\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 17,
+    "sequence": 6017,
+    "locator": "passage 7 notes 3 and 4 positions",
+    "original_record": {
+      "sequence": 6017,
+      "source_line": 7374,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary pp8-9: The printed markers precede 把握 and ノッている. Candidate 2013-07-N2-R-015.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 notes 3 and 4 positions",
+        "new": "自分のリズムをきちんと（注3）把握し、（注4）ノッている時間帯",
+        "old": "自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary pp8-9: The printed markers precede 把握 and ノッている. Candidate 2013-07-N2-R-015.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 notes 3 and 4 positions\", \"new\": \"自分のリズムをきちんと（注3）把握し、（注4）ノッている時間帯\", \"old\": \"自分のリズムをきちんと把握（注3）し、ノッている（注4）時間帯\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 18,
+    "sequence": 6018,
+    "locator": "passage 7 note 5 position",
+    "original_record": {
+      "sequence": 6018,
+      "source_line": 7375,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The printed marker appears between 非効率 and the annotated expression 極まりない. Candidate 2013-07-N2-R-016.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 note 5 position",
+        "new": "非効率（注5）極まりない",
+        "old": "非効率極まりない（注5）",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The printed marker appears between 非効率 and the annotated expression 極まりない. Candidate 2013-07-N2-R-016.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 note 5 position\", \"new\": \"非効率（注5）極まりない\", \"old\": \"非効率極まりない（注5）\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 19,
+    "sequence": 6019,
+    "locator": "passage 7 notes 6 and 7 positions",
+    "original_record": {
+      "sequence": 6019,
+      "source_line": 7376,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The printed markers precede 絶好調 and ノルマ. Candidate 2013-07-N2-R-017.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 notes 6 and 7 positions",
+        "new": "（注6）絶好調の時間帯に2倍の（注7）ノルマを課し",
+        "old": "絶好調（注6）の時間帯に2倍のノルマ（注7）を課し",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The printed markers precede 絶好調 and ノルマ. Candidate 2013-07-N2-R-017.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 notes 6 and 7 positions\", \"new\": \"（注6）絶好調の時間帯に2倍の（注7）ノルマを課し\", \"old\": \"絶好調（注6）の時間帯に2倍のノルマ（注7）を課し\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 20,
+    "sequence": 6020,
+    "locator": "passage 7 third quotation",
+    "original_record": {
+      "sequence": 6020,
+      "source_line": 7377,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-018.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 third quotation",
+        "new": "「能率の波は、自分で意識的にコントロールすることもできる。自分が勉強する時間帯に、最も頭の働きが良くなるよう習慣づけられればベスト」",
+        "old": "｢能率の波は、自分で意識的にコントロールすることもできる。自分が勉強する時間帯に、最も頭の働きが良くなるよう習慣づけられればベスト｣",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The direct quotation uses Japanese corner brackets. Candidate 2013-07-N2-R-018.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 third quotation\", \"new\": \"「能率の波は、自分で意識的にコントロールすることもできる。自分が勉強する時間帯に、最も頭の働きが良くなるよう習慣づけられればベスト」\", \"old\": \"｢能率の波は、自分で意識的にコントロールすることもできる。自分が勉強する時間帯に、最も頭の働きが良くなるよう習慣づけられればベスト｣\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 21,
+    "sequence": 6021,
+    "locator": "passage 7 note 4 spelling",
+    "original_record": {
+      "sequence": 6021,
+      "source_line": 7378,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The explanatory note uses the small katakana ッ. Candidate 2013-07-N2-R-019.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 7 note 4 spelling",
+        "new": "(注4) ノッている：ここでは、調子が良い",
+        "old": "(注4) ノツている：ここでは、調子が良い",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The explanatory note uses the small katakana ッ. Candidate 2013-07-N2-R-019.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 7 note 4 spelling\", \"new\": \"(注4) ノッている：ここでは、調子が良い\", \"old\": \"(注4) ノツている：ここでは、調子が良い\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b007"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note anchors, curly quoted 攻めの姿勢 and small ッ in ノッている. The compact and expanded texts move annotations after words, the structured text changes quotation style and supplies 就寝 readings, and the expanded glossary has ノツ. The latter is a transcription-sized glyph error; note/ruby/quotation history is less secure."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "row": 22,
+    "sequence": 6022,
+    "locator": "Q63 choice 1",
+    "original_record": {
+      "sequence": 6022,
+      "source_line": 7379,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9 and answer-analysis p7: The live first choice accidentally duplicates the prompt; the printed first choice gives the afternoon/10 a.m. comparison. Candidate 2013-07-N2-R-020.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "Q63 choice 1",
+        "new": "1) 午後1時ごろの方が午前10時ごろより成績がよい。",
+        "old": "1) アメリカの教育心理学者の実験結果について合っているのはどれか。",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9 and answer-analysis p7: The live first choice accidentally duplicates the prompt; the printed first choice gives the afternoon/10 a.m. comparison. Candidate 2013-07-N2-R-020.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"Q63 choice 1\", \"new\": \"1) 午後1時ごろの方が午前10時ごろより成績がよい。\", \"old\": \"1) アメリカの教育心理学者の実験結果について合っているのはどれか。\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-q009"
+    ],
+    "current_assessment": "Replacing the repeated Q63 prompt with a real distractor was justified. Retain the principal afternoon1-versus10 form; public case now acknowledges a viable different wrong choice in compact/structured rather than claiming historical certainty.",
+    "field_findings": [
+      {
+        "field": "/options/0",
+        "rationale": "Retain the principal afternoon-1 versus morning-10 distractor. Compact and structured text give a general earlier-is-better distractor; a separate layout repeats the entire prompt here, an obvious transcription failure. Both substantive choices are wrong against 100/160/98/103, so key 4 does not prove either historical first choice."
+      },
+      {
+        "field": "/options/2",
+        "rationale": "Retain principal 方. The compact renders the comparison noun as ほう; both spellings preserve the comparison and answer mapping."
+      },
+      {
+        "field": "/options/3",
+        "rationale": "Retain principal 方. The compact renders the comparison noun as ほう; both spellings preserve the comparison and answer mapping."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-q009-options-0",
+      "N2_07_2013-reading-q009-options-2",
+      "N2_07_2013-reading-q009-options-3"
+    ]
+  },
+  {
+    "row": 23,
+    "sequence": 6023,
+    "locator": "passage 8 note 1 position",
+    "original_record": {
+      "sequence": 6023,
+      "source_line": 7380,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The printed marker precedes しきたり. Candidate 2013-07-N2-R-021.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 8 note 1 position",
+        "new": "（注1）しきたりや習慣",
+        "old": "しきたり（注1）や習慣",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The printed marker precedes しきたり. Candidate 2013-07-N2-R-021.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 8 note 1 position\", \"new\": \"（注1）しきたりや習慣\", \"old\": \"しきたり（注1）や習慣\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal note placements and citation dash pair. Compact and structured versions put the three note anchors after words; structured citation uses one hyphen. The restored reference underline is supported by both printed question editions and is not itself uncertain."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 24,
+    "sequence": 6024,
+    "locator": "passage 8 note 2 position",
+    "original_record": {
+      "sequence": 6024,
+      "source_line": 7381,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The printed marker precedes なんらか. Candidate 2013-07-N2-R-022.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 8 note 2 position",
+        "new": "しかし、（注2）なんらか",
+        "old": "しかし、なんらか（注2）",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The printed marker precedes なんらか. Candidate 2013-07-N2-R-022.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 8 note 2 position\", \"new\": \"しかし、（注2）なんらか\", \"old\": \"しかし、なんらか（注2）\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal note placements and citation dash pair. Compact and structured versions put the three note anchors after words; structured citation uses one hyphen. The restored reference underline is supported by both printed question editions and is not itself uncertain."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 25,
+    "sequence": 6025,
+    "locator": "passage 8 note 3 position",
+    "original_record": {
+      "sequence": 6025,
+      "source_line": 7382,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p9: The printed marker precedes おのずと. Candidate 2013-07-N2-R-023.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 8 note 3 position",
+        "new": "ですから、（注3）おのずと興味や関心",
+        "old": "ですから、おのずと（注3）興味や関心",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p9: The printed marker precedes おのずと. Candidate 2013-07-N2-R-023.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 8 note 3 position\", \"new\": \"ですから、（注3）おのずと興味や関心\", \"old\": \"ですから、おのずと（注3）興味や関心\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal note placements and citation dash pair. Compact and structured versions put the three note anchors after words; structured citation uses one hyphen. The restored reference underline is supported by both printed question editions and is not itself uncertain."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 26,
+    "sequence": 6026,
+    "locator": "Problem 12 A/B spacing",
+    "original_record": {
+      "sequence": 6026,
+      "source_line": 7383,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p10: The live heading inserts three spaces inside the printed AとB phrases. Candidate 2013-07-N2-R-024.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "Problem 12 A/B spacing",
+        "new": "問題12 次のAとBは学校での勉強について書かれた文章である。AとBの両方を読んで",
+        "old": "問題12 次のA とB は学校での勉強について書かれた文章である。A とB の両方を読んで",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p10: The live heading inserts three spaces inside the printed AとB phrases. Candidate 2013-07-N2-R-024.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"Problem 12 A/B spacing\", \"new\": \"問題12 次のAとBは学校での勉強について書かれた文章である。AとBの両方を読んで\", \"old\": \"問題12 次のA とB は学校での勉強について書かれた文章である。A とB の両方を読んで\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-s03"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 27,
+    "sequence": 6027,
+    "locator": "passage A notes 1-3 and アプローチ",
+    "original_record": {
+      "sequence": 6027,
+      "source_line": 7384,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p10: The printed markers precede ジャンル, アプローチを経て, and 本質; the small katakana is an OCR substitution. Candidate 2013-07-N2-R-025.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage A notes 1-3 and アプローチ",
+        "new": "さまざまな（注1）ジャンル、要するに別角度からの（注2）アプローチを経て、この三つの力を養うのが勉強の（注3）本質",
+        "old": "さまざまなジャンル（注1）、要するに別角度からのゕプローチ（注2）を経て、この三つの力を養うのが勉強の本質（注3）",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p10: The printed markers precede ジャンル, アプローチを経て, and 本質; the small katakana is an OCR substitution. Candidate 2013-07-N2-R-025.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage A notes 1-3 and アプローチ\", \"new\": \"さまざまな（注1）ジャンル、要するに別角度からの（注2）アプローチを経て、この三つの力を養うのが勉強の（注3）本質\", \"old\": \"さまざまなジャンル（注1）、要するに別角度からのゕプローチ（注2）を経て、この三つの力を養うのが勉強の本質（注3）\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain the complete principal A passage and preposed annotations. The expanded copy supports the complete opening and negative 役立てるべきではありません; compact loses the opening, yet leaves its unused glossary, and changes the negative to a repeated positive. These omissions/repetitions are rejected as transcription defects. Postposed note anchors remain a viable historical alternative. Retain 断然と with its printed 必ず gloss; there is no evidence requiring the conjectural 俄然."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 28,
+    "sequence": 6028,
+    "locator": "passage A note 4 position",
+    "original_record": {
+      "sequence": 6028,
+      "source_line": 7385,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p10: The printed marker precedes 断然と. Candidate 2013-07-N2-R-026.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage A note 4 position",
+        "new": "子どもの目は（注4）断然と輝き始めます",
+        "old": "子どもの目は断然と（注4）輝き始めます",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p10: The printed marker precedes 断然と. Candidate 2013-07-N2-R-026.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage A note 4 position\", \"new\": \"子どもの目は（注4）断然と輝き始めます\", \"old\": \"子どもの目は断然と（注4）輝き始めます\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain the complete principal A passage and preposed annotations. The expanded copy supports the complete opening and negative 役立てるべきではありません; compact loses the opening, yet leaves its unused glossary, and changes the negative to a repeated positive. These omissions/repetitions are rejected as transcription defects. Postposed note anchors remain a viable historical alternative. Retain 断然と with its printed 必ず gloss; there is no evidence requiring the conjectural 俄然."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 29,
+    "sequence": 6029,
+    "locator": "passage A note 2 spelling",
+    "original_record": {
+      "sequence": 6029,
+      "source_line": 7386,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p10: Both small-katakana glyphs in the note are OCR substitutions for ア. Candidate 2013-07-N2-R-027.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage A note 2 spelling",
+        "new": "（注2）アプローチを経て：アプローチによって",
+        "old": "（注2）ゕプローチを経て：ゕプローチによって",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p10: Both small-katakana glyphs in the note are OCR substitutions for ア. Candidate 2013-07-N2-R-027.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage A note 2 spelling\", \"new\": \"（注2）アプローチを経て：アプローチによって\", \"old\": \"（注2）ゕプローチを経て：ゕプローチによって\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain the complete principal A passage and preposed annotations. The expanded copy supports the complete opening and negative 役立てるべきではありません; compact loses the opening, yet leaves its unused glossary, and changes the negative to a repeated positive. These omissions/repetitions are rejected as transcription defects. Postposed note anchors remain a viable historical alternative. Retain 断然と with its printed 必ず gloss; there is no evidence requiring the conjectural 俄然."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 30,
+    "sequence": 6030,
+    "locator": "passage 9 note 1 position",
+    "original_record": {
+      "sequence": 6030,
+      "source_line": 7387,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p11: The printed marker precedes 飛躍的に. Candidate 2013-07-N2-R-028.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 9 note 1 position",
+        "new": "人生の選択肢が（注1）飛躍的に増え",
+        "old": "人生の選択肢が飛躍的（注1）に増え",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p11: The printed marker precedes 飛躍的に. Candidate 2013-07-N2-R-028.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 9 note 1 position\", \"new\": \"人生の選択肢が（注1）飛躍的に増え\", \"old\": \"人生の選択肢が飛躍的（注1）に増え\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note markers, the two ellipsis characters at both hesitations, and the reference-2 underline through the final stop. Compact has shorter ellipses; structured text also uses postposed notes. These variants do not justify replacing the directly verified principal punctuation."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 31,
+    "sequence": 6031,
+    "locator": "passage 9 note 2 position",
+    "original_record": {
+      "sequence": 6031,
+      "source_line": 7388,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p11: The printed marker precedes 社会通念. Candidate 2013-07-N2-R-029.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 9 note 2 position",
+        "new": "こうあるべきだという（注2）社会通念は",
+        "old": "こうあるべきだという社会通念（注2）は",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p11: The printed marker precedes 社会通念. Candidate 2013-07-N2-R-029.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 9 note 2 position\", \"new\": \"こうあるべきだという（注2）社会通念は\", \"old\": \"こうあるべきだという社会通念（注2）は\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note markers, the two ellipsis characters at both hesitations, and the reference-2 underline through the final stop. Compact has shorter ellipses; structured text also uses postposed notes. These variants do not justify replacing the directly verified principal punctuation."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 32,
+    "sequence": 6032,
+    "locator": "passage 9 first ellipsis",
+    "original_record": {
+      "sequence": 6032,
+      "source_line": 7389,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p11: The printed hesitation uses two ellipsis characters; the live passage drops one. Candidate 2013-07-N2-R-030.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 9 first ellipsis",
+        "new": "“これでいいのだろうか……”という迷い",
+        "old": "“これでいいのだろうか…”という迷い",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p11: The printed hesitation uses two ellipsis characters; the live passage drops one. Candidate 2013-07-N2-R-030.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 9 first ellipsis\", \"new\": \"“これでいいのだろうか……”という迷い\", \"old\": \"“これでいいのだろうか…”という迷い\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note markers, the two ellipsis characters at both hesitations, and the reference-2 underline through the final stop. Compact has shorter ellipses; structured text also uses postposed notes. These variants do not justify replacing the directly verified principal punctuation."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 33,
+    "sequence": 6033,
+    "locator": "passage 9 second ellipsis",
+    "original_record": {
+      "sequence": 6033,
+      "source_line": 7390,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p11: The printed hesitation uses two ellipsis characters; the live passage drops one. Candidate 2013-07-N2-R-031.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 9 second ellipsis",
+        "new": "間違ったと思う……。",
+        "old": "間違ったと思う…。",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p11: The printed hesitation uses two ellipsis characters; the live passage drops one. Candidate 2013-07-N2-R-031.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 9 second ellipsis\", \"new\": \"間違ったと思う……。\", \"old\": \"間違ったと思う…。\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note markers, the two ellipsis characters at both hesitations, and the reference-2 underline through the final stop. Compact has shorter ellipses; structured text also uses postposed notes. These variants do not justify replacing the directly verified principal punctuation."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 34,
+    "sequence": 6034,
+    "locator": "passage 9 note 3 position",
+    "original_record": {
+      "sequence": 6034,
+      "source_line": 7391,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p11: The printed marker precedes 惑わされないで. Candidate 2013-07-N2-R-032.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "passage 9 note 3 position",
+        "new": "人生の選択肢の多さに（注3）惑わされないでください",
+        "old": "人生の選択肢の多さに惑わされないで（注3）ください",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p11: The printed marker precedes 惑わされないで. Candidate 2013-07-N2-R-032.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"passage 9 note 3 position\", \"new\": \"人生の選択肢の多さに（注3）惑わされないでください\", \"old\": \"人生の選択肢の多さに惑わされないで（注3）ください\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/content/html",
+        "rationale": "Retain principal preposed note markers, the two ellipsis characters at both hesitations, and the reference-2 underline through the final stop. Compact has shorter ellipses; structured text also uses postposed notes. These variants do not justify replacing the directly verified principal punctuation."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 35,
+    "sequence": 6035,
+    "locator": "Q74 duplicated parenthesis",
+    "original_record": {
+      "sequence": 6035,
+      "source_line": 7392,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p12: All four displayed/form-value choices contain an extra closing parenthesis before the date. Candidate 2013-07-N2-R-033.",
+        "confidence": "high",
+        "effect": "displayed choices and form values",
+        "expected": 8,
+        "file": "dethitiengnhat_N2/reading/N2_07_2013_reading.html",
+        "locator": "Q74 duplicated parenthesis",
+        "new": ") 1月15日までに",
+        "old": ") )1月15日までに",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_reading"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p12: All four displayed/form-value choices contain an extra closing parenthesis before the date. Candidate 2013-07-N2-R-033.\", \"confidence\": \"high\", \"effect\": \"displayed choices and form values\", \"expected\": 8, \"file\": \"dethitiengnhat_N2/reading/N2_07_2013_reading.html\", \"locator\": \"Q74 duplicated parenthesis\", \"new\": \") 1月15日までに\", \"old\": \") )1月15日までに\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_reading\"}"
+    },
+    "targets": [
+      "reading-q020"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 36,
+    "sequence": 6036,
+    "locator": "Q2 choice 1 duplicated parenthesis",
+    "original_record": {
+      "sequence": 6036,
+      "source_line": 7396,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p2: Both displayed/form-value copies contain an extra closing parenthesis before かんゆ. Candidate 2013-07-N2-V-001.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q2 choice 1 duplicated parenthesis",
+        "new": "1) かんゆ",
+        "old": "1) )かんゆ",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p2: Both displayed/form-value copies contain an extra closing parenthesis before かんゆ. Candidate 2013-07-N2-V-001.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q2 choice 1 duplicated parenthesis\", \"new\": \"1) かんゆ\", \"old\": \"1) )かんゆ\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q002"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 37,
+    "sequence": 6037,
+    "locator": "Q6 choice 3 missing kana",
+    "original_record": {
+      "sequence": 6037,
+      "source_line": 7397,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p2 and munja: The printed distractor is 略る; both live copies omit る. Candidate 2013-07-N2-V-002.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q6 choice 3 missing kana",
+        "new": "3) 略る",
+        "old": "3) 略",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p2 and munja: The printed distractor is 略る; both live copies omit る. Candidate 2013-07-N2-V-002.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q6 choice 3 missing kana\", \"new\": \"3) 略る\", \"old\": \"3) 略\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q006"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 38,
+    "sequence": 6038,
+    "locator": "Q22 パーティー spacing",
+    "original_record": {
+      "sequence": 6038,
+      "source_line": 7398,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p3 and munja: The printed compound 卒業パーティー has no inserted word break. Candidate 2013-07-N2-V-003.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q22 パーティー spacing",
+        "new": "22. 卒業パーティーには",
+        "old": "22. 卒業 パーティーには",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p3 and munja: The printed compound 卒業パーティー has no inserted word break. Candidate 2013-07-N2-V-003.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q22 パーティー spacing\", \"new\": \"22. 卒業パーティーには\", \"old\": \"22. 卒業 パーティーには\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q022"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 39,
+    "sequence": 6039,
+    "locator": "Q32 choice 1 marker spacing",
+    "original_record": {
+      "sequence": 6039,
+      "source_line": 7399,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p4: Both live copies put the separator after a space and omit the normal space after it. Candidate 2013-07-N2-V-004.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q32 choice 1 marker spacing",
+        "new": "1) この二つの問題は",
+        "old": "1 )この二つの問題は",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p4: Both live copies put the separator after a space and omit the normal space after it. Candidate 2013-07-N2-V-004.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q32 choice 1 marker spacing\", \"new\": \"1) この二つの問題は\", \"old\": \"1 )この二つの問題は\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q032"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/key",
+        "rationale": "Retain key 2: a river separates two cities, an ordinary transitive use of 隔てる. Option 4 uses 人と隔てて without the separated object and naturally calls for 離れて; the teaching slide corrects it that way. The derivative key 4 is therefore not adopted. Original key custody is still unavailable."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-vocab-q032-key"
+    ]
+  },
+  {
+    "row": 40,
+    "sequence": 6040,
+    "locator": "Q32 choice 3 marker spacing",
+    "original_record": {
+      "sequence": 6040,
+      "source_line": 7400,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p4: Both live copies run the choice marker into the printed choice text. Candidate 2013-07-N2-V-005.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q32 choice 3 marker spacing",
+        "new": "3) 5分ほど",
+        "old": "3)5分ほど",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p4: Both live copies run the choice marker into the printed choice text. Candidate 2013-07-N2-V-005.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q32 choice 3 marker spacing\", \"new\": \"3) 5分ほど\", \"old\": \"3)5分ほど\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q032"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/key",
+        "rationale": "Retain key 2: a river separates two cities, an ordinary transitive use of 隔てる. Option 4 uses 人と隔てて without the separated object and naturally calls for 離れて; the teaching slide corrects it that way. The derivative key 4 is therefore not adopted. Original key custody is still unavailable."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-vocab-q032-key"
+    ]
+  },
+  {
+    "row": 41,
+    "sequence": 6041,
+    "locator": "Q32 choice 4 duplicated parenthesis",
+    "original_record": {
+      "sequence": 6041,
+      "source_line": 7401,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p4: Both displayed/form-value copies contain an extra closing parenthesis before the choice text. Candidate 2013-07-N2-V-006.",
+        "confidence": "high",
+        "effect": "displayed choice and form value",
+        "expected": 2,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q32 choice 4 duplicated parenthesis",
+        "new": "4) 試験のときは",
+        "old": "4) )試験のときは",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p4: Both displayed/form-value copies contain an extra closing parenthesis before the choice text. Candidate 2013-07-N2-V-006.\", \"confidence\": \"high\", \"effect\": \"displayed choice and form value\", \"expected\": 2, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q32 choice 4 duplicated parenthesis\", \"new\": \"4) 試験のときは\", \"old\": \"4) )試験のときは\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q032"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [
+      {
+        "field": "/key",
+        "rationale": "Retain key 2: a river separates two cities, an ordinary transitive use of 隔てる. Option 4 uses 人と隔てて without the separated object and naturally calls for 離れて; the teaching slide corrects it that way. The derivative key 4 is therefore not adopted. Original key custody is still unavailable."
+      }
+    ],
+    "public_case_ids": [
+      "N2_07_2013-vocab-q032-key"
+    ]
+  },
+  {
+    "row": 42,
+    "sequence": 6042,
+    "locator": "Q33 prompt label and Y遊園地",
+    "original_record": {
+      "sequence": 6042,
+      "source_line": 7402,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p4 and munja: The live prompt joins the question number to Y and splits the proper label Y遊園地. Candidate 2013-07-N2-V-007.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "Q33 prompt label and Y遊園地",
+        "new": "33. Y遊園地の昨年の入場者数",
+        "old": "33.Y 遊園地の昨年の入場者数",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p4 and munja: The live prompt joins the question number to Y and splits the proper label Y遊園地. Candidate 2013-07-N2-V-007.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"Q33 prompt label and Y遊園地\", \"new\": \"33. Y遊園地の昨年の入場者数\", \"old\": \"33.Y 遊園地の昨年の入場者数\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-q033"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  },
+  {
+    "row": 43,
+    "sequence": 6043,
+    "locator": "cloze slot 51 punctuation spacing",
+    "original_record": {
+      "sequence": 6043,
+      "source_line": 7403,
+      "format": "structured",
+      "exam_unit": "N2_07_2013",
+      "record": {
+        "basis": "Selected matching primary p5 and munja: The live cloze inserts a space before the printed sentence-ending period. Candidate 2013-07-N2-V-008.",
+        "confidence": "high",
+        "effect": "rendered text",
+        "expected": 1,
+        "file": "dethitiengnhat_N2/vocab/N2_07_2013_vocab.html",
+        "locator": "cloze slot 51 punctuation spacing",
+        "new": "半減する【51】。では",
+        "old": "半減する【51】 。では",
+        "scope": "supplemental",
+        "unit": "2013_07_N2_vocab"
+      },
+      "raw": "RULE\t{\"basis\": \"Selected matching primary p5 and munja: The live cloze inserts a space before the printed sentence-ending period. Candidate 2013-07-N2-V-008.\", \"confidence\": \"high\", \"effect\": \"rendered text\", \"expected\": 1, \"file\": \"dethitiengnhat_N2/vocab/N2_07_2013_vocab.html\", \"locator\": \"cloze slot 51 punctuation spacing\", \"new\": \"半減する【51】。では\", \"old\": \"半減する【51】 。では\", \"scope\": \"supplemental\", \"unit\": \"2013_07_N2_vocab\"}"
+    },
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Historical record preserved byte-for-byte. Reverified current wording/meaningful formatting against the complete paper; source-lineage agreement is not authentication.",
+    "field_findings": [],
+    "public_case_ids": []
+  }
+]

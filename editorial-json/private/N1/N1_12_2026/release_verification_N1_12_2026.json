@@ -1,6 +1,6 @@
 {
   "unit": "N1_12_2026",
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "editorial_schema": "4.1.0",
   "components": {
     "vocabulary": 25,
@@ -23,102 +23,127 @@
     2
   ],
   "scored_items": 66,
-  "supporting_blocks": 14,
+  "supporting_blocks": 15,
   "options_checked": 264,
   "verified_star_items": 5,
   "rubi": {
-    "kanji": 4631,
+    "kanji": 4769,
     "source_groups": 0,
     "source_covered_kanji": 0,
-    "additional_allowance": 69,
-    "added_groups": 38,
-    "added_covered_kanji": 66,
+    "additional_allowance": 73,
+    "added_groups": 40,
+    "added_covered_kanji": 70,
     "unused_allowance": 3
   },
   "source_and_editorial_inputs": [
     {
       "path": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
-      "bytes": 125176,
-      "sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56"
+      "sha256": "864b124b92106a6131e0fae8066d6c192436bfc6162d2ba09db76ad2537c962c",
+      "bytes": 141150
     },
     {
       "path": "editorial-json/N1/N1_12_2026/ruby_N1_12_2026.json",
-      "bytes": 32131,
-      "sha256": "772494c0dd83db54de9e4018a0eb74812c6b20c6695f2d3d2d9b9245d7e5c082"
+      "sha256": "27f2e66afc4fb5475e9752abcef7076b3cc7b7a27cf8b8c558bf1a19f75098bf",
+      "bytes": 33805
     },
     {
       "path": "editorial-json/N1/N1_12_2026/unresolved_cases_N1_12_2026.jsonl",
-      "bytes": 74826,
-      "sha256": "b02c233d57fed26c4466741574ccb46ed04d12837c8628dfec824255da6b138e"
+      "sha256": "c6300e225b51e47c10e8142626a5f2442e40fe99b3ea049c6664e3cb8a0fabb1",
+      "bytes": 121206
     },
     {
       "path": "editorial-json/N1/N1_12_2026/principal_differences_N1_12_2026.jsonl",
-      "bytes": 45414,
-      "sha256": "55910261c3999270006c4a14e79f9385c56f6200fbb986d539f3f8bab765f94d"
+      "sha256": "3d9f01c1bed4ec360d3edb72d7e3aea2578ed4a8792742f030c0fa2573a1a536",
+      "bytes": 146496
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/fixlog_N1_12_2026.jsonl",
-      "bytes": 198978,
-      "sha256": "929b9b931fce31dadaf3be6a082981a7ad2a9166a0b1a1d94b05e77602f31f08"
+      "sha256": "478a8eabb003c70ef51e75f735601c59dfc3bb9f2fdc798b2a5844d3e6492c53",
+      "bytes": 328691
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/audit_work/principal_baseline_N1_12_2026.json",
-      "bytes": 68814,
-      "sha256": "54b9054622cce223e3e96dee1cca37ff4fb7fc221d2182c33787dff04e02ab22"
+      "sha256": "54b9054622cce223e3e96dee1cca37ff4fb7fc221d2182c33787dff04e02ab22",
+      "bytes": 68814
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/rubi_review_N1_12_2026.json",
-      "bytes": 40824,
-      "sha256": "66069724bd9af5ea3da00482a2c764aeeddcc283080ae389384e7618ccda1ef1"
+      "sha256": "477110168ed6f6003324a4ce3fff66570ec02c30e1d3b4425fb0d4e9b933403e",
+      "bytes": 43693
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/rubi_coverage_N1_12_2026.json",
-      "bytes": 7887,
-      "sha256": "23a8e728224c87de738f119317b5be6ba476349a84df8d57297a5a855b5b0bef"
+      "sha256": "04071653103dc18a13e92b94b9cd2dd88e7e0a3be707f37c288ebb8cac829327",
+      "bytes": 8206
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/index_N1_12_2026.json",
-      "bytes": 46833,
-      "sha256": "ebc95e9c7b587dad9a470a24f6a748695f6555ef2b4b54cfa13c7be1e9b9c97c"
+      "sha256": "7e8be1251361d54cbe30a0876f5c6f27d238ccfddb097a27274a54ba6ad969eb",
+      "bytes": 47479
     },
     {
       "path": "editorial-json/private/N1/N1_12_2026/audit_work/cover_transcription_N1_12_2026.json",
-      "bytes": 1711,
-      "sha256": "f46ddfc8bd744a755821ee3dfc42bc2afc5bde5081c157ea6997e21183188c2b"
+      "sha256": "f46ddfc8bd744a755821ee3dfc42bc2afc5bde5081c157ea6997e21183188c2b",
+      "bytes": 1711
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/audit_work/blind_key_review_N1_12_2026.json",
+      "sha256": "b001980d26c2ce9a44b1e68fd57b1e0575bd0317acef47e84131fc6e11e2ea3e",
+      "bytes": 17262
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/audit_work/layout_before_supplement_N1_12_2026.json",
+      "sha256": "c2e52cc0a31f4ae8978073097c6a24cb14fd5e6286ec0f089c96e00d51dc0267",
+      "bytes": 10327
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/audit_work/supplementary_comparison_N1_12_2026.json",
+      "sha256": "e6bfcd0d0c2bfccd9ed4d769efad358d3cc5b3e74359cefac9454271a77429d3",
+      "bytes": 25493
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/rubi_scopes_N1_12_2026.json",
+      "sha256": "26319925d77a6d289be04787344e8c071d7636f33ac4d2476d1cb2bf1431758e",
+      "bytes": 10571
+    },
+    {
+      "path": "editorial-json/private/N1/N1_12_2026/rubi_candidates_N1_12_2026.json.gz",
+      "sha256": "9bcb4d3f70fff6a91dc42c733c8282a78b0d8395161fce21dd8a4a7840b008e7",
+      "bytes": 264346
     }
   ],
   "installed_outputs": [
     {
       "path": "astraJLPT/papers/N1_12_2026.html",
-      "bytes": 348914,
-      "sha256": "30f97f12bbd4f7e54177c8b655ed7e7b8bd51f88d97ec7ca6c3ac1682fb702bc"
+      "sha256": "a5c15cc76405b991f4d1ce63aac94df27cef9933ac86b7f64a5373eeb6d9771e",
+      "bytes": 374676
     },
     {
       "path": "astraJLPT/reviews/N1_12_2026.html",
-      "bytes": 266910,
-      "sha256": "dbe7984bbf5b89254051eadbb1c48c09accde952913146e60007c398926c9039"
+      "sha256": "3ad0f5af15c3ebc37846b7681d505b2435bf4ef854819984f3af36ffa722a00d",
+      "bytes": 528057
     },
     {
       "path": "astraJLPT/assets/questions/N1_12_2026.js",
-      "bytes": 55094,
-      "sha256": "202529516e51ae7a4af48e3e8c3cdfb091c90af7bd7f0a26ad6fb8a040cf97da"
+      "sha256": "2d98c416e40b5589e8f51a4a2320d487c26e9a2380f795a803b63e9d8480528d",
+      "bytes": 57245
     },
     {
-      "path": "astraJLPT/assets/principals/N1_12_2026.pdf",
-      "bytes": 1656572,
-      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7"
+      "path": "additional-assets/principals/N1_12_2026.pdf",
+      "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+      "bytes": 1656572
     },
     {
       "path": "ai-ready-json/astraJLPT_N1.json",
-      "bytes": 6867992,
-      "sha256": "247751df9f3732c6fe47aeebe22bbda01073f3edde5e703a4c3af29ed762d631"
+      "sha256": "e9d75127f0331725c3bdb48809c9da1b7b299b4c88542653a803cd1be53981a0",
+      "bytes": 6871807
     }
   ],
   "installed_pdfs": {
     "regular": {
       "path": "astraJLPT/assets/pdfs/N1_12_2026.pdf",
-      "sha256": "2ed8ebab5d0bc083d1f933e709516395db29d4364918d2fe4f540536a1703237",
-      "bytes": 970417,
+      "sha256": "1957cfddb0e3c10fa13829ee2d6b1ef833c1f56d299962282ea880e48fa6bbed",
+      "bytes": 985043,
       "physical_pages_visually_reviewed": [
         1,
         2,
@@ -151,7 +176,9 @@
         29,
         30,
         31,
-        32
+        32,
+        33,
+        34
       ],
       "extracted_text_within_media_box_on_every_page": true,
       "raster_measurements_100_dpi": [
@@ -192,12 +219,12 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 5,
-          "nonspace_glyphs": 503,
+          "nonspace_glyphs": 505,
           "body_ink_bounds": [
             75,
             43,
@@ -217,7 +244,7 @@
         },
         {
           "physical_page": 7,
-          "nonspace_glyphs": 523,
+          "nonspace_glyphs": 533,
           "body_ink_bounds": [
             75,
             43,
@@ -237,17 +264,17 @@
         },
         {
           "physical_page": 9,
-          "nonspace_glyphs": 453,
+          "nonspace_glyphs": 312,
           "body_ink_bounds": [
             75,
             43,
-            711,
+            713,
             1077
           ]
         },
         {
           "physical_page": 10,
-          "nonspace_glyphs": 874,
+          "nonspace_glyphs": 270,
           "body_ink_bounds": [
             114,
             43,
@@ -257,17 +284,17 @@
         },
         {
           "physical_page": 11,
-          "nonspace_glyphs": 138,
+          "nonspace_glyphs": 905,
           "body_ink_bounds": [
             75,
             43,
-            658,
-            1076
+            729,
+            1077
           ]
         },
         {
           "physical_page": 12,
-          "nonspace_glyphs": 387,
+          "nonspace_glyphs": 138,
           "body_ink_bounds": [
             114,
             43,
@@ -277,7 +304,7 @@
         },
         {
           "physical_page": 13,
-          "nonspace_glyphs": 405,
+          "nonspace_glyphs": 402,
           "body_ink_bounds": [
             75,
             43,
@@ -287,7 +314,7 @@
         },
         {
           "physical_page": 14,
-          "nonspace_glyphs": 455,
+          "nonspace_glyphs": 413,
           "body_ink_bounds": [
             114,
             43,
@@ -297,7 +324,7 @@
         },
         {
           "physical_page": 15,
-          "nonspace_glyphs": 497,
+          "nonspace_glyphs": 463,
           "body_ink_bounds": [
             75,
             43,
@@ -307,27 +334,27 @@
         },
         {
           "physical_page": 16,
-          "nonspace_glyphs": 692,
+          "nonspace_glyphs": 515,
           "body_ink_bounds": [
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 17,
-          "nonspace_glyphs": 354,
+          "nonspace_glyphs": 737,
           "body_ink_bounds": [
             75,
             43,
-            704,
+            712,
             1077
           ]
         },
         {
           "physical_page": 18,
-          "nonspace_glyphs": 775,
+          "nonspace_glyphs": 354,
           "body_ink_bounds": [
             114,
             43,
@@ -337,19 +364,19 @@
         },
         {
           "physical_page": 19,
-          "nonspace_glyphs": 307,
+          "nonspace_glyphs": 795,
           "body_ink_bounds": [
             75,
             43,
-            711,
-            1076
+            713,
+            1077
           ]
         },
         {
           "physical_page": 20,
-          "nonspace_glyphs": 741,
+          "nonspace_glyphs": 307,
           "body_ink_bounds": [
-            115,
+            114,
             43,
             752,
             1077
@@ -357,17 +384,17 @@
         },
         {
           "physical_page": 21,
-          "nonspace_glyphs": 343,
+          "nonspace_glyphs": 768,
           "body_ink_bounds": [
             75,
             43,
-            704,
-            1076
+            712,
+            1077
           ]
         },
         {
           "physical_page": 22,
-          "nonspace_glyphs": 633,
+          "nonspace_glyphs": 343,
           "body_ink_bounds": [
             114,
             43,
@@ -377,17 +404,17 @@
         },
         {
           "physical_page": 23,
-          "nonspace_glyphs": 310,
+          "nonspace_glyphs": 654,
           "body_ink_bounds": [
             75,
             43,
-            704,
+            712,
             1076
           ]
         },
         {
           "physical_page": 24,
-          "nonspace_glyphs": 1037,
+          "nonspace_glyphs": 311,
           "body_ink_bounds": [
             114,
             43,
@@ -397,7 +424,7 @@
         },
         {
           "physical_page": 25,
-          "nonspace_glyphs": 572,
+          "nonspace_glyphs": 1056,
           "body_ink_bounds": [
             75,
             43,
@@ -407,27 +434,27 @@
         },
         {
           "physical_page": 26,
-          "nonspace_glyphs": 366,
+          "nonspace_glyphs": 579,
           "body_ink_bounds": [
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 27,
-          "nonspace_glyphs": 769,
+          "nonspace_glyphs": 366,
           "body_ink_bounds": [
             75,
             43,
-            712,
+            700,
             1077
           ]
         },
         {
           "physical_page": 28,
-          "nonspace_glyphs": 486,
+          "nonspace_glyphs": 789,
           "body_ink_bounds": [
             114,
             43,
@@ -437,17 +464,17 @@
         },
         {
           "physical_page": 29,
-          "nonspace_glyphs": 971,
+          "nonspace_glyphs": 486,
           "body_ink_bounds": [
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
           "physical_page": 30,
-          "nonspace_glyphs": 696,
+          "nonspace_glyphs": 987,
           "body_ink_bounds": [
             114,
             43,
@@ -457,7 +484,7 @@
         },
         {
           "physical_page": 31,
-          "nonspace_glyphs": 527,
+          "nonspace_glyphs": 514,
           "body_ink_bounds": [
             75,
             43,
@@ -467,20 +494,40 @@
         },
         {
           "physical_page": 32,
-          "nonspace_glyphs": 649,
+          "nonspace_glyphs": 360,
           "body_ink_bounds": [
             114,
             43,
             751,
-            1077
+            1076
+          ]
+        },
+        {
+          "physical_page": 33,
+          "nonspace_glyphs": 527,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 34,
+          "nonspace_glyphs": 649,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
           ]
         }
       ]
     },
     "norubi": {
       "path": "astraJLPT/assets/pdfs-norubi/N1_12_2026.pdf",
-      "sha256": "1843c85f856d7103644b487469ff53ea2a292d4515e7a67e7adfbda9e089c635",
-      "bytes": 968594,
+      "sha256": "44352a137d47819bdc49ef1962c189eb175548096094b4c730b809b3336c5e42",
+      "bytes": 983181,
       "physical_pages_visually_reviewed": [
         1,
         2,
@@ -513,7 +560,9 @@
         29,
         30,
         31,
-        32
+        32,
+        33,
+        34
       ],
       "extracted_text_within_media_box_on_every_page": true,
       "raster_measurements_100_dpi": [
@@ -554,12 +603,12 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 5,
-          "nonspace_glyphs": 503,
+          "nonspace_glyphs": 505,
           "body_ink_bounds": [
             75,
             43,
@@ -579,7 +628,7 @@
         },
         {
           "physical_page": 7,
-          "nonspace_glyphs": 515,
+          "nonspace_glyphs": 525,
           "body_ink_bounds": [
             75,
             43,
@@ -599,17 +648,17 @@
         },
         {
           "physical_page": 9,
-          "nonspace_glyphs": 441,
+          "nonspace_glyphs": 297,
           "body_ink_bounds": [
             75,
             43,
-            711,
+            713,
             1077
           ]
         },
         {
           "physical_page": 10,
-          "nonspace_glyphs": 860,
+          "nonspace_glyphs": 265,
           "body_ink_bounds": [
             114,
             43,
@@ -619,17 +668,17 @@
         },
         {
           "physical_page": 11,
-          "nonspace_glyphs": 138,
+          "nonspace_glyphs": 891,
           "body_ink_bounds": [
             75,
             43,
-            658,
-            1076
+            729,
+            1077
           ]
         },
         {
           "physical_page": 12,
-          "nonspace_glyphs": 387,
+          "nonspace_glyphs": 138,
           "body_ink_bounds": [
             114,
             43,
@@ -639,7 +688,7 @@
         },
         {
           "physical_page": 13,
-          "nonspace_glyphs": 405,
+          "nonspace_glyphs": 402,
           "body_ink_bounds": [
             75,
             43,
@@ -649,7 +698,7 @@
         },
         {
           "physical_page": 14,
-          "nonspace_glyphs": 445,
+          "nonspace_glyphs": 413,
           "body_ink_bounds": [
             114,
             43,
@@ -659,7 +708,7 @@
         },
         {
           "physical_page": 15,
-          "nonspace_glyphs": 490,
+          "nonspace_glyphs": 453,
           "body_ink_bounds": [
             75,
             43,
@@ -669,27 +718,27 @@
         },
         {
           "physical_page": 16,
-          "nonspace_glyphs": 685,
+          "nonspace_glyphs": 508,
           "body_ink_bounds": [
-            115,
+            114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 17,
-          "nonspace_glyphs": 354,
+          "nonspace_glyphs": 737,
           "body_ink_bounds": [
             75,
             43,
-            704,
+            712,
             1077
           ]
         },
         {
           "physical_page": 18,
-          "nonspace_glyphs": 759,
+          "nonspace_glyphs": 354,
           "body_ink_bounds": [
             114,
             43,
@@ -699,19 +748,19 @@
         },
         {
           "physical_page": 19,
-          "nonspace_glyphs": 307,
+          "nonspace_glyphs": 779,
           "body_ink_bounds": [
             75,
             43,
-            711,
-            1076
+            713,
+            1077
           ]
         },
         {
           "physical_page": 20,
-          "nonspace_glyphs": 737,
+          "nonspace_glyphs": 307,
           "body_ink_bounds": [
-            115,
+            114,
             43,
             752,
             1077
@@ -719,17 +768,17 @@
         },
         {
           "physical_page": 21,
-          "nonspace_glyphs": 343,
+          "nonspace_glyphs": 758,
           "body_ink_bounds": [
             75,
             43,
-            704,
-            1076
+            712,
+            1077
           ]
         },
         {
           "physical_page": 22,
-          "nonspace_glyphs": 626,
+          "nonspace_glyphs": 343,
           "body_ink_bounds": [
             114,
             43,
@@ -739,17 +788,17 @@
         },
         {
           "physical_page": 23,
-          "nonspace_glyphs": 310,
+          "nonspace_glyphs": 647,
           "body_ink_bounds": [
             75,
             43,
-            704,
+            712,
             1076
           ]
         },
         {
           "physical_page": 24,
-          "nonspace_glyphs": 1028,
+          "nonspace_glyphs": 311,
           "body_ink_bounds": [
             114,
             43,
@@ -759,7 +808,7 @@
         },
         {
           "physical_page": 25,
-          "nonspace_glyphs": 572,
+          "nonspace_glyphs": 1047,
           "body_ink_bounds": [
             75,
             43,
@@ -769,27 +818,27 @@
         },
         {
           "physical_page": 26,
-          "nonspace_glyphs": 366,
+          "nonspace_glyphs": 579,
           "body_ink_bounds": [
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
           "physical_page": 27,
-          "nonspace_glyphs": 763,
+          "nonspace_glyphs": 366,
           "body_ink_bounds": [
             75,
             43,
-            712,
+            700,
             1077
           ]
         },
         {
           "physical_page": 28,
-          "nonspace_glyphs": 486,
+          "nonspace_glyphs": 783,
           "body_ink_bounds": [
             114,
             43,
@@ -799,17 +848,17 @@
         },
         {
           "physical_page": 29,
-          "nonspace_glyphs": 965,
+          "nonspace_glyphs": 486,
           "body_ink_bounds": [
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
           "physical_page": 30,
-          "nonspace_glyphs": 687,
+          "nonspace_glyphs": 981,
           "body_ink_bounds": [
             114,
             43,
@@ -819,7 +868,7 @@
         },
         {
           "physical_page": 31,
-          "nonspace_glyphs": 527,
+          "nonspace_glyphs": 503,
           "body_ink_bounds": [
             75,
             43,
@@ -829,25 +878,45 @@
         },
         {
           "physical_page": 32,
-          "nonspace_glyphs": 649,
+          "nonspace_glyphs": 360,
           "body_ink_bounds": [
             114,
             43,
             751,
-            1077
+            1076
+          ]
+        },
+        {
+          "physical_page": 33,
+          "nonspace_glyphs": 527,
+          "body_ink_bounds": [
+            75,
+            43,
+            712,
+            1076
+          ]
+        },
+        {
+          "physical_page": 34,
+          "nonspace_glyphs": 649,
+          "body_ink_bounds": [
+            114,
+            43,
+            752,
+            1076
           ]
         }
       ]
     }
   },
-  "raster_inspection": "Poppler pdftoppm rendered every physical page at 100 dpi. Both variants were read as ordered proof sheets. Each extracted word was checked against its physical page boundary.",
+  "raster_inspection": "Poppler rendered both 34-page editions at 100 dpi. Ordered sheets, detailed views of changed pages and a magnified Q45 underline were checked. Extracted word bounds stayed inside every page.",
   "layout_observations": [
-    "Physical p1 carries the native cover and the 31-body-folio instruction.",
-    "All thirteen section labels are unboxed. Six source-frame differences are recorded for the reading headings.",
-    "On physical p8, Q35 uses the dialogue layout from N2 Q36. The setting （リビングで） occupies its own line, followed by separate turns for 母 and たかし. The four choices keep their order and option 3 remains the key.",
-    "The library cloze, A/B texts, reading notes, underlined references, four-slot STAR rows and answer blanks retain their distinct layouts.",
-    "The framed meeting-room fee notice, all five facility rows, all twenty charges, four period labels, conditions and contact details are together on physical p32.",
-    "At 390 px the complete seven-column table is reachable by scrolling inside its own container. The surrounding page fits the viewport."
+    "One cover and 33 body folios in each edition. The unboxed reading headings and Q35 speaker lines are preserved.",
+    "The unscored worked example is before Q36 on physical p. 9. The library cloze retains its frame with a glossary beneath on p. 11.",
+    "The Q45 passage runs top to bottom and right to left on p. 13. Its underline sits to the right of the final phrase. The number, definition, question and options remain horizontal.",
+    "The 44 inline references are paired with definition labels. Four quoted references and all 24 usage targets are underlined.",
+    "The extended survey and AI passages continue on pp. 26 and 31. The fee notice fits on p. 34 with five facility rows, four time periods and twenty fees.",
+    "At 390 px the worked example and fee schedule each support scrolling inside their own table. Both right edges are reachable."
   ],
   "practice_and_review_reader": {
     "engine": "Chromium",
@@ -855,10 +924,34 @@
       {
         "unit": "N1_12_2026",
         "width": 1280,
+        "pre_revision_answers_preserved": [
+          "vocab-q001-2",
+          "vocab-q020-2",
+          "vocab-q021-1",
+          "vocab-q022-1",
+          "vocab-q023-3",
+          "vocab-q024-4",
+          "vocab-q025-3",
+          "vocab-q031-3",
+          "reading-q045-1",
+          "reading-q049-2",
+          "reading-q051-1",
+          "reading-q055-4",
+          "reading-q057-3",
+          "reading-q059-1"
+        ],
         "questions": 66,
         "four_option_groups_checked": 66,
         "star_orders": 5,
         "observed_heading_frames": 0,
+        "orientation": [
+          "vertical-rl",
+          "horizontal-tb",
+          "horizontal-tb",
+          "horizontal-tb",
+          "horizontal-tb"
+        ],
+        "example_reachable": true,
         "q35_layout": {
           "scene": "（リビングで）",
           "speakers": [
@@ -867,16 +960,16 @@
           ],
           "row_bounds": [
             [
-              5502.15625,
-              5540.984375
+              -163.84375,
+              -125.015625
             ],
             [
-              5540.984375,
-              5579.8125
+              -125.015625,
+              -86.1875
             ],
             [
-              5579.8125,
-              5618.640625
+              -86.1875,
+              -47.359375
             ]
           ],
           "visible_answer_blanks": 1
@@ -907,10 +1000,10 @@
             "0px"
           ]
         ],
-        "rubi": 38,
+        "rubi": 40,
         "rubi_modes": {
           "show": {
-            "rt_visible": 38,
+            "rt_visible": 40,
             "fit": {
               "clipped": [],
               "panels": [],
@@ -934,7 +1027,7 @@
             "① 9:00〜12:00",
             "② 14:00〜17:00",
             "③ 17:00〜21:00",
-            "⑤ 9:00〜21:30"
+            "④ 9:00〜21:30"
           ],
           [
             "集会室",
@@ -986,7 +1079,7 @@
           "needed": false,
           "reachable": true
         },
-        "principal_page_links": 36,
+        "principal_page_links": 98,
         "review_width": {
           "width": 1280,
           "body": 1280
@@ -996,10 +1089,34 @@
       {
         "unit": "N1_12_2026",
         "width": 390,
+        "pre_revision_answers_preserved": [
+          "vocab-q001-2",
+          "vocab-q020-2",
+          "vocab-q021-1",
+          "vocab-q022-1",
+          "vocab-q023-3",
+          "vocab-q024-4",
+          "vocab-q025-3",
+          "vocab-q031-3",
+          "reading-q045-1",
+          "reading-q049-2",
+          "reading-q051-1",
+          "reading-q055-4",
+          "reading-q057-3",
+          "reading-q059-1"
+        ],
         "questions": 66,
         "four_option_groups_checked": 66,
         "star_orders": 5,
         "observed_heading_frames": 0,
+        "orientation": [
+          "vertical-rl",
+          "horizontal-tb",
+          "horizontal-tb",
+          "horizontal-tb",
+          "horizontal-tb"
+        ],
+        "example_reachable": true,
         "q35_layout": {
           "scene": "（リビングで）",
           "speakers": [
@@ -1008,16 +1125,16 @@
           ],
           "row_bounds": [
             [
-              7979.921875,
-              8012.5625
+              -290.078125,
+              -257.4375
             ],
             [
-              8012.5625,
-              8110.484375
+              -257.4375,
+              -159.515625
             ],
             [
-              8110.484375,
-              8143.125
+              -159.515625,
+              -126.875
             ]
           ],
           "visible_answer_blanks": 1
@@ -1048,10 +1165,10 @@
             "0px"
           ]
         ],
-        "rubi": 38,
+        "rubi": 40,
         "rubi_modes": {
           "show": {
-            "rt_visible": 38,
+            "rt_visible": 40,
             "fit": {
               "clipped": [],
               "panels": [],
@@ -1075,7 +1192,7 @@
             "① 9:00〜12:00",
             "② 14:00〜17:00",
             "③ 17:00〜21:00",
-            "⑤ 9:00〜21:30"
+            "④ 9:00〜21:30"
           ],
           [
             "集会室",
@@ -1127,7 +1244,7 @@
           "needed": true,
           "reachable": true
         },
-        "principal_page_links": 36,
+        "principal_page_links": 98,
         "review_width": {
           "width": 390,
           "body": 390
@@ -1141,7 +1258,8 @@
       "Exercised correct and incorrect selections, reveal, both ruby display modes and invariant base text",
       "Traversed level, paper, review and principal page links and checked both PDF downloads",
       "Measured the complete paper and review for viewport overflow and checked the final table",
-      "Expanded review details and checked for missing resources or uncaught runtime errors"
+      "Expanded review details and checked for missing resources or uncaught runtime errors",
+      "Retained stored answers for thirteen revised questions plus one unchanged control on upgrading the prior reader at both widths."
     ]
   },
   "historical_controls": {
@@ -1216,5 +1334,25 @@
       }
     ],
     "unchanged_n2_installed_source_and_audit_files": 25
+  },
+  "supplemental_revision": {
+    "previous_editorial_sha256": "ba0882688336c27dbaccf76f06dcb172adadf889f41c2a0640ecee6205df623a",
+    "previous_fixlog_sha256": "7b45018666bea394b696ec96dbdc7c3038355e56da9bb6ba8b429b04102c3b5d",
+    "append_count": 63,
+    "inline_annotations": 44,
+    "reference_pairs": 4,
+    "usage_underlines": 24,
+    "updated_question_bindings": 13,
+    "worked_examples": 1,
+    "physical_pages_per_pdf": 34
+  },
+  "answer_review_20261212": {
+    "path": "editorial-json/private/N1/N1_12_2026/audit_work/blind_key_review_N1_12_2026.json",
+    "sha256": "b001980d26c2ce9a44b1e68fd57b1e0575bd0317acef47e84131fc6e11e2ea3e",
+    "bytes": 17262,
+    "questions": 66,
+    "matching_answers": 66,
+    "matching_star_orders": 5,
+    "changes": []
   }
 }

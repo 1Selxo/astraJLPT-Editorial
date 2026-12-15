@@ -1,0 +1,17 @@
+{
+  "unit": "N3_07_2015",
+  "principal_source_index": 17,
+  "principal_sha256": "f34d330164be1182326e75293e8c35aff6649b56f84e2b68bebb0178ebc92449",
+  "full_visual_pages": "2-11",
+  "additional_visual_scope": "Cover1 and listening transition12",
+  "comparison": "All74stems,296choices,12task headings plus the part title,9contexts,all printed reference underlines,20usage-option target spans,5STAR solutions and cinema table/schedule compared against staged output. Vocabulary Q1-14 andQ26-30 targets were rechecked in enlarged crops; all agree after explicit usage endpoint decisions.",
+  "meaningful_inherited_departures": "Problem7 答えなさい; cinema parenthesis/title/student-night stop/gift particle; remaining departures include current STAR/context repairs. See7public rows.",
+  "unprinted_material": "Separate editorial explanations and import metadata are not exam-source departures. No ruby is visible in the question families; no readings invented.",
+  "exclusions": [
+    "Listening pages12-14",
+    "Publisher Chinese part labels, ads, watermarks, cover furniture, page numbers",
+    "Equivalent numeral width, blank-length typography, option markers and harmless reflow",
+    "Decorative cinema photograph and table border styling"
+  ],
+  "remaining_coverage_gap": "Original worked example not recovered;74graded questions retained as partial practice paper."
+}

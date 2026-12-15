@@ -1,0 +1,1172 @@
+[
+  {
+    "row": 1,
+    "sequence": 206,
+    "historical_format": "legacy_plaintext",
+    "locator": null,
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 2,
+    "sequence": 7361,
+    "historical_format": "structured",
+    "locator": "Problem 10 instruction",
+    "reviewed": true,
+    "disposition": "superseded",
+    "decision": "Restore passage range printed in principal7 and issuerR1; the earlier removal followed a deficient secondary heading.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 3,
+    "sequence": 7362,
+    "historical_format": "structured",
+    "locator": "Problem 12 instruction",
+    "reviewed": true,
+    "disposition": "superseded",
+    "decision": "Full exact issuerR13 heading now supplies vehicle-society introduction; do not preserve malformed generic principal heading.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 4,
+    "sequence": 7363,
+    "historical_format": "structured",
+    "locator": "Problem 14 instruction",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 5,
+    "sequence": 7364,
+    "historical_format": "structured",
+    "locator": "passage 1 note placement",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 6,
+    "sequence": 7365,
+    "historical_format": "structured",
+    "locator": "Q56 choice 2 copies",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 7,
+    "sequence": 7366,
+    "historical_format": "structured",
+    "locator": "passage 3 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 8,
+    "sequence": 7367,
+    "historical_format": "structured",
+    "locator": "passage 3 防げる",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 9,
+    "sequence": 7368,
+    "historical_format": "structured",
+    "locator": "passage 3 citation",
+    "reviewed": true,
+    "disposition": "retained_and_completed",
+    "decision": "Exact attribution checked visually; valid dash/character variants retained. Duplicateを in robot-title repair retained; six issuer-printed publishers restored. No automatic author normalization.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 10,
+    "sequence": 7369,
+    "historical_format": "structured",
+    "locator": "passage 3 note label 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 11,
+    "sequence": 7370,
+    "historical_format": "structured",
+    "locator": "passage 4 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 12,
+    "sequence": 7371,
+    "historical_format": "structured",
+    "locator": "passage 4 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 13,
+    "sequence": 7372,
+    "historical_format": "structured",
+    "locator": "passage 4 citation rule",
+    "reviewed": true,
+    "disposition": "retained_and_completed",
+    "decision": "Exact attribution checked visually; valid dash/character variants retained. Duplicateを in robot-title repair retained; six issuer-printed publishers restored. No automatic author normalization.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 14,
+    "sequence": 7373,
+    "historical_format": "structured",
+    "locator": "Q58 underline",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 15,
+    "sequence": 7374,
+    "historical_format": "structured",
+    "locator": "passage 5 label",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 16,
+    "sequence": 7375,
+    "historical_format": "structured",
+    "locator": "passage 5 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 17,
+    "sequence": 7376,
+    "historical_format": "structured",
+    "locator": "passage 5 ならない",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 18,
+    "sequence": 7377,
+    "historical_format": "structured",
+    "locator": "passage 5 一度",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 19,
+    "sequence": 7378,
+    "historical_format": "structured",
+    "locator": "passage 5 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 20,
+    "sequence": 7379,
+    "historical_format": "structured",
+    "locator": "passage 5 note 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 21,
+    "sequence": 7380,
+    "historical_format": "structured",
+    "locator": "passage 6 label",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 22,
+    "sequence": 7381,
+    "historical_format": "structured",
+    "locator": "passage 6 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 23,
+    "sequence": 7382,
+    "historical_format": "structured",
+    "locator": "passage 6 notes 2 and 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 24,
+    "sequence": 7383,
+    "historical_format": "structured",
+    "locator": "passage 6 note 4",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 25,
+    "sequence": 7384,
+    "historical_format": "structured",
+    "locator": "passage 6 note 5",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 26,
+    "sequence": 7385,
+    "historical_format": "structured",
+    "locator": "passage/Q63 underline 1",
+    "reviewed": true,
+    "disposition": "partly_superseded",
+    "decision": "Retain target wording but keep circled reference outside underline, matching principal and issuer. Q66 also changes早く to速く.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 27,
+    "sequence": 7386,
+    "historical_format": "structured",
+    "locator": "passage/Q64 underline 2",
+    "reviewed": true,
+    "disposition": "partly_superseded",
+    "decision": "Retain target wording but keep circled reference outside underline, matching principal and issuer. Q66 also changes早く to速く.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 28,
+    "sequence": 7387,
+    "historical_format": "structured",
+    "locator": "passage 7 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 29,
+    "sequence": 7388,
+    "historical_format": "structured",
+    "locator": "passage 7 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 30,
+    "sequence": 7389,
+    "historical_format": "structured",
+    "locator": "passage 7 note 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 31,
+    "sequence": 7390,
+    "historical_format": "structured",
+    "locator": "passage 7 note 4",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 32,
+    "sequence": 7391,
+    "historical_format": "structured",
+    "locator": "passage 7 note 5",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 33,
+    "sequence": 7392,
+    "historical_format": "structured",
+    "locator": "passage 7 citation rule",
+    "reviewed": true,
+    "disposition": "retained_and_completed",
+    "decision": "Exact attribution checked visually; valid dash/character variants retained. Duplicateを in robot-title repair retained; six issuer-printed publishers restored. No automatic author normalization.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 34,
+    "sequence": 7393,
+    "historical_format": "structured",
+    "locator": "passage 8 underline 1",
+    "reviewed": true,
+    "disposition": "partly_superseded",
+    "decision": "Retain target wording but keep circled reference outside underline, matching principal and issuer. Q66 also changes早く to速く.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 35,
+    "sequence": 7394,
+    "historical_format": "structured",
+    "locator": "Q66 underline 1",
+    "reviewed": true,
+    "disposition": "partly_superseded",
+    "decision": "Retain target wording but keep circled reference outside underline, matching principal and issuer. Q66 also changes早く to速く.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 36,
+    "sequence": 7395,
+    "historical_format": "structured",
+    "locator": "passage/Q67 underline 2",
+    "reviewed": true,
+    "disposition": "partly_superseded",
+    "decision": "Retain target wording but keep circled reference outside underline, matching principal and issuer. Q66 also changes早く to速く.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 37,
+    "sequence": 7396,
+    "historical_format": "structured",
+    "locator": "passage 8 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 38,
+    "sequence": 7397,
+    "historical_format": "structured",
+    "locator": "passage 8 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 39,
+    "sequence": 7398,
+    "historical_format": "structured",
+    "locator": "passage 8 note 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 40,
+    "sequence": 7399,
+    "historical_format": "structured",
+    "locator": "passage 8 note 4",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 41,
+    "sequence": 7400,
+    "historical_format": "structured",
+    "locator": "passage 8 note 5",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 42,
+    "sequence": 7401,
+    "historical_format": "structured",
+    "locator": "Q69 A/B spacing",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 43,
+    "sequence": 7402,
+    "historical_format": "structured",
+    "locator": "Q70 A/B spacing",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 44,
+    "sequence": 7403,
+    "historical_format": "structured",
+    "locator": "Q70 choice 1 copies",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 45,
+    "sequence": 7404,
+    "historical_format": "structured",
+    "locator": "passage 10 Q71 underline",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 46,
+    "sequence": 7405,
+    "historical_format": "structured",
+    "locator": "passage 10 可能性",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 47,
+    "sequence": 7406,
+    "historical_format": "structured",
+    "locator": "passage 10 note 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 48,
+    "sequence": 7407,
+    "historical_format": "structured",
+    "locator": "passage 10 note 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 49,
+    "sequence": 7408,
+    "historical_format": "structured",
+    "locator": "passage 10 理系",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 50,
+    "sequence": 7409,
+    "historical_format": "structured",
+    "locator": "passage 10 selection furigana",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 51,
+    "sequence": 7410,
+    "historical_format": "structured",
+    "locator": "passage 10 note 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 52,
+    "sequence": 7411,
+    "historical_format": "structured",
+    "locator": "passage 10 目の前",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 53,
+    "sequence": 7412,
+    "historical_format": "structured",
+    "locator": "passage 10 stray つ",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 54,
+    "sequence": 7413,
+    "historical_format": "structured",
+    "locator": "passage 10 stray そな",
+    "reviewed": true,
+    "disposition": "restored_as_ruby",
+    "decision": "Keep clean base wording from historical repair, and restore only the actual printed reading aids over their correct bases; stray extracted readings do not belong inline.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 55,
+    "sequence": 7414,
+    "historical_format": "structured",
+    "locator": "passage 10 note 4 and 元来",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 56,
+    "sequence": 7415,
+    "historical_format": "structured",
+    "locator": "passage 10 人間",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 57,
+    "sequence": 7416,
+    "historical_format": "structured",
+    "locator": "passage 10 note 5",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 58,
+    "sequence": 7417,
+    "historical_format": "structured",
+    "locator": "passage 10 citation",
+    "reviewed": true,
+    "disposition": "retained_and_completed",
+    "decision": "Exact attribution checked visually; valid dash/character variants retained. Duplicateを in robot-title repair retained; six issuer-printed publishers restored. No automatic author normalization.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 59,
+    "sequence": 7418,
+    "historical_format": "structured",
+    "locator": "passage 10 note label 1",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 60,
+    "sequence": 7419,
+    "historical_format": "structured",
+    "locator": "passage 10 note label 2",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 61,
+    "sequence": 7420,
+    "historical_format": "structured",
+    "locator": "passage 10 note label 3",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 62,
+    "sequence": 7421,
+    "historical_format": "structured",
+    "locator": "passage 10 note label 4",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 63,
+    "sequence": 7422,
+    "historical_format": "structured",
+    "locator": "passage 10 note label 5",
+    "reviewed": true,
+    "disposition": "retained_with_departure_disclosure",
+    "decision": "Keep inherited anchor placement on the same glossary target. The complete passage review records before-word versus principal after-word differences where present; ruby and target endpoints are independently restored.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 64,
+    "sequence": 7423,
+    "historical_format": "structured",
+    "locator": "Q71 underline",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 65,
+    "sequence": 7424,
+    "historical_format": "structured",
+    "locator": "Q74 company spacing",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 66,
+    "sequence": 7425,
+    "historical_format": "structured",
+    "locator": "Q75 prompt",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 67,
+    "sequence": 7426,
+    "historical_format": "structured",
+    "locator": "Q75 A-company choice copies",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 68,
+    "sequence": 7427,
+    "historical_format": "structured",
+    "locator": "Q75 B-company choice copies",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 69,
+    "sequence": 7428,
+    "historical_format": "structured",
+    "locator": "reading line breaks",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 70,
+    "sequence": 7429,
+    "historical_format": "structured",
+    "locator": "Problem 1 instruction",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 71,
+    "sequence": 7430,
+    "historical_format": "structured",
+    "locator": "Problem 3 instruction",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 72,
+    "sequence": 7431,
+    "historical_format": "structured",
+    "locator": "Problem 4 instruction",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 73,
+    "sequence": 7432,
+    "historical_format": "structured",
+    "locator": "Problem 5 instruction",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 74,
+    "sequence": 7433,
+    "historical_format": "structured",
+    "locator": "Problem 9 instruction",
+    "reviewed": true,
+    "disposition": "superseded",
+    "decision": "Restore文章全体の内容を考えて, visible in issuerG6; principal omission is reported.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 75,
+    "sequence": 7434,
+    "historical_format": "structured",
+    "locator": "Q3 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 76,
+    "sequence": 7435,
+    "historical_format": "structured",
+    "locator": "Q4 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 77,
+    "sequence": 7436,
+    "historical_format": "structured",
+    "locator": "Q5 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 78,
+    "sequence": 7437,
+    "historical_format": "structured",
+    "locator": "Q6 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 79,
+    "sequence": 7438,
+    "historical_format": "structured",
+    "locator": "Q7 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 80,
+    "sequence": 7439,
+    "historical_format": "structured",
+    "locator": "Q8 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 81,
+    "sequence": 7440,
+    "historical_format": "structured",
+    "locator": "Q9 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 82,
+    "sequence": 7441,
+    "historical_format": "structured",
+    "locator": "Q10 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 83,
+    "sequence": 7442,
+    "historical_format": "structured",
+    "locator": "Q11 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 84,
+    "sequence": 7443,
+    "historical_format": "structured",
+    "locator": "Q12 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 85,
+    "sequence": 7444,
+    "historical_format": "structured",
+    "locator": "Q13 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 86,
+    "sequence": 7445,
+    "historical_format": "structured",
+    "locator": "Q14 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 87,
+    "sequence": 7446,
+    "historical_format": "structured",
+    "locator": "Q15 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 88,
+    "sequence": 7447,
+    "historical_format": "structured",
+    "locator": "Q16 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 89,
+    "sequence": 7448,
+    "historical_format": "structured",
+    "locator": "Q17 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 90,
+    "sequence": 7449,
+    "historical_format": "structured",
+    "locator": "Q18 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 91,
+    "sequence": 7450,
+    "historical_format": "structured",
+    "locator": "Q19 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 92,
+    "sequence": 7451,
+    "historical_format": "structured",
+    "locator": "Q20 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 93,
+    "sequence": 7452,
+    "historical_format": "structured",
+    "locator": "Q21 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 94,
+    "sequence": 7453,
+    "historical_format": "structured",
+    "locator": "Q22 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 95,
+    "sequence": 7454,
+    "historical_format": "structured",
+    "locator": "Q23 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 96,
+    "sequence": 7455,
+    "historical_format": "structured",
+    "locator": "Q24 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 97,
+    "sequence": 7456,
+    "historical_format": "structured",
+    "locator": "Q25 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 98,
+    "sequence": 7457,
+    "historical_format": "structured",
+    "locator": "Q26 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 99,
+    "sequence": 7458,
+    "historical_format": "structured",
+    "locator": "Q27 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 100,
+    "sequence": 7459,
+    "historical_format": "structured",
+    "locator": "Q28 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 101,
+    "sequence": 7460,
+    "historical_format": "structured",
+    "locator": "Q29 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 102,
+    "sequence": 7461,
+    "historical_format": "structured",
+    "locator": "Q30 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 103,
+    "sequence": 7462,
+    "historical_format": "structured",
+    "locator": "Q31 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 104,
+    "sequence": 7463,
+    "historical_format": "structured",
+    "locator": "Q32 printed number separator",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 105,
+    "sequence": 7464,
+    "historical_format": "structured",
+    "locator": "Q33/Q44 speaker labels",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 106,
+    "sequence": 7465,
+    "historical_format": "structured",
+    "locator": "Q34 university name",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 107,
+    "sequence": 7466,
+    "historical_format": "structured",
+    "locator": "Q37 prompt",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 108,
+    "sequence": 7467,
+    "historical_format": "structured",
+    "locator": "Q43 setting parentheses",
+    "reviewed": true,
+    "disposition": "accepted_result_rechecked",
+    "decision": "Historical base repair rechecked against complete current item and exact issuer parallel; preserve supported result, with current markup/reading-aid restoration recorded separately.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 109,
+    "sequence": 7468,
+    "historical_format": "structured",
+    "locator": "Q43 first speaker indentation",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 110,
+    "sequence": 7469,
+    "historical_format": "structured",
+    "locator": "Q43/Q44 second speaker indentation",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 111,
+    "sequence": 7470,
+    "historical_format": "structured",
+    "locator": "Q46 number spacing",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 112,
+    "sequence": 7471,
+    "historical_format": "structured",
+    "locator": "Q50-Q54 cloze introduction",
+    "reviewed": true,
+    "disposition": "retained_variant",
+    "decision": "Retain下の文章は雑誌のコラムです, corroborated by compact edition; disclose principal/issuer以下は、雑誌のコラムである.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 113,
+    "sequence": 7472,
+    "historical_format": "structured",
+    "locator": "Q50-Q54 cloze nickname",
+    "reviewed": true,
+    "disposition": "reviewed_in_full_cloze",
+    "decision": "Six paragraphs, five gaps, all options and all ruby inspected against principal and issuer. Keep鉄,模型の魅力について and valid inherited introduction; broad OCR alignment does not authorize rewriting. Exact current departures are public.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 114,
+    "sequence": 7473,
+    "historical_format": "structured",
+    "locator": "Q50-Q54 cloze 男性",
+    "reviewed": true,
+    "disposition": "reviewed_in_full_cloze",
+    "decision": "Six paragraphs, five gaps, all options and all ruby inspected against principal and issuer. Keep鉄,模型の魅力について and valid inherited introduction; broad OCR alignment does not authorize rewriting. Exact current departures are public.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 115,
+    "sequence": 7474,
+    "historical_format": "structured",
+    "locator": "Q50-Q54 cloze 好き",
+    "reviewed": true,
+    "disposition": "reviewed_in_full_cloze",
+    "decision": "Six paragraphs, five gaps, all options and all ruby inspected against principal and issuer. Keep鉄,模型の魅力について and valid inherited introduction; broad OCR alignment does not authorize rewriting. Exact current departures are public.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 116,
+    "sequence": 7475,
+    "historical_format": "structured",
+    "locator": "Q50-Q54 cloze について",
+    "reviewed": true,
+    "disposition": "reviewed_in_full_cloze",
+    "decision": "Six paragraphs, five gaps, all options and all ruby inspected against principal and issuer. Keep鉄,模型の魅力について and valid inherited introduction; broad OCR alignment does not authorize rewriting. Exact current departures are public.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  },
+  {
+    "row": 117,
+    "sequence": 7476,
+    "historical_format": "structured",
+    "locator": "dialogue and cloze line breaks",
+    "reviewed": true,
+    "disposition": "representation_only",
+    "decision": "Whitespace, speaker/item separation or equivalent line/number glyphs; meaningful paragraph and dialogue boundaries preserved without another wording change.",
+    "preservation": "Original serialized row retained byte-for-byte; current edits appended separately."
+  }
+]

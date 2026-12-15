@@ -1,0 +1,20 @@
+{
+  "principal_source_index": 17,
+  "principal_sha256": "288a11fa37794d38faf8c190807cde1f3a284bc4e227134c1278933d72ba6c03",
+  "full_visual_pages": "2-15",
+  "additional_visual_pages": "1 cover,18 written key",
+  "staged_sweep": "All75 stems,300 options,14 section instructions,13 contexts, selective note readings,12 paired circled references, five STAR solutions and notice/memo checked. Principal was reread page-by-page against the staged fields.",
+  "reference_linework": {
+    "principal": "The line extends under the preceding circled reference in body/question targets forQ60/61,63/64,71/72.",
+    "editorial": "Retains external circled marker immediately adjacent to the same target, as the alternate15 and4 layouts show.",
+    "decision": "Equivalent reference linework only: circle identities and links to target words unchanged. Word-endpoint differences are separately recorded; no false claim that circle placement is visually identical."
+  },
+  "exclusions": [
+    "Chinese publisher part labels and page furniture/QR overlays",
+    "Listening questions16-17 and listening-key region18",
+    "Equivalent numeral width, choice-marker punctuation and harmless spacing",
+    "Decorative URL emphasis and table-border styles",
+    "Separate editorial explanations and imported source metadata are not printed-content departures"
+  ],
+  "differences": 10
+}

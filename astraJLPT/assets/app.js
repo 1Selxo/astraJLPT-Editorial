@@ -577,6 +577,7 @@ globalThis.AstraLlmExport = function(context) {
   $('[data-settings=browser]').insertAdjacentHTML('beforebegin',`<section data-settings="llm">
     ${choices('llm-enabled','LLM','Show an “Export to LLM” button at the bottom of the paper, or in the "Grade now" screen if you use exam mode.',[
       ['yes','enabled','<i class="grade-button sample-button llm-export-button">Export to LLM</i>'],['no','disabled','']])}
+    <div id="llm-settings">
     ${choices('llm-scope','export behavior','use <span class="score-wrong">wrong</span> only to save your tokens. full includes <span class="score-correct">correct</span> and <span class="score-unanswered">unanswered</span> questions.',[
       ['wrong','wrong only','Q3 '+wrong],['full','full','Q1 '+correct+' · Q2 <span class="score-unanswered" title="unanswered">—</span> · Q3 '+wrong]])}
     ${choices('llm-position','insert location','Choose where the prompt appears in the copied text.',[
@@ -584,7 +585,7 @@ globalThis.AstraLlmExport = function(context) {
     <div class="llm-settings-editor"><h3><label for="llm-default-prompt">prompt</label></h3>
     <p class="control-help">Save a starting prompt for all papers. {unit_name} inserts the paper title. Leave the prompt blank to copy JSON only.</p>
     <textarea id="llm-default-prompt" class="llm-prompt" rows="6" autocomplete="off"></textarea>
-    <div class="button-row"><button type="button" id="llm-save">save settings prompt</button><button type="button" id="llm-reset-default">reset website prompt</button><span id="llm-save-error" role="alert" hidden>Could not save this prompt. Check browser storage and try again.</span></div></div></section>`);
+    <div class="button-row"><button type="button" id="llm-save">save settings prompt</button><button type="button" id="llm-reset-default">reset website prompt</button><span id="llm-save-error" role="alert" hidden>Could not save this prompt. Check browser storage and try again.</span></div></div></div></section>`);
   document.body.insertAdjacentHTML('beforeend',`<dialog id="llm-confirm" class="practice-dialog practice-confirm" aria-labelledby="llm-confirm-title" aria-describedby="llm-confirm-text">
     <h2 id="llm-confirm-title">are you sure?</h2><p id="llm-confirm-text"></p>
     <div class="button-row"><button type="button" class="warning-cancel" autofocus>cancel</button>
@@ -690,6 +691,7 @@ globalThis.AstraLlmExport = function(context) {
                               ['llm-scope',prefs().llmScope],['llm-position',prefs().llmPosition]]){
       $('[name='+name+'][value='+value+']').checked=true;
     }
+    $('#llm-settings').hidden=!prefs().llmEnabled;
     if(!paper)return;
     if(prefs().llmEnabled && !exportEnabled)loadSections();
     exportEnabled=prefs().llmEnabled;
@@ -750,18 +752,23 @@ globalThis.AstraLlmExport = function(context) {
 
   async function copy() {
     if(!prefs().llmEnabled)return;
+    syncPaper();
+    // A slow export download can finish after the learner edits the prompt or answers.
+    const {autoGrade:auto,llmScope:scope,llmPosition:position}=prefs();
+    const prompt=expand(paperField.value);
+    const records=auto?answers():reportAnswers();
+    const snapshot=sections?records:Object.fromEntries(
+      Object.entries(records).map(([id,record])=>[id,{...record}])
+    );
     const material=sections || await loadSections();
     if(!prefs().llmEnabled)return;
     if(!material){toast('Could not load this paper’s export text. Try Export to LLM again.',exportButton.closest('dialog'));return;}
-    syncPaper();
-    const auto=prefs().autoGrade;
-    const payload=AstraPractice.exportPaper(paper.unit,title,material,auto?answers():reportAnswers(),auto,prefs().llmScope);
+    const payload=AstraPractice.exportPaper(paper.unit,title,material,snapshot,auto,scope);
     const json=JSON.stringify(payload,null,2);
-    const prompt=expand(paperField.value);
     let text=json;
     if(prompt.trim()){
       const fenced='```json\n'+json+'\n```';
-      text=(prefs().llmPosition==='end'?[fenced,prompt]:[prompt,fenced]).join('\n\n');
+      text=(position==='end'?[fenced,prompt]:[prompt,fenced]).join('\n\n');
     }
     const host=exportButton.closest('dialog')||document.body;
     try{
@@ -817,6 +824,7 @@ globalThis.AstraPracticeUI = function(context) {
         frame=0;
         const width=banner.clientWidth;
         banner.dataset.layout='full';
+        banner.removeAttribute('data-hide-correct');
         banner.style.removeProperty('--banner-extra-gap');
         const roomy=usedWidth();
         if(roomy<=width)return;
@@ -827,15 +835,29 @@ globalThis.AstraPracticeUI = function(context) {
           banner.style.setProperty('--banner-extra-gap',(16*(width-tight)/(roomy-tight))+'px');
           return;
         }
-        for(const layout of ['two-lines','timer-icons','top-icon','settings-icon','stacked']){
+        for(const layout of ['two-lines','timer-icons','top-icon','compact','settings-icon','stacked']){
           banner.dataset.layout=layout;
-          if(usedWidth()<=width)return;
+          const needed=usedWidth();
+          if(needed<=width)return;
+          if(layout==='compact'){
+            // Give settings priority, but keep "correct" if the second line
+            // already needs the entire width of the score.
+            banner.setAttribute('data-hide-correct','');
+            const shorter=usedWidth();
+            if(shorter<=width)return;
+            if(shorter===needed)banner.removeAttribute('data-hide-correct');
+          }
         }
         banner.dataset.layout='overflow';
       });
     };
     const observer=new ResizeObserver(fitBanner);
     for(const node of [banner,start,nav,actions])observer.observe(node);
+    // The second line can mask a shorter count from ResizeObserver.
+    const count=$('#progress-count',banner);
+    if(count)new MutationObserver(()=>{
+      if(banner.hasAttribute('data-hide-correct'))fitBanner();
+    }).observe(count,{childList:true,characterData:true,subtree:true});
     document.fonts.ready.then(fitBanner);
   }
   function showDialog(id){
@@ -866,7 +888,7 @@ globalThis.AstraPracticeUI = function(context) {
     <label><input type="radio" name="timer-reset-warning" value="show" checked><span>show<small>display warning first</small></span></label>
     <label><input type="radio" name="timer-reset-warning" value="hide"><span>hide<small>immediately ↺ reset</small></span></label></div></div>`);
   const scoreDialog=paper?$('#score-dialog'):null;
-  if(paper){
+  if($('[name=star-behavior]')){
     $('[name=star-behavior]').closest('.setting-row').insertAdjacentHTML('beforebegin',
       `<div class="setting-row"><div><h3>unclick answer</h3><p>Clear an answer to leave the question unanswered and reset its first try.</p></div>
       <div class="segmented grade-behavior" role="group" aria-label="unclick answer">
@@ -885,6 +907,8 @@ globalThis.AstraPracticeUI = function(context) {
       <div class="segmented grade-behavior" role="group" aria-label="clear/spoil warning">
       <label><input type="radio" name="clear-spoil-warning" value="show" checked><span>show<small>display warning first</small></span></label>
       <label><input type="radio" name="clear-spoil-warning" value="hide"><span>hide<small>clear or spoil immediately</small></span></label></div></div>`);
+  }
+  if(paper){
     const spoilButton='<button type="button" data-paper-action="spoil" hidden>spoil all</button>';
     $('[data-practice=top]').insertAdjacentHTML('afterbegin',spoilButton);
     $('[data-practice=top]').insertAdjacentHTML('beforeend','<button type="button" data-paper-action="clear" hidden>Clear answers</button>');
@@ -1361,7 +1385,7 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
   const saved = storage.preferences();
   let preferences=normalizePreferences(saved.values),remember=saved.remember,answers={},restoring=false;
   let previousPreferences=null,observedPreferences=JSON.stringify(saved),sessionEpoch=saved.epoch;
-  const rubiControls=data.paper?$$('[name=rubi]'):[],readerTitle=document.title;
+  const rubiControls=$$('[name=rubi]'),readerTitle=document.title;
   // The native reader uses sibling selectors. In the enhanced reader keep
   // the radios in the settings panel's normal tab order and focus trap.
   for(const input of rubiControls){
@@ -1372,10 +1396,11 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
   }
   function displayRubi(mode){
     document.body.dataset.rubi=mode;
+    if(!data.paper)return;
     const title=mode==='hide'?readerTitle.replace(/ · astraJLPT$/,' · no rubi · astraJLPT'):readerTitle;
     if(document.title!==title)document.title=title;
   }
-  if(data.paper)displayRubi(rubiControls.length?preferences.rubi:'show');
+  if(rubiControls.length)displayRubi(preferences.rubi);
   function status() {
     setText($('#save-status'),remember&&paperRecord?.unsaved?"Current paper progress couldn't be saved. Free up some browser storage and try again.":!storage.available?'Browser storage is unavailable. You can still read and answer though.':remember?'Saved on this browser. Settings are shared across pages. Your answers and position are saved in each paper.':'Saving is off. This visit stays in memory and your progress will reset when you reload the page.');
   }
@@ -1706,6 +1731,7 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
   function percentage(key,value,mode){
     const control=percentageControls.get(key);if(!control)return;
     control.value=String(value);if(!control.dirty)control.field.value=control.value;
+    if(!paper)control.field.placeholder=value===''?'—':'';
     setText(control.mode,mode);
   }
   function sizing(){
@@ -2963,9 +2989,36 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
       for(const [slot,name,value] of changes){slot.style.setProperty(name,value+'px');spacedClozes.add(slot);}
     }
   }
+  // Auto and fit resolve against an actual paper. Outside the reader leave
+  // their percentage blank, while keeping manual inputs and presets live.
+  function reflectSizing(available=sizingPolicy.A4,scale,metrics){
+    const zoomControl=$('#paper-zoom');
+    if(!zoomControl)return; // Older cached catalogs have no paper controls.
+    const {width:layout,zoom,responsive}=metrics||{};
+    const width=sizingPolicy.A4,auto=preferences.text==='auto';
+    const text=auto?(metrics?Math.round(scale*100):''):preferences.text;
+    percentage('text',text,auto?'auto · ':'');
+    $('#text-size').value=text||100;
+    const percent=metrics?Math.round(zoom*100):preferences.zoom==='reference'?100:Number(preferences.zoom)||'';
+    // Fit width is a shortcut, not a lower bound on manual magnification.
+    zoomControl.min=Math.max(1,Math.min(25,Math.floor(available/width*100),percent||100));
+    zoomControl.max=Math.max(500,Math.ceil(available/width*100),percent);
+    zoomControl.value=percent||100;
+    const mode=metrics?(responsive?'screen · ':'A4 · '):'';
+    percentage('zoom',percent,(preferences.zoom==='auto'?'auto · ':preferences.zoom==='fit'?'fit · ':'')+mode);
+    if(!metrics){
+      $('#text-size').setAttribute('aria-valuetext',auto?'Auto':text+'%');
+      zoomControl.setAttribute('aria-valuetext',percent?percent+'%':preferences.zoom==='fit'?'Fit width':'Auto');
+    }else zoomControl.setAttribute('aria-valuetext',(preferences.zoom==='auto'?'Auto, ':'')+percent+'% of '+(responsive?'screen layout':'A4')+(preferences.zoom==='fit'?', fit to screen width':''));
+    for(const button of $$('[data-zoom]'))button.setAttribute('aria-pressed',String(button.dataset.zoom===preferences.zoom||(button.dataset.zoom==='reference'&&(!metrics||!responsive&&Math.abs(layout-width)<.01)&&Number(preferences.zoom)===100)));
+    $('#auto-text').setAttribute('aria-pressed',String(preferences.text==='auto'));
+    $('#source-text').setAttribute('aria-pressed',String(Number(preferences.text)===100));
+    $('#line-adjust').value=preferences.line;$('#block-adjust').value=preferences.block;
+    setText($('#line-output'),preferences.line+'%');setText($('#block-output'),preferences.block+'%');
+  }
   function applySizing(layoutOnly=false){
     cancelAnimationFrame(sizingFrame);sizingFrame=0;
-    if(!paper)return;
+    if(!paper)return reflectSizing();
     const width=sizingPolicy.A4,available=Math.max(1,stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight));
     const mobile=window.innerWidth<=650;
     const marginLayout=preferences.marking==='margin'?(preferences.autoSpoil?'pair':'single'):null;
@@ -2995,21 +3048,7 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
     const margins=currentLayout.margins;
     ['Right','Bottom','Left'].forEach((side,i)=>{paper.style['padding'+side]=margins[i+1]+'px';});
     paper.style.setProperty('--reader-left',margins[3]+'px');paper.style.setProperty('--reader-right',margins[1]+'px');
-    percentage('text',preferences.text==='auto'?Math.round(scale*100):preferences.text,preferences.text==='auto'?'auto · ':'');
-    $('#text-size').value=preferences.text==='auto'?Math.round(scale*100):preferences.text;
-    const percent=Math.round(zoom*100),zoomControl=$('#paper-zoom');
-    // Fit width is a shortcut, not a lower bound on manual magnification.
-    zoomControl.min=Math.max(1,Math.min(25,Math.floor(available/width*100),percent));
-    zoomControl.max=Math.max(500,Math.ceil(available/width*100),percent);
-    zoomControl.value=percent;
-    const mode=responsive?'screen':'A4';
-    percentage('zoom',percent,(preferences.zoom==='auto'?'auto · ':preferences.zoom==='fit'?'fit · ':'')+mode+' · ');
-    zoomControl.setAttribute('aria-valuetext',(preferences.zoom==='auto'?'Auto, ':'')+percent+'% of '+(responsive?'screen layout':'A4')+(preferences.zoom==='fit'?', fit to screen width':''));
-    for(const button of $$('[data-zoom]'))button.setAttribute('aria-pressed',String(button.dataset.zoom===preferences.zoom||(button.dataset.zoom==='reference'&&!responsive&&Math.abs(layout-width)<.01&&Number(preferences.zoom)===100)));
-    $('#auto-text').setAttribute('aria-pressed',String(preferences.text==='auto'));
-    $('#source-text').setAttribute('aria-pressed',String(Number(preferences.text)===100));
-    $('#line-adjust').value=preferences.line;$('#block-adjust').value=preferences.block;
-    setText($('#line-output'),preferences.line+'%');setText($('#block-output'),preferences.block+'%');
+    reflectSizing(available,scale,currentLayout);
     if(layoutOnly)return;
     const marks=resetAnnotationClearance();
     // Magnification trims spare margins without changing the text measure.
@@ -3052,8 +3091,12 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
     }
   }
   function reflectReaderOptions(){
-    if(!paper)return;
     const body=document.body;
+    for(const [name,key] of questionMarkControls)body.toggleAttribute('data-'+name,preferences[key]);
+    if(!paper){
+      if(rubiControls.length)displayRubi(preferences.rubi);
+      return;
+    }
     const mode=rubiControls.length?preferences.rubi:'show';
     if(body.dataset.rubi!==mode){
       if(body.dataset.rubi&&window.scrollY>0&&!rubiAnchor){
@@ -3067,7 +3110,6 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
       body.dataset.marking=marking;
       prepareAnswerMarks(paper,marking);
     }
-    for(const [name,key] of questionMarkControls)body.toggleAttribute('data-'+name,preferences[key]);
     body.dataset.spacing=preferences.spacing;
     body.toggleAttribute('data-show-star-order',Boolean(preferences.star));
     body.toggleAttribute('data-visible-paper',Boolean(preferences.border));
@@ -3105,7 +3147,7 @@ if (typeof document !== 'undefined' && document.getElementById('question-data') 
   function changeSizing(key,value){
     // Detach Auto from the layout already on screen. Never make the first
     // slider movement replace a narrow page with a full A4 sheet.
-    if(key==='zoom'&&preferences.zoom==='auto'){
+    if(paper&&key==='zoom'&&preferences.zoom==='auto'){
       // Resolve a pending Auto layout before detaching, but measure text only
       // once, at the final magnification, to retain identical glyph placement.
       if(!currentLayout||sizingFrame)applySizing(true);

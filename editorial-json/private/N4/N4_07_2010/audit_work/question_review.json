@@ -1,0 +1,772 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "自分 readsじぶん;retain the three voicing/length distractors."
+  },
+  {
+    "item_id": "vocab-q002",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "旅館 readsりょかん;long-vowel and voiced alternatives are wrong."
+  },
+  {
+    "item_id": "vocab-q003",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "特に readsとくに;the other choices are different adverbs."
+  },
+  {
+    "item_id": "vocab-q004",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "決まりました readsきまりました;target stop restored outside underline."
+  },
+  {
+    "item_id": "vocab-q005",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "進んで readsすすんで;wrongつづんで/すずんで/つつんで retained;explanation label corrected."
+  },
+  {
+    "item_id": "vocab-q006",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "運んで readsはこんで;the other choices describe different verbs."
+  },
+  {
+    "item_id": "vocab-q007",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "空港 readsくうこう;length and order distinguish the distractors."
+  },
+  {
+    "item_id": "vocab-q008",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "弱く readsよわく;strong,late and fast are different adjectives."
+  },
+  {
+    "item_id": "vocab-q009",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "住所 readsじゅうしょ;two historical distractor voicings remain public;underline excludesを as in alternate."
+  },
+  {
+    "item_id": "vocab-q010",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "説明 spellsせつめい;訳明/設明/記明 remain intentional distractors."
+  },
+  {
+    "item_id": "vocab-q011",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "起きます spellsおきます;other characters are wrong. Exact-timeに reconstruction is provisional."
+  },
+  {
+    "item_id": "vocab-q012",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "遠い spellsとおい;near,different and commuting are different words."
+  },
+  {
+    "item_id": "vocab-q013",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "野菜 spellsやさい;other character combinations are intentionally wrong."
+  },
+  {
+    "item_id": "vocab-q014",
+    "physical_pages": [
+      3
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "閉じて spellsとじて;賭/開/関 variants remain as printed."
+  },
+  {
+    "item_id": "vocab-q015",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "営業 spellsえいぎょう;do not repair the visually similar wrong choices."
+  },
+  {
+    "item_id": "vocab-q016",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "A university senior isせんぱい;staff,clerk and company president lack the needed relation."
+  },
+  {
+    "item_id": "vocab-q017",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "チェックする checks whether the lights were switched off;the other loanwords do not fit."
+  },
+  {
+    "item_id": "vocab-q018",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "あんないする is guiding visiting parents around Tokyo;reception,contact and invitation differ."
+  },
+  {
+    "item_id": "vocab-q019",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "あやまりませんでした means the late friend did not apologize;すみませんでした is not the apology verb here."
+  },
+  {
+    "item_id": "vocab-q020",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "ふとっている explains the cat being heavy;remaining,increasing and being sufficient differ."
+  },
+  {
+    "item_id": "vocab-q021",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "アイディアがでる is coming up with an idea;other loanwords do not fit joint thinking."
+  },
+  {
+    "item_id": "vocab-q022",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "本を国へおくりました means sent books home;dropping,hanging and throwing do not fit."
+  },
+  {
+    "item_id": "vocab-q023",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "へんなあじがします expresses an odd taste;perceptualする is required."
+  },
+  {
+    "item_id": "vocab-q024",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "病気がなおって expresses recovery;falling,breaking andclosing differ."
+  },
+  {
+    "item_id": "vocab-q025",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "かさをさして means carrying an open umbrella;push/open/receive do not fit this idiom."
+  },
+  {
+    "item_id": "vocab-q026",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "さそう paraphrases an invitationいっしょに行きませんか,not instructions or a statement of departure."
+  },
+  {
+    "item_id": "vocab-q027",
+    "physical_pages": [
+      4
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "ぬすまれました paraphrasesとられました,not showing,receiving or returning."
+  },
+  {
+    "item_id": "vocab-q028",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "ヨーロッパ製 supports European manufacture;the inherited suffix remains public because print omits it."
+  },
+  {
+    "item_id": "vocab-q029",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "じがこまかい means small handwriting,not necessarily pretty or untidy."
+  },
+  {
+    "item_id": "vocab-q030",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "たなかさんいがいは来ました means everyone except Tanaka came;choice2. Alternate key1 reverses the exception."
+  },
+  {
+    "item_id": "vocab-q031",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "とちゅう correctly locates the ringing telephone during a meeting;retain the three wrong usage contexts."
+  },
+  {
+    "item_id": "vocab-q032",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "おとなしい describes the docile dog;work schedule,weather and restaurant use other adjectives."
+  },
+  {
+    "item_id": "vocab-q033",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "つたえる correctly reports the exam time to students;translation,sending parcels and givingflowers differ."
+  },
+  {
+    "item_id": "vocab-q034",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "かたづける correctly tidies a room;dividing students,boxing a gift and summarizing opinions differ."
+  },
+  {
+    "item_id": "vocab-q035",
+    "physical_pages": [
+      5
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "にあう describes suitable red clothing;matching word meaning,resemblance and numerical agreement differ. Two selective underline spans repaired."
+  },
+  {
+    "item_id": "vocab-q036",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "Cheese is made from milk:から. 作られます/つくられます is a retained spelling conflict."
+  },
+  {
+    "item_id": "vocab-q037",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "５、６分で expresses required cooking time;other duration particles do not complete the sentence."
+  },
+  {
+    "item_id": "vocab-q038",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "外国人に聞かれた marks the passive agent;the speaker then escorts that person to the station."
+  },
+  {
+    "item_id": "vocab-q039",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "なんでも with affirmativeわかります means understands anything about computers;the other interrogative forms do not fit."
+  },
+  {
+    "item_id": "vocab-q040",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "そろそろ行きましょう proposes leaving about now before the2o’clock meeting."
+  },
+  {
+    "item_id": "vocab-q041",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "こんな points to the speaker’s own shirt as a colour sample;other demonstrative distances do not fit."
+  },
+  {
+    "item_id": "vocab-q042",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "言っているのを聞きました refers to hearing someone speaking;correct the false explanation thatを alone excludesこと."
+  },
+  {
+    "item_id": "vocab-q043",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "かぶるかかぶらないか supplies the two choices before決めています."
+  },
+  {
+    "item_id": "vocab-q044",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "はってあります describes a timetable intentionally posted and remaining there."
+  },
+  {
+    "item_id": "vocab-q045",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "ガムが売られています uses the passive for goods being sold;active and causative forms do not fit."
+  },
+  {
+    "item_id": "vocab-q046",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "どうでしょうか asks for the teacher’s evaluation of the corrected composition."
+  },
+  {
+    "item_id": "vocab-q047",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "何回も電話したのに expresses reproach because noone answered despite repeated calls."
+  },
+  {
+    "item_id": "vocab-q048",
+    "physical_pages": [
+      6
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "カレーを作ろうと思います expresses intention;restore printed comma and align explanation."
+  },
+  {
+    "item_id": "vocab-q049",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "ジュースを弟に飲まれてしまいました expresses the speaker’s adverse experience;retain the objectを and passive agentに."
+  },
+  {
+    "item_id": "vocab-q050",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "聞いてもらえますか politely asks the visitor to ask someone else while the current helper is busy."
+  },
+  {
+    "item_id": "vocab-q051",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "STAR3-1-4-2 yieldsチケットを買った人しか;third slot4."
+  },
+  {
+    "item_id": "vocab-q052",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "STAR2-4-1-3 yieldsいつもより早く会社;third slot1."
+  },
+  {
+    "item_id": "vocab-q053",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "STAR1-4-2-3 yields開いているか教えてくださいませんか;third slot2;restore the witnessedBreply5時."
+  },
+  {
+    "item_id": "vocab-q054",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "STAR4-1-3-2 yieldsだれもいませんか;third slot3;the student’sいいえ confirms someone remains."
+  },
+  {
+    "item_id": "vocab-q055",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "STAR2-3-4-1 yieldsを聞くとかならず;third slot4."
+  },
+  {
+    "item_id": "vocab-q056",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "母が作ってくれた supplies the subject in the cloze’s causal explanation."
+  },
+  {
+    "item_id": "vocab-q057",
+    "physical_pages": [
+      7
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "するようになりました expresses the past change to cooking after arrival inJapan."
+  },
+  {
+    "item_id": "vocab-q058",
+    "physical_pages": [
+      8
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "友だちに教えてもらいます means receiving instruction;くれる would require a differently marked subject."
+  },
+  {
+    "item_id": "vocab-q059",
+    "physical_pages": [
+      8
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "ですから links different tastes to the initial surprise;other connectives do not supply the stated consequence."
+  },
+  {
+    "item_id": "vocab-q060",
+    "physical_pages": [
+      8
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "作ってあげようと思っています expresses the current plan to cook for family later."
+  },
+  {
+    "item_id": "reading-q001",
+    "physical_pages": [
+      8
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "Callヨウ after2,when the meeting is over;not before2 andnot byfax."
+  },
+  {
+    "item_id": "reading-q002",
+    "physical_pages": [
+      8
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "The sick friend asks to borrow tomorrow’s class notes;neither a visit,nor hospital accompaniment,nor merely lateness is stated."
+  },
+  {
+    "item_id": "reading-q003",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "The narrator walked alone near the river,resting occasionally;neither all-hour sitting nor jogging with a dog occurred."
+  },
+  {
+    "item_id": "reading-q004",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 1,
+    "disposition": "Breakfast included yesterday’s gift apples;bread was bought,yoghurt/milk already at home."
+  },
+  {
+    "item_id": "reading-q005",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "Retainkey3:initial unfamiliarity and several learning tasks explain the short-seeming day;printedkey4 adds unsupported all-day arranging. Public key conflict."
+  },
+  {
+    "item_id": "reading-q006",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "いいです declines a bag;the narrator’s decision to bag the book is explicitly a misunderstanding."
+  },
+  {
+    "item_id": "reading-q007",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "Pets was misheard asbeds;mishearing,not a location problem,explains the furniture-book guidance."
+  },
+  {
+    "item_id": "reading-q008",
+    "physical_pages": [
+      9
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 2,
+    "disposition": "Earning money by one’s own labour is explicitlyいちばんうれしかった."
+  },
+  {
+    "item_id": "reading-q009",
+    "physical_pages": [
+      10
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 3,
+    "disposition": "Among weekend classes,the freeSaturdaykimono class is cheaper thanSunday sushi;key3."
+  },
+  {
+    "item_id": "reading-q010",
+    "physical_pages": [
+      10
+    ],
+    "stem_options_context_and_key_reviewed": true,
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "key": 4,
+    "disposition": "After weekday5pm,the cooking class available isMonday/Wednesdaytempura18–19;Fridaymanners is eating etiquette,Sunday sushi isnotweekday."
+  }
+]

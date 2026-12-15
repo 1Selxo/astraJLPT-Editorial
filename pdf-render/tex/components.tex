@@ -11,6 +11,18 @@
 \patchcmd{\mdf@putbox@single}{\mdf@frame@topline@single\mdf@frame@background@single}{\mdf@frame@background@single\mdf@frame@topline@single}{}{\PackageError{JLPT}{Cannot patch single frame paint order}{The installed mdframed implementation changed.}}
 \patchcmd{\mdf@putbox@first}{\ifbool{mdf@topline}{\mdf@frame@topline@first}{}\mdf@frame@background@first}{\mdf@frame@background@first\ifbool{mdf@topline}{\mdf@frame@topline@first}{}}{}{\PackageError{JLPT}{Cannot patch first frame paint order}{The installed mdframed implementation changed.}}
 \patchcmd{\mdf@putbox@second}{\ifbool{mdf@everyline}{\mdf@frame@topline@second}{}\mdf@frame@background@second}{\mdf@frame@background@second\ifbool{mdf@everyline}{\mdf@frame@topline@second}{}}{}{\PackageError{JLPT}{Cannot patch last frame paint order}{The installed mdframed implementation changed.}}
+% Apply inside cloze frames only. A white background painted after the left
+% stroke can erase that subpixel edge in Poppler at particular zoom levels.
+\newcommand\ClozeFramePaintOrder{%
+ \patchcmd{\mdf@putbox@single}{\mdf@frame@leftline@single}{}{}{\PackageError{JLPT}{Cannot move cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@single}{\mdf@frame@background@single}{\mdf@frame@background@single\ifbool{mdf@leftline}{\mdf@frame@leftline@single}{}}{}{\PackageError{JLPT}{Cannot paint cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@first}{\mdf@frame@leftline@first}{}{}{\PackageError{JLPT}{Cannot move first cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@first}{\mdf@frame@background@first}{\mdf@frame@background@first\ifbool{mdf@leftline}{\mdf@frame@leftline@first}{}}{}{\PackageError{JLPT}{Cannot paint first cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@second}{\mdf@frame@leftline@second}{}{}{\PackageError{JLPT}{Cannot move last cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@second}{\mdf@frame@background@second}{\mdf@frame@background@second\ifbool{mdf@leftline}{\mdf@frame@leftline@second}{}}{}{\PackageError{JLPT}{Cannot paint last cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@middle}{\mdf@frame@leftline@middle}{}{}{\PackageError{JLPT}{Cannot move middle cloze left rule}{The mdframed implementation changed.}}%
+ \patchcmd{\mdf@putbox@middle}{\mdf@frame@background@middle}{\mdf@frame@background@middle\ifbool{mdf@leftline}{\mdf@frame@leftline@middle}{}}{}{\PackageError{JLPT}{Cannot paint middle cloze left rule}{The mdframed implementation changed.}}%
+}
 \makeatother
 \ExplSyntaxOn
 % The original Unicode arrow remains searchable in invisible text mode.
@@ -212,6 +224,7 @@
 % Small compositions stay whole; full-page prose frames may continue naturally.
 \newsavebox\MeasureFrame
 \NewDocumentEnvironment{ClozeFrame}{+b}{%
+ \ClozeFramePaintOrder
  \par\setbox\MeasureFrame=\vbox{\hsize=\linewidth\begin{ClozeFrameBox}[nobreak=true]#1\end{ClozeFrameBox}}%
  \ifdim\dimexpr\ht\MeasureFrame+\dp\MeasureFrame\relax<.75\textheight%
   \box\MeasureFrame%

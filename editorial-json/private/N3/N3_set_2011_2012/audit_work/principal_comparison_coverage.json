@@ -1,0 +1,1453 @@
+[
+  {
+    "item_id": "vocab-s01",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q001",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q002",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-005"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q003",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q004",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q005",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-006"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q006",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q007",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-007"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q008",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-s02",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q009",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q010",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-008"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q011",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q012",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q013",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q014",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-s03",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q015",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-009",
+      "N3_07_2011-PD-021",
+      "N3_07_2011-PD-022",
+      "N3_07_2011-PD-023",
+      "N3_07_2011-PD-024"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q016",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-010"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q017",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-011",
+      "N3_07_2011-PD-025",
+      "N3_07_2011-PD-026",
+      "N3_07_2011-PD-027",
+      "N3_07_2011-PD-028"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q018",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-012",
+      "N3_07_2011-PD-029",
+      "N3_07_2011-PD-030",
+      "N3_07_2011-PD-031",
+      "N3_07_2011-PD-032"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q019",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q020",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-033",
+      "N3_07_2011-PD-034",
+      "N3_07_2011-PD-035",
+      "N3_07_2011-PD-036"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q021",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-013"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q022",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-014",
+      "N3_07_2011-PD-037",
+      "N3_07_2011-PD-038",
+      "N3_07_2011-PD-039",
+      "N3_07_2011-PD-040"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q023",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q024",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q025",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-015"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-s04",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q026",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-016",
+      "N3_07_2011-PD-041"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q027",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q028",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-042",
+      "N3_07_2011-PD-043"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q029",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q030",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-017",
+      "N3_07_2011-PD-044"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-s05",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q031",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-045",
+      "N3_07_2011-PD-046",
+      "N3_07_2011-PD-047"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q032",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-018",
+      "N3_07_2011-PD-049",
+      "N3_07_2011-PD-052",
+      "N3_07_2011-PD-055",
+      "N3_07_2011-PD-058"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q033",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-048"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q034",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-019",
+      "N3_07_2011-PD-050",
+      "N3_07_2011-PD-053",
+      "N3_07_2011-PD-056",
+      "N3_07_2011-PD-059"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "vocab-q035",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-020",
+      "N3_07_2011-PD-051",
+      "N3_07_2011-PD-054",
+      "N3_07_2011-PD-057",
+      "N3_07_2011-PD-060"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s01",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q001",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-061"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q002",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-062"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q003",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-063"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q004",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-075",
+      "N3_07_2011-PD-077",
+      "N3_07_2011-PD-079",
+      "N3_07_2011-PD-081"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q005",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-064"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q006",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-065"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q007",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-066",
+      "N3_07_2011-PD-076",
+      "N3_07_2011-PD-078",
+      "N3_07_2011-PD-080",
+      "N3_07_2011-PD-082"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q008",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-067"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q009",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-068"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q010",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-069"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q011",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-070"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q012",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-071"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q013",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-072"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s02",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-133"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b010",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-147"
+    ],
+    "case_ids": [
+      "N3_07_2011-reading-b010-example-identity"
+    ],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q014",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-083"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q015",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-073",
+      "N3_07_2011-PD-084"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q016",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-074",
+      "N3_07_2011-PD-085"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q017",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q018",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s03",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-001"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b001",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-124",
+      "N3_07_2011-PD-135"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q019",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q020",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q021",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q022",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-086"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q023",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s04",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-002"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b002",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-125",
+      "N3_07_2011-PD-136"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q024",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-087",
+      "N3_07_2011-PD-094",
+      "N3_07_2011-PD-095",
+      "N3_07_2011-PD-096"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b003",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-126",
+      "N3_07_2011-PD-137",
+      "N3_07_2011-PD-138"
+    ],
+    "case_ids": [
+      "N3_07_2011-reading-b003-complete-email-and-sender"
+    ],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q025",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b004",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-127"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q026",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-097",
+      "N3_07_2011-PD-098"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b005",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-128"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q027",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-088"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s05",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-003"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b006",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-129",
+      "N3_07_2011-PD-139"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q028",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-099",
+      "N3_07_2011-PD-100",
+      "N3_07_2011-PD-101"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q029",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-102",
+      "N3_07_2011-PD-103",
+      "N3_07_2011-PD-104",
+      "N3_07_2011-PD-140"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q030",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-089",
+      "N3_07_2011-PD-108",
+      "N3_07_2011-PD-112",
+      "N3_07_2011-PD-116",
+      "N3_07_2011-PD-120"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b007",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-130"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q031",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q032",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q033",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-109",
+      "N3_07_2011-PD-113",
+      "N3_07_2011-PD-117",
+      "N3_07_2011-PD-121"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s06",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-004"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b008",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-131"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q034",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-090",
+      "N3_07_2011-PD-110",
+      "N3_07_2011-PD-114",
+      "N3_07_2011-PD-118",
+      "N3_07_2011-PD-122",
+      "N3_07_2011-PD-141",
+      "N3_07_2011-PD-142"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q035",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-105"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q036",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-091",
+      "N3_07_2011-PD-106",
+      "N3_07_2011-PD-107"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q037",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-111",
+      "N3_07_2011-PD-115",
+      "N3_07_2011-PD-119",
+      "N3_07_2011-PD-123",
+      "N3_07_2011-PD-143"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-s07",
+    "compared_fields": [
+      "/heading"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-134"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-b009",
+    "compared_fields": [
+      "/content"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-132",
+      "N3_07_2011-PD-144",
+      "N3_07_2011-PD-145",
+      "N3_07_2011-PD-146"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q038",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-092"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  },
+  {
+    "item_id": "reading-q039",
+    "compared_fields": [
+      "/stem",
+      "/options/0",
+      "/options/1",
+      "/options/2",
+      "/options/3",
+      "/key"
+    ],
+    "difference_ids": [
+      "N3_07_2011-PD-093"
+    ],
+    "case_ids": [],
+    "basis": "Full written comparison completed; reports include inherited meaningful differences, not only new edits. Decorative spacing and semantic HTML representation are not separate departures."
+  }
+]

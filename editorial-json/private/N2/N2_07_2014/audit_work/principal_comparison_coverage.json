@@ -1,0 +1,28 @@
+{
+  "unit": "N2_07_2014",
+  "principal_source_index": 8,
+  "principal_sha256": "6fc4fc4723c4b6307d5586a5cdde9c31edec5b48d8614700de3fd828ea5f4cb3",
+  "full_visual_pages": "2-14",
+  "printed_pages": "1-13",
+  "additional_inspection": "Cover1 and full writtenkey18; listening15-17excluded.",
+  "comparison": "All75stems,300choices,14operative headings,13contexts,fiveSTARsolutions and available example compared. Complete alternate4written2-12upper, allWord24writtenparagraphs1-879, structured75-questionalignment, targetedactual0/19/21andguide/tableimages27/28 supplied meaningful variants.",
+  "current_departures": 16,
+  "excluded_differences": [
+    "Decorative cover/logos/frames and title furniture",
+    "Equivalentwidth,linework,spacing,harmlesslinewrapping",
+    "Before/afterglossarymarkers identifying the same whole expression without changed reference scope",
+    "Expliciteditorial explanations,stableIDs,archiveweights,immutableimportmetadata"
+  ],
+  "refuted_leads": [
+    "Source4/21Q45star3conflictswithanswer1;principalstar2fitssequence3-1-4-2.",
+    "Source4/21Q48dropsがafterthelastslot;principalretainsit.",
+    "Full-exampleassemblymislabelsを2/見ている3;principalcorrect1-3-2-4suppliesidentities.",
+    "Source19Q60/61omitcircles;doNOTdescribeascirclesunderlined.",
+    "Source8Q67option1actuallyprints他人の人;thecleanedphraseiseditorialconjecture.",
+    "Source8shogibody/Q72havenounderline;fullcontrasttargetcomesfromsource4.",
+    "Source8guideomitscontactblockandprints発想;literalcontactaddressisnotnormalised.",
+    "DOCX24images1/2/3/4/6arelisteningsections;image5distributorlogo. No missing written example found in those media."
+  ],
+  "remaining_output_gap": null,
+  "source_limit": "Noauthenticatedsittingorbookoriginalrecovered;sharedsecondarytransmissionlikely."
+}

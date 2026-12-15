@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / 'pdf-render/web-tools'), str(ROOT / 'pdf-render/tools')]
+from public_paths import site_pdf
 from richtex import unbox_adjacent_commas
 from semantic_html import paired_frames, wrap_tail
 from tex_html import render_heading
@@ -82,7 +83,7 @@ class PassageTypography(unittest.TestCase):
         ]:
             with self.subTest(unit=unit):
                 model = build.compose(unit)
-                model['web_metrics'] = resolve_metrics(model, build.SITE / build.site_pdf(unit))
+                model['web_metrics'] = resolve_metrics(model, build.SITE / site_pdf(unit))
                 item = next(i for s in model['document']['sections'] for i in s['items'] if i['id'] == bid)
                 block = BeautifulSoup(build.prepare_block(model, item, 'reading'), 'html.parser').div
                 first = block.find('p')
@@ -234,7 +235,7 @@ class PassageTypography(unittest.TestCase):
             ('N2_2000','reading-b002',14,'①②','①','これが正解です','（注3）','正'),
         ]:
             with self.subTest(unit=unit):
-                model=build.compose(unit);pdf=build.SITE/build.site_pdf(unit)
+                model=build.compose(unit);pdf=build.SITE/site_pdf(unit)
                 model['web_metrics']=build.resolve_metrics(model,pdf)
                 item=next(i for s in model['document']['sections'] for i in s['items'] if i['id']==bid)
                 block=BeautifulSoup(build.prepare_block(model,item,'reading'),'html.parser')
@@ -329,7 +330,6 @@ class PassageTypography(unittest.TestCase):
 
     def test_n4_cloze_matches_printed_height_and_depth_in_both_editions(self):
         import fitz
-        from public_paths import site_pdf
 
         # In the 2018 N4 grammar reference, the five inline frames on physical
         # page 8 are 19.05 PDF points high and descend 4.67 points below text.

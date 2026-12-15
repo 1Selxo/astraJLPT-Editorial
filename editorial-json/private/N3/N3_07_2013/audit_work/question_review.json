@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "vocab-q001",
+    "printed_number": 1,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "苦しい is くるしい; the other readings are distinct adjectives.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q002",
+    "printed_number": 2,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "出張 is しゅっちょう; preserve the short/small-tsu and ending contrasts.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q003",
+    "printed_number": 3,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "席 is せき, not すみ/となり/まど.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q004",
+    "printed_number": 4,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "根 is ね; leaf,fruit and branch readings are distinct tree parts.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q005",
+    "printed_number": 5,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "事情 is じじょう. Wrong option1じこ is supported by principal/compact/commentary; expandedじた remains public.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q005-options-0"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q006",
+    "printed_number": 6,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "通知 is つうち; keep the printed1週間 rather than the structured omission of1.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q007",
+    "printed_number": 7,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "選手 is せんしゅ; preserve the four consonant/long-vowel distractors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q008",
+    "printed_number": 8,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "実力 is じつりょく. Wrongどりょく is retained with the compact/expandedどりょくり rival disclosed.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q008-options-2"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q009",
+    "printed_number": 9,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "しんじて is 信じて; preserve the other kanji stems and full printed target.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q010",
+    "printed_number": 10,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "おそく is 遅く. Wrong達く/後く/復く remain intentional alternatives.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q011",
+    "printed_number": 11,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "ようき is 容器 for an object containing the water.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q012",
+    "printed_number": 12,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "つかれました is 疲れました; the similarly shaped kanji alternatives remain.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q013",
+    "printed_number": 13,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "かさねて is 重ねて. Preserve the complete target and four independent choices.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q014",
+    "printed_number": 14,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "ざんぎょう is 残業; both compound elements distinguish the distractors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q015",
+    "printed_number": 15,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "The throat is かわいた; ぺこぺこ describes hunger rather than thirst.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q016",
+    "printed_number": 16,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "渋滞 makes the bus arrive late; the other traffic nouns do not express congestion.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q017",
+    "printed_number": 17,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "An abnormal engine sound is おかしい. Retain wrongきびしい while disclosing the suffixの rival.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q017-options-2"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q018",
+    "printed_number": 18,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "A spent battery needs 交換, not communication or interchange in the offered senses.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q019",
+    "printed_number": 19,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Separating refuse supports リサイクル; preserve the Katakana distractors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q020",
+    "printed_number": 20,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Information not known to be true is うわさ. Wrongうそ versusうその remains a historical-text uncertainty.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q020-options-2"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q021",
+    "printed_number": 21,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "おもに states the main location/category while allowing exceptions; wrongじゅうぶん and itsの rival remain disclosed.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q021-options-2"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q022",
+    "printed_number": 22,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Lack of practice produces 不安. Expanded option4手 is truncated from苦手; principal/compact/structured preserve苦手.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q023",
+    "printed_number": 23,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "なるべく means as much/as early as possible. Wrongきっと versusきっとり remains public.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q023-options-2"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q024",
+    "printed_number": 24,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "とじて closes the eyes. Wrongとめて versusとめての remains public.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q024-options-0"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q025",
+    "printed_number": 25,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "たたんで folds the clothes; the other actions do not satisfy the instruction.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q026",
+    "printed_number": 26,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "サイズ means 大きさ; preserve the other aspect distractors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q027",
+    "printed_number": 27,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "注文しましたか means たのみましたか. Principal underlines the whole question includingか; compact ends beforeか. Wrong作りましたか versus suffixり remains public.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-vocab-q027-options-0",
+      "N3_07_2013-vocab-q027-stem-html"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q028",
+    "printed_number": 28,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "たしかめて means チェックして; shopping/payment/repair alternatives change the action.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q029",
+    "printed_number": 29,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "このごろ means さいきん, a recent period rather than a past point or deadline.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q030",
+    "printed_number": 30,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "しゃべって means 話して, not remembering,answering or thinking alone.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q031",
+    "printed_number": 31,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "建設 correctly describes building the airport in option3; preserve the unsuitable other uses and all four printed stops.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-013",
+      "N3_07_2013-AUD-014",
+      "N3_07_2013-AUD-015",
+      "N3_07_2013-AUD-016"
+    ]
+  },
+  {
+    "id": "vocab-q032",
+    "printed_number": 32,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "身につける correctly describes acquiring skills in option3. Other literal clothing/body constructions remain intentional distractors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-017",
+      "N3_07_2013-AUD-018",
+      "N3_07_2013-AUD-019",
+      "N3_07_2013-AUD-020"
+    ]
+  },
+  {
+    "id": "vocab-q033",
+    "printed_number": 33,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "発生 correctly describes dangerous gas occurring in option1. Preserve the other unsuitable event constructions and terminal stops.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-021",
+      "N3_07_2013-AUD-022",
+      "N3_07_2013-AUD-023",
+      "N3_07_2013-AUD-024"
+    ]
+  },
+  {
+    "id": "vocab-q034",
+    "printed_number": 34,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "にぎって correctly describes gripping the rope in option2. Its underline ends beforeいた; the other usages stay wrong.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-025",
+      "N3_07_2013-AUD-026",
+      "N3_07_2013-AUD-027",
+      "N3_07_2013-AUD-028"
+    ]
+  },
+  {
+    "id": "vocab-q035",
+    "printed_number": 35,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "だるい describes bodily fatigue in option3. Option2 printed targetだるそうだ includesだ but notから; retain it as a wrong usage.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-029",
+      "N3_07_2013-AUD-030",
+      "N3_07_2013-AUD-031",
+      "N3_07_2013-AUD-032"
+    ]
+  },
+  {
+    "id": "reading-q001",
+    "printed_number": 1,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "という点 singles out the respect in which the proposal is good; particles in the other options do not form that noun relation.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q002",
+    "printed_number": 2,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "金閣寺への行き方 usesへの to modify the route noun with the destination.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q003",
+    "printed_number": 3,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "と比べて explicitly compares this year's sales with last year's.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q004",
+    "printed_number": 4,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "行ったら introduces the unexpected encounter after going; the other conditional forms do not fit this narrated discovery.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q005",
+    "printed_number": 5,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "せっかく来たのだから gives the reason to make use of the visit.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q006",
+    "printed_number": 6,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "あんなに recalls the strong anticipation of the trip. Restoreえっ and田中; retain wrongどんな while disclosingどんなり.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q006-options-2"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-001"
+    ]
+  },
+  {
+    "id": "reading-q007",
+    "printed_number": 7,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "嫌がっていた gives the contrast between initial reluctance and present enjoyment. Restore嫌そうだ in option1 without changing key2.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-002"
+    ]
+  },
+  {
+    "id": "reading-q008",
+    "printed_number": 8,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "見学させていただけませんか politely requests permission. Restore the affirmativeいいですよ and wrong prohibitionしてはいけません; preserve all four choices.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-003",
+      "N3_07_2013-AUD-004"
+    ]
+  },
+  {
+    "id": "reading-q009",
+    "printed_number": 9,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "階段の近くにございます politely locates the toilet. Restoreに in wrong階段に近くて without making that incomplete response correct.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-005"
+    ]
+  },
+  {
+    "id": "reading-q010",
+    "printed_number": 10,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "しなくなってから means a year has passed since the exercise stopped.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q011",
+    "printed_number": 11,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "作り直すには marks the required time for making the meeting materials again. Repair会議/間違い; retain principal punctuation and disclose compact comma.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q011-stem"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-006"
+    ]
+  },
+  {
+    "id": "reading-q012",
+    "printed_number": 12,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "いつ首相になってもおかしくない describes readiness to become prime minister. Repair首相; expanded swap of options2/3 is disclosed with key4 unchanged.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q012-options"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-007"
+    ]
+  },
+  {
+    "id": "reading-q013",
+    "printed_number": 13,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "買い替えてもいいんじゃない offers a suggestion. Retain option1買い替えないかもしれない with compact/expandedなし、 rival; reject expanded corrupt correct-optionもじゃない.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q013-options-0"
+    ],
+    "edits": []
+  },
+  {
+    "id": "reading-q014",
+    "printed_number": 14,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Order3-2-4-1 reconstructs the sentence; STAR is option4. Preserve all four slots and the existing correct explanation.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q015",
+    "printed_number": 15,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Order4-3-1-2 gives料理をするのがそれほど得意ではない私でもハンバーグだけはおいしく作れる. STAR is私でも,option1. Repair the optional explanation only; key1 was correct.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-012"
+    ]
+  },
+  {
+    "id": "reading-q016",
+    "printed_number": 16,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Order4-1-2-3 reconstructs the notebook dialogue; STAR is option2. Restoreポケット and入れて in the surrounding stem.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-008"
+    ]
+  },
+  {
+    "id": "reading-q017",
+    "printed_number": 17,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Order1-4-3-2 reconstructs the four fragments; STAR is option3. Existing explanation and key remain consistent.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q018",
+    "printed_number": 18,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Order3-1-2-4 reconstructs the four fragments; STAR is option2. Preserve both sentence context and original explanation.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q019",
+    "printed_number": 19,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "持ってきてくださったのです describes the teacher bringing納豆 to the earlier party, with respect and direct past experience.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q020",
+    "printed_number": 20,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "ところが introduces the surprising contrast: she later likes納豆スパゲティ despite disliking納豆's smell initially.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q021",
+    "printed_number": 21,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "頼むようになりました expresses the new habit of ordering it several times weekly.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q022",
+    "printed_number": 22,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "そういうスパゲティ refers to the plum/soy-sauce flavors unavailable in Italy. Repairスパゲティ in option4; preserve the principal comma before the blank.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-009"
+    ]
+  },
+  {
+    "id": "reading-q023",
+    "printed_number": 23,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "作ってあげたいです expresses wanting to cook for family/friends after returning. Restoreに納 in the passage before the blank.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q024",
+    "printed_number": 24,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "The email proposes a group gift,option2. Preserve the sender石田,introduction and bothこの案 references rather than copying an omission from the expanded/merged source.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q025",
+    "printed_number": 25,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "The writer wants a Western cake that is not very sweet and is a little salty,option4; Japanese sweets and sugary cake are not the proposal.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q026",
+    "printed_number": 26,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "August4morning tasks are collecting flowers at10 and preparing handouts at11,option4. Deadline1日 and the lecture date are distinct from event-day clock times.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q027",
+    "printed_number": 27,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "The author regrets that the riverside path changes color by municipality,option2. Preserve contrast between one continuous river and divided pavement colors.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-033",
+      "N3_07_2013-AUD-034",
+      "N3_07_2013-AUD-035",
+      "N3_07_2013-AUD-036"
+    ]
+  },
+  {
+    "id": "reading-q028",
+    "printed_number": 28,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "The doors thought closed are open again shortly afterward,option2. Both prompt and passage reference1 preserve the complete cited phrase.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q028-stem-html"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-079"
+    ]
+  },
+  {
+    "id": "reading-q029",
+    "printed_number": 29,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "The wife had opened the doors,option1. Different childhood instructions explain the surprise; marker inclusion remains provisional.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q029-stem-html"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-080"
+    ]
+  },
+  {
+    "id": "reading-q030",
+    "printed_number": 30,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Habit differences can cease to bother a couple after living together for years,option3; the passage does not require every habit to become identical immediately.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-037",
+      "N3_07_2013-AUD-038",
+      "N3_07_2013-AUD-039",
+      "N3_07_2013-AUD-040"
+    ]
+  },
+  {
+    "id": "reading-q031",
+    "printed_number": 31,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Everyone,including teachers,reads for10minutes before classes,option1. Preserve教師/生徒,each person's book and timing.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-041",
+      "N3_07_2013-AUD-042",
+      "N3_07_2013-AUD-043",
+      "N3_07_2013-AUD-044"
+    ]
+  },
+  {
+    "id": "reading-q032",
+    "printed_number": 32,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Each person simply reads a book they want to read,option4; no opinion exchange or written response is required.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-045",
+      "N3_07_2013-AUD-046",
+      "N3_07_2013-AUD-047",
+      "N3_07_2013-AUD-048"
+    ]
+  },
+  {
+    "id": "reading-q033",
+    "printed_number": 33,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "At the author's school,students became better able to concentrate on study,option2; distinguish another school's tardiness example.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-049",
+      "N3_07_2013-AUD-050",
+      "N3_07_2013-AUD-051",
+      "N3_07_2013-AUD-052"
+    ]
+  },
+  {
+    "id": "reading-q034",
+    "printed_number": 34,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Smells affect body and mind more strongly/directly than other sensory triggers,option1. Preserve the full referenceこのような特徴.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q034-stem-html"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-081"
+    ]
+  },
+  {
+    "id": "reading-q035",
+    "printed_number": 35,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "The recently growing use is selling products,option3; relaxation and concentration are contrasted as other uses.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-053",
+      "N3_07_2013-AUD-054",
+      "N3_07_2013-AUD-055",
+      "N3_07_2013-AUD-056"
+    ]
+  },
+  {
+    "id": "reading-q036",
+    "printed_number": 36,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "An artificial curry aroma in a supermarket is the example,option2; flowers displayed or scented clothes are different proposals.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [
+      "N3_07_2013-reading-q036-stem-html"
+    ],
+    "edits": [
+      "N3_07_2013-AUD-057",
+      "N3_07_2013-AUD-058",
+      "N3_07_2013-AUD-059",
+      "N3_07_2013-AUD-060",
+      "N3_07_2013-AUD-082"
+    ]
+  },
+  {
+    "id": "reading-q037",
+    "printed_number": 37,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Artificial aromas can be useful but genuine smells should also be valued,option3. Inherited囲まれて repairs principal固まれて.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-061",
+      "N3_07_2013-AUD-062",
+      "N3_07_2013-AUD-063",
+      "N3_07_2013-AUD-064"
+    ]
+  },
+  {
+    "id": "reading-q038",
+    "printed_number": 38,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "A student renewing must pay5000yen by the10th to the city traffic-safety office,option1. A new application requires a form and15th deadline. Enlarged principal confirms持っていく in option1; no missing-action defect exists.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-065",
+      "N3_07_2013-AUD-066",
+      "N3_07_2013-AUD-067",
+      "N3_07_2013-AUD-068"
+    ]
+  },
+  {
+    "id": "reading-q039",
+    "printed_number": 39,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Bicycles cannot enter or leave outside6:00–24:00,option1. The badge goes at the rear,the bike in its assigned place,locked,and must be pushed inside.",
+    "printed_key_witness_match": true,
+    "printed_key_sources": [
+      8,
+      20
+    ],
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N3_07_2013-AUD-069",
+      "N3_07_2013-AUD-070",
+      "N3_07_2013-AUD-071",
+      "N3_07_2013-AUD-072"
+    ]
+  }
+]

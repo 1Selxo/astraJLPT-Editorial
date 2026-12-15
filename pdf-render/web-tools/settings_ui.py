@@ -62,7 +62,16 @@ def question_mark_row(mark, result, number, default):
             f'<p>Put a {mark} on the question number boxes for questions with a {result} answer.</p></div>'
             f'<div class="segmented" role="group" aria-label="{title}">{"".join(choices)}</div></div>')
 
-def settings(themes,reader=False,labelled=False):
+def site_footer(prefix):
+    return ('<footer class="site-footer"><button class="boar-unlock js-only" id="boar" '
+            'aria-label="Toggle developer mode and older chapters" aria-pressed="false">'
+            f'<img src="{prefix}assets/boar.png" alt="" width="66" height="44"></button>'
+            '<span class="developer-only">Developer mode</span></footer>')
+
+
+def settings(themes,reader=False,labelled=True,*,initial=None):
+    # The release-pinned first_reader still passes labelled=True.
+    initial = initial or ('reading' if reader else 'appearance')
     def cards(ts):
         result=[]
         for t in ts:
@@ -70,38 +79,38 @@ def settings(themes,reader=False,labelled=False):
             result.append(f'<label class="theme-card" style="--preview-bg:{c["bg"]};--preview-text:{accent}"><input type="radio" name="theme" id="theme-{t["id"]}" value="{t["id"]}"'+(' checked'if t['id']=='astraJLPT_dark'else '')+f'><span>{escape(t["name"])}</span></label>')
         return ''.join(result)
     # Parse palette radios with the page; late insertion is costly in Firefox.
-    tabs=([('reading','paper'),('behavior','behavior'),('marking','marking')] if reader else [])+[('appearance','theme'),('timer','timer'),('browser','browser')]
-    content='<div class="settings-tabs" role="group" aria-label="Settings categories">'+''.join(f'<label><input type="radio" name="settings-view" value="{v}"'+(' checked'if n==0 else '')+f'><span>{label}</span></label>' for n,(v,label) in enumerate(tabs))+'</div>'
+    tabs=[('reading','paper'),('behavior','behavior'),('marking','marking'),
+          ('appearance','theme'),('timer','timer'),('browser','browser')]
+    content='<div class="settings-tabs" role="group" aria-label="Settings categories">'+''.join(f'<label><input type="radio" name="settings-view" value="{v}"'+(' checked'if v==initial else '')+f'><span>{label}</span></label>' for v,label in tabs)+'</div>'
     content+='<section data-settings="appearance"><div class="setting-heading"><h3>theme</h3></div><div class="theme-grid originals">'+cards(themes['originals'])+'</div><div class="js-only"><p class="settings-label">three random picks</p><div class="theme-grid" id="quick-picks"></div></div><details class="js-only"><summary>all 187 Monkeytype palettes</summary><label class="theme-search">find a palette<input id="theme-search" type="search" placeholder="search themes" autocomplete="off"></label><div class="theme-grid theme-catalog">'+cards(themes['monkeytype'])+'</div></details></section>'
     # Palette text source is separate from paper text sizing.
     content=content[:-len('</section>')]+'<div class="js-only" id="monkeytype-text-source">\n<h3>reading text color</h3>\n<p class="control-help">Auto chooses the more readable palette color. Choose sub or text to set it yourself; answer colors adapt.</p>\n<div aria-label="Monkeytype reading text color" class="segmented" role="group">\n<label><input checked="" name="text-source" type="radio" value="auto"/><span>auto</span></label>\n<label><input name="text-source" type="radio" value="sub"/><span>sub</span></label>\n<label><input name="text-source" type="radio" value="text"/><span>text</span></label>\n</div>\n<p aria-live="polite" class="control-help" id="monkeytype-text-status" role="status" style="margin-top:8px"></p>\n</div></section>'
     content=content.replace('<section data-settings="appearance">', '<section data-settings="appearance"><div class="theme-workspace"><div class="theme-picker">', 1)
     content=content[:-len('</section>')]+'</div><template id="theme-editor-template"></template></div></section>'
-    if reader:
-        spacing='''<div class="setting-row spacing-setting"><div><h3>spacing</h3><p>Adjust line spacing and gaps between blocks.</p></div><div class="segmented">'''
-        for value,label,ratio in [('original','original PDF','100% line · 100% gap'),('standard','standard','90% line · 75% gap'),('compact','compact','80% line · 50% gap')]:
-            spacing+=f'<label><input type="radio" name="spacing" value="{value}"'+(' checked'if value=='standard'else '')+f'><span>{label}<small>{ratio}</small></span></label>'
-        spacing+='''</div></div>
+    spacing='''<div class="setting-row spacing-setting"><div><h3>spacing</h3><p>Adjust line spacing and gaps between blocks.</p></div><div class="segmented">'''
+    for value,label,ratio in [('original','original PDF','100% line · 100% gap'),('standard','standard','90% line · 75% gap'),('compact','compact','80% line · 50% gap')]:
+        spacing+=f'<label><input type="radio" name="spacing" value="{value}"'+(' checked'if value=='standard'else '')+f'><span>{label}<small>{ratio}</small></span></label>'
+    spacing+='''</div></div>
 '''
-        content+='<section data-settings="reading">'+RUBI_ROW+'''<div class="setting-row"><div><h3>text size</h3><p>100% uses the PDF’s type size. Auto uses larger text on narrow screens and returns to 100% as space allows. Changing text size reflows words, independently of paper zoom.</p></div><div><label class="range-label">text size <output id="text-output">auto</output><input id="text-size" type="range" min="25" max="500" value="100"></label><div class="button-row"><button type="button" id="auto-text">auto</button><button type="button" id="source-text">100%</button></div></div></div>
+    content+='<section data-settings="reading">'+RUBI_ROW+'''<div class="setting-row"><div><h3>text size</h3><p>100% uses the PDF’s type size. Auto uses larger text on narrow screens and returns to 100% as space allows. Changing text size reflows words, independently of paper zoom.</p></div><div><label class="range-label">text size <output id="text-output">auto</output><input id="text-size" type="range" min="25" max="500" value="100"></label><div class="button-row"><button type="button" id="auto-text">auto</button><button type="button" id="source-text">100%</button></div></div></div>
 <div class="setting-row"><div><h3>paper zoom</h3><p>Auto adapts to your screen, enlarging up to 140%. Adjusting its slider uses spare side margins before scrolling becomes necessary. Choose 100% for the PDF’s fixed A4 size, or fit width to fit A4 to your screen.</p></div><div><label class="range-label">paper zoom <output id="zoom-output">auto</output><input id="paper-zoom" type="range" min="25" max="500" value="100"></label><div class="button-row"><button type="button" data-zoom="auto">auto</button><button type="button" data-zoom="fit">fit width</button><button type="button" data-zoom="reference">100%</button></div></div></div>
 <div class="setting-row"><div><h3>paper border</h3><p>Show an outline around the paper.</p></div><label class="switch"><input id="visible-paper" type="checkbox">show paper border</label></div>
 '''+spacing+'''<details class="fine-adjustment"><summary>fine spacing adjustments</summary><p class="control-help">100% matches the PDF spacing. Adjusting either slider creates custom spacing.</p><label class="range-label">line spacing <output id="line-output">90%</output><input id="line-adjust" type="range" min="10" max="200" value="90"></label><label class="range-label">block gaps <output id="block-output">75%</output><input id="block-adjust" type="range" min="10" max="200" value="75"></label></details></section>
 <section data-settings="behavior">'''+ANSWER_MODE_ROW+'''<div class="setting-row"><div><h3>STAR behavior</h3><p>Show the full order when you choose the correct answer or auto-spoil reveals it.</p></div><div class="segmented star-behavior"><label><input id="show-star-order" type="radio" name="star-behavior" value="show" checked><span>show<small class="star-sample">4 → 3 → 2 → 1</small></span></label><label><input type="radio" name="star-behavior" value="hide"><span>hide<small>keep the order hidden</small></span></label></div></div></section>'''
-        content+='<section data-settings="marking">'
-        content+=question_mark_row('circle','correct',1,'hide')+question_mark_row('cross','wrong',3,'cross')
-        content+='<div class="setting-heading marking-heading"><h3>answer marking</h3></div><div class="marking-grid">'
-        for key,label in MARKS:
-            samples=''
-            for correct,number,word in [('true','1','正しい'),('false','2','まちがい')]:
-                symbol='✓' if correct=='true' else '✕'
-                box=sample_question_box(number) if key=='margin' else f'<span class="option-number">{number}</span>'
-                samples+=f'<span class="sample-question" data-correct="{correct}"><span class="sample-margin">{number}</span><span class="sample-option" data-correct="{correct}">{box}<span class="option-text">{word}</span><span class="option-feedback">{symbol}</span></span></span>'
-            content+=f'<label class="mark-choice" data-marking="{key}"><input type="radio" name="marking" value="{key}"'+(' checked'if key=='cell'else '')+f'><span class="mark-name">{label.lower()}</span><span class="mark-preview" data-style="{key}" lang="ja" aria-hidden="true">{samples}</span></label>'
-        content+='</div></section>'
+    content+='<section data-settings="marking">'
+    content+=question_mark_row('circle','correct',1,'hide')+question_mark_row('cross','wrong',3,'cross')
+    content+='<div class="setting-heading marking-heading"><h3>answer marking</h3></div><div class="marking-grid">'
+    for key,label in MARKS:
+        samples=''
+        for correct,number,word in [('true','1','正しい'),('false','2','まちがい')]:
+            symbol='✓' if correct=='true' else '✕'
+            box=sample_question_box(number) if key=='margin' else f'<span class="option-number">{number}</span>'
+            samples+=f'<span class="sample-question" data-correct="{correct}"><span class="sample-margin">{number}</span><span class="sample-option" data-correct="{correct}">{box}<span class="option-text">{word}</span><span class="option-feedback">{symbol}</span></span></span>'
+        content+=f'<label class="mark-choice" data-marking="{key}"><input type="radio" name="marking" value="{key}"'+(' checked'if key=='cell'else '')+f'><span class="mark-name">{label.lower()}</span><span class="mark-preview" data-style="{key}" lang="ja" aria-hidden="true">{samples}</span></label>'
+    content+='</div></section>'
     content+=timer_settings(reader)
     content+='''<section data-settings="browser"><div class="setting-row js-only"><div><h3>(danger zone) remember this browser</h3><p id="save-status">Saving is on by default. No account required.</p></div><label class="switch"><input id="remember" type="checkbox" checked>save settings, answers, timers and position</label></div><div class="button-row browser-actions js-only"><button id="reset-preferences" type="button">reset settings</button><button id="forget" type="button">forget all saved data</button></div><div class="developer-only developer-settings"><h3>developer mode</h3><p>Principal differences and editorial cases are visible. This local switch is not authentication.</p><button id="disable-dev" type="button">hide developer tools</button></div></section>'''
-    label='<span class="settings-label-text">settings</span>' if reader or labelled else '<span class="sr-only">Settings</span>'
+    label='<span class="settings-label-text">settings</span>'
     return '<details id="settings" class="settings"><summary aria-label="Open settings" title="Settings"><span aria-hidden="true">⚙</span>'+label+'</summary><div class="settings-panel"><div class="settings-title"><h2>settings</h2><button type="button" id="close-settings" class="js-only" aria-label="Close settings">×</button></div>'+content+'</div></details>'
 
 

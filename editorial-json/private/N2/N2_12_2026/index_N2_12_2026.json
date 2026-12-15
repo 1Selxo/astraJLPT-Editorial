@@ -708,5 +708,6 @@
     ],
     "facebook_manual_order": "Numeric filename prefix. Written images 1–18 cover all numbered questions; image 6 omits Q47 stem and slots. The listening gallery 19–35 has two copies each of folios 3 and 6, and lacks folios 5 and 9.",
     "lineage": "The clear PDF reflows the same pagination and repeatedly prints errors from the principal OCR. Uno Japano retypes nearly the same text and item order, including shared unusual errors. Answer numerals or word counts from these related products do not constitute independent votes."
-  }
+  },
+  "blind_key_review": "blind_key_review_N2_12_2026.json"
 }

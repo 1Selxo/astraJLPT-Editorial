@@ -1,0 +1,114 @@
+{
+  "all_70_keys": [
+    1,
+    2,
+    3,
+    4,
+    3,
+    3,
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    3,
+    2,
+    4,
+    3,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    4,
+    4,
+    4,
+    1,
+    4,
+    2,
+    4,
+    4,
+    2,
+    1,
+    2,
+    3,
+    3,
+    2,
+    1,
+    4,
+    3,
+    1,
+    1,
+    2,
+    2,
+    4,
+    3,
+    3,
+    1,
+    2,
+    4,
+    3,
+    2,
+    2,
+    3,
+    1,
+    2,
+    1,
+    4,
+    3,
+    1,
+    4,
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    2,
+    3,
+    4,
+    3
+  ],
+  "inspected_witnesses": [
+    {
+      "source_index": 7,
+      "physical_pages": [
+        1
+      ]
+    },
+    {
+      "source_index": 12,
+      "physical_pages": [
+        16
+      ]
+    },
+    {
+      "source_index": 19,
+      "physical_pages": [
+        27
+      ]
+    },
+    {
+      "source_index": 2,
+      "rendered_pages": [
+        15
+      ]
+    },
+    {
+      "source_index": 21,
+      "physical_pages": [
+        14
+      ]
+    },
+    {
+      "source_index": 6,
+      "locator": "All 70 written correctAnswer values"
+    }
+  ],
+  "all_inspected_key_tables_agree": true,
+  "key_changes": [],
+  "not_independent_votes": true,
+  "explanation_errors": "Nine-page analysis Q36 heading says answer 3 but its assembled sequence 3–4–2–1 puts choice 2 at the star. Combined analysis Q39 prints a defective sequence 4–1–3–2 but key 3; the actual sentence and all correct sequences use 2–4–3–1."
+}

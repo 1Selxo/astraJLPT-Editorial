@@ -1,0 +1,929 @@
+{
+  "unit": "N1_12_2026",
+  "date": "2026-12-12",
+  "source": {
+    "path": "src/2026_12/N1_2026-12-1.pdf",
+    "sha256": "7c4cb0142af672815f063ee552d778891ed875c20dc16033e38792a4e87ef840",
+    "bytes": 1317032,
+    "role": "Supplementary reconstruction. Shared ancestry possible. Typst 0.15.1. No priority over the principal by date or question number.",
+    "locator": "Cover 1, written 2–27, listening 28–43 outside scope. Fee schedule is an embedded image on 26."
+  },
+  "principal": {
+    "path": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
+    "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
+    "approval": "unapproved_witness",
+    "classification": "known_reconstruction"
+  },
+  "coverage": "43 physical pages inspected. Cover 1. Written 2–27. Listening 28–43 excluded from the written comparison. No written answer grid bound to this PDF.",
+  "method": "Require a bijection by stem and all four choices in their displayed positions. Ignore spacing, markup, width and STAR blank lengths in comparison. Inspect remaining variants, passage divisions, notes, underlines and the embedded table separately. Identical order is unnecessary. The two publications may share a reconstruction.",
+  "mapping": [
+    {
+      "item_id": "vocab-q001",
+      "editorial_number": 1,
+      "supplement_number": 2,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q002",
+      "editorial_number": 2,
+      "supplement_number": 3,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q003",
+      "editorial_number": 3,
+      "supplement_number": 1,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q004",
+      "editorial_number": 4,
+      "supplement_number": 5,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q005",
+      "editorial_number": 5,
+      "supplement_number": 6,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q006",
+      "editorial_number": 6,
+      "supplement_number": 4,
+      "supplement_physical_page": 2,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q007",
+      "editorial_number": 7,
+      "supplement_number": 9,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q008",
+      "editorial_number": 8,
+      "supplement_number": 7,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q009",
+      "editorial_number": 9,
+      "supplement_number": 8,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q010",
+      "editorial_number": 10,
+      "supplement_number": 11,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q011",
+      "editorial_number": 11,
+      "supplement_number": 10,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q012",
+      "editorial_number": 12,
+      "supplement_number": 13,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q013",
+      "editorial_number": 13,
+      "supplement_number": 12,
+      "supplement_physical_page": 3,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q014",
+      "editorial_number": 14,
+      "supplement_number": 16,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q015",
+      "editorial_number": 15,
+      "supplement_number": 17,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q016",
+      "editorial_number": 16,
+      "supplement_number": 14,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q017",
+      "editorial_number": 17,
+      "supplement_number": 15,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q018",
+      "editorial_number": 18,
+      "supplement_number": 19,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q019",
+      "editorial_number": 19,
+      "supplement_number": 18,
+      "supplement_physical_page": 4,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q020",
+      "editorial_number": 20,
+      "supplement_number": 22,
+      "supplement_physical_page": 5,
+      "differences": [
+        {
+          "field": "/options/3",
+          "prior_normalized": "注文するといびつな伝え方をしたようで、頼んだ物とは違う物が来た。",
+          "supplement_normalized": "注文するときにいびつな伝え方をしたようで、頼んだ物とは違う物が来た。",
+          "adopted": true
+        }
+      ],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q021",
+      "editorial_number": 21,
+      "supplement_number": 20,
+      "supplement_physical_page": 5,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q022",
+      "editorial_number": 22,
+      "supplement_number": 21,
+      "supplement_physical_page": 5,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q023",
+      "editorial_number": 23,
+      "supplement_number": 23,
+      "supplement_physical_page": 5,
+      "differences": [
+        {
+          "field": "/options/1",
+          "prior_normalized": "この国が現在の政府を樹立したのは、20世紀初めである。",
+          "supplement_normalized": "この国が現在の政府を樹立したのは、20世紀初頭である。",
+          "adopted": false
+        }
+      ],
+      "editorial_key": 2,
+      "detached_grid_choice": 3,
+      "grid_agrees": false
+    },
+    {
+      "item_id": "vocab-q024",
+      "editorial_number": 24,
+      "supplement_number": 24,
+      "supplement_physical_page": 5,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 2,
+      "grid_agrees": false
+    },
+    {
+      "item_id": "vocab-q025",
+      "editorial_number": 25,
+      "supplement_number": 25,
+      "supplement_physical_page": 5,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q026",
+      "editorial_number": 26,
+      "supplement_number": 27,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q027",
+      "editorial_number": 27,
+      "supplement_number": 30,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q028",
+      "editorial_number": 28,
+      "supplement_number": 26,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q029",
+      "editorial_number": 29,
+      "supplement_number": 28,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q030",
+      "editorial_number": 30,
+      "supplement_number": 29,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q031",
+      "editorial_number": 31,
+      "supplement_number": 32,
+      "supplement_physical_page": 7,
+      "differences": [
+        {
+          "field": "/stem",
+          "prior_normalized": "足を骨折して大事な試合に出られなくなってしまったとき、チームの仲間が「よく頑張ったね」と温かい言葉に涙が出る()。",
+          "supplement_normalized": "足を骨折して大事な試合に出られなくなってしまったとき、チームの仲間が「よく頑張ったね」と励ましてくれた。その温かい言葉に涙が出る()。",
+          "adopted": true
+        }
+      ],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q032",
+      "editorial_number": 32,
+      "supplement_number": 33,
+      "supplement_physical_page": 7,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q033",
+      "editorial_number": 33,
+      "supplement_number": 31,
+      "supplement_physical_page": 6,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q034",
+      "editorial_number": 34,
+      "supplement_number": 35,
+      "supplement_physical_page": 7,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q035",
+      "editorial_number": 35,
+      "supplement_number": 34,
+      "supplement_physical_page": 7,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q036",
+      "editorial_number": 36,
+      "supplement_number": 39,
+      "supplement_physical_page": 9,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q037",
+      "editorial_number": 37,
+      "supplement_number": 36,
+      "supplement_physical_page": 8,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q038",
+      "editorial_number": 38,
+      "supplement_number": 40,
+      "supplement_physical_page": 9,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 2,
+      "grid_agrees": false
+    },
+    {
+      "item_id": "vocab-q039",
+      "editorial_number": 39,
+      "supplement_number": 38,
+      "supplement_physical_page": 9,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q040",
+      "editorial_number": 40,
+      "supplement_number": 37,
+      "supplement_physical_page": 8,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q041",
+      "editorial_number": 41,
+      "supplement_number": 41,
+      "supplement_physical_page": 10,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q042",
+      "editorial_number": 42,
+      "supplement_number": 42,
+      "supplement_physical_page": 11,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q043",
+      "editorial_number": 43,
+      "supplement_number": 43,
+      "supplement_physical_page": 11,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "vocab-q044",
+      "editorial_number": 44,
+      "supplement_number": 44,
+      "supplement_physical_page": 11,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q045",
+      "editorial_number": 45,
+      "supplement_number": 46,
+      "supplement_physical_page": 13,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q046",
+      "editorial_number": 46,
+      "supplement_number": 45,
+      "supplement_physical_page": 12,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q047",
+      "editorial_number": 47,
+      "supplement_number": 48,
+      "supplement_physical_page": 15,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q048",
+      "editorial_number": 48,
+      "supplement_number": 47,
+      "supplement_physical_page": 14,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q049",
+      "editorial_number": 49,
+      "supplement_number": 55,
+      "supplement_physical_page": 19,
+      "differences": [
+        {
+          "field": "/stem",
+          "prior_normalized": "筆者が翻訳を溶剤に例えて伝えようとしていることは何か。",
+          "supplement_normalized": "筆者が翻訳を媒材に例えて伝えようとしていることは何か。",
+          "adopted": true
+        }
+      ],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q050",
+      "editorial_number": 50,
+      "supplement_number": 56,
+      "supplement_physical_page": 19,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q051",
+      "editorial_number": 51,
+      "supplement_number": 53,
+      "supplement_physical_page": 18,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q052",
+      "editorial_number": 52,
+      "supplement_number": 54,
+      "supplement_physical_page": 18,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q053",
+      "editorial_number": 53,
+      "supplement_number": 51,
+      "supplement_physical_page": 17,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q054",
+      "editorial_number": 54,
+      "supplement_number": 52,
+      "supplement_physical_page": 17,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q055",
+      "editorial_number": 55,
+      "supplement_number": 49,
+      "supplement_physical_page": 16,
+      "differences": [
+        {
+          "field": "/stem",
+          "prior_normalized": "筆者によると、今の会社を辞められないのはなぜか。",
+          "supplement_normalized": "筆者によると、今いる会社を辞められないのはなぜか。",
+          "adopted": true
+        }
+      ],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q056",
+      "editorial_number": 56,
+      "supplement_number": 50,
+      "supplement_physical_page": 16,
+      "differences": [],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q057",
+      "editorial_number": 57,
+      "supplement_number": 62,
+      "supplement_physical_page": 25,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q058",
+      "editorial_number": 58,
+      "supplement_number": 63,
+      "supplement_physical_page": 25,
+      "differences": [
+        {
+          "field": "/options/3",
+          "prior_normalized": "商品の特徴や優位性などを十分に把握せずに商品化してしまう。",
+          "supplement_normalized": "商品の特徴や優位性などを十分に把握せず商品化してしまう。",
+          "adopted": false
+        }
+      ],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q059",
+      "editorial_number": 59,
+      "supplement_number": 64,
+      "supplement_physical_page": 25,
+      "differences": [
+        {
+          "field": "/options/0",
+          "prior_normalized": "どんな手法も消費者の傾向を掴むためにとらわれず、バランス良く取り入れるべきだ。",
+          "supplement_normalized": "どんな手法も消費者の傾向を掴むためと割り切り、バランス良く取り入れるべきだ。",
+          "adopted": true
+        },
+        {
+          "field": "/options/1",
+          "prior_normalized": "消費者の傾向を掴むための調査より、ニーズを把握する調査を優先に行うべきだ。",
+          "supplement_normalized": "消費者の傾向を掴むための調査より、ニーズを把握する調査を優先的に行うべきだ。",
+          "adopted": true
+        }
+      ],
+      "editorial_key": 4,
+      "detached_grid_choice": 4,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q060",
+      "editorial_number": 60,
+      "supplement_number": 60,
+      "supplement_physical_page": 23,
+      "differences": [
+        {
+          "field": "/options/1",
+          "prior_normalized": "選手が自分の意志や考えで行動しなくなる。",
+          "supplement_normalized": "選手が自分の意志や考えを捨てて行動しなくなる。",
+          "adopted": false
+        }
+      ],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q061",
+      "editorial_number": 61,
+      "supplement_number": 61,
+      "supplement_physical_page": 23,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q062",
+      "editorial_number": 62,
+      "supplement_number": 57,
+      "supplement_physical_page": 21,
+      "differences": [],
+      "editorial_key": 1,
+      "detached_grid_choice": 1,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q063",
+      "editorial_number": 63,
+      "supplement_number": 58,
+      "supplement_physical_page": 21,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q064",
+      "editorial_number": 64,
+      "supplement_number": 59,
+      "supplement_physical_page": 21,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q065",
+      "editorial_number": 65,
+      "supplement_number": 65,
+      "supplement_physical_page": 27,
+      "differences": [],
+      "editorial_key": 3,
+      "detached_grid_choice": 3,
+      "grid_agrees": true
+    },
+    {
+      "item_id": "reading-q066",
+      "editorial_number": 66,
+      "supplement_number": 66,
+      "supplement_physical_page": 27,
+      "differences": [],
+      "editorial_key": 2,
+      "detached_grid_choice": 2,
+      "grid_agrees": true
+    }
+  ],
+  "passages": [
+    {
+      "item_id": "vocab-b001",
+      "principal_pages": [
+        10
+      ],
+      "supplement_pages": [
+        10
+      ],
+      "inline_markers": 1
+    },
+    {
+      "item_id": "reading-b001",
+      "principal_pages": [
+        12
+      ],
+      "supplement_pages": [
+        13
+      ],
+      "inline_markers": 1
+    },
+    {
+      "item_id": "reading-b002",
+      "principal_pages": [
+        12
+      ],
+      "supplement_pages": [
+        12
+      ],
+      "inline_markers": 2
+    },
+    {
+      "item_id": "reading-b003",
+      "principal_pages": [
+        13
+      ],
+      "supplement_pages": [
+        15
+      ],
+      "inline_markers": 2
+    },
+    {
+      "item_id": "reading-b004",
+      "principal_pages": [
+        13
+      ],
+      "supplement_pages": [
+        14
+      ],
+      "inline_markers": 4
+    },
+    {
+      "item_id": "reading-b005",
+      "principal_pages": [
+        14
+      ],
+      "supplement_pages": [
+        19
+      ],
+      "inline_markers": 6
+    },
+    {
+      "item_id": "reading-b006",
+      "principal_pages": [
+        15
+      ],
+      "supplement_pages": [
+        18
+      ],
+      "inline_markers": 5
+    },
+    {
+      "item_id": "reading-b007",
+      "principal_pages": [
+        16
+      ],
+      "supplement_pages": [
+        17
+      ],
+      "inline_markers": 5
+    },
+    {
+      "item_id": "reading-b008",
+      "principal_pages": [
+        17
+      ],
+      "supplement_pages": [
+        16
+      ],
+      "inline_markers": 4
+    },
+    {
+      "item_id": "reading-b009",
+      "principal_pages": [
+        18
+      ],
+      "supplement_pages": [
+        24,
+        25
+      ],
+      "inline_markers": 6
+    },
+    {
+      "item_id": "reading-b010",
+      "principal_pages": [
+        20
+      ],
+      "supplement_pages": [
+        22
+      ],
+      "inline_markers": 0
+    },
+    {
+      "item_id": "reading-b011",
+      "principal_pages": [
+        20
+      ],
+      "supplement_pages": [
+        22
+      ],
+      "inline_markers": 4
+    },
+    {
+      "item_id": "reading-b012",
+      "principal_pages": [
+        22
+      ],
+      "supplement_pages": [
+        20
+      ],
+      "inline_markers": 4
+    },
+    {
+      "item_id": "reading-b013",
+      "principal_pages": [
+        25
+      ],
+      "supplement_pages": [
+        26
+      ],
+      "inline_markers": 0
+    }
+  ],
+  "unscored_example": {
+    "item_id": "vocab-b002",
+    "supplement_physical_page": 8,
+    "section": "vocab-s06",
+    "order": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "choice": 2
+  },
+  "grid_check": {
+    "source": {
+      "path": "src/2026_12/facebook download/N1/1_answers.jpg",
+      "sha256": "a54c07d02a62d163679f2d48093668620c2e3690ada62c4ea6f632089f0ca3e7",
+      "bytes": 80433,
+      "manual_number": 1,
+      "dimensions_px": [
+        1103,
+        1426
+      ],
+      "role": "Detached answer grid, Digital Era Education; written and listening sections.",
+      "locator": "1_answers.jpg, 問題1–13 above 聴解",
+      "alignment": "Unattached grid. Comparing its ordinals after matching stems and options to the supplemental order yields 63 of 66. Treat the association as a hypothesis only."
+    },
+    "direct_position_matches": 12,
+    "supplement_position_matches": 63,
+    "conflicting_editorial_questions": [
+      23,
+      24,
+      38
+    ],
+    "limitation": "Mapping is a hypothesis. Shared preparation and differences in local choice order remain possible. No answer was copied from the grid."
+  },
+  "declined": [
+    "Q23 option 2 retains 20世紀初め. Q58 option 4 retains 把握せずに. Neither rival demonstrates a defect.",
+    "Q47 retains 何の from pre-exam evidence. Q48 retains 斜に構えて and 何でもかんでも despite defects in the supplementary opening and gloss.",
+    "Q51 retains 高温で摘まれると. Both retypes agree on the verb despite the odd cold-chain context.",
+    "Q53–54 preserves the opening 同一性. Q55–56 preserves 勇気. The new retype does not establish all nearby differences.",
+    "Q57–59 keeps the three prior author-supported survey decisions provisionally. Q60 option 2 keeps で despite repeated 捨てて.",
+    "No section, scored item, choice, STAR answer or grade was reordered. No direction was inferred from the horizontal retypes alone."
+  ]
+}

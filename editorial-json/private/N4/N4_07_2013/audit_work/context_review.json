@@ -1,0 +1,46 @@
+[
+  {
+    "id": "vocab-b056",
+    "source_coverage": "Principal0p7;compact5p6;structured cloze",
+    "review": "Five paragraphs, all five slots and choices, title and newly recovered author/introduction/frame reviewed. Final25 is a supported repair of principal22; comma after23 is a public rival. Enlarged24 clearly has a comma in both layouts; no false defect recorded.",
+    "public_cases": [
+      "N4_07_2013-vocab-b056-content"
+    ]
+  },
+  {
+    "id": "reading-b001",
+    "source_coverage": "Principal0p8;compact5p7",
+    "review": "Complete stamp paragraph and label1. Relation between letter contents and stamp imagery preserved; no lost citation or note.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b003",
+    "source_coverage": "Principal0p8;compact5p7",
+    "review": "Full memo and label2, introductory envelope context, salutation, greeting, delivery/payment instructions and closing preserved. Recover frame and sender母. Pizza7, mother8, funds in envelope.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b005",
+    "source_coverage": "Principal0p8;compact5p7",
+    "review": "Both survey paragraphs and label3 complete:85 students, ranked reasons and least-common five people. No chart is required by the text.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b007",
+    "source_coverage": "Principal0p8;compact5p7",
+    "review": "Label4, external email introduction, salutation, four body paragraphs, frame and sender石田. TripSeptember3–15; essay sentAugust, checked before departure, corrections by return, newspaper aroundSeptember20.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b009",
+    "source_coverage": "Principal0p9;compact5pp7–8",
+    "review": "Four birthday paragraphs, age10, sister dialogue, book/flower shop visits, handkerchief with flower motif, relief reference, mother/sister quotations and final reflection preserved. Enlarged principal confirms target安心しました excludes。; no departure.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b014",
+    "source_coverage": "Principal0p10;compact5p9;complete image17",
+    "review": "Complete native A/B notice and tables. A seven weekday rows with three time intervals and all empty cells; B two seven-day schedules with all work/travel/empty cells. Free Japanese consultation, four subject areas, complete address, exit/walking time, phone and email verified.",
+    "public_cases": []
+  }
+]

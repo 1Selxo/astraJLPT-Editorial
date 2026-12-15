@@ -1,0 +1,734 @@
+[
+  {
+    "item_id": "vocab-s01",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q001",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q002",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-001"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q003",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q004",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q005",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q006",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s02",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q007",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q008",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-002"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q009",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q010",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-003",
+      "N1_07_2011-PD-004",
+      "N1_07_2011-PD-005",
+      "N1_07_2011-PD-006"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q011",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q012",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q013",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s03",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q014",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q015",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q016",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q017",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q018",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-007"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q019",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-008"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s04",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q020",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-029"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q021",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q022",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q023",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q024",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q025",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-009",
+      "N1_07_2011-PD-010"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s05",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q026",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q027",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-011"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q028",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-012"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q029",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q030",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q031",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q032",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q033",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q034",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-013"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q035",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-014"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s06",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-b002",
+    "kind": "example",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-028"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q036",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q037",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q038",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q039",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-018"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q040",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-019"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-s07",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-b001",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-020"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q041",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q042",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q043",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q044",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "vocab-q045",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s01",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b001",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-030"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q001",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b002",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-021",
+      "N1_07_2011-PD-031"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q002",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b003",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q003",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b004",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q004",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s02",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b005",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-022"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q005",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q006",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q007",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b006",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-023"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q008",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q009",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q010",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b007",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-024"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q011",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-015"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q012",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q013",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-016"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s03",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b008",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-025"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q014",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q015",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q016",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q017",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-017"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s04",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b009",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-026",
+      "N1_07_2011-PD-032"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q018",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q019",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s05",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b010",
+    "kind": "passage",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-027"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q020",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q021",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q022",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q023",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-s06",
+    "kind": "section",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-b011",
+    "kind": "table",
+    "reviewed": true,
+    "difference_ids": [
+      "N1_07_2011-PD-033"
+    ],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q024",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  },
+  {
+    "item_id": "reading-q025",
+    "kind": "question",
+    "reviewed": true,
+    "difference_ids": [],
+    "exclusions": "Harmless spacing/reflow/box or number-marker shape; historical metadata; separately supplied key; optional explanations"
+  }
+]

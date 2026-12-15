@@ -9,6 +9,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 from public_paths import html_path
+from review_json import json_text
 
 SITE = Path(__file__).resolve().parents[2] / 'astraJLPT'
 ILLUSTRATIONS = SITE / 'assets/illustrations'
@@ -47,10 +48,31 @@ def comparison(before,after):
         return out+('…' if end<len(text) else '')
     return excerpt(True),excerpt(False)
 
+def evidence_label(e,source_links):
+    """A citation does not inherit the principal of the surrounding case."""
+    label=esc(e.get('source_label','Source'))
+    url=e.get('url')
+    if url and url.startswith(('https://','http://')):
+        return f'<a href="{esc(url)}" target="_blank" rel="noopener">{label}</a>'
+    pages=e.get('physical_pages',[])
+    if e.get('sha256'):
+        selected=source_links.get(e['sha256'])
+    else:
+        selected=source_links.get(e.get('witness_id')) or source_links.get(e.get('path'))
+    if selected and e.get('availability')!='reference_only':
+        href=selected+('#page='+str(pages[0]) if pages else '')
+        return f'<a href="{esc(href)}" target="_blank" rel="noopener">{label}</a>'
+    if pages:
+        label+=' · physical '+('page ' if len(pages)==1 else 'pages ')+esc(', '.join(map(str,pages)))
+    return label
+
 def registers(m,registers,principal,decorate,source_links=None):
-    source_links=source_links or {}
-    english = json.loads((SITE / 'locale/en.json').read_bytes())
-    coverage_note = english.get('review.paperNote.' + m['unit'])
+    # Keep digest lookups private to citations. The page lists public source roles.
+    source_links=dict(source_links or {})
+    for asset in m.get('web_principal_assets',[]):
+        source_links[asset['sha256']]=source_links[asset['role']]
+    english_only = json.loads((SITE / 'locale/internal/english-only.json').read_bytes())
+    coverage_note = english_only.get('review.paperNote.' + m['unit'])
     by_item=defaultdict(list);mapping={};order=[];allitems={}
     for section in m['document']['sections']:
         order.append(section['id']);allitems[section['id']]=section
@@ -75,19 +97,10 @@ def registers(m,registers,principal,decorate,source_links=None):
             link=selected+('#page='+str(pages[0]) if pages else '')
             evidence=''
             for e in row.get('evidence',[]):
-                url=e.get('url');page=e.get('physical_pages',[])
-                selected=source_links.get(e.get('witness_id'),source_links.get(e.get('path'),principal))
-                label=esc(e.get('source_label','Source'))
-                if url and url.startswith(('https://','http://')):
-                    label=f'<a href="{esc(url)}" target="_blank" rel="noopener">{label}</a>'
-                elif e.get('availability')!='reference_only':
-                    href=selected+('#page='+str(page[0]) if page else '')
-                    label=f'<a href="{esc(href)}" target="_blank" rel="noopener">{label}</a>'
-                elif page:
-                    label+=' · physical '+('page ' if len(page)==1 else 'pages ')+esc(', '.join(map(str,page)))
+                label=evidence_label(e,source_links)
                 evidence+=f'<li>{label} · {esc(e.get("locator",""))}<p>{evidence_text(e.get("reading",""))}</p></li>'
             uncertainty=f'<p class="remaining"><strong>Remaining uncertainty</strong><br>{esc(row["remaining_uncertainty"])}</p>' if row.get('remaining_uncertainty') else ''
-            blocks.append(f'<div class="review-record" id="{esc(rid)}"><div class="review-label">{status_label} · {esc(row.get("field",""))} · {esc(row.get("comparison_confidence",row.get("confidence","")))}</div><div class="comparison"><div><h4>{old_label}</h4><pre>{left}</pre></div><div><h4>Editorial</h4><pre>{right}</pre></div></div><p>{esc(row.get("rationale",""))}</p>{uncertainty}<a href="{esc(link)}" target="_blank" rel="noopener">Source ↗</a> <span class="control-help">{esc(where)}</span>'+('<ul class="evidence-list">'+evidence+'</ul>' if evidence else '')+f'<details><summary>Full published record · {esc(rid)}</summary><pre>{evidence_text(json.dumps(row,ensure_ascii=False,indent=2))}</pre></details></div>')
+            blocks.append(f'<div class="review-record" id="{esc(rid)}"><div class="review-label">{status_label} · {esc(row.get("field",""))} · {esc(row.get("comparison_confidence",row.get("confidence","")))}</div><div class="comparison"><div><h4>{old_label}</h4><pre>{left}</pre></div><div><h4>Editorial</h4><pre>{right}</pre></div></div><p>{esc(row.get("rationale",""))}</p>{uncertainty}<a href="{esc(link)}" target="_blank" rel="noopener">Source ↗</a> <span class="control-help">{esc(where)}</span>'+('<ul class="evidence-list">'+evidence+'</ul>' if evidence else '')+f'<details><summary>Full published record · {esc(rid)}</summary><pre>{link_evidence_images(json_text(row))}</pre></details></div>')
         item=allitems.get(target);preview=''
         if target is None and coverage_note:
             preview = f'<p class="coverage-notice">{esc(coverage_note)}</p>'

@@ -1,0 +1,81 @@
+{
+  "scored": [
+    {
+      "item_id": "vocab-q036",
+      "sequence": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "star_position": 3,
+      "key": 4,
+      "assembled_fragments": "主人公をその確かな表現力で見事な",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q037",
+      "sequence": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "star_position": 3,
+      "key": 1,
+      "assembled_fragments": "なくして会社の成長など望みようも",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q038",
+      "sequence": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "star_position": 3,
+      "key": 2,
+      "assembled_fragments": "からといってより丈夫になるかというとそういう",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q039",
+      "sequence": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "をもって解散するバンド「Z」が6枚目にして最後",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q040",
+      "sequence": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "star_position": 3,
+      "key": 2,
+      "assembled_fragments": "するのではないかと見られていたX社が来週にも情報を公開すると",
+      "explanation_exact": true
+    }
+  ],
+  "example": {
+    "sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "key": 2,
+    "answer_sheet_mark": 2,
+    "all_method_steps_recovered": true,
+    "source9_wrong_assembly_labels_rejected": true
+  }
+}

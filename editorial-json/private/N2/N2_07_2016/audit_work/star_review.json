@@ -1,0 +1,77 @@
+[
+  {
+    "question": 45,
+    "option_order": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "star_position": 2,
+    "key": 1,
+    "assembled": "どんなに恵まれた 環境にいたか と感じさせられる 毎日だった",
+    "explanation_reviewed": {
+      "html": "Tham khảo: どんなに恵まれた <u>環境にいたか</u> と感じさせられる毎日だった"
+    }
+  },
+  {
+    "question": 46,
+    "option_order": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "star_position": 2,
+    "key": 4,
+    "assembled": "ことは まず ない という",
+    "explanation_reviewed": {
+      "html": "Tham khảo: ことは <u>まず</u> ないという"
+    }
+  },
+  {
+    "question": 47,
+    "option_order": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled": "仕事から帰る時間でも 開いていて 買い物するついでに 預けた服を取りに行けるのが",
+    "explanation_reviewed": {
+      "html": "Tham khảo: 仕事から帰る時間でも 開いていて <u>買い物するついでに</u> 預けた服を取りに行けるのが"
+    }
+  },
+  {
+    "question": 48,
+    "option_order": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled": "飲まないと 得られるはずの 効果が 得られないだけでなく",
+    "explanation_reviewed": {
+      "html": "Tham khảo: 飲まないと、得られるはずの <u>効果が</u> 得られないだけでなく、"
+    }
+  },
+  {
+    "question": 49,
+    "option_order": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled": "今回あまり並ばないで済んだのは 何時ごろがすいているか 事前に確認してから 行ったから",
+    "explanation_reviewed": {
+      "html": "Tham khảo: 今回あまり並ばないで済んだのは何時ごろがすいているか <u>事前に確認してから</u>行ったから"
+    }
+  }
+]

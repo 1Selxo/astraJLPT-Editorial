@@ -35,6 +35,17 @@ class ScopedRebuild(unittest.TestCase):
             for invalid in (literal[:-16],literal+'%bad',literal+'A'):
                 self.assertEqual(link_evidence_images(invalid,directory),invalid)
 
+    def test_citations_require_matching_evidence(self):
+        from review_ui import evidence_label
+        links={'default':'principal.pdf','print':'principal.pdf','good':'reading.pdf'}
+        item={'source_label':'A & B','physical_pages':[26],'witness_id':'print','sha256':'other'}
+        self.assertEqual(evidence_label(item,links),'A &amp; B · physical page 26')
+        self.assertEqual(evidence_label({'source_label':'Report'},links),'Report')
+        item['sha256']='good'
+        self.assertIn('href="reading.pdf#page=26"',evidence_label(item,links))
+        item['availability']='reference_only'
+        self.assertEqual(evidence_label(item,links),'A &amp; B · physical page 26')
+
     def test_review_evidence_keeps_its_own_labels_and_links(self):
         from review_ui import registers
         row={'case_id':'test','status':'unresolved','rationale':'Conflicting witnesses','field':'stem',
@@ -49,6 +60,8 @@ class ScopedRebuild(unittest.TestCase):
         self.assertEqual([(a.text,a['href']) for a in record.select('.evidence-list a')],
                          [('Print','print.pdf#page=3'),('Archive','https://example.org/archive')])
         self.assertIn('Index · physical pages 2, 4',evidence[1].get_text())
+        self.assertIn('<pre>{\n  "case_id": "test",', markup)
+        self.assertEqual(json.loads(record.select_one('details pre').get_text()), row)
 
     def test_build_reports_paper_and_question_for_invalid_editorial_key(self):
         unit = 'N5_sample_2009'

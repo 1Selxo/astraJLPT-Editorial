@@ -1,0 +1,902 @@
+[
+  {
+    "number": 1,
+    "item_id": "vocab-q001",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "相互 readsそうご; the alternatives alter the consonant or add an unwritten long vowel.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 2,
+    "item_id": "vocab-q002",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "辛くて describes the food as too spicy,からくて; the other tastes/odour readings belong to different words.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 3,
+    "item_id": "vocab-q003",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "景色 readsけしき, not a productive on-reading combination.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 4,
+    "item_id": "vocab-q004",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "備えて readsそなえて in preparing against an eventuality; other verbs represent different actions.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 5,
+    "item_id": "vocab-q005",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "防災 readsぼうさい; 災 isさい and防 has voicedぼう.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 6,
+    "item_id": "vocab-q006",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "礼儀 is the established spelling ofれいぎ;札/義 substitutions are deliberate wrong characters.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 7,
+    "item_id": "vocab-q007",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "出世 names advancement to company president; the other compounds are not this word.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 8,
+    "item_id": "vocab-q008",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "伝統 is inherited tradition of flavour; transmission/instruction compounds do not express the same noun.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 9,
+    "item_id": "vocab-q009",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "焦らなくても spells the verbあせる; the other kanji substitutions are deliberate distractors.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 10,
+    "item_id": "vocab-q010",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "暮らして is living alone;幕/募/墓 substitutions are deliberately wrong.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 11,
+    "item_id": "vocab-q011",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "諸問題 means various problems; 複/雑/類 do not form this expression.講演/講義 is a documented secondary-source variant.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 12,
+    "item_id": "vocab-q012",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "商店街 is the shopping district; retained域 and principal城 are both wrong option2 variants, not the correct街.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 13,
+    "item_id": "vocab-q013",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "高収入 expresses high income;上/良/優 do not form the intended compound.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 14,
+    "item_id": "vocab-q014",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "副社長 is the vice-president; the other role prefixes fail this established title.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 15,
+    "item_id": "vocab-q015",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "集中力 names ability to concentrate; the other suffixes do not complete this word.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 16,
+    "item_id": "vocab-q016",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "のんびり describes relaxing at home; slow movement,spinning and deep sleep do not fit watching television.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 17,
+    "item_id": "vocab-q017",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "マイペース advises running at one’s own pace; the other loanwords do not complete the advice.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 18,
+    "item_id": "vocab-q018",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "評判だ reports the shop’s reputation; evaluation,diagnosis and decision are not the reported public reputation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 19,
+    "item_id": "vocab-q019",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "話が尽きない means the conversation never runs out. All four choices’ selective readings restored; the other predicates are not the intended collocation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 20,
+    "item_id": "vocab-q020",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "成果を発揮できれば expresses putting practice results into effect; occurrence,publication and invention do not fit. All four native readings restored.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 21,
+    "item_id": "vocab-q021",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "あいまい explains why the expression is hard to understand.質素/素質 remains a wrong-choice source conflict; neither competes with key3.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 22,
+    "item_id": "vocab-q022",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "有効です means the ticket remains valid until tomorrow; benefit,right and efficacy nouns do not express ticket validity.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 23,
+    "item_id": "vocab-q023",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "とりあえず is closest to一応 in the preliminary telephone report; mere time,urgency or directness does not capture it.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 24,
+    "item_id": "vocab-q024",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "安くゆずる means sell/transfer cheaply,closest to売って; lending,holding and repairing are different acts.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 25,
+    "item_id": "vocab-q025",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "雑談 is casualおしゃべり, not greeting,formal explanation or report.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 26,
+    "item_id": "vocab-q026",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "かしこい means頭がいい; speed,rarity and quietness are different traits.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 27,
+    "item_id": "vocab-q027",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "大げさだ meansオーバーだ. The full target underline includesだ; the first wrong option’s ending varies independently.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 28,
+    "item_id": "vocab-q028",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "取材 fits gathering/reporting on an athlete’s practice; asking a friend,checking opening hours and obtaining a map are not journalistic coverage.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 29,
+    "item_id": "vocab-q029",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "きっかけ is the trigger of a new course of study, here a friend’s praise; seasonal transition,reason for objection and next opportunity require other words.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 30,
+    "item_id": "vocab-q030",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "深刻 naturally modifies a serious悩み; intense affection,spending time and studying hard require different expressions.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 31,
+    "item_id": "vocab-q031",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "続出 describes many heat-related illness cases occurring successively; passengers exiting,recurring weather and a returning cold are unsuitable uses.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 32,
+    "item_id": "vocab-q032",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "外見 is a person’s outward appearance. The window exterior,moon surface and an angry expression require different nouns; sourceまど/current窓 is only orthographic.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 33,
+    "item_id": "vocab-q033",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "予算に応じて means adapting the courses to the budget; comparison,priority and direction do not express accommodation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 34,
+    "item_id": "vocab-q034",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "来るとちゅうで locates noticing the missing wallet while coming to school;ついで,なか andうち give the wrong construction/meaning.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 35,
+    "item_id": "vocab-q035",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "2時間にわたり expresses the span of the stoppage; rate,parallel change and accompanying events do not fit.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 36,
+    "item_id": "vocab-q036",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "なにも…なくてもいい expresses that such harsh criticism is unnecessary; other case particles fail this idiom.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 37,
+    "item_id": "vocab-q037",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "高まる一方だ expresses continued increase in expectations; centre,circumstances and cause do not complete it.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 38,
+    "item_id": "vocab-q038",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "理解しがたい means difficult to understand; excessive understanding,risk and tendency do not fit criticism of the tax rise.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 39,
+    "item_id": "vocab-q039",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "やらせていただけないでしょうか politely requests permission to perform the speech oneself; the other honorific/causative combinations misassign the agent or permission recipient.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 40,
+    "item_id": "vocab-q040",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "行かされたばかり says the employee was made to travel only recently; passive honorific and unchanged-stateまま do not convey that experience.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 41,
+    "item_id": "vocab-q041",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "ようにしたところ introduces the beneficial result of adopting the habit. The competing constructions add an inappropriate locativeに or change attainment/agency;遠く/遠方 remains public.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 42,
+    "item_id": "vocab-q042",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "にすぎないとはいえ concedes that only a small part is known while research progresses; the other expressions misstate the limitation or conditional relation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 43,
+    "item_id": "vocab-q043",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "ことにあったはずだ gives the expected meeting purpose before contrast with the actual outcome.の andため do not form the intended purpose-and-expectation statement.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 44,
+    "item_id": "vocab-q044",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "このままでいいのだろうか questions whether the current way of life is acceptable; the other condition/comparison particles fail the intended self-question.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 45,
+    "item_id": "vocab-q045",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "2-3-4-1 gives解いたところまでで; STAR third means4まで. Restore the missingた in the editorial explanation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 46,
+    "item_id": "vocab-q046",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "4-2-1-3 givesカレーライスといってもそれぞれの店によって; STAR SECOND means2といっても.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 47,
+    "item_id": "vocab-q047",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "3-4-1-2 gives人のやることに文句を言うばかりで; third STAR means1文句を言う.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 48,
+    "item_id": "vocab-q048",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "2-3-1-4 givesというような意味だったと思う; STAR SECOND means3ような. Munja/commentary use3-1-4-2 with key1 for the same fragment; do not treat their numeric key as interchangeable.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 49,
+    "item_id": "vocab-q049",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "1-3-4-2 gives実務経験者ということからすると未経験者のわたしが; third STAR means4未経験者の.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 50,
+    "item_id": "vocab-q050",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "ものです defines what the blood-type personality claim is; point,case and result do not complete this explanatory definition.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 51,
+    "item_id": "vocab-q051",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "aいるわけですから/bできるのかと疑問に思います contrasts billions of people with only four personality categories; the other pairs reverse or remove the author’s doubt.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 52,
+    "item_id": "vocab-q052",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "a血液型/b性格/c性格 tracks inherited,mostly fixed blood type versus personality that changes with maturity; other permutations break the referents.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 53,
+    "item_id": "vocab-q053",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "それが本当ならば conditionally accepts the preceding study before distinguishing belief-induced personality from blood-type causation.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 54,
+    "item_id": "vocab-q054",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "言えないのではないでしょうか concludes that four blood types cannot determine all personalities; the other endings state or imply the opposite conclusion.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 55,
+    "item_id": "reading-q001",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "The halo effect strengthens later images according to the initial impression; it does not replace the initial impression or promise changing a bad one through later interaction.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 56,
+    "item_id": "reading-q002",
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "植林神話 overvalues forests and assumes planting trees is invariably good. Ecologically selective planting is not the myth; tree absorption of scarce water supplies the contrary example. Wrong option4’s verb surface remains provisional.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 57,
+    "item_id": "reading-q003",
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "The retailers are asked to distribute questionnaires and call on purchasers to cooperate by answering them. The underlinedご協力 refers to customers answering, not retailers selling or filling forms themselves.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 58,
+    "item_id": "reading-q004",
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "Full operation of recycling will provide water at the space station. The text distinguishes recycled water from rocket-delivered supplies and describes both drinking/food and oxygen uses; key2.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 59,
+    "item_id": "reading-q005",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Praise as education intends to move the recipient in the praiser’s preferred direction. It is distinct from spontaneous enjoyment,merely increasing affection or encouraging whatever the recipient personally wants.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 60,
+    "item_id": "reading-q006",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Conversation,like driving,requires matching others’ pace; careful driving does not automatically guarantee conversational respect,skill or safety.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 61,
+    "item_id": "reading-q007",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Warm-up means first listening and preparing to join the conversation; literally warming a car or speaking while waiting does not follow the analogy.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 62,
+    "item_id": "reading-q008",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Monitor one’s speaking amount and invite quieter participants. The advice is not simply listening to quiet people’s prior speech or asking quiet people to take all initiative.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 63,
+    "item_id": "reading-q009",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "More readers are older and find small print hard to read,so newspapers enlarge it; the alternatives mistake a consequence or proposed simplification for the demographic cause.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 64,
+    "item_id": "reading-q010",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "The writer wonders whether earlier articles had not already been concise and focused. The comment concerns information selection,not merely font size or satisfying older readers.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 65,
+    "item_id": "reading-q011",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "For readers who value larger type,the dictionary’s increased size/weight is no problem. The alternatives describe smaller print,lack of glasses or reduced information; retain the correct current choice order.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 66,
+    "item_id": "reading-q012",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "The writer has no major dissatisfaction with the current job,so changing jobs is mostly imagination. Neither impossible transfer nor exceptional fulfilment nor absence of past jobs explains the statement.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 67,
+    "item_id": "reading-q013",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "自分の仕事 is a job that fits oneself best; special talent,others’ envy and childhood aspiration are specifically insufficient substitutes.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 68,
+    "item_id": "reading-q014",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "With freedom of occupational choice,people seek work suited to themselves. The text does not assert easier discovery,greater interest in abstract job essence or effortless job changing.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 69,
+    "item_id": "reading-q015",
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "A recommends notes because people forget and need to retain useful content; concentrating,arousing interest and catching every word are not the stated purpose.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 70,
+    "item_id": "reading-q016",
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Both A and B advise selecting what to record. The directly witnessed negativeメモしまい and idiomおるす support key1; earlier edits that reversed or replaced them are undone.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 71,
+    "item_id": "reading-q017",
+    "principal_pages": [
+      12
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Time spent gives an objective measurement of effort. Hiding effort,others’ ratings or improved time management do not state the central maxim.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 72,
+    "item_id": "reading-q018",
+    "principal_pages": [
+      12
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "People deny effort to avoid others’ negative judgments whether they succeed or fail; insufficiency of effort,subjectivity alone and a desire to appear humble are not the reason. The shorter question quote is a documented source version.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 73,
+    "item_id": "reading-q019",
+    "principal_pages": [
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Track what/how much effort is made and enjoy its process. Hiding it or displaying it to others contradicts the argument; mere subjectivity omits measurement.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 74,
+    "item_id": "reading-q020",
+    "principal_pages": [
+      14
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "The35-year-old man employed at a city supermarket is an eligible adult worker. A student from outside,an outside self-employed teacher,and municipal staff each fail an explicit condition.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  },
+  {
+    "number": 75,
+    "item_id": "reading-q021",
+    "principal_pages": [
+      14
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Website maintenance prevents applications2:00–5:00. Oversubscription is decided by lottery,Wednesday counter service is excluded,and one postcard accepts only one applicant.",
+    "basis": "Full compact written2–14/key17; full alternate written2–12 upper; native Word written derived1–19 and key1–2 upper; all structured questions/choices; full six-page written commentary17. Related families are not independent provenance votes."
+  }
+]

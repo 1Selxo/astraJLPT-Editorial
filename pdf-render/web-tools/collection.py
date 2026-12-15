@@ -4,7 +4,6 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from public_paths import RENAMED, approved_transition, publication as workbook_publication
 
 PATH = Path(__file__).resolve().parents[1] / 'web-src/collection.json'
 MODERN = 'modern-2010'
@@ -23,8 +22,16 @@ def sample_unit(unit):
 def load():
     from release_contract import contract
     config=json.loads(PATH.read_text('utf-8'))
-    included={row['unit'] for row in config['units'] if row['status']=='included'}
-    if included!=set(contract()['owners']):raise ValueError('Collection differs from accepted written roster')
+    owners=contract()['owners']
+    included=[row for row in config['units'] if row['status']=='included']
+    if len(included)!=len(owners) or {row['unit'] for row in included}!=set(owners):
+        raise ValueError('Collection differs from accepted written roster')
+    for row in included:
+        public=owners[row['unit']]['public_output']
+        if row['release_pdf']!=public['complete_path'] or row['edition']!=public['internal_render_edition']:
+            raise ValueError('Stale collection PDF: '+row['unit'])
+        if public['class']=='workbook' and row['content_kind']!=public['publication']['kind']:
+            raise ValueError('Changed catalog publication kind: '+row['unit'])
     return config
 
 

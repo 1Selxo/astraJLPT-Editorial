@@ -23,11 +23,27 @@ def semantic_questions(m):
 
 
 def authored_answer_tokens(m):
-    """Bind first-release progress to the authored item, independent of display rubi."""
+    """Bind progress to authored questions and explicitly reviewed prior versions."""
     from model import digest
-    return [{'id':q['id'],'key':q['key'],'binding':digest({k:q[k] for k in ('id','stem','options','key')})}
-            for s in m['canonical_editorial']['sections']
-            for q in physical_items(s,m['tasks'][s['id']]) if 'stem' in q]
+    from release_contract import owner
+    prior = dict(owner(m['unit']).get('previous_answer_tokens', {}))
+    tokens = []
+    for section in m['canonical_editorial']['sections']:
+        for q in physical_items(section, m['tasks'][section['id']]):
+            if 'stem' not in q:
+                continue
+            binding = digest({k:q[k] for k in ('id','stem','options','key')})
+            token = {'id':q['id'], 'key':q['key'], 'binding':binding}
+            if q['id'] in prior:
+                previous = prior.pop(q['id'])
+                if (previous['key'] != q['key'] or previous['binding'] == binding
+                        or not re.fullmatch('[0-9a-f]{64}', previous['binding'])):
+                    raise ValueError('Invalid prior answer binding for '+q['id'])
+                token['previous'] = previous
+            tokens.append(token)
+    if prior:
+        raise ValueError('Prior answer bindings refer to missing questions')
+    return tokens
 
 
 def preserve_answer_bindings(m, questions):

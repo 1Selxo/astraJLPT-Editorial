@@ -1,0 +1,759 @@
+{
+  "format": "handoff17_working_grammar_review_v1",
+  "unit": "N1_07_2009",
+  "status": "final_literal_review_complete",
+  "headings": [
+    "問題Ⅳ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅴ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅵ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。"
+  ],
+  "questions": [
+    {
+      "id": "reading-q025",
+      "number": 25,
+      "stem": "一度使用した商品は、理由のいかん＿＿＿＿、返品、交換には一切応じることができません。",
+      "options": [
+        "によっては",
+        "にかかわらず",
+        "をよそに",
+        "をものともせず"
+      ],
+      "key": 2,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 546,
+      "independent_key_reason": "理由のいかんにかかわらず means regardless of the reason, consistent with no returns. DOCkey1 would limit the rule by reason.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q026",
+      "number": 26,
+      "stem": "彼は歌手としての活動の＿＿＿＿、小説家としても活躍している。",
+      "options": [
+        "かたわら",
+        "うちに",
+        "ところ",
+        "そばで"
+      ],
+      "key": 1,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 548,
+      "independent_key_reason": "活動のかたわら describes a second simultaneous occupation.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q027",
+      "number": 27,
+      "stem": "「努力＿＿＿＿成功はない」という言葉は、祖父の口癖だ。",
+      "options": [
+        "にとどまらず",
+        "に限らず",
+        "なくして",
+        "をもって"
+      ],
+      "key": 3,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 550,
+      "independent_key_reason": "努力なくして成功はない means no success without effort.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q028",
+      "number": 28,
+      "stem": "たとえ不合格＿＿＿＿、君の今までの努力は無駄ではないよ。",
+      "options": [
+        "だとしても",
+        "だったら",
+        "でないことには",
+        "であるなら"
+      ],
+      "key": 1,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 552,
+      "independent_key_reason": "たとえ不合格だとしても is a concessive hypothetical.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q029",
+      "number": 29,
+      "stem": "Eメールを使うように＿＿＿＿、ほとんど手紙を書かなくなった。",
+      "options": [
+        "なろうとも",
+        "なるともなれば",
+        "なったことだから",
+        "なってからというもの"
+      ],
+      "key": 4,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 554,
+      "independent_key_reason": "なってからというもの expresses the continued change since adopting email.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q030",
+      "number": 30,
+      "stem": "子どもでは＿＿＿＿、もう少し冷静に話し合うべきだ。",
+      "options": [
+        "あるものを",
+        "あるまいし",
+        "ありながらも",
+        "ありがちで"
+      ],
+      "key": 2,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 556,
+      "independent_key_reason": "子どもではあるまいし rebukes childish conduct.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q031",
+      "number": 31,
+      "stem": "この家具は、複雑的なデザインが華やかな色彩＿＿＿＿素晴らしい製品となっている。",
+      "options": [
+        "とあいまって",
+        "ともなると",
+        "にして",
+        "にそくして"
+      ],
+      "key": 1,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 558,
+      "independent_key_reason": "とあいまって combines design and color. The source adjective複雑的な is a separate wording concern.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q032",
+      "number": 32,
+      "stem": "連休と＿＿＿＿、遊園地は相当な混雑だったようだ。",
+      "options": [
+        "いっては",
+        "すると",
+        "して",
+        "あって"
+      ],
+      "key": 4,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 560,
+      "independent_key_reason": "連休とあって explains the exceptional crowd; DOCkey2すると fails this construction.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q033",
+      "number": 33,
+      "stem": "今日は暑くなるかと＿＿＿＿、むしろ寒いぐらいだった。",
+      "options": [
+        "思うからには",
+        "思ったことに",
+        "思いつつ",
+        "思いきや"
+      ],
+      "key": 4,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 562,
+      "independent_key_reason": "思いきや marks the unexpected cold instead of heat.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q034",
+      "number": 34,
+      "stem": "腰を痛めてしまい、歩くこと＿＿＿＿立つことも難しい。",
+      "options": [
+        "ばかりに",
+        "をおいて",
+        "はおろか",
+        "につけ"
+      ],
+      "key": 3,
+      "physical_pages": [
+        68
+      ],
+      "native_doc_paragraph": 564,
+      "independent_key_reason": "歩くことはおろか立つことも expresses that even standing is difficult.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q035",
+      "number": 35,
+      "stem": "私は語学の才能がないようで、新しい言葉を習う＿＿＿＿忘れてしまう。",
+      "options": [
+        "あとで",
+        "そばから",
+        "が最後",
+        "と見るや"
+      ],
+      "key": 2,
+      "physical_pages": [
+        68,
+        69
+      ],
+      "native_doc_paragraph": 566,
+      "independent_key_reason": "習うそばから means forgetting immediately upon learning.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q036",
+      "number": 36,
+      "stem": "ここまで業績が悪化するに＿＿＿＿、工場の閉鎖もやむを得ないと判断した。",
+      "options": [
+        "てらしては",
+        "かこつけては",
+        "むけては",
+        "至っては"
+      ],
+      "key": 4,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 568,
+      "independent_key_reason": "悪化するに至っては marks the extreme reached situation requiring closure.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q037",
+      "number": 37,
+      "stem": "今回のイベントは、前回＿＿＿＿好評だった。",
+      "options": [
+        "ならまだしも",
+        "ともなく",
+        "にもまして",
+        "ばかりか"
+      ],
+      "key": 3,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 570,
+      "independent_key_reason": "前回にもまして compares greater popularity.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q038",
+      "number": 38,
+      "stem": "きのうの演奏は、最高の出来とは＿＿＿＿、かなり良かったと思う。",
+      "options": [
+        "いいながら",
+        "いうにおよばず",
+        "いえないほど",
+        "いえないまでも"
+      ],
+      "key": 4,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 572,
+      "independent_key_reason": "最高の出来とはいえないまでも is a concessive lower evaluation.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q039",
+      "number": 39,
+      "stem": "自分は関係ないと＿＿＿＿ばかりの夫の言動に腹が立った。",
+      "options": [
+        "いわん",
+        "いわず",
+        "いいたい",
+        "いおう"
+      ],
+      "key": 1,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 574,
+      "independent_key_reason": "関係ないといわんばかり describes his suggestive attitude.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q040",
+      "number": 40,
+      "stem": "エネルギーの問題がこれほど深刻になった＿＿＿＿、世界各国が協力して、ただちに対策を立てるべきだ。",
+      "options": [
+        "からして",
+        "だけあって",
+        "以上",
+        "一方"
+      ],
+      "key": 3,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 576,
+      "independent_key_reason": "深刻になった以上 establishes the premise requiring action.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q041",
+      "number": 41,
+      "stem": "近頃は、レストランなどで騒ぐ子どもを＿＿＿＿ものなら、逆にこちらがその親に文句を言われてしまう。",
+      "options": [
+        "しかった",
+        "しかる",
+        "しかろう",
+        "しからん"
+      ],
+      "key": 3,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 578,
+      "independent_key_reason": "しかろうものなら uses the volitional form for a hypothetical adverse consequence.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q042",
+      "number": 42,
+      "stem": "その新たな雇用対策が有効で＿＿＿＿、結果が出るのはまだ先のことだ。",
+      "options": [
+        "あるかいなか",
+        "あるからには",
+        "あってにしては",
+        "あってはじめて"
+      ],
+      "key": 1,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 580,
+      "independent_key_reason": "有効であるかいなか leaves effectiveness undetermined.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q043",
+      "number": 43,
+      "stem": "山口さんは悩んだ＿＿＿＿、家族と離れて単身赴任することにしたそうだ。",
+      "options": [
+        "てまえ",
+        "あげく",
+        "こととて",
+        "とおりに"
+      ],
+      "key": 2,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 582,
+      "independent_key_reason": "悩んだあげく marks the decision reached after difficulty.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q044",
+      "number": 44,
+      "stem": "社長一人が必死に＿＿＿＿、この会社が大きく変わるとは思えない。",
+      "options": [
+        "なったもので",
+        "なったところで",
+        "なるところで",
+        "なるもので"
+      ],
+      "key": 2,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 584,
+      "independent_key_reason": "必死になったところで introduces an insufficient condition.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q045",
+      "number": 45,
+      "stem": "環境問題への関心が高くなり、車ではなく電車を利用する人が＿＿＿＿。",
+      "options": [
+        "増えかねる",
+        "増えてばかりいる",
+        "増えつつある",
+        "増えようことか"
+      ],
+      "key": 3,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 587,
+      "independent_key_reason": "増えつつある describes an ongoing trend.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q046",
+      "number": 46,
+      "stem": "鈴木さんは山田先生の遠い親戚＿＿＿＿。",
+      "options": [
+        "からあります",
+        "からなります",
+        "にたえます",
+        "にあたります"
+      ],
+      "key": 4,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 590,
+      "independent_key_reason": "親戚にあたる identifies the relationship.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q047",
+      "number": 47,
+      "stem": "風邪で喉が痛くて、声を＿＿＿＿。",
+      "options": [
+        "出そうにも出せない",
+        "出してもともとだ",
+        "出さざるをえない",
+        "出さずにはおかない"
+      ],
+      "key": 1,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 592,
+      "independent_key_reason": "出そうにも出せない means being unable despite trying.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q048",
+      "number": 48,
+      "stem": "体調はもうすっかりよくなりましたので、どうぞご心配＿＿＿＿。",
+      "options": [
+        "なし",
+        "なく",
+        "なき",
+        "なけれ"
+      ],
+      "key": 2,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 594,
+      "independent_key_reason": "ご心配なく is the conventional reassurance.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q049",
+      "number": 49,
+      "stem": {
+        "html": "妹「お兄ちゃん、部屋の電気、＿＿＿＿。」<br/>兄「あ、ごめん、ごめん。」"
+      },
+      "options": [
+        "つけるっぱなしだよ",
+        "つけたっぱなしだよ",
+        "つけてっぱなしだよ",
+        "つけっぱなしだよ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 596,
+      "independent_key_reason": "つけっぱなし uses the verb stem; the other inflections are malformed distractors.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q050",
+      "number": 50,
+      "stem": "「危険！工事中につき、＿＿＿＿。」",
+      "options": [
+        "立ち入りたまえ",
+        "立ち入るべからず",
+        "立ち入ること",
+        "立ち入らざる"
+      ],
+      "key": 2,
+      "physical_pages": [
+        69
+      ],
+      "native_doc_paragraph": 599,
+      "independent_key_reason": "立ち入るべからず is a prohibition suited to a construction sign.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q051",
+      "number": 51,
+      "stem": "今回の調査で事故の原因が明らかに＿＿＿＿。",
+      "options": [
+        "なってやまない",
+        "なってみせる",
+        "なるものと思われる",
+        "なるわけにはいかない"
+      ],
+      "key": 3,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 601,
+      "independent_key_reason": "なるものと思われる expresses an anticipated finding.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q052",
+      "number": 52,
+      "stem": "高校を卒業して以来、森さんにずっと＿＿＿＿。",
+      "options": [
+        "会えないままになっている",
+        "会えないよりしかたがない",
+        "会うばかりにしてある",
+        "会うまでもない"
+      ],
+      "key": 1,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 603,
+      "independent_key_reason": "会えないままになっている expresses the continuing lack of meetings since graduation.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q053",
+      "number": 53,
+      "stem": "親友に裏切られたんだから、彼が＿＿＿＿。",
+      "options": [
+        "落ち込んでもしれている",
+        "落ち込むにはあたらない",
+        "落ち込むのももっともだ",
+        "落ち込めばきりがない"
+      ],
+      "key": 3,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 606,
+      "independent_key_reason": "落ち込むのももっともだ recognizes understandable discouragement.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q054",
+      "number": 54,
+      "stem": "ぜひ見ようと思っていた映画だったのに、忙しくて＿＿＿＿。",
+      "options": [
+        "行きそびれた",
+        "行きかけた",
+        "行かずにはいられなかった",
+        "行かないこともなかった"
+      ],
+      "key": 1,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 609,
+      "independent_key_reason": "行きそびれた means missing the opportunity due to being busy.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q055",
+      "number": 55,
+      "stem": "若いころは一日中テニスをしても何ともなかった。それ＿＿＿＿、最近は一時間やっただけで足が動かなくなってしまう。",
+      "options": [
+        "をふまえて",
+        "をよそに",
+        "にかかわり",
+        "にひきかえ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 612,
+      "independent_key_reason": "それにひきかえ contrasts former endurance and current fatigue; the principal has only this one blank.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q056",
+      "number": 56,
+      "stem": {
+        "html": "A「レポートの締め切りが今週の木曜日に変更されたそうだよ。」<br/>B「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」"
+      },
+      "options": [
+        "とか",
+        "ときたら",
+        "だって",
+        "だこと"
+      ],
+      "key": 3,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 614,
+      "independent_key_reason": "木曜日だって repeats surprising news.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q057",
+      "number": 57,
+      "stem": "今年引き下げられた税率が、来年から上がるそうだ。短期間でこう何度も＿＿＿＿。",
+      "options": [
+        "変えられるにこしたことはない",
+        "変えられてはかなわない",
+        "変えるにも変えられない",
+        "変えるどころではない"
+      ],
+      "key": 2,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 618,
+      "independent_key_reason": "変えられてはかなわない expresses trouble caused by repeated changes.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q058",
+      "number": 58,
+      "stem": "ここに時間を止められる機械がある＿＿＿＿。あなたならそれを使って何をしますか。",
+      "options": [
+        "とします",
+        "といって差し支えありません",
+        "ものですか",
+        "ものではありません"
+      ],
+      "key": 1,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 621,
+      "independent_key_reason": "あるとします introduces the hypothetical machine.",
+      "review_status": "literal_source_and_DOC_compared"
+    },
+    {
+      "id": "reading-q059",
+      "number": 59,
+      "stem": "君が一人で責任を感じる＿＿＿＿。そんなに悩んでいたら体をこわしてしまうよ。",
+      "options": [
+        "にちがいない",
+        "わけではない",
+        "はずがない",
+        "ことはない"
+      ],
+      "key": 4,
+      "physical_pages": [
+        70
+      ],
+      "native_doc_paragraph": 623,
+      "independent_key_reason": "責任を感じることはない reassures that there is no need.",
+      "review_status": "literal_source_and_DOC_compared"
+    }
+  ],
+  "source_reconciliation": [
+    {
+      "question": 27,
+      "field": "stem",
+      "DOC": "「努力＿＿＿＿成功はない」と言う言葉は、祖父の口癖だ。",
+      "principal": "「努力＿＿＿＿成功はない」という言葉は、祖父の口癖だ。"
+    },
+    {
+      "question": 29,
+      "field": "stem",
+      "DOC": "Ｅメールを使うように＿＿＿＿、ほとんど手紙を書かなくなった。",
+      "principal": "Eメールを使うように＿＿＿＿、ほとんど手紙を書かなくなった。"
+    },
+    {
+      "question": 30,
+      "field": "stem",
+      "DOC": "子供では＿＿＿＿、もう少し冷静に話し合うべきだ。",
+      "principal": "子どもでは＿＿＿＿、もう少し冷静に話し合うべきだ。"
+    },
+    {
+      "question": 31,
+      "field": "stem",
+      "DOC": "この家具は、複雑的なデザインが華やかな色彩＿＿＿＿素晴しい製品となっている。",
+      "principal": "この家具は、複雑的なデザインが華やかな色彩＿＿＿＿素晴らしい製品となっている。"
+    },
+    {
+      "question": 36,
+      "field": "options/0",
+      "DOC": "でらしては",
+      "principal": "てらしては"
+    },
+    {
+      "question": 36,
+      "field": "options/2",
+      "DOC": "向けては",
+      "principal": "むけては"
+    },
+    {
+      "question": 41,
+      "field": "stem",
+      "DOC": "近頃は、レストランなどで騒ぐ子供を＿＿＿＿ものなら、逆にこちらがその親に文句を言われてしまう。",
+      "principal": "近頃は、レストランなどで騒ぐ子どもを＿＿＿＿ものなら、逆にこちらがその親に文句を言われてしまう。"
+    },
+    {
+      "question": 45,
+      "field": "stem",
+      "DOC": "環境問題への関心が高くなり、車ではなく電車を用する人が＿＿＿＿。",
+      "principal": "環境問題への関心が高くなり、車ではなく電車を利用する人が＿＿＿＿。"
+    },
+    {
+      "question": 45,
+      "field": "options/0",
+      "DOC": "増えるかねる",
+      "principal": "増えかねる"
+    },
+    {
+      "question": 49,
+      "field": "stem",
+      "DOC": "妹：「お兄ちゃん、部屋の電気＿＿＿＿。」\n兄：「あ、ごめん、ごめん。」",
+      "principal": "妹「お兄ちゃん、部屋の電気＿＿＿＿。」\n兄：「あ、ごめん、ごめん。」"
+    },
+    {
+      "question": 49,
+      "field": "stem",
+      "DOC": "妹「お兄ちゃん、部屋の電気＿＿＿＿。」\n兄：「あ、ごめん、ごめん。」",
+      "principal": "妹「お兄ちゃん、部屋の電気＿＿＿＿。」\n兄「あ、ごめん、ごめん。」"
+    },
+    {
+      "question": 49,
+      "field": "stem",
+      "DOC": "妹「お兄ちゃん、部屋の電気＿＿＿＿。」\n兄「あ、ごめん、ごめん。」",
+      "principal": "妹「お兄ちゃん、部屋の電気、＿＿＿＿。」\n兄「あ、ごめん、ごめん。」"
+    },
+    {
+      "question": 52,
+      "field": "stem",
+      "DOC": "高校を卒業して以来、森さんはずっと＿＿＿＿。",
+      "principal": "高校を卒業して以来、森さんにずっと＿＿＿＿。"
+    },
+    {
+      "question": 53,
+      "field": "options/2",
+      "DOC": "落ち込むのもおもっともだ",
+      "principal": "落ち込むのももっともだ"
+    },
+    {
+      "question": 55,
+      "field": "stem",
+      "DOC": "若い頃は＿＿＿＿一日中テニスをしても何ともなかった。それ＿＿＿＿、最近は一時間やっただけで足が動かなくなってしまう。",
+      "principal": "若いころは一日中テニスをしても何ともなかった。それ＿＿＿＿、最近は一時間やっただけで足が動かなくなってしまう。"
+    },
+    {
+      "question": 56,
+      "field": "stem",
+      "DOC": "Ａ：「レポートｎ締め切りが今週の木曜日に変更されたそうだよ。」\nＢ：「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」",
+      "principal": "A「レポートｎ締め切りが今週の木曜日に変更されたそうだよ。」\nＢ：「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」"
+    },
+    {
+      "question": 56,
+      "field": "stem",
+      "DOC": "A「レポートｎ締め切りが今週の木曜日に変更されたそうだよ。」\nＢ：「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」",
+      "principal": "A「レポートｎ締め切りが今週の木曜日に変更されたそうだよ。」\nB「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」"
+    },
+    {
+      "question": 56,
+      "field": "stem",
+      "DOC": "A「レポートｎ締め切りが今週の木曜日に変更されたそうだよ。」\nB「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」",
+      "principal": "A「レポートの締め切りが今週の木曜日に変更されたそうだよ。」\nB「木曜日＿＿＿＿？それじゃ、いくら頑張っても間に合わないよ。」"
+    }
+  ],
+  "ruby_count": 0,
+  "reviewed_at": "2026-10-23T03:03:43.899147+00:00"
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "item_id": "vocab-b055",
+    "type": "passage",
+    "principal_physical_pages": [
+      18
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-088"
+    ],
+    "finding": "Both composition frames,allfive boxed blanks,exact commas andselective ruby."
+  },
+  {
+    "item_id": "reading-b001",
+    "type": "passage",
+    "principal_physical_pages": [
+      20
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-089"
+    ],
+    "finding": "3か月前,DVD,friend/sister reference andselective ruby."
+  },
+  {
+    "item_id": "reading-b003",
+    "type": "passage",
+    "principal_physical_pages": [
+      21
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-090"
+    ],
+    "finding": "Present room versus desired shelf,allquantities."
+  },
+  {
+    "item_id": "reading-b005",
+    "type": "passage",
+    "principal_physical_pages": [
+      22
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-091"
+    ],
+    "finding": "5thpage copied25times;memo enclosure,right author;copies/book destinations distinct."
+  },
+  {
+    "item_id": "reading-b007",
+    "type": "passage",
+    "principal_physical_pages": [
+      24
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-092"
+    ],
+    "finding": "Allfive paragraphs restored,includingthree umbrellas,question,free use andreturntomorrow. Body underline excludes stop."
+  },
+  {
+    "item_id": "reading-b010",
+    "type": "table",
+    "principal_physical_pages": [
+      27
+    ],
+    "complete_visible_content_reviewed": true,
+    "changes": [
+      "N5_07_2010-AUD-111",
+      "N5_07_2010-AUD-112"
+    ],
+    "finding": "Every heading,hour,telephone,price,date/day/ruby andthree weeklymerchandise rows transcribed intoHTML."
+  }
+]

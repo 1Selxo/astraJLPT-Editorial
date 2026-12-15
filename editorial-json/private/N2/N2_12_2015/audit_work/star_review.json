@@ -1,0 +1,90 @@
+[
+  {
+    "item_id": "vocab-q045",
+    "source_page": 5,
+    "option_sequence": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "45. 狭い部屋でもテーブルの上に物を置かないようにする だけで 広く感じられる ようになると本に書いてあった。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q046",
+    "source_page": 5,
+    "option_sequence": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled_sentence": "46. レストランでアルバイトを始めてから今日で一年たつのに 客の注文を間違えた うえに 皿を割るというミスまでしてしまった。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q047",
+    "source_page": 5,
+    "option_sequence": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "47. 大雨の中を傘を差さずに帰ったせいか 治りかけていた 風邪が またひどくなって今朝からずっと鼻水が止まらない。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q048",
+    "source_page": 5,
+    "option_sequence": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled_sentence": "48. たんぱく質が 多く含まれる 食べ物というと 肉や魚や卵といったものが思い浮かぶと思いますが、大豆にもたくさん含まれています。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q049",
+    "source_page": 5,
+    "option_sequence": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "49. イベントの準備には最低でも 二日はかかるだろうと思われたが 多くのボランティアの方の協力で 一日で終わったのでスケジュールに余裕ができた。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-b002",
+    "source_pages": [
+      4,
+      5
+    ],
+    "option_sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "あそこでテレビを見ている人は山田さんです。",
+    "solved_row_and_marked_bubble_agree": true,
+    "source_repair": "Principal middle solved labels are transposed relative to its own options."
+  }
+]

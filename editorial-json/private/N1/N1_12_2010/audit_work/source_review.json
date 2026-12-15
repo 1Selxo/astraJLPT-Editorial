@@ -1,0 +1,191 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年12月\\2010.12.N1.docx",
+    "sha256": "064a7fdc92031e98cf97a648ffb1c56752ac62fb06ba43462e17fef5d76ddc24",
+    "initial_tier": "unranked",
+    "review": "Native Word extraction and all931paragraph inventory; no real ruby elements. Full rendered page2 and focused q25/q47/q49, letter, adventure, wood and media text. Rendered page numbers are derived, not intrinsic source pagination."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年12月\\2010年12月N1听力解析.pdf",
+    "sha256": "c861f6da0b5bc0d7a07ef3f3a5e4925e4d99b45c65dd58d099eeb438a0de3c65",
+    "initial_tier": "unranked",
+    "review": "Listening-only commentary, excluded from written audit."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年12月\\2010年12月日语n1真题+答案+听力原文解析.doc",
+    "sha256": "ea7851141b34046a98c79799bbca27d8e45c8e0bc783ee5a384604b23ea6c91e",
+    "initial_tier": "unranked",
+    "review": "Private Word conversion. Full rendered page3; focused native q25/q49, letter, adventure four notes, wood and media; shared早道 teaching lineage. No full39page visual-review claim."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年12月\\2010年12月日语一级听力原文及答案.doc",
+    "sha256": "57de76424fb813654f58270d0d3a1da3bdf345ef2a29b47b7eb7395e0f5f0465",
+    "initial_tier": "unranked",
+    "review": "Listening-only Word, excluded."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年12月\\2010年12月真题解析.doc",
+    "sha256": "5e0c7f00ab30864323a39deaefa87a46a253affecbbabdea4cb7a3af05bf86ac",
+    "initial_tier": "unranked",
+    "review": "Private Word conversion. Full rendered pages3 and6, including exact q38 sequence2-4-1-3. Focused written commentary; not an original exam."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2016.12\\N1能力考试计算方法.xlsx",
+    "sha256": "509844a08048d2cb05c14dd4645d8a885a027af4caa2cc5f4f4b0fcf640e092b",
+    "initial_tier": "unranked",
+    "review": "Shared scoring spreadsheet, no written question evidence."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\N1答题卡.pdf",
+    "sha256": "99d0ff9ea60c01b3c211c680c0c527a1604e0c91a52ece360e2873186b8dcef9",
+    "initial_tier": "unranked",
+    "review": "Blank answer sheet, no question content."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\munjaJLPT\\N1\\2010-12_N1\\2010-12_N1.json",
+    "sha256": "735a57341587c81befe9825d11fcfd79ee3649ac4136e6aa224df4e341fb9001",
+    "initial_tier": "unranked",
+    "review": "Focused raw Japanese/Chinese dataset checks q25/q49/media surname/adventure/title; no ruby. Secondary transcription, not independent of every other witness."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\N1 12-2010\\Đáp án+Script N1 12-2010.pdf",
+    "sha256": "8d197464de72adb9a5e63e136424aa4b59b7bf6a8a9d812517e702a70c7d4bc7",
+    "initial_tier": "unranked",
+    "review": "Contacts surveyed; full written commentary pages4–7. q38 explanation order, q50key4 andq57key2 conflict with syntax/discourse and better keys. Remaining pages not claimed fully inspected."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\N1 12-2010\\Đề N1 12-2010.pdf",
+    "sha256": "153398f253d02f8d34ca2550d13e63cf197c2ae0d8cc5ffcdde2730fc350ee20",
+    "initial_tier": 1,
+    "review": "All fifteen-page contacts surveyed; full written physical2–12 and written top13 read. TV example at4, printed lexical underlines, cloud target, letter, all passages and tables compared."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\listening\\N1_12_2010_listening_DEAD.html",
+    "sha256": "3e8f0e7295f591b635eb551346d45767b04cf4c754052097323d07a525fc7704",
+    "initial_tier": "unranked",
+    "review": "Archived listening page, excluded."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\reading\\N1_12_2010_reading.html",
+    "sha256": "d4b840f17cf8f1685fdfc826faf84a0e344de90cc9120d3fa1e969c4619108af",
+    "initial_tier": "unranked",
+    "review": "Archived actual reading HTML body read/focused checks; six adventure notes,ルール,最後の冒険者,らしさ,論田 andq49が. This is the immutable archive witness; no working HTML used as evidence."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\vocab\\N1_12_2010_vocab.html",
+    "sha256": "09915b3da4a7cd29c0825359e89f5dfe0eeb5d2c828df28200b9d616f58aac1c",
+    "initial_tier": "unranked",
+    "review": "Archived actual vocabulary HTML; focusedq25いた and source structure. No ruby."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.12\\2010年12月N1真题.pdf",
+    "sha256": "6e3ce0c6634f3d400697b888517bc341f5bc25c23fd001b1332f2a68edc6b0b6",
+    "initial_tier": 2,
+    "review": "Selected principal. All written physical2–14 and written key18 visually read, with enlarged letter/name/wood/adventure/notice details. Cover surveyed; listening15–17 excluded. No original custody established."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.12\\答案解析和听力原文\\2010年12月N1听力原文.pdf",
+    "sha256": "874e0f8733b383da410ad04552ae6641bcca2eee53e18969436a04e067407c5c",
+    "initial_tier": "unranked",
+    "review": "Listening transcript excluded."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.12\\答案解析和听力原文\\2010年12月N1听力译文.pdf",
+    "sha256": "2cb345e00641020a3fadf928d8abd40b895f0a6a291dbe878860774bdf2dbc9d",
+    "initial_tier": "unranked",
+    "review": "Listening translation excluded."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.12\\答案解析和听力原文\\2010年12月N1答案解析.pdf",
+    "sha256": "a4b680eca45e23ed1598fbc1cdfef094e7f8b1c10a4c1566533be382cc8952d3",
+    "initial_tier": "unranked",
+    "review": "First contact group writtenpages1–6 surveyed for commentary lineage; resembles native Word4 content. Not a full-image detailed review claim."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.12\\答案解析和听力原文\\2010年12月N1阅读译文.pdf",
+    "sha256": "49e955705a4def84c2c11fbbd28cd3d96948059c98a8c39f8ea901cec5bc7cb7",
+    "initial_tier": "unranked",
+    "review": "Chinese translation-only witness excluded as derivative after focused expanded Japanese/Chinese commentary23 checks; no claim its eleven pages were visually read."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【1】2010年12月N1 真题.pdf",
+    "sha256": "422511c6e713b7e3c65b7e42c3fd1011262627f8971c7df484bc44610de50b21",
+    "initial_tier": 2,
+    "review": "First contact group1–6 surveyed; matching compact13 page bodies with changed cover/QR. Not independent corroboration."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【1】2010年12月N1答案解析+听力原文.pdf",
+    "sha256": "b101b298425a7ad4a209b5c252d70ad574a0a1ba5b2e32685e89bdc40a84c62e",
+    "initial_tier": "unranked",
+    "review": "First contact group1–6 surveyed; same written commentary lineage as16/Word4. Listening excluded."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【2】2010年12月N1 真题.pdf",
+    "sha256": "c7ca8914cafb9af0b3695d74806e3f48e95e25a25ff646eeb2fe6e1a75ed3c36",
+    "initial_tier": 2,
+    "review": "All three contacts surveyed; full physical4,7,8 read, includingq25いた, cloud quote and adventureルート/four notes. Compact variant, no example."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【2】2010年12月N1答案解析+听力原文.pdf",
+    "sha256": "55bd577494085de351f26e1faec2dd40412f28388e72f1af948b8dc88d620b87",
+    "initial_tier": "unranked",
+    "review": "First contacts surveyed; branded near-duplicate of8 with one-page offset. Not independent."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【3】2010年12月N1 真题.pdf",
+    "sha256": "6aa01057903d38c72e6b4e9b7ad55b9323355f735daa3853e67259e821c7265c",
+    "initial_tier": 2,
+    "review": "All contacts surveyed; complete written key25 visually read; full native passage spans8–11 read and focused extraction for other disputes. Additional renders generated but not all visually inspected; no full25page review claim."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年12月\\【3】2010年12月N1答案解析+听力原文+译文.pdf",
+    "sha256": "096d1ca1ca582f4dae26624dbd1b0ea2ebe5b54dd75b3fb8041d8846f6147ef0",
+    "initial_tier": "unranked",
+    "review": "First contact group surveyed; complete native q38 explanationp10, adventure translationp14, media name/choicesp18–19 read for targeted discrimination. Translation/commentary, not exact original Japanese."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N1历年真题\\2010年\\2010年12月\\n1-2010.12真题+答案+听力原文.pdf",
+    "sha256": "ecbab147e316370aea4c6df13df70e47a7fbc233ff32137eac2d75e59a5df1ef",
+    "initial_tier": 3,
+    "review": "All contacts surveyed; matches9 body at one-page offset with overlay, plus explanation/listening. No independent copy vote."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\munjaJLPT\\N1\\2010-12_N1\\images\\2010-12_N1_s13-q01-img01.jpg",
+    "sha256": "1216d7cfd800bb4775a511e180b5a1df6195b2baa0cb70697bfdf76246290026",
+    "initial_tier": "unranked",
+    "review": "Full original scholarship-notice image visually read; all conditions verified."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\munjaJLPT\\N1\\2010-12_N1\\images\\2010-12_N1_s13-q01-img02.jpg",
+    "sha256": "7198ea79a9270af963c1156cba7930ba087329cb53ea99f7672679907482024c",
+    "initial_tier": "unranked",
+    "review": "Full applicant-table image visually read; all24data cells verified; fused/mislabelled header not adopted."
+  }
+]

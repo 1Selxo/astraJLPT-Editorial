@@ -1,0 +1,282 @@
+[
+  {
+    "index_space": "N5_07_2010",
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5听力原文.pdf",
+    "sha256": "cfcf0b6b37f13f30183fb9cddf11d481108dd99b429f2d3313660cef678b28b4",
+    "role": "excluded",
+    "inspected_scope": "Inventory only:listeningtranscriptexcluded."
+  },
+  {
+    "index_space": "N5_07_2010",
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5真题2017.7\\N5L.pdf",
+    "sha256": "a280eb9620ed5d6529ad426e5e4de8b4a6e258b69275e872fc9c4b7d92006ef4",
+    "role": "excluded",
+    "inspected_scope": "Inventory only:listeningquestionsexcluded."
+  },
+  {
+    "index_space": "N5_07_2010",
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5答案.pdf",
+    "sha256": "107272e5ade22676331dd27c61d58263a74ba2908c0227024aa552f6aa97cf33",
+    "role": "separatewrittenkey",
+    "inspected_scope": "Actualpage1andupperpage2writtenkeycells,all65 mappings;nativeextractionalso checked."
+  },
+  {
+    "index_space": "N5_07_2010",
+    "source_index": 3,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5答题卡.pdf",
+    "sha256": "ec7dc9ea218493994b8f11442bfe8ad5707fd2433d8d8178c20d0d1a694f8112",
+    "role": "excluded",
+    "inspected_scope": "Inventory only:blankanswercardsnotquestion evidence."
+  },
+  {
+    "index_space": "N5_07_2010",
+    "source_index": 4,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年\\2010年07月日语N5答案解析+听力原文.pdf",
+    "sha256": "b8e8a94c5b4bebfbd6ceb5d481e98a04867e7a1ec02f92e4525c46660748d999",
+    "role": "optionalwrittencommentary",
+    "inspected_scope": "Actualwrittencommentarypages1–14andupper15,all65comments;listeningremainder excluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2010-2011年-真题+解析+听力原文-高清打印版..pdf",
+    "sha256": "04c00b15ce4f59e7bb37bc2dc0480cabe1476813a94d1198d497b8c8cc57c232",
+    "role": "bounded_secondary_comparison",
+    "inspected_scope": "Actualcover/metadata1–2andwritten3,7,9,10;OCRnavigationof22pages. Independentlayout preservesomittedumbrella contentbutsharesalteredglyphs,missingexamples/ruby,andreadingoptionreorder."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5真题2017.7\\N5G.pdf",
+    "sha256": "16fe39e16455c658a2095bfa44313b2259c8ea273bdd9660af7f12ea49bb5332",
+    "role": "issuer_authentication",
+    "inspected_scope": "Freshissuerdownload SHA-256identical;everycorrespondingwrittenquestionpagereviewedthroughpixel-identicalmergedcopy. Cover/headermetadata separatelyinspected."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5真题2017.7\\N5R.pdf",
+    "sha256": "a4caed63529eef176e052737f2d63a9b3c05d143ac919cc9399030c41d42c795",
+    "role": "issuer_authentication",
+    "inspected_scope": "Freshissuerdownload SHA-256identical;everycorrespondingwrittenquestionpagereviewedthroughpixel-identicalmergedcopy. Cover/headermetadata separatelyinspected."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 3,
+    "path": "src\\JLPT N1-N5, Past papers\\N5\\N5-2017.7\\N5真题2017.7\\N5V.pdf",
+    "sha256": "33e5648fe40b1c3effb45205fc37f58887e991bd287b06c3c9104e1a6a1c93c4",
+    "role": "issuer_authentication",
+    "inspected_scope": "Freshissuerdownload SHA-256identical;everycorrespondingwrittenquestionpagereviewedthroughpixel-identicalmergedcopy. Cover/headermetadata separatelyinspected."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 4,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\2010-07_N5.json",
+    "sha256": "bfc7ab93721a63809d45c3b9dcd2ad08565be5c14789532262ac7275849ed0dc",
+    "role": "distinct_structured_comparison",
+    "inspected_scope": "All65questions,sixcontexts,tenheadsprogrammaticallyalignedandfullcurrentJapanese/option/explanationcontextread;rawdifferencesreviewed. Noexamples."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 5,
+    "path": "src\\Yuuki Bui\\Đề thi N4-N5 các năm Yuuki Bùi\\2010-2011年\\N5-2010-2011年.pdf",
+    "sha256": "6277e9ba5b18e43a572ec93a6b7cadced911b8744c5605ff661632a0247cf6a6",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Actualcover1andfirstwrittenpage2;identifiableretypedoverlaidfamily;notfullyreviewed."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 6,
+    "path": "src\\Yuuki Bui\\Đề thi N4-N5 các năm Yuuki Bùi\\2017年7月\\N5-2017年-7月.pdf",
+    "sha256": "00abb65816b435fd153054902c8b059ad5a842e9b15f80aed8f75443dada136b",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Actualcover1andindexedidentity-correctionmetadata only;laterJuly2017overlaynotneeded;noothercompletedunitreopened."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 7,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N5\\reading\\N5_01_1_reading.html",
+    "sha256": "82eb2e09377ff4a10323f4af412abf4f2b6f8b81c3c9e7b14546adf294f1fc16",
+    "role": "excluded_archive_fallback",
+    "inspected_scope": "Unreliablearchivefallbacknotinvokedbecausecompleteissuer-backedalternativeexists."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 8,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N5\\vocab\\N5_01_1_vocab.html",
+    "sha256": "9f76e5d15b8e5e1e030d04cf4e4af071b2fcc6a9c80f0938b5820d23ead2fe08",
+    "role": "excluded_archive_fallback",
+    "inspected_scope": "Unreliablearchivefallbacknotinvokedbecausecompleteissuer-backedalternativeexists."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 9,
+    "path": "src\\日语JLPT历年真题\\N5真题（2010-2025.12）\\2010-2011年N5\\2010-2011年N5真题+答案+解析+听力原文.pdf",
+    "sha256": "14bc8aed39a0e0b6b94b8cbe1b678b62c892a29e4d9466b2fa8843d7e9316e0b",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Indexidentity-correctionmetadataandhashverified;additionalcompactsecondaryeditionnotneededafterfulldistinctJulyquestioncomparison."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 10,
+    "path": "src\\日语JLPT历年真题\\N5真题（2010-2025.12）\\2017年07月N5\\2017年7月N5真题.pdf",
+    "sha256": "08e84a64678554f9735509de90b34287240e5ef628aba4332822bfe2400541f4",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Actualcover1andindexedidentity-correctionmetadata only;laterJuly2017overlaynotneeded;noothercompletedunitreopened."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 11,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年-2011年(资源二)\\N5-2010-2011年-真题+解析+听力原文-高清打印版.pdf",
+    "sha256": "dee69448d36338197d5eda196dc3c02d928abc15bdbd9cdc5960907ce29a4b13",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Indexidentity-correctionmetadataandhashverified;additionalcompactsecondaryeditionnotneededafterfulldistinctJulyquestioncomparison."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 12,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年-2011年(资源二)\\题目卷\\2010-2011N5合并.pdf",
+    "sha256": "4df94ed95f45a3fb6d3754452077ab18eeca0a57f8325d8e325c6d5594b7f605",
+    "role": "principal",
+    "inspected_scope": "Everyactualwrittenpage1–27fullyvisuallyread;questions3–10,13–27. Listening28–43excluded. Exactquestionpixelscomparedwithissuerfiles."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 13,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年-2011年(资源二)\\题目卷\\N5文法.pdf",
+    "sha256": "af5a6f91400108c76552029e94b69a4046ab2d454006d0531c7d4d569d20ae0d",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "All9pagespixel-comparedwithmergedgrammar;bodypages2–9exact,covervariant. Mergedall9matchissuerG."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 14,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年-2011年(资源二)\\题目卷\\N5言語知識.pdf",
+    "sha256": "e118352de5ee17c7ae8f47e2d6d910867eb2c61c04604f3946ff8f0d16dc2959",
+    "role": "notneeded_for_complete_principal_review",
+    "inspected_scope": "Inventory/hashandcanonicalidentity-correctiononly;redundantvocabularyeditionnotselected."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 15,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N5真题\\2010年\\2010年07月日语N5真题试卷.pdf",
+    "sha256": "dfeb1e1f6c1cb006b277ef4cc618bc856144205a6283ab85dea7d8ed0f64e582",
+    "role": "full_distinct_question_comparison",
+    "inspected_scope": "Actualcover1,separator2,allwrittenquestionpages3–8andwrittenkeysupper12fullyvisuallyreviewed;listening9–11excluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 16,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p1-q01-img01.jpg",
+    "sha256": "da3cd49973e25a9100203f8a5211ae7b9436ef8253e721ff560d5300e82863d1",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 17,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p1-q03-img01.jpg",
+    "sha256": "fefff1aa35eb33edd333ec4acfa7e86de2ae8390993497d5329b97b21f6af4a5",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 18,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p1-q04-img01.jpg",
+    "sha256": "89e526410a4b1934d92c90d5e9c086f470ea884c5bb721c452955d9dbb8cd7f0",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 19,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p1-q05-img01.jpg",
+    "sha256": "0eaecb533fdec3cddf350a917ae8d270846d19d5b3916118960f31b05dd153e3",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 20,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p1-q06-img01.jpg",
+    "sha256": "7fc6f8163e15f6a6bcb87c3608eaa820083bda1d1f1d4457226732bb8a2d7e33",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 21,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p3-q01-img01.jpg",
+    "sha256": "26d02f63c9075bc00075d7a3e78462f6d8dfca6bd224ec3c7992de3268ee7f7c",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 22,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p3-q02-img01.jpg",
+    "sha256": "52c4572da17547fb46c4104ec0c7a0285553066ddd1d7c5f37c673bdd8568733",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 23,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p3-q03-img01.jpg",
+    "sha256": "5e42df1d88badb9871de58103a3dc0e25d2a5d9e00221dee84d978e36bc946c8",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 24,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p3-q04-img01.jpg",
+    "sha256": "3c73291340f16c7c7fdf932b60b45e923eedda333da08c3deec395df1c209c1b",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 25,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_l-p3-q05-img01.jpg",
+    "sha256": "7c406e84fe2a0ba62e3c714c164cf610ec8ec5c2d1aaafda60bbd7d730e746d2",
+    "role": "excluded_listening",
+    "inspected_scope": "Inventoryonly:listeningimageexcluded."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 26,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_s03-q09-img01.jpg",
+    "sha256": "120adfad6548ab80ff24486dda7c45a496f006dea7180f25c11435a490436734",
+    "role": "written_asset_comparison",
+    "inspected_scope": "Fullimagevisuallyreadandcomparedwithprincipal:fiveapples,deskglasses,fourrooms,entireadvertisementrespectively."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 27,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_s03-q10-img01.jpg",
+    "sha256": "59d27a7f30707d03ed027b1ab48e36931f74d51f647411f74c3059586d325cff",
+    "role": "written_asset_comparison",
+    "inspected_scope": "Fullimagevisuallyreadandcomparedwithprincipal:fiveapples,deskglasses,fourrooms,entireadvertisementrespectively."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 28,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_s08-q02-img01.jpg",
+    "sha256": "1bc90371ab5162afac23a14c45f64580ad81eefe488fe7625371e8ad5113bcd4",
+    "role": "written_asset_comparison",
+    "inspected_scope": "Fullimagevisuallyreadandcomparedwithprincipal:fiveapples,deskglasses,fourrooms,entireadvertisementrespectively."
+  },
+  {
+    "index_space": "N5_official_2012",
+    "source_index": 29,
+    "path": "src\\munjaJLPT\\N5\\2010-07_N5\\images\\2010-07_N5_s10-q01-img01.jpg",
+    "sha256": "3dd10e6952b17e8defe080140739e31b493f96f6064b9d87046e556fce980f47",
+    "role": "written_asset_comparison",
+    "inspected_scope": "Fullimagevisuallyreadandcomparedwithprincipal:fiveapples,deskglasses,fourrooms,entireadvertisementrespectively."
+  }
+]

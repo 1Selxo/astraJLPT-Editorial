@@ -1,0 +1,1564 @@
+{
+  "format": "handoff17_working_vocabulary_review_v1",
+  "unit": "N1_07_2009",
+  "status": "final_literal_review_complete",
+  "source_sha256": "e3555741c8f14b855a32e7d09b42eb790492e3818a85a875f99d84703c752e00",
+  "headings": [
+    "問題Ⅰ　次の文の下線をつけた言葉は、どのように読みますか。最も適切な読み方を1・2・3・4から一つ選びなさい。",
+    "問題Ⅱ　次の文の下線をつけた言葉は、ひらがなでどう書きますか。同じひらがなで書く言葉を、1・2・3・4から一つ選びなさい。",
+    "問題Ⅲ　次の文の下線をつけた言葉は、どのような漢字を書きますか。その漢字を、1・2・3・4から一つ選びなさい。",
+    "問題Ⅳ　次の文の下線をつけた言葉の二重線（　）の部分は、どのような漢字を書きますか。同じ漢字を使うものを、1・2・3・4から一つ選びなさい。",
+    "問題Ⅴ　次の文の＿＿＿＿の部分に入れるのに最も適切なものを、1・2・3・4から一つ選びなさい。",
+    "問題Ⅵ　次の56から60の＿＿＿＿の言葉の意味が、はじめの文と最も近い意味で使われている文を、1・2・3・4から一つ選びなさい。",
+    "問題Ⅶ　次の61から65の言葉の使い方として最も適切なものを、1・2・3・4から一つ選びなさい。"
+  ],
+  "groups": [
+    {
+      "section_number": 1,
+      "question_start": 1,
+      "question_end": 3,
+      "content": {
+        "html": "問1　彼は<u data-reference-label=\"1\" data-reference-boxed=\"true\">人柄</u>がよく、皆の事情を<u data-reference-label=\"2\" data-reference-boxed=\"true\">考慮</u>し、<u data-reference-label=\"3\" data-reference-boxed=\"true\">率先</u>してほかの人の仕事を手伝っている。"
+      },
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "section_number": 1,
+      "question_start": 4,
+      "question_end": 6,
+      "content": {
+        "html": "問2　2月も<u data-reference-label=\"4\" data-reference-boxed=\"true\">中旬</u>になり、このところ春の<u data-reference-label=\"5\" data-reference-boxed=\"true\">訪れ</u>のような<u data-reference-label=\"6\" data-reference-boxed=\"true\">穏やか</u>な天気が続いている。"
+      },
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "section_number": 1,
+      "question_start": 7,
+      "question_end": 10,
+      "content": {
+        "html": "問3　二人は<u data-reference-label=\"7\" data-reference-boxed=\"true\">沈黙</u>したまま、<u data-reference-label=\"8\" data-reference-boxed=\"true\">夕闇</u>の<u data-reference-label=\"9\" data-reference-boxed=\"true\">迫る</u>山並みをしばらく<u data-reference-label=\"10\" data-reference-boxed=\"true\">眺めて</u>いた。"
+      },
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "section_number": 1,
+      "question_start": 11,
+      "question_end": 13,
+      "content": {
+        "html": "問4　会社側の<u data-reference-label=\"11\" data-reference-boxed=\"true\">不平等</u>なやり方には、<u data-reference-label=\"12\" data-reference-boxed=\"true\">妥協</u>せずに<u data-reference-label=\"13\" data-reference-boxed=\"true\">是正</u>を求めたい。"
+      },
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "section_number": 1,
+      "question_start": 14,
+      "question_end": 15,
+      "content": {
+        "html": "問5　ボランティアを<u data-reference-label=\"14\" data-reference-boxed=\"true\">募って</u>人員を補充する<u data-reference-label=\"15\" data-reference-boxed=\"true\">措置</u>が取られた。"
+      },
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "section_number": 3,
+      "question_start": 21,
+      "question_end": 23,
+      "content": {
+        "html": "問1　昔この<u data-reference-label=\"21\" data-reference-boxed=\"true\">きゅうでん</u>で使用されていた<u data-reference-label=\"22\" data-reference-boxed=\"true\">うつわ</u>を展示室に<u data-reference-label=\"23\" data-reference-boxed=\"true\">ちんれつ</u>する予定だ。"
+      },
+      "physical_pages": [
+        53
+      ]
+    },
+    {
+      "section_number": 3,
+      "question_start": 24,
+      "question_end": 26,
+      "content": {
+        "html": "問2　この地方では経済の<u data-reference-label=\"24\" data-reference-boxed=\"true\">すいたい</u>を防ぐために、いろいろな<u data-reference-label=\"25\" data-reference-boxed=\"true\">こころみ</u>がなされたが、<u data-reference-label=\"26\" data-reference-boxed=\"true\">じったい</u>はほとんど変わっていない。"
+      },
+      "physical_pages": [
+        53
+      ]
+    },
+    {
+      "section_number": 3,
+      "question_start": 27,
+      "question_end": 29,
+      "content": {
+        "html": "問3　社員が一生<u data-reference-label=\"27\" data-reference-boxed=\"true\">けんめい</u>に働いてくれたので、<u data-reference-label=\"28\" data-reference-boxed=\"true\">こううん</u>にも会社の経営は<u data-reference-label=\"29\" data-reference-boxed=\"true\">きどう</u>に乗った。"
+      },
+      "physical_pages": [
+        53
+      ]
+    },
+    {
+      "section_number": 3,
+      "question_start": 30,
+      "question_end": 32,
+      "content": {
+        "html": "問4　よい関係を<u data-reference-label=\"30\" data-reference-boxed=\"true\">けいぞく</u>するには、<u data-reference-label=\"31\" data-reference-boxed=\"true\">せいい</u>と努力が必要なことを<u data-reference-label=\"32\" data-reference-boxed=\"true\">つうかん</u>した。"
+      },
+      "physical_pages": [
+        53
+      ]
+    },
+    {
+      "section_number": 3,
+      "question_start": 33,
+      "question_end": 35,
+      "content": {
+        "html": "問5　この統計資料には、<u data-reference-label=\"33\" data-reference-boxed=\"true\">しょみん</u>の生活を知るための<u data-reference-label=\"34\" data-reference-boxed=\"true\">きちょう</u>なデータが<u data-reference-label=\"35\" data-reference-boxed=\"true\">きさい</u>されている。"
+      },
+      "physical_pages": [
+        53
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "vocab-q001",
+      "number": 1,
+      "stem": "人柄",
+      "options": [
+        "ひとがら",
+        "ひとから",
+        "じんへい",
+        "じんぺい"
+      ],
+      "key": 1,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 4,
+      "independent_key_reason": "ひとがら is the reading of 人柄.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q002",
+      "number": 2,
+      "stem": "考慮",
+      "options": [
+        "こうろ",
+        "こうりょ",
+        "こうさ",
+        "こうさつ"
+      ],
+      "key": 2,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 5,
+      "independent_key_reason": "考慮 is こうりょ.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q003",
+      "number": 3,
+      "stem": "率先",
+      "options": [
+        "りつせん",
+        "りっせん",
+        "そつせん",
+        "そっせん"
+      ],
+      "key": 4,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 6,
+      "independent_key_reason": "率先 is そっせん.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q004",
+      "number": 4,
+      "stem": "中旬",
+      "options": [
+        "ちゅうじゅん",
+        "ちゅうと",
+        "なかば",
+        "なかごろ"
+      ],
+      "key": 1,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 8,
+      "independent_key_reason": "中旬 is ちゅうじゅん.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q005",
+      "number": 5,
+      "stem": "訪れ",
+      "options": [
+        "たずれ",
+        "あらわれ",
+        "あわれ",
+        "おとずれ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 9,
+      "independent_key_reason": "訪れ is おとずれ; DOC key1 is not a Japanese reading.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q006",
+      "number": 6,
+      "stem": "穏やか",
+      "options": [
+        "ゆるやか",
+        "おだやか",
+        "すこやか",
+        "さわやか"
+      ],
+      "key": 2,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 10,
+      "independent_key_reason": "穏やか is おだやか.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q007",
+      "number": 7,
+      "stem": "沈黙",
+      "options": [
+        "ちんばく",
+        "しんばく",
+        "ちんもく",
+        "しんもく"
+      ],
+      "key": 3,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 12,
+      "independent_key_reason": "沈黙 is ちんもく.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q008",
+      "number": 8,
+      "stem": "夕闇",
+      "options": [
+        "ゆうやみ",
+        "ゆぐれ",
+        "ゆやみ",
+        "ゆうぐれ"
+      ],
+      "key": 1,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 13,
+      "independent_key_reason": "夕闇 is ゆうやみ.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q009",
+      "number": 9,
+      "stem": "迫る",
+      "options": [
+        "とまる",
+        "せまる",
+        "たまる",
+        "そまる"
+      ],
+      "key": 2,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 14,
+      "independent_key_reason": "迫る is せまる.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q010",
+      "number": 10,
+      "stem": "眺めて",
+      "options": [
+        "さめて",
+        "みとめて",
+        "ほめて",
+        "ながめて"
+      ],
+      "key": 4,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 15,
+      "independent_key_reason": "眺めて is ながめて.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q011",
+      "number": 11,
+      "stem": "不平等",
+      "options": [
+        "ふへいどう",
+        "ふびょうとう",
+        "ふびょうどう",
+        "ふへいとう"
+      ],
+      "key": 3,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 17,
+      "independent_key_reason": "不平等 is ふびょうどう.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q012",
+      "number": 12,
+      "stem": "妥協",
+      "options": [
+        "じょきょう",
+        "じゅきょう",
+        "どきょう",
+        "だきょう"
+      ],
+      "key": 4,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 18,
+      "independent_key_reason": "妥協 is だきょう.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q013",
+      "number": 13,
+      "stem": "是正",
+      "options": [
+        "ぜいしょう",
+        "ぜしょう",
+        "ぜせい",
+        "ぜいせい"
+      ],
+      "key": 3,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 19,
+      "independent_key_reason": "是正 is ぜせい.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q014",
+      "number": 14,
+      "stem": "募って",
+      "options": [
+        "やとって",
+        "たよって",
+        "つのって",
+        "したって"
+      ],
+      "key": 3,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 21,
+      "independent_key_reason": "募って is つのって.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q015",
+      "number": 15,
+      "stem": "措置",
+      "options": [
+        "しょち",
+        "そち",
+        "さくち",
+        "しゃくち"
+      ],
+      "key": 2,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 22,
+      "independent_key_reason": "措置 is そち.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q016",
+      "number": 16,
+      "stem": {
+        "html": "パーティーは<u>盛装</u>した人が多かった。"
+      },
+      "options": [
+        "製造",
+        "情状",
+        "清掃",
+        "上昇"
+      ],
+      "key": 3,
+      "physical_pages": [
+        52
+      ],
+      "native_doc_paragraph": 24,
+      "independent_key_reason": "盛装 and 清掃 share せいそう.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q017",
+      "number": 17,
+      "stem": {
+        "html": "子どもの頃、よく<u>童謡</u>を歌った。"
+      },
+      "options": [
+        "同様",
+        "東洋",
+        "投与",
+        "土曜"
+      ],
+      "key": 1,
+      "physical_pages": [
+        52,
+        53
+      ],
+      "native_doc_paragraph": 27,
+      "independent_key_reason": "童謡 and 同様 share どうよう.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q018",
+      "number": 18,
+      "stem": {
+        "html": "ここはなだらかな<u>丘陵</u>が続く田園地帯だ。"
+      },
+      "options": [
+        "協力",
+        "急流",
+        "郷里",
+        "給料"
+      ],
+      "key": 4,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 29,
+      "independent_key_reason": "丘陵 and 給料 share きゅうりょう.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q019",
+      "number": 19,
+      "stem": {
+        "html": "彼は大学の研究室で<u>細菌</u>の研究をしている。"
+      },
+      "options": [
+        "再婚",
+        "最近",
+        "採掘",
+        "才覚"
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 31,
+      "independent_key_reason": "細菌 and 最近 share さいきん.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q020",
+      "number": 20,
+      "stem": {
+        "html": "先日の選挙は<u>棄権</u>した人が多かった。"
+      },
+      "options": [
+        "危険",
+        "貢献",
+        "下限",
+        "空言"
+      ],
+      "key": 1,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 33,
+      "independent_key_reason": "棄権 and 危険 share きけん.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q021",
+      "number": 21,
+      "stem": "きゅうでん",
+      "options": [
+        "宴廷",
+        "宮殿",
+        "宮廷",
+        "宴殿"
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 37,
+      "independent_key_reason": "宮殿 is きゅうでん; 宮廷 is きゅうてい.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q022",
+      "number": 22,
+      "stem": "うつわ",
+      "options": [
+        "皿",
+        "瓶",
+        "缶",
+        "器"
+      ],
+      "key": 4,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 38,
+      "independent_key_reason": "器 is うつわ.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q023",
+      "number": 23,
+      "stem": "ちんれつ",
+      "options": [
+        "陳烈",
+        "珍烈",
+        "陳列",
+        "珍列"
+      ],
+      "key": 3,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 39,
+      "independent_key_reason": "陳列 is the spelling for displaying objects.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q024",
+      "number": 24,
+      "stem": "すいたい",
+      "options": [
+        "哀退",
+        "衰怠",
+        "哀怠",
+        "衰退"
+      ],
+      "key": 4,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 41,
+      "independent_key_reason": "衰退 is economic decline; DOC key1哀退 is a misspelling.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q025",
+      "number": 25,
+      "stem": "こころみ",
+      "options": [
+        "試み",
+        "諮み",
+        "案み",
+        "験み"
+      ],
+      "key": 1,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 42,
+      "independent_key_reason": "試み denotes attempts.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q026",
+      "number": 26,
+      "stem": "じったい",
+      "options": [
+        "事態",
+        "実態",
+        "実隊",
+        "事隊"
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 43,
+      "independent_key_reason": "実態 denotes the actual condition; 事態 is じたい, so DOC key1 fails the tested reading.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q027",
+      "number": 27,
+      "stem": "けんめい",
+      "options": [
+        "賢明",
+        "賢命",
+        "懸命",
+        "懸明"
+      ],
+      "key": 3,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 45,
+      "independent_key_reason": "一生懸命 is the fixed expression.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q028",
+      "number": 28,
+      "stem": "こううん",
+      "options": [
+        "向運",
+        "功運",
+        "厚運",
+        "幸運"
+      ],
+      "key": 4,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 46,
+      "independent_key_reason": "幸運 is the correct spelling; retain the principal distinct distractors.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q029",
+      "number": 29,
+      "stem": "きどう",
+      "options": [
+        "既動",
+        "軌動",
+        "軌道",
+        "既道"
+      ],
+      "key": 3,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 47,
+      "independent_key_reason": "軌道に乗る is the fixed phrase.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q030",
+      "number": 30,
+      "stem": "けいぞく",
+      "options": [
+        "網続",
+        "継続",
+        "緯続",
+        "維続"
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 49,
+      "independent_key_reason": "継続 is the spelling for continuation; DOC key4維続 fails.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q031",
+      "number": 31,
+      "stem": "せいい",
+      "options": [
+        "誠意",
+        "精意",
+        "征意",
+        "聖意"
+      ],
+      "key": 1,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 50,
+      "independent_key_reason": "誠意 is sincerity.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q032",
+      "number": 32,
+      "stem": "つうかん",
+      "options": [
+        "通感",
+        "通観",
+        "痛観",
+        "痛感"
+      ],
+      "key": 4,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 51,
+      "independent_key_reason": "痛感 denotes strongly realizing.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q033",
+      "number": 33,
+      "stem": "しょみん",
+      "options": [
+        "署民",
+        "庶民",
+        "処民",
+        "諸民"
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 53,
+      "independent_key_reason": "庶民 denotes ordinary people.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q034",
+      "number": 34,
+      "stem": "きちょう",
+      "options": [
+        "貴重",
+        "希重",
+        "希超",
+        "貴超"
+      ],
+      "key": 1,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 54,
+      "independent_key_reason": "貴重 denotes valuable.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q035",
+      "number": 35,
+      "stem": "きさい",
+      "options": [
+        "貴戴",
+        "記栽",
+        "記載",
+        "記裁"
+      ],
+      "key": 3,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 55,
+      "independent_key_reason": "記載 is the correct spelling; preserve distinct wrong glyph sequences.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q036",
+      "number": 36,
+      "stem": {
+        "html": "貸したお金を返してくれるように<u>さい<span data-extra-underline=\"true\">（そく）</span></u>した。"
+      },
+      "options": [
+        {
+          "html": "たまには<u>きゅう<span data-extra-underline=\"true\">（そく）</span></u>をとることも大切だ。"
+        },
+        {
+          "html": "国際交流の<u><span data-extra-underline=\"true\">（そく）</span>しん</u>に努めている。"
+        },
+        {
+          "html": "<u>じ<span data-extra-underline=\"true\">（そく）</span></u>80キロでカーブを曲がった。"
+        },
+        {
+          "html": "これは単なる<u>すい<span data-extra-underline=\"true\">（そく）</span></u>で、事実ではない。"
+        }
+      ],
+      "key": 2,
+      "physical_pages": [
+        53
+      ],
+      "native_doc_paragraph": 57,
+      "independent_key_reason": "催促 and 促進 share 促; 推測 in DOC key4 has 測.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q037",
+      "number": 37,
+      "stem": {
+        "html": "<u><span data-extra-underline=\"true\">（はい）</span>ご</u>から呼びかけられてびっくりした。"
+      },
+      "options": [
+        {
+          "html": "この絵は<u><span data-extra-underline=\"true\">（はい）</span>けい</u>が暗い。"
+        },
+        {
+          "html": "その制度は数年前に<u><span data-extra-underline=\"true\">（はい）</span>し</u>された。"
+        },
+        {
+          "html": "彼は私の<u>こう<span data-extra-underline=\"true\">（はい）</span></u>だ。"
+        },
+        {
+          "html": "郵便は朝10時ごろ<u><span data-extra-underline=\"true\">（はい）</span>たつ</u>される。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 62,
+      "independent_key_reason": "背後 and 背景 share 背.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q038",
+      "number": 38,
+      "stem": {
+        "html": "そんなに<u><span data-extra-underline=\"true\">（こう）</span>ふん</u>すると体に悪いよ。"
+      },
+      "options": [
+        {
+          "html": "彼は彼女の発言に<u><span data-extra-underline=\"true\">（こう）</span>ぎ</u>した。"
+        },
+        {
+          "html": "会社の業績は<u><span data-extra-underline=\"true\">（こう）</span>ちょう</u>だ。"
+        },
+        {
+          "html": "大学での<u>せん<span data-extra-underline=\"true\">（こう）</span></u>は経済だった。"
+        },
+        {
+          "html": "ここは5年前にできた<u>しん<span data-extra-underline=\"true\">（こう）</span></u>住宅地だ。"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 67,
+      "independent_key_reason": "興奮 and 新興 share 興.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q039",
+      "number": 39,
+      "stem": {
+        "html": "こんなことを続けるのは時間の<u>ろう<span data-extra-underline=\"true\">（ひ）</span></u>だ。"
+      },
+      "options": [
+        {
+          "html": "<u><span data-extra-underline=\"true\">（ひ）</span>ろう</u>のあまり寝込んでしまった。"
+        },
+        {
+          "html": "私たちの意見は会議で<u><span data-extra-underline=\"true\">（ひ）</span>けつ</u>された。"
+        },
+        {
+          "html": "先日のパーティーにかかった<u><span data-extra-underline=\"true\">（ひ）</span>よう</u>は高すぎた。"
+        },
+        {
+          "html": "あの人はいつも<u><span data-extra-underline=\"true\">（ひ）</span>にく</u>を言うので嫌われている。"
+        }
+      ],
+      "key": 3,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 72,
+      "independent_key_reason": "浪費 and 費用 share 費.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q040",
+      "number": 40,
+      "stem": {
+        "html": "父は私の海外留学を<u>りょう<span data-extra-underline=\"true\">（しょう）</span></u>してくれた。"
+      },
+      "options": [
+        {
+          "html": "これは政府の<u><span data-extra-underline=\"true\">（しょう）</span>にん</u>を得なければ輸出できない。"
+        },
+        {
+          "html": "このビルに入るときには<u>みぶん<span data-extra-underline=\"true\">（しょう）</span></u>を見せてください。"
+        },
+        {
+          "html": "薬を飲んだら、風邪の<u><span data-extra-underline=\"true\">（しょう）</span>じょう</u>がよくなった。"
+        },
+        {
+          "html": "この大学では二つ以上の外国語の学習が<u><span data-extra-underline=\"true\">（しょう）</span>れい</u>されている。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 77,
+      "independent_key_reason": "了承 and 承認 share 承.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q041",
+      "number": 41,
+      "stem": "この会社は、去年＿＿＿＿された新しい会社です。",
+      "options": [
+        "確立",
+        "私立",
+        "樹立",
+        "設立"
+      ],
+      "key": 4,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 83,
+      "independent_key_reason": "A company is 設立される.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q042",
+      "number": 42,
+      "stem": "その遺跡の発見は、これまでの古代史の定説を＿＿＿＿ものだった。",
+      "options": [
+        "反る",
+        "繕う",
+        "断つ",
+        "覆す"
+      ],
+      "key": 4,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 85,
+      "independent_key_reason": "覆す means overturning an established view.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q043",
+      "number": 43,
+      "stem": "あの時近くに医者がいなかったら、彼は＿＿＿＿になっていたかもしれない。",
+      "options": [
+        "手遅れ",
+        "手当て",
+        "手違い",
+        "手直し"
+      ],
+      "key": 1,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 87,
+      "independent_key_reason": "Without a doctor it might have been 手遅れ.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q044",
+      "number": 44,
+      "stem": "新しい＿＿＿＿のために、家畜が死んだというニュースが流れた。",
+      "options": [
+        "ブラウス",
+        "サイクル",
+        "ウイルス",
+        "アクセル"
+      ],
+      "key": 3,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 89,
+      "independent_key_reason": "ウイルス can cause livestock deaths.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q045",
+      "number": 45,
+      "stem": "よくそんな＿＿＿＿ことばかり言えるねえ。",
+      "options": [
+        "はかばかしい",
+        "ばかばかしい",
+        "はなはだしい",
+        "はなばなしい"
+      ],
+      "key": 2,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 91,
+      "independent_key_reason": "ばかばかしい modifies ridiculous remarks.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q046",
+      "number": 46,
+      "stem": "お世話になった恩人を心を込めて＿＿＿＿。",
+      "options": [
+        "もらした",
+        "もてなした",
+        "もたらした",
+        "もがいた"
+      ],
+      "key": 2,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 93,
+      "independent_key_reason": "もてなす denotes welcoming or entertaining an benefactor.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q047",
+      "number": 47,
+      "stem": "ずいぶん歩きましたね。ここでちょっと＿＿＿＿入れましょうか。",
+      "options": [
+        "一括",
+        "一気",
+        "一息",
+        "一言"
+      ],
+      "key": 3,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 95,
+      "independent_key_reason": "一息入れる means take a break.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q048",
+      "number": 48,
+      "stem": "昔は食糧が少なかったためか、体つきが＿＿＿＿な人が多かった。",
+      "options": [
+        "貧弱",
+        "陰湿",
+        "貧乏",
+        "陰気"
+      ],
+      "key": 1,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 97,
+      "independent_key_reason": "貧弱な体つき denotes a frail build.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q049",
+      "number": 49,
+      "stem": "この寺院は、現在屋根の＿＿＿＿工事が進められている。",
+      "options": [
+        "改修",
+        "改定",
+        "改正",
+        "改革"
+      ],
+      "key": 1,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 99,
+      "independent_key_reason": "改修 is building repair.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q050",
+      "number": 50,
+      "stem": "この国は、いろいろな分野において近年＿＿＿＿発展している。",
+      "options": [
+        "やかましく",
+        "なやましく",
+        "かしましく",
+        "めざましく"
+      ],
+      "key": 4,
+      "physical_pages": [
+        54
+      ],
+      "native_doc_paragraph": 101,
+      "independent_key_reason": "めざましく is remarkable growth.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q051",
+      "number": 51,
+      "stem": "暇だったので、公園を＿＿＿＿してきました。",
+      "options": [
+        "ずるずる",
+        "くるくる",
+        "ちらちら",
+        "ぶらぶら"
+      ],
+      "key": 4,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 103,
+      "independent_key_reason": "ぶらぶらする is walking about leisurely.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q052",
+      "number": 52,
+      "stem": "二晩徹夜して、＿＿＿＿課題のレポートを書き上げることができた。",
+      "options": [
+        "どんなに",
+        "なにより",
+        "どうにか",
+        "なんだか"
+      ],
+      "key": 3,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 105,
+      "independent_key_reason": "どうにか expresses finally managing completion.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q053",
+      "number": 53,
+      "stem": "CDなどの工業製品は、大きさや形状などの＿＿＿＿が統一されている。",
+      "options": [
+        "規制",
+        "規格",
+        "規約",
+        "規律"
+      ],
+      "key": 2,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 107,
+      "independent_key_reason": "規格 covers standardized size and form.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q054",
+      "number": 54,
+      "stem": "私は食後の＿＿＿＿に、いつもアイスクリームを食べます。",
+      "options": [
+        "デッサン",
+        "デコレーション",
+        "デザート",
+        "デリケート"
+      ],
+      "key": 3,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 110,
+      "independent_key_reason": "デザート follows a meal.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q055",
+      "number": 55,
+      "stem": "日本語ができ、＿＿＿＿週五日勤務できる方を募集しております。",
+      "options": [
+        "かつ",
+        "それでも",
+        "ゆえに",
+        "しかしながら"
+      ],
+      "key": 1,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 112,
+      "independent_key_reason": "かつ joins the two employment requirements.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q056",
+      "number": 56,
+      "stem": {
+        "html": "<span data-double-underline=\"true\">かたい</span>……今年度の目標の達成は<u>かたい</u>ようだ。"
+      },
+      "options": [
+        {
+          "html": "彼の実力なら、合格は<u>かたい</u>と思います。"
+        },
+        {
+          "html": "あの人は融通の利かない頭の<u>かたい</u>人だ。"
+        },
+        {
+          "html": "今日は<u>かたい</u>話はぬきにしましょう。"
+        },
+        {
+          "html": "田中さんの医者になるという決意は<u>かたい</u>そうだ。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 115,
+      "independent_key_reason": "かたい means assured in both the target and option1.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q057",
+      "number": 57,
+      "stem": {
+        "html": "<span data-double-underline=\"true\">思い</span>……<u>思い</u>がかなって、今度海外に赴任することになりました。"
+      },
+      "options": [
+        {
+          "html": "今回の旅行では、大変楽しい<u>思い</u>ができました。"
+        },
+        {
+          "html": "新学期になり、<u>思い</u>を新たに勉強しようと心に決めています。"
+        },
+        {
+          "html": "私の<u>思い</u>が通じたのか、父の病気は早く治った。"
+        },
+        {
+          "html": "あなたには、今<u>思い</u>を寄せている人はいますか。"
+        }
+      ],
+      "key": 3,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 120,
+      "independent_key_reason": "思い is a wish or hope in the target and option3; other choices are experience, resolve and affection.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q058",
+      "number": 58,
+      "stem": {
+        "html": "<span data-double-underline=\"true\">きる</span>……息子を説得して、悪い仲間と縁を<u>きらせた</u>。"
+      },
+      "options": [
+        {
+          "html": "先方は一方的に言いたいことを言って電話を<u>きった</u>。"
+        },
+        {
+          "html": "彼女なら、これまでのマラソンの世界記録の2時間15分を<u>きれる</u>でしょう。"
+        },
+        {
+          "html": "正面からトラックが来たので、あわててハンドルを<u>きりました</u>。"
+        },
+        {
+          "html": "会合では一番年上らしい女性がまず口を<u>きった</u>。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 125,
+      "independent_key_reason": "きる means severing a connection, as ending a telephone connection in option1.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q059",
+      "number": 59,
+      "stem": {
+        "html": "<span data-double-underline=\"true\">あらい</span>……そんな<u>あらい</u>計画では、予定どおり終わらないだろう。"
+      },
+      "options": [
+        {
+          "html": "波が<u>あらい</u>ので、今日は泳げません。"
+        },
+        {
+          "html": "この調査は調べ方が<u>あらい</u>ので、やり直させましょう。"
+        },
+        {
+          "html": "この犬は気が<u>あらい</u>ので、気を付けてください。"
+        },
+        {
+          "html": "店長は人使いが<u>あらい</u>のでこまる。"
+        }
+      ],
+      "key": 2,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 130,
+      "independent_key_reason": "あらい means insufficiently detailed in both a plan and an investigation.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q060",
+      "number": 60,
+      "stem": {
+        "html": "<span data-double-underline=\"true\">相当</span>……このジュースにはレモン五個<u>相当</u>のビタミンCが含まれている。"
+      },
+      "options": [
+        {
+          "html": "これからこのプロジェクトを進めるのは、<u>相当</u>大変だ。"
+        },
+        {
+          "html": "今回のコンクールには<u>相当</u>な数の参加者があった。"
+        },
+        {
+          "html": "辞書を見ずに新聞を読むには、<u>相当</u>の語学力が必要だ。"
+        },
+        {
+          "html": "着物の帯はベルトに<u>相当</u>する。"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        55
+      ],
+      "native_doc_paragraph": 135,
+      "independent_key_reason": "相当 means equivalent in quantity/function, as belt and obi in option4.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q061",
+      "number": 61,
+      "stem": "照合",
+      "options": [
+        {
+          "html": "パソコンの使い方が分からなかったので、使い方をサービスセンターに<u>照合</u>した。"
+        },
+        {
+          "html": "写真と受験者を<u>照合</u>して、本人かどうか確かめてください。"
+        },
+        {
+          "html": "この機械は、コピーとファックス、そしてプリンターの機能が<u>照合</u>されています。"
+        },
+        {
+          "html": "部屋が少し暗いので、部屋の明かりと机の明かりを<u>照合</u>したほうがいいですよ。"
+        }
+      ],
+      "key": 2,
+      "physical_pages": [
+        55,
+        56
+      ],
+      "native_doc_paragraph": 141,
+      "independent_key_reason": "照合 compares photograph and examinee to verify identity.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q062",
+      "number": 62,
+      "stem": "つぶやく",
+      "options": [
+        {
+          "html": "子どもたちが<u>つぶやき</u>あいながら元気に遊んでいた。"
+        },
+        {
+          "html": "さっきから庭で猫が<u>つぶやいて</u>いる。"
+        },
+        {
+          "html": "彼は不満そうに、何か<u>つぶやき</u>ながら歩いていた。"
+        },
+        {
+          "html": "よく聞きとれませんから、もっと大声で<u>つぶやいて</u>ください。"
+        }
+      ],
+      "key": 3,
+      "physical_pages": [
+        56
+      ],
+      "native_doc_paragraph": 146,
+      "independent_key_reason": "つぶやく means muttering quietly, consistent with dissatisfied speech in option3.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q063",
+      "number": 63,
+      "stem": "きざ",
+      "options": [
+        {
+          "html": "母のみそ汁はとても<u>きざ</u>な味がしておいしい。"
+        },
+        {
+          "html": "野原には<u>きざ</u>な花がたくさん咲いています。"
+        },
+        {
+          "html": "彼女はすらりと長い、<u>きざ</u>な指をしている。"
+        },
+        {
+          "html": "彼は女性と話すときは、いつも<u>きざ</u>なことを言う。"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        56
+      ],
+      "native_doc_paragraph": 151,
+      "independent_key_reason": "きざ describes affected remarks, not taste, flowers or finger shape.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q064",
+      "number": 64,
+      "stem": "手際",
+      "options": [
+        {
+          "html": "彼女は何をするにも<u>手際</u>がよい。"
+        },
+        {
+          "html": "彼は、長い間逃亡していた犯人を捕まえると言う<u>手際</u>をあげた。"
+        },
+        {
+          "html": "これは研究上とても大切な資料なので、いつも<u>手際</u>に置いておく。"
+        },
+        {
+          "html": "これは<u>手際</u>のかかる料理だ。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        56
+      ],
+      "native_doc_paragraph": 156,
+      "independent_key_reason": "手際がよい is skillful handling; the other collocations need different words.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    },
+    {
+      "id": "vocab-q065",
+      "number": 65,
+      "stem": "突如",
+      "options": [
+        {
+          "html": "コンピューターのシステムが<u>突如</u>して動かなくなった。"
+        },
+        {
+          "html": "風呂に入っているときに、<u>突如</u>素晴らしいアイデアがひらめいた。"
+        },
+        {
+          "html": "<u>突如</u>な地震だったが、幸いけが人は出なかった。"
+        },
+        {
+          "html": "昼は静かだったのに、夜になって<u>突如</u>にとても強い風が吹いてきた。"
+        }
+      ],
+      "key": 2,
+      "physical_pages": [
+        56
+      ],
+      "native_doc_paragraph": 161,
+      "independent_key_reason": "突如 is an adverb and works directly before the sudden idea; the other options add inappropriate particles/inflections.",
+      "review_status": "principal_literal_and_materially_distinct_DOC_compared"
+    }
+  ],
+  "source_reconciliation": [
+    {
+      "question": 17,
+      "field": "stem",
+      "DOC": "子供の頃、よく童謡を歌った。",
+      "principal": "子どもの頃、よく童謡を歌った。"
+    },
+    {
+      "question": 28,
+      "field": "options/0",
+      "DOC": "幸運",
+      "principal": "向運"
+    },
+    {
+      "question": 28,
+      "field": "options/1",
+      "DOC": "幸運",
+      "principal": "功運"
+    },
+    {
+      "question": 28,
+      "field": "options/2",
+      "DOC": "幸運",
+      "principal": "厚運"
+    },
+    {
+      "question": 30,
+      "field": "options/0",
+      "DOC": "綱続",
+      "principal": "網続"
+    },
+    {
+      "question": 35,
+      "field": "options/0",
+      "DOC": "記戴",
+      "principal": "貴戴"
+    },
+    {
+      "question": 36,
+      "field": "stem",
+      "DOC": "貸したお金を返してくれるようさいそくした。",
+      "principal": "貸したお金を返してくれるようにさいそくした。"
+    },
+    {
+      "question": 38,
+      "field": "options/3",
+      "DOC": "ここは5年前にできたしんこう住宅地。",
+      "principal": "ここは5年前にできたしんこう住宅地だ。"
+    },
+    {
+      "question": 41,
+      "field": "options/1",
+      "DOC": "自立",
+      "principal": "私立"
+    },
+    {
+      "question": 42,
+      "field": "options/2",
+      "DOC": "斷つ",
+      "principal": "断つ"
+    },
+    {
+      "question": 45,
+      "field": "stem",
+      "DOC": "よくそんな＿＿＿＿ことばかり言えるねぇ。",
+      "principal": "よくそんな＿＿＿＿ことばかり言えるねえ。"
+    },
+    {
+      "question": 48,
+      "field": "stem",
+      "DOC": "昔は食糧が少なかったためか、体つきが＿＿＿＿入れましょうか。",
+      "principal": "昔は食糧が少なかったためか、体つきが＿＿＿＿な人が多かった。"
+    },
+    {
+      "question": 53,
+      "field": "stem",
+      "DOC": "ＣＤなどの工業製品は、大きさや形状などの＿＿＿＿が統一されている。",
+      "principal": "CDなどの工業製品は、大きさや形状などの＿＿＿＿が統一されている。"
+    },
+    {
+      "question": 57,
+      "field": "options/1",
+      "DOC": "新学期になり、思いを新たに勉強しようよ心に決めています。",
+      "principal": "新学期になり、思いを新たに勉強しようと心に決めています。"
+    },
+    {
+      "question": 57,
+      "field": "options/2",
+      "DOC": "私たちの思いが通じたのか、父の病気は早く治った。",
+      "principal": "私の思いが通じたのか、父の病気は早く治った。"
+    },
+    {
+      "question": 60,
+      "field": "stem",
+      "DOC": "相当……このジュースにはレモン五個相当のビタミンＣが含まれている。",
+      "principal": "相当……このジュースにはレモン五個相当のビタミンCが含まれている。"
+    },
+    {
+      "question": 62,
+      "field": "options/0",
+      "DOC": "子供たちがつぶやきあいながら元気に遊んでいた。",
+      "principal": "子どもたちがつぶやきあいながら元気に遊んでいた。"
+    },
+    {
+      "question": 65,
+      "field": "options/1",
+      "DOC": "風呂に入っているときに、突如素晴しいアイデアがひらめいた。",
+      "principal": "風呂に入っているときに、突如素晴らしいアイデアがひらめいた。"
+    }
+  ],
+  "ruby_count": 0,
+  "worked_examples_recovered": 0,
+  "reviewed_at": "2026-10-23T03:03:43.899147+00:00"
+}

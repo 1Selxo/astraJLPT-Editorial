@@ -1,0 +1,1546 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "群衆 is ぐんしゅう; both initial voicing and long final vowel distinguish the distractors.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "覆す is くつがえす, overturning a prior theory.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "克明 is こくめい, detailed recording of life at the time.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "心地よい is ここちよい; the other supplied readings are intentional distractors.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "踏襲 is とうしゅう, continuing the established management policy.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "改革 is かいかく, reform of the healthcare system.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "ハードルが高い describes excessive difficulty for beginners.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "大筋 is the plan’s main outline; the other 大 compounds have different functions.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "改訂版 is a revised edition. Retain the inherited 改訂 correction against principal 改定; suffix key4 unchanged.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N1_07_2012-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q010",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "原因を究明する means thoroughly investigating the cause.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "まぎらわしい describes easily confused characters ソ and リ.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "魚を缶詰に加工する means processing the fish into canned goods.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "写真展が催される means an exhibition is being held.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "触発されて means 刺激を受けて; extend target underline through the complete inflected phrase. Selective 山田 ruby provisional.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-005",
+      "N1_07_2012-AUD-006"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q014-stem"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q015",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "すがすがしい means さわやかな, refreshed/clear in expression.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "簡素な means シンプルな. Keep この部屋 with principal; その部屋 remains a public rival with no key effect.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [
+      "N1_07_2012-vocab-q016-stem"
+    ],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ひそかに means こっそり, preparing secretly.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "断念した means あきらめた, abandoning participation. Selective 高橋 ruby provisional.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-007"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q018-stem"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-003"
+    ]
+  },
+  {
+    "item_id": "vocab-q019",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "おのずと means 自然に; not necessarily gradual or absolutely certain.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      2
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "免除 appropriately applies to waiving an entrance fee for excellent exam performance; other choices require exclusion, cancellation or prevention.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ブランク describes the two-year break before returning to work, not a short rest, mental state or deletion operation.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "怠る appropriately describes neglecting daily effort. Preserve intentional misuse in other options and existing underline endpoints; restore witnessed ruby in all five fields provisionally.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-008",
+      "N1_07_2012-AUD-011",
+      "N1_07_2012-AUD-012",
+      "N1_07_2012-AUD-013",
+      "N1_07_2012-AUD-014"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q022-stem",
+      "N1_07_2012-vocab-q022-options-0",
+      "N1_07_2012-vocab-q022-options-1",
+      "N1_07_2012-vocab-q022-options-2",
+      "N1_07_2012-vocab-q022-options-3"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-004",
+      "N1_07_2012-PD-005",
+      "N1_07_2012-PD-006",
+      "N1_07_2012-PD-007",
+      "N1_07_2012-PD-008"
+    ]
+  },
+  {
+    "item_id": "vocab-q023",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "退院の見込み is an expected discharge; other choices need plans, expectations of others or an unexpected encounter. Only option3 田中 receives the witnessed ruby.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-015"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q023-options-2"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-009"
+    ]
+  },
+  {
+    "item_id": "vocab-q024",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "500人に満たない means fewer than500people; the other contexts need insufficient, inferior or unsatisfactory expressions.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "世界でも有数の小麦生産国 is a leading wheat producer. Provisionally change option4 案の to 案を while preserving its intentionally unsuitable 有数.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-016"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q025-options-3-html"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-021"
+    ]
+  },
+  {
+    "item_id": "vocab-q026",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "40代も後半となり uses emphatic も as the forties reach their latter half.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "使いようによっては expresses that even poison can be medicine depending on how it is used.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "見えざる敵 uses the stem of 見える with classical negative ざる.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "まず間違いない expresses near certainty. Selective 山田 reading restored provisionally.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-009"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q029-stem"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-010"
+    ]
+  },
+  {
+    "item_id": "vocab-q030",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ご変更ねがいたい politely requests a change by the customer; the other respectful predicates do not express that request.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      3
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "皆さんには続けていってほしいものです expresses the speaker’s wish for others to continue the tradition.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "いたしかねます politely says the business cannot accept returns after use.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "引き出そうとしたとして states arrest on suspicion of attempting an unlawful withdrawal.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "別れさせられそうになる is the causative-passive construction: the parents nearly force the lovers apart. Provisionally use noun 話 rather than 話し.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-017"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q034-stem"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-022"
+    ]
+  },
+  {
+    "item_id": "vocab-q035",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "もらってやってください asks the listener to accept the younger brother’s guitar as a favor to him. Preserve speaker relationships and restore only witnessed name ruby.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-010"
+    ],
+    "case_ids": [
+      "N1_07_2012-vocab-q035-stem"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-011"
+    ]
+  },
+  {
+    "item_id": "vocab-q036",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR4-2-3-1: どんな悪人であろうとどこかに良心は残っているはずだ. Exceptional second-slot star gives2; compact paper’s third-slot star is contradicted by principal, key and same-sitting reproduction.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-019"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR2-1-4-3: 使う人の使い方次第で決まる. Third-slot key4; preserve four supplied fragments and optional explanation.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-020"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q038",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR2-4-1-3: 上がろうと下がろうとたばこを吸わないわたしにとってはどうでもいい. Third-slot key1.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-021"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q039",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR1-4-3-2: デザートがただっていうだけ. Third-slot key3; preserve dialogue and restaurant title.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-022"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q040",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR3-2-1-4: inconvenience clause, apology, renewed prevention commitment, continued-use request. Third-slot key1; restore お願い申し上げます.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      4
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-018",
+      "N1_07_2012-AUD-023"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q041",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "そうだろうか questions the claim that poor teaching alone causes weak foreign-language performance.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q042",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "しなければ makes the four practices necessary to being listened to internationally.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q043",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "こと nominalizes all four listed practices. Preserve all four repetitions of blank43 and witnessed terminal stops with public punctuation uncertainty.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "なぜならば introduces why the four practices are difficult within the cultural values described.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q045",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ではないか expresses the author’s conclusion that the deeper problem may be cultural.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "Tastes change with age even for someone who previously favored meat; the author does not claim that all food quantities decline.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      5,
+      6
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-054",
+      "N1_07_2012-AUD-055"
+    ],
+    "case_ids": [
+      "N1_07_2012-reading-q001-options-0",
+      "N1_07_2012-reading-q001-options-2"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-012",
+      "N1_07_2012-PD-013"
+    ]
+  },
+  {
+    "item_id": "reading-q002",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The tacit greeting rule is to avoid mentioning illness in one’s family to spare the other person a burden.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      6,
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "そこ refers to the flower depictions in the catalogue. Restore the question’s target underline.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      6,
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-026"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The passage explains that secure lives reduce reliance on mutual help; the cooperative need had previously connected people.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      6,
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "Work-centered living leaves little beyond the company, producing distress when that attachment ends.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      6,
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ワシも族 names retired husbands who follow their wives everywhere. Remove the phantom full stop after さぞかし in the passage.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "People deeply committed to work can also be active after retirement. Remove only the unsupported final stops on all four options.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      7
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-028",
+      "N1_07_2012-AUD-029",
+      "N1_07_2012-AUD-030",
+      "N1_07_2012-AUD-031"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "Race-car development lets a small company compete with large manufacturers because cost/sales constraints do not determine performance on the circuit.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      7,
+      8
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q009",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "出来る refers to making a car faster than rivals. Preserve key3 and remove unprinted option stops; option4 欧州 ruby is provisional.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      7,
+      8
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-032",
+      "N1_07_2012-AUD-033",
+      "N1_07_2012-AUD-034",
+      "N1_07_2012-AUD-035",
+      "N1_07_2012-AUD-058"
+    ],
+    "case_ids": [
+      "N1_07_2012-reading-q009-options-3"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-015"
+    ]
+  },
+  {
+    "item_id": "reading-q010",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "Race development offers clear goals and allows concentration on development itself.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      7,
+      8
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "The two mental activities form a continuum with a blurred border and clear differences at the upper/lower ends. Both principal options2 and3 already read 境界; no alleged 境 variant is recorded.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      8,
+      9
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "空想 concerns mental movement toward old times on absent or vague grounds. Retain the inherited subject は missing in the principal, and middle-dot term separator.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      8,
+      9
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N1_07_2012-PD-030"
+    ]
+  },
+  {
+    "item_id": "reading-q013",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "想像 represents clear, well-grounded mental work; the author assigns it positive evaluation. Retain the inherited middle-dot separator as a literal punctuation variant.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      8,
+      9
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N1_07_2012-PD-031"
+    ]
+  },
+  {
+    "item_id": "reading-q014",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "Synergy means readers obtain more than they originally sought from what is written.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      9,
+      10
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q015",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "If the beginning does not engage a reader, even worthwhile content may not be read to the end; the report example illustrates this.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      9,
+      10
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "Content can be intellectually understood without the writer’s sincere intent reaching the reader’s heart.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      9,
+      10
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The writer should sincerely seek an answer while being conscious of the reader, conveying that attitude. Restore selective 真摯 reading provisionally.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      9,
+      10
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-060"
+    ],
+    "case_ids": [
+      "N1_07_2012-reading-q017-options-1"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-016"
+    ]
+  },
+  {
+    "item_id": "reading-q018",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "Both A and B say that equally protecting all species is very difficult.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      10,
+      11
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "A advocates ecosystems beneficial to humans; B advocates preserving the whole ecosystem and its relationships.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      10,
+      11
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q020",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The boy had not yet established a rank above the dog. Full ellipsis and note positions recovered in passage.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      11,
+      12
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "The pampered dog believed itself above its owner and therefore bit the owner. Preserve this causal distinction from the other options.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      11,
+      12
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [
+      "N1_07_2012-AUD-064",
+      "N1_07_2012-AUD-065"
+    ],
+    "case_ids": [
+      "N1_07_2012-reading-q021-stem",
+      "N1_07_2012-reading-q021-options-1"
+    ],
+    "difference_ids": [
+      "N1_07_2012-PD-019",
+      "N1_07_2012-PD-020"
+    ]
+  },
+  {
+    "item_id": "reading-q022",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The author thinks confused parental roles create household problems; this is the passage’s claim, not an editorial endorsement.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      11,
+      12
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q023",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "The author advocates fathers and mothers fulfilling distinct household roles, while rejecting restoration of prewar family hierarchy.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      11,
+      12
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "Course② combines newspaper reading with a weekday class. Preserve Thursday,15sessions and18,000yen against a defective alternative image.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      12,
+      13
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q025",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "Course④ requires a visit and level check before applying by phone; payment is through a bank, not an in-person application or postal transfer.",
+    "all_four_options_reviewed": true,
+    "optional_explanation_reviewed": false,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages_including_context": [
+      12,
+      13
+    ],
+    "key_witnesses": [
+      "Source12 physical17",
+      "Source7 physical1",
+      "Source6 structured answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  }
+]

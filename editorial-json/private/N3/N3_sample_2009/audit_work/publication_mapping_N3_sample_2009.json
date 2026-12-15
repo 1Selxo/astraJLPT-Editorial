@@ -1,0 +1,5315 @@
+{
+  "format": "publication_alias_mapping_v1",
+  "publication_id": "JLPT_SAMPLE_2009_N3",
+  "content_unit": "N3_sample_2009",
+  "relationship": "independent_sample",
+  "canonical_editorial_sha256": "8645c0439616e6335851004e741e9df3960f1787332ef41f6fdc06a5069234ed",
+  "item_mappings": [
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "part": "vocab",
+      "section_id": "vocab-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "part": "vocab",
+      "section_id": "vocab-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s03",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s03",
+      "part": "vocab",
+      "section_id": "vocab-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "part": "vocab",
+      "section_id": "vocab-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s05",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s05",
+      "part": "vocab",
+      "section_id": "vocab-s05"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s06",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s06",
+      "part": "vocab",
+      "section_id": "vocab-s06"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s07",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s07",
+      "part": "vocab",
+      "section_id": "vocab-s07"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "part": "reading",
+      "section_id": "reading-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "part": "reading",
+      "section_id": "reading-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "part": "reading",
+      "section_id": "reading-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "part": "vocab",
+      "section_id": "vocab-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "part": "vocab",
+      "section_id": "vocab-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "part": "vocab",
+      "section_id": "vocab-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "part": "vocab",
+      "section_id": "vocab-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "part": "vocab",
+      "section_id": "vocab-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "part": "vocab",
+      "section_id": "vocab-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "part": "vocab",
+      "section_id": "vocab-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "part": "vocab",
+      "section_id": "vocab-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "part": "vocab",
+      "section_id": "vocab-s05"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "part": "vocab",
+      "section_id": "vocab-s05"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "part": "vocab",
+      "section_id": "vocab-s06"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "part": "vocab",
+      "section_id": "vocab-s06"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "part": "vocab",
+      "section_id": "vocab-s07"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "part": "vocab",
+      "section_id": "vocab-s07"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "part": "vocab",
+      "section_id": "vocab-s07"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "part": "vocab",
+      "section_id": "vocab-s08"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "part": "reading",
+      "section_id": "reading-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "part": "reading",
+      "section_id": "reading-s01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "part": "reading",
+      "section_id": "reading-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "part": "reading",
+      "section_id": "reading-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "part": "reading",
+      "section_id": "reading-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "part": "reading",
+      "section_id": "reading-s02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "part": "reading",
+      "section_id": "reading-s03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "part": "reading",
+      "section_id": "reading-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "part": "reading",
+      "section_id": "reading-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "part": "reading",
+      "section_id": "reading-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "part": "reading",
+      "section_id": "reading-s04"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "part": "reading",
+      "section_id": "reading-s04"
+    }
+  ],
+  "historical_review_mappings": [],
+  "question_mappings": [
+    {
+      "candidate_item": "vocab-q001",
+      "source_sequence": 1,
+      "printed_label": 1,
+      "source_part": "vocab",
+      "section_id": "vocab-s01",
+      "source_pages": [
+        2
+      ],
+      "key": 3,
+      "item_sha256": "7029b3e15ad6e50047a7af356a8727c91ff092e78387702af19e0ecf1088c786",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q001"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 1,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q002",
+      "source_sequence": 2,
+      "printed_label": 2,
+      "source_part": "vocab",
+      "section_id": "vocab-s01",
+      "source_pages": [
+        2
+      ],
+      "key": 4,
+      "item_sha256": "818b7a1daf884f17795c578373e052068127af31fc07ac6cd269a7b13798f63e",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q002"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 2,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q003",
+      "source_sequence": 3,
+      "printed_label": 3,
+      "source_part": "vocab",
+      "section_id": "vocab-s02",
+      "source_pages": [
+        2
+      ],
+      "key": 1,
+      "item_sha256": "ce6c52d6ab8641903540858feb44e49d18a9a36e1f9a3e9f442f4267a0a121e9",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q003"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 3,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q004",
+      "source_sequence": 4,
+      "printed_label": 4,
+      "source_part": "vocab",
+      "section_id": "vocab-s02",
+      "source_pages": [
+        2
+      ],
+      "key": 1,
+      "item_sha256": "37bb068529da37ad979cb192ff7c977d798067a8fc3f4d959a198d7edb7d3ffe",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q004"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 4,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q005",
+      "source_sequence": 5,
+      "printed_label": 5,
+      "source_part": "vocab",
+      "section_id": "vocab-s03",
+      "source_pages": [
+        3
+      ],
+      "key": 2,
+      "item_sha256": "43003561c13ef6ffd0ea1b4d68050502684c5b8408fdff86de4caaed5175e147",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q005"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 5,
+        "scored_candidate_count": 1,
+        "decision_basis": "Sleeping soundly versus eating all food in a refrigerator; different tested meaning and sentence.",
+        "candidate_decisions": [
+          {
+            "unit": "N3_1995",
+            "item_id": "vocab-q039",
+            "result": "different_complete_task",
+            "score": 0.22034,
+            "stem_equal": false,
+            "option_hits": 3
+          }
+        ]
+      }
+    },
+    {
+      "candidate_item": "vocab-q006",
+      "source_sequence": 6,
+      "printed_label": 6,
+      "source_part": "vocab",
+      "section_id": "vocab-s03",
+      "source_pages": [
+        3
+      ],
+      "key": 3,
+      "item_sha256": "717cf8a7a91de804365bb679231c659ff89827788380cd007f765048d6434012",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q006"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 6,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q007",
+      "source_sequence": 7,
+      "printed_label": 7,
+      "source_part": "vocab",
+      "section_id": "vocab-s04",
+      "source_pages": [
+        3
+      ],
+      "key": 4,
+      "item_sha256": "7fc488b2ce2b75579e6f5a4366f7d6ae7458c92899a02a4ec896e6cf5b91dee7",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q007"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 7,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q008",
+      "source_sequence": 8,
+      "printed_label": 8,
+      "source_part": "vocab",
+      "section_id": "vocab-s04",
+      "source_pages": [
+        3
+      ],
+      "key": 2,
+      "item_sha256": "5f32a371861099405846366995567035f5d606f884a2098601a04b59100f9483",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q008"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 8,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q009",
+      "source_sequence": 9,
+      "printed_label": 9,
+      "source_part": "vocab",
+      "section_id": "vocab-s05",
+      "source_pages": [
+        4
+      ],
+      "key": 2,
+      "item_sha256": "e88731f7a2e332bd24b74c74fc492818e7736744687e28cbf1b5d668be27e359",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q009"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 9,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q010",
+      "source_sequence": 10,
+      "printed_label": 10,
+      "source_part": "vocab",
+      "section_id": "vocab-s05",
+      "source_pages": [
+        4
+      ],
+      "key": 1,
+      "item_sha256": "a699cabfc6d9695ce4b5600c2c2340af8cc7818ba32b384e96db1c021a69eaa9",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q010"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 10,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q011",
+      "source_sequence": 11,
+      "printed_label": 1,
+      "source_part": "grammar",
+      "section_id": "vocab-s06",
+      "source_pages": [
+        6
+      ],
+      "key": 2,
+      "item_sha256": "80b3311e79ec9be44553cf5c87acf8df6ac21bf2f47ef05e05acd11813451b35",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q011"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 11,
+        "scored_candidate_count": 4,
+        "decision_basis": "Contrast between father and mother differs from venue, weather dependence and park-event sentences. Generic grammar options do not establish identity.",
+        "candidate_decisions": [
+          {
+            "unit": "N3_12_2021",
+            "item_id": "reading-q004",
+            "result": "different_complete_task",
+            "score": 0.25,
+            "stem_equal": false,
+            "option_hits": 4
+          },
+          {
+            "unit": "N3_12_2023",
+            "item_id": "reading-q003",
+            "result": "different_complete_task",
+            "score": 0.16364,
+            "stem_equal": false,
+            "option_hits": 3
+          },
+          {
+            "unit": "N3_12_2022",
+            "item_id": "reading-q002",
+            "result": "different_complete_task",
+            "score": 0.15385,
+            "stem_equal": false,
+            "option_hits": 3
+          },
+          {
+            "unit": "N3_07_2025",
+            "item_id": "reading-q002",
+            "result": "different_complete_task",
+            "score": 0.13514,
+            "stem_equal": false,
+            "option_hits": 3
+          }
+        ]
+      }
+    },
+    {
+      "candidate_item": "vocab-q012",
+      "source_sequence": 12,
+      "printed_label": 2,
+      "source_part": "grammar",
+      "section_id": "vocab-s06",
+      "source_pages": [
+        6
+      ],
+      "key": 4,
+      "item_sha256": "eea7e777b2cc40c78406d9a49dbb3a55e28d05365138888c3c04584b1230b7d6",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q012"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 12,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q013",
+      "source_sequence": 13,
+      "printed_label": 3,
+      "source_part": "grammar",
+      "section_id": "vocab-s07",
+      "source_pages": [
+        7
+      ],
+      "key": 2,
+      "item_sha256": "638c4def97cdc2507e7ee0f62630ff50a04d4cf107f65af08835194fbde7c038",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q013"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 13,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q014",
+      "source_sequence": 14,
+      "printed_label": 4,
+      "source_part": "grammar",
+      "section_id": "vocab-s07",
+      "source_pages": [
+        7
+      ],
+      "key": 1,
+      "item_sha256": "a0f5d143d4cb5af4a2cb51afd8a1fbf4a1b6989ce1cb69adc3b5183c4d918339",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q014"
+      },
+      "required_contexts": [],
+      "comparison": {
+        "navigation_record": 14,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "vocab-q015",
+      "source_sequence": 15,
+      "printed_label": 5,
+      "source_part": "grammar",
+      "section_id": "vocab-s08",
+      "source_pages": [
+        9
+      ],
+      "key": 3,
+      "item_sha256": "39323b2095a534ecbc8a363f5d725cd27005140129b492eae9794a151c08764c",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q015"
+      },
+      "required_contexts": [
+        {
+          "item_id": "vocab-b002",
+          "content_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 15,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      },
+      "accepted_label_normalization": "N3_sample_2009-H28-CLOZE-vocab-q015"
+    },
+    {
+      "candidate_item": "vocab-q016",
+      "source_sequence": 16,
+      "printed_label": 6,
+      "source_part": "grammar",
+      "section_id": "vocab-s08",
+      "source_pages": [
+        9
+      ],
+      "key": 4,
+      "item_sha256": "f5d1d0c596e04217c6986d7a87930d1a47f382fdb2de0eb816f0f91d44ebf31d",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q016"
+      },
+      "required_contexts": [
+        {
+          "item_id": "vocab-b002",
+          "content_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 16,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      },
+      "accepted_label_normalization": "N3_sample_2009-H28-CLOZE-vocab-q016"
+    },
+    {
+      "candidate_item": "vocab-q017",
+      "source_sequence": 17,
+      "printed_label": 7,
+      "source_part": "grammar",
+      "section_id": "vocab-s08",
+      "source_pages": [
+        9
+      ],
+      "key": 2,
+      "item_sha256": "33e2b6f83bf4b48e3ca7100586607bc25e25917ebd10d3805a8c72188c000469",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q017"
+      },
+      "required_contexts": [
+        {
+          "item_id": "vocab-b002",
+          "content_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 17,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      },
+      "accepted_label_normalization": "N3_sample_2009-H28-CLOZE-vocab-q017"
+    },
+    {
+      "candidate_item": "vocab-q018",
+      "source_sequence": 18,
+      "printed_label": 8,
+      "source_part": "grammar",
+      "section_id": "vocab-s08",
+      "source_pages": [
+        9
+      ],
+      "key": 1,
+      "item_sha256": "ec883b4dd458ef1903dc35deccbe5360b9fb868627fca451425d80ab247929f6",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q018"
+      },
+      "required_contexts": [
+        {
+          "item_id": "vocab-b002",
+          "content_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 18,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      },
+      "accepted_label_normalization": "N3_sample_2009-H28-CLOZE-vocab-q018"
+    },
+    {
+      "candidate_item": "vocab-q019",
+      "source_sequence": 19,
+      "printed_label": 9,
+      "source_part": "grammar",
+      "section_id": "vocab-s08",
+      "source_pages": [
+        9
+      ],
+      "key": 3,
+      "item_sha256": "56dac4c6f5f7a0dc448905127d2aa23d9bf1733406f28c99b2bab1c36137ed2a",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "vocab-q019"
+      },
+      "required_contexts": [
+        {
+          "item_id": "vocab-b002",
+          "content_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 19,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      },
+      "accepted_label_normalization": "N3_sample_2009-H28-CLOZE-vocab-q019"
+    },
+    {
+      "candidate_item": "reading-q001",
+      "source_sequence": 20,
+      "printed_label": 10,
+      "source_part": "reading",
+      "section_id": "reading-s01",
+      "source_pages": [
+        10
+      ],
+      "key": 4,
+      "item_sha256": "8dd9d84d92e17787b2a0743d01bd1e2fe3e330fd3921e10dccf61477a7c691a6",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q001"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b001",
+          "content_sha256": "11e8d885b3bd07c3e5280e05a869d3a0116e86de735e10371cd3fa641eb462ce"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 20,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q002",
+      "source_sequence": 21,
+      "printed_label": 11,
+      "source_part": "reading",
+      "section_id": "reading-s02",
+      "source_pages": [
+        11
+      ],
+      "key": 1,
+      "item_sha256": "722345ab44f13e0e69be4df185055c1ddf76b46cdffff8a8594b030ee566fbce",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q002"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b002",
+          "content_sha256": "336c2992bcc40f1cd07b6e82ffe610934da54d0867352217a4d11303f5760aea"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 21,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q003",
+      "source_sequence": 22,
+      "printed_label": 12,
+      "source_part": "reading",
+      "section_id": "reading-s02",
+      "source_pages": [
+        12
+      ],
+      "key": 3,
+      "item_sha256": "beeeb408914cacfd0db21a1bc357b7adb6efa1fccd414af3872dc054f9f014ce",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q003"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b002",
+          "content_sha256": "336c2992bcc40f1cd07b6e82ffe610934da54d0867352217a4d11303f5760aea"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 22,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q004",
+      "source_sequence": 23,
+      "printed_label": 13,
+      "source_part": "reading",
+      "section_id": "reading-s02",
+      "source_pages": [
+        12
+      ],
+      "key": 1,
+      "item_sha256": "272a3fbb300e98dbf383f1c214ae13095632eb9326f1647d51b0008c6a9cc26e",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q004"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b002",
+          "content_sha256": "336c2992bcc40f1cd07b6e82ffe610934da54d0867352217a4d11303f5760aea"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 23,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q005",
+      "source_sequence": 24,
+      "printed_label": 14,
+      "source_part": "reading",
+      "section_id": "reading-s03",
+      "source_pages": [
+        14
+      ],
+      "key": 4,
+      "item_sha256": "745f245e32a5412ad4742d0c18ff414c838e607730a8a2dbdeaf9e3a592d3b7d",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q005"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b003",
+          "content_sha256": "d59f2ad44defe44923d1aeccca7b52779e1d5db2874cc3f2f3f0603c4e81223a"
+        },
+        {
+          "item_id": "reading-b004",
+          "content_sha256": "cce6c25c8aa00a5ba8f127babddaf85ef8db730ac31b2b78e0eea44a544bc4f8"
+        },
+        {
+          "item_id": "reading-b005",
+          "content_sha256": "4603f1dd5e324c6d7c2f2daad31a45b5f8ea091a5192ce4769bfd845f3307e59"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 24,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q006",
+      "source_sequence": 25,
+      "printed_label": 15,
+      "source_part": "reading",
+      "section_id": "reading-s03",
+      "source_pages": [
+        14
+      ],
+      "key": 2,
+      "item_sha256": "50ae9f2411b13bbbcc23aff316caa3d9192ac87d6593ecd581d302149d16f489",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q006"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b003",
+          "content_sha256": "d59f2ad44defe44923d1aeccca7b52779e1d5db2874cc3f2f3f0603c4e81223a"
+        },
+        {
+          "item_id": "reading-b004",
+          "content_sha256": "cce6c25c8aa00a5ba8f127babddaf85ef8db730ac31b2b78e0eea44a544bc4f8"
+        },
+        {
+          "item_id": "reading-b005",
+          "content_sha256": "4603f1dd5e324c6d7c2f2daad31a45b5f8ea091a5192ce4769bfd845f3307e59"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 25,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q007",
+      "source_sequence": 26,
+      "printed_label": 16,
+      "source_part": "reading",
+      "section_id": "reading-s03",
+      "source_pages": [
+        14
+      ],
+      "key": 1,
+      "item_sha256": "b58a539c3c5422168c4d92081bf769c50248ae01ee6557058285811e37fe4a31",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q007"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b003",
+          "content_sha256": "d59f2ad44defe44923d1aeccca7b52779e1d5db2874cc3f2f3f0603c4e81223a"
+        },
+        {
+          "item_id": "reading-b004",
+          "content_sha256": "cce6c25c8aa00a5ba8f127babddaf85ef8db730ac31b2b78e0eea44a544bc4f8"
+        },
+        {
+          "item_id": "reading-b005",
+          "content_sha256": "4603f1dd5e324c6d7c2f2daad31a45b5f8ea091a5192ce4769bfd845f3307e59"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 26,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q008",
+      "source_sequence": 27,
+      "printed_label": 17,
+      "source_part": "reading",
+      "section_id": "reading-s03",
+      "source_pages": [
+        14
+      ],
+      "key": 4,
+      "item_sha256": "6acc3aeeb7239d380c683535d04d3e06b000a705bdad52b4de3787f86bf69f0e",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q008"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b003",
+          "content_sha256": "d59f2ad44defe44923d1aeccca7b52779e1d5db2874cc3f2f3f0603c4e81223a"
+        },
+        {
+          "item_id": "reading-b004",
+          "content_sha256": "cce6c25c8aa00a5ba8f127babddaf85ef8db730ac31b2b78e0eea44a544bc4f8"
+        },
+        {
+          "item_id": "reading-b005",
+          "content_sha256": "4603f1dd5e324c6d7c2f2daad31a45b5f8ea091a5192ce4769bfd845f3307e59"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 27,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q009",
+      "source_sequence": 28,
+      "printed_label": 18,
+      "source_part": "reading",
+      "section_id": "reading-s04",
+      "source_pages": [
+        15
+      ],
+      "key": 3,
+      "item_sha256": "2f9c51c5350eb0113bdc0cb50b7d0f6511acaeef3ce0cf5719e9eab22d3af113",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q009"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b006",
+          "content_sha256": "2c6fd2bea076fd70816077670cfe7370bd136160af473ef28120a9c7aae42a36"
+        },
+        {
+          "item_id": "reading-b007",
+          "content_sha256": "b0733a36df9babe1c561c889271745f0f191a07e73ae749f0bb055e81d538535"
+        },
+        {
+          "item_id": "reading-b008",
+          "content_sha256": "f8911fd74152b1a2af153503f31361404b6bd30c70c6a67b4442e94fd9f871b8"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 28,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    },
+    {
+      "candidate_item": "reading-q010",
+      "source_sequence": 29,
+      "printed_label": 19,
+      "source_part": "reading",
+      "section_id": "reading-s04",
+      "source_pages": [
+        15
+      ],
+      "key": 1,
+      "item_sha256": "eadeef1102c6b80d6a0d40392448c99ef27039d7c9836f3c1f779ab02565b774",
+      "audit_status": "reviewed",
+      "fields_reviewed": [
+        "complete stem",
+        "all four choices",
+        "tested blanks and underlines",
+        "selective ruby",
+        "official written key"
+      ],
+      "relationship": "no_identical_full_task_established",
+      "destination": {
+        "unit": "N3_sample_2009",
+        "item_id": "reading-q010"
+      },
+      "required_contexts": [
+        {
+          "item_id": "reading-b006",
+          "content_sha256": "2c6fd2bea076fd70816077670cfe7370bd136160af473ef28120a9c7aae42a36"
+        },
+        {
+          "item_id": "reading-b007",
+          "content_sha256": "b0733a36df9babe1c561c889271745f0f191a07e73ae749f0bb055e81d538535"
+        },
+        {
+          "item_id": "reading-b008",
+          "content_sha256": "f8911fd74152b1a2af153503f31361404b6bd30c70c6a67b4442e94fd9f871b8"
+        }
+      ],
+      "comparison": {
+        "navigation_record": 29,
+        "scored_candidate_count": 0,
+        "decision_basis": "Complete visually reviewed source task has no candidate full-task match under the all-owner/all-sample stem/options navigation; required context separately screened.",
+        "candidate_decisions": []
+      }
+    }
+  ],
+  "source_binding": {
+    "path": "src/OfficialWorkbooks/2009/N3/N3-mondai.pdf",
+    "sha256": "ba622e5b3a1d0de40cc390c1abe3aba7928948a3242b88e3afe45b391e8b7444",
+    "bytes": 3283021
+  },
+  "key_binding": {
+    "path": "src/OfficialWorkbooks/2009/N3/N3-seikai.pdf",
+    "sha256": "d143b461b95ecc347fe674251aed30ce4eef1a79af4327c9ce0ee6af6f8861d5",
+    "bytes": 39783
+  },
+  "containment_evidence": {
+    "path": "pdf-render/evidence/handoff28/sample-review/N3_sample_2009-CONTAINMENT.json",
+    "sha256": "d2fea7dfbe375e03577e6139d4963094618af3ab0bbb834ac7531122de9164df",
+    "bytes": 39557
+  },
+  "field_mappings": [
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "field": "",
+      "current_value_sha256": "2c54ee1f5e2e09cd7fd4a9810761409430a50204383f5139d2d9e763bb8b93ce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "field": "/id",
+      "current_value_sha256": "84a81fc2e4ba9d9c3d2c371a8952c09b1aab6d7010f3974ca520a0f673c732f6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "field": "/heading",
+      "current_value_sha256": "17aa662e741ce2ef861c7b34df651dec35422b031697f0103bf4e620e1fd4265"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s01",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s01",
+      "field": "/heading/html",
+      "current_value_sha256": "711fff416dd467db7d8247ec1a4f77de049635760d11bdd3d7d05801e084bc7b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "field": "",
+      "current_value_sha256": "7e3e64cad0e86c937ebb3db5f107fce4e85634c2fbec85622589aa6e787313e1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "field": "/id",
+      "current_value_sha256": "32f0de9533b10b6472ef31ebf67030801c9685274c06bd6decff8e74b2dc0b5a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "field": "/heading",
+      "current_value_sha256": "15686b1560d7ef1d82352bcb9695095c403669b63ca77deb745096ba652eb321"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s02",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s02",
+      "field": "/heading/html",
+      "current_value_sha256": "270a05bbbbd9784d8850bfbe1786334dfc2d3f9dae12c856586a70de46013776"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s03",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s03",
+      "field": "",
+      "current_value_sha256": "6f3a60bdc1ee83b63b7659c5b0d825ec14251a159d0f3055e53b307e4aaaf015"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s03",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s03",
+      "field": "/id",
+      "current_value_sha256": "331cf807040360dbf37f5742cf5c60431bb290682c6ce0372f93c2d46348f94b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s03",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s03",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s03",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s03",
+      "field": "/heading",
+      "current_value_sha256": "1831db3405e98fa72d5edebf7be300445fa2d633a6992488853f3de5a9e02e9d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "field": "",
+      "current_value_sha256": "7ec995357e85c146821f5cee3a7c54c768fe16fa699495b5022f9e907f447670"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "field": "/id",
+      "current_value_sha256": "70c9b0c0f21ef323d09a74f55467cec1ee974bf82a15dca6491909a99a3e26ae"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "field": "/heading",
+      "current_value_sha256": "c470b72d4a0f46f7bbe8bca98115b4b2aa906f7a3662d41d1a0c818a16762897"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s04",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s04",
+      "field": "/heading/html",
+      "current_value_sha256": "53555e36823f5c84b41153f3dcd5902f8e265dd98011c0926697583c4ac970a1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s05",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s05",
+      "field": "",
+      "current_value_sha256": "5022e5f86fd6661d0692df31d0c2741b058550de091dc2f275f629c3535e50d6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s05",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s05",
+      "field": "/id",
+      "current_value_sha256": "ca0ecddd2691720de7bf161c2a3d4ab5c306eb75f879a1c74f3b8128f03bb859"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s05",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s05",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s05",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s05",
+      "field": "/heading",
+      "current_value_sha256": "21e4333328f2e19eaa54f764b7b051e3177736bf03947b462bfc3548df6199c9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s06",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s06",
+      "field": "",
+      "current_value_sha256": "cd35fd3411d91b32ae79ee66cc187a543e45c10d8f6c2632a968c3e22f7305bb"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s06",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s06",
+      "field": "/id",
+      "current_value_sha256": "a9ed778361e62ab21947d532e19ded57535ecc2775803c5a7ecb0f511383fecd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s06",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s06",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s06",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s06",
+      "field": "/heading",
+      "current_value_sha256": "90703104c167a9ef1dca1debc0a8c48a50222aa30539baca5f4d0ab88836a292"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s07",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s07",
+      "field": "",
+      "current_value_sha256": "657fb7fb43de4b01376e3a1ca855d10bb042a80247f80eb0eb4fc34bcf992814"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s07",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s07",
+      "field": "/id",
+      "current_value_sha256": "5979cb93e5515f743a7175161908c6e4ebcd7009f4b8f6c7f3915885436b5cde"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s07",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s07",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s07",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s07",
+      "field": "/heading",
+      "current_value_sha256": "83f1fbf5d9b56c4d3fec4bf129f48b49e803e546727890b1858d376b0d1e2932"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "field": "",
+      "current_value_sha256": "1a530148785d42a53545b03b1bc5cfd00bd628b66816f726a05d1578c15b6fac"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "field": "/id",
+      "current_value_sha256": "ac55b313a833235a9a16f46bab8a93c3c3076a19a538968b0a1f173acdc1dfa3"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "field": "/part",
+      "current_value_sha256": "09b2876da1aac3e2e2d40642425afb733618d6593697356a00500a9fa70d1f73"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "field": "/heading",
+      "current_value_sha256": "5a260891f340e116591c4d9d45e4f7ef270cc86120b46ca282170faceabb8d53"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-s08",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-s08",
+      "field": "/heading/html",
+      "current_value_sha256": "3f8bc207ebf13743c53a3f30808c8cb15ecfd57dbc0ef12d44b596e61de3013f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "field": "",
+      "current_value_sha256": "02f6bf25bef7d51da6492dd02a345ef758d86a542cddb48e6690bc9c2dc4dc10"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "field": "/id",
+      "current_value_sha256": "6c3c6c496d6eac32ab37e0b1652cd8cde4cfe26f0190d1209d8e156e8f6f518e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "field": "/part",
+      "current_value_sha256": "cb64c6fbe804f3bf0b3b4cb2ea5cefb3aa492587da4f56c1576ec62d998ad1fd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "field": "/heading",
+      "current_value_sha256": "2e10eefb9845dd639c2189c906c8ec704daef782c35b85e2cdda46e9f008e8eb"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s01",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s01",
+      "field": "/heading/html",
+      "current_value_sha256": "327cd93156b390e5f18bc6eec097daa26d431c47e7c590924cd67495aa1fead9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "field": "",
+      "current_value_sha256": "97ed45465031fc3af4545fcba7d82a940cb932e236e813da9cabee24a90565ee"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "field": "/id",
+      "current_value_sha256": "4921e6479ca356df91b1ca586dc6816ea4d8969a3231b3090407f8fe626f810f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "field": "/part",
+      "current_value_sha256": "cb64c6fbe804f3bf0b3b4cb2ea5cefb3aa492587da4f56c1576ec62d998ad1fd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "field": "/heading",
+      "current_value_sha256": "98fd85ee3f8bfccae8a4e0f4f35ece7e8185164e7da0c83ff77b7880d5c6be7d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s02",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s02",
+      "field": "/heading/html",
+      "current_value_sha256": "c721e14c42a974ebf0e1185b3817b1673f28b17b6d4c1bfa72e1a7fdb89dee44"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "field": "",
+      "current_value_sha256": "1f1e907c2ea22e540d29c33e1d509dc2d825be3e6795ced2002a48f3d9d1b589"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "field": "/id",
+      "current_value_sha256": "aa312376d0a931c12a51402b3b9ae3e7c848ab37118f76437b491b9039ee4a37"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "field": "/part",
+      "current_value_sha256": "cb64c6fbe804f3bf0b3b4cb2ea5cefb3aa492587da4f56c1576ec62d998ad1fd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "field": "/heading",
+      "current_value_sha256": "07fc96e2b2a5714d35fa4252fee584d8c3be28940e6b9ef4af6ea6b613a31ad7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s03",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s03",
+      "field": "/heading/html",
+      "current_value_sha256": "2fee6e15426c33daffddd8402ddba24026b08b63591e254636084a4c45b792a3"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "field": "",
+      "current_value_sha256": "9a4c9b9b6bae92cb4fbb3e59df25f35852840f10b17bc52a90c48ce2f5afff91"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "field": "/id",
+      "current_value_sha256": "f604dc3c988c5aafb429d5a34b29c02aeb507b76ccbcaed955b61bcad12e7e9f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "legacy_field": "/part",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "field": "/part",
+      "current_value_sha256": "cb64c6fbe804f3bf0b3b4cb2ea5cefb3aa492587da4f56c1576ec62d998ad1fd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "legacy_field": "/heading",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "field": "/heading",
+      "current_value_sha256": "3cb675bb3563fd254e227dab8136215e183f85279bfba00708c9b5ba6bd05bfc"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-s04",
+      "legacy_field": "/heading/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-s04",
+      "field": "/heading/html",
+      "current_value_sha256": "c28edc3f641dd55734bd5071381ce0efa7dffe503c9b59a7fcafefc8c6158c88"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "",
+      "current_value_sha256": "7029b3e15ad6e50047a7af356a8727c91ff092e78387702af19e0ecf1088c786"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/id",
+      "current_value_sha256": "0f3b789496ebde7a6c0e1bb10548a4a69c34bacc192a084aa367dc5498ae804b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/stem",
+      "current_value_sha256": "ddf49f6c0081eed1102663f08ef549d6f47acc81645cd30c8c36412cbc0f0774"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/stem/html",
+      "current_value_sha256": "f717effe7799241ef157be2112d2daff94dcf63468c2b38fc25693ea448e6220"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/options",
+      "current_value_sha256": "029cf33ef72a5924e3c63b165c98bdf3355d069b15239871c6a1ce2435d9f066"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/options/0",
+      "current_value_sha256": "de569a472e38d8e183a50fa576a6834d580fb001fb230eb57752288788a2fc03"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/options/1",
+      "current_value_sha256": "b9def5a2482d7bf3fcaf662dfe09ba4f2c1ac03c312dd284af5941b0176a6974"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/options/2",
+      "current_value_sha256": "4eb204f33e7fd28a9101fe32bbfc3b86715815434758f8bfe46410653c0ee215"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/options/3",
+      "current_value_sha256": "bea08bda8d5ebfebd7a5b6b0379674e8d7dbc32f8edcf4ea5760115d5022965e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q001",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q001",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "",
+      "current_value_sha256": "818b7a1daf884f17795c578373e052068127af31fc07ac6cd269a7b13798f63e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/id",
+      "current_value_sha256": "ffd7819e3b4dd9af947e18b4a8fe63ea3b4dfa72e5c6781e67998c91fffc5e74"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/stem",
+      "current_value_sha256": "76093689f5dd894a6f6953767c43df488f0265c77a27b305a295ca46b9629a0c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/stem/html",
+      "current_value_sha256": "ddf9f2e5a0a2e8bec04b66fa8c9e4d6822aad27bb579b26dcaf9c2096c26a124"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/options",
+      "current_value_sha256": "036acb6494a4b0c59893059491d4855adfe3b9d09fe0049e62a8156a6f2f5837"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/options/0",
+      "current_value_sha256": "149a744ee84bce95f3228e8bf4c6f6f4b586f1102bd6ffc5f56365175c5ecb9b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/options/1",
+      "current_value_sha256": "1608dc61cc710745c125fdba614296dcce2b3856040fdceb12747b64f280b190"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/options/2",
+      "current_value_sha256": "2d9d493e02507ef1d43ebd880f8a5b4a88d2bee3a84366e9548c01ef8b40df3a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/options/3",
+      "current_value_sha256": "776ebc952be3d7ef98e8b3310a258ab735292a6789316a1dbc0b285f20810004"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q002",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q002",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "",
+      "current_value_sha256": "ce6c52d6ab8641903540858feb44e49d18a9a36e1f9a3e9f442f4267a0a121e9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/id",
+      "current_value_sha256": "dc5311ada2a6eb813edfbf310b2dcdb60438b9e398683bc4a85ad813adebfcf8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/stem",
+      "current_value_sha256": "c67b2f10aa299a4c359dec7705feabca1a0de9c57ebd3bb34428947d4de3905b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/stem/html",
+      "current_value_sha256": "51d10448454091160dd71eb66675cce81a0b7e161fc49fa4b06c569e708ba552"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/options",
+      "current_value_sha256": "9c0b7cc8323fa1b8306b44f44c2884a0e53a0b971aa1eacd8a97f70f05190488"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/options/0",
+      "current_value_sha256": "346dfbb145802dee06a98cd6fe59c0c857d69deb30aac47e8fc6746cd3388ac2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/options/1",
+      "current_value_sha256": "b00f517cde9e965f021e90f14663404d93c5f55e69c96596a6ffb510a4896adb"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/options/2",
+      "current_value_sha256": "dcbf9f62bc9ceb133252f0eedc7b6476f8706a3689f2cfaa20ee785f77c05865"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/options/3",
+      "current_value_sha256": "c98930fe0bb11de39e507eda901e931b7851e7461160b0e14d4b468894ddbc68"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q003",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q003",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "",
+      "current_value_sha256": "37bb068529da37ad979cb192ff7c977d798067a8fc3f4d959a198d7edb7d3ffe"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/id",
+      "current_value_sha256": "dada26fe3f8760935c376f7edc92dbd1cbc46e1fc8ac0acbdfbd866caaa50196"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/stem",
+      "current_value_sha256": "166b862ae5a6c5a0b53cb3f0a60dd4ee54746fd263183986389327d172189a6e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/stem/html",
+      "current_value_sha256": "8d210e6f4e986c5e211a5bde2de19561b10a1d48977eac60eb4cda4006fcefb2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/options",
+      "current_value_sha256": "851b304f7a28f606e5712b681ddf138ca4dc9bc4cc00448a48fc48796c77869a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/options/0",
+      "current_value_sha256": "76f9a2f5d8ef4f683db098e5b3f5daa47f668393762ace26ba05fb28f7cc12e5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/options/1",
+      "current_value_sha256": "807e2f3f43b46bfc3049786415ed3d3767a506713075ce50e79b7a711a70bb3c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/options/2",
+      "current_value_sha256": "a7bdc0e8b3e0d5872d1f9b31e5b3e0c093458cdd95baac59c5a5b8c9e965d324"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/options/3",
+      "current_value_sha256": "48f5cc35efd0e2af098bcce7ca2afcc6e10e39a35c4c010fec3e3caf3059e9b3"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q004",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q004",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "",
+      "current_value_sha256": "43003561c13ef6ffd0ea1b4d68050502684c5b8408fdff86de4caaed5175e147"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/id",
+      "current_value_sha256": "488efad1968aa0b5fc808c2b3504edc2502854d350d88cc7cbf6ccd4db7660dd"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/stem",
+      "current_value_sha256": "48f64a5594b0e7af0c017fcd917f6ed23081a6e33dea8200b80eb0bc90889e6b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/stem/html",
+      "current_value_sha256": "c9575bc4bd66802cbd59a470d62630a339c60e731d2dc15fd1d1925ac7e75b1a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/options",
+      "current_value_sha256": "3b4636361da17156cdd2e5be388b12b101980340609f0bf1c0de83a46da79429"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/options/0",
+      "current_value_sha256": "4fe1151c1ec06b2483000271435b023550ace24b7bd26f835c8128bab842f85e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/options/1",
+      "current_value_sha256": "12c3693b64755870a3b50fdfbf27b1602db323c0944fe41851799ed7aa5ad338"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/options/2",
+      "current_value_sha256": "9081f3d4db8141b28b53e0052082a8a197f50b76e2e185186fa570f8ba79033a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/options/3",
+      "current_value_sha256": "afd6f62393a1f2eeb56ecec910000f2cc2764dfcf585f56ce3e84db2ef4b2c0e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q005",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q005",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "",
+      "current_value_sha256": "717cf8a7a91de804365bb679231c659ff89827788380cd007f765048d6434012"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/id",
+      "current_value_sha256": "412edb771101d29dba5b1768b62578e66b62fec05c10c70802fcc57275d0d126"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/stem",
+      "current_value_sha256": "321d44c17f940cfd371909437b0e81f61f1b97d5501cee3ac3ac2ae869980c7b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/stem/html",
+      "current_value_sha256": "0c188b1fc1f1b7697e83c9e145efac4a6cfbd4af581986e4fe38c7648b80fbcc"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/options",
+      "current_value_sha256": "bc7129230441ed72e57a8d95ec4bf9139cc737b50835bcf2c8f3350fe332b985"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/options/0",
+      "current_value_sha256": "da2720b23a2e53ff485aeb9acdb2e578add3c90603242e7e5b5868308aa452a0"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/options/1",
+      "current_value_sha256": "7e14d0c8bf51b96696c1ea4a2c2f819358e7c372243868e28c07b122a59058c5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/options/2",
+      "current_value_sha256": "5b7adfdec61d5d326192ec66e2ca67b1dd7318e9d560e05bc0a25418a28c302f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/options/3",
+      "current_value_sha256": "477012c3ec510effc8a2ae18b3046f85f1048c81eb2d50c77598c7bf31888947"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q006",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q006",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "",
+      "current_value_sha256": "7fc488b2ce2b75579e6f5a4366f7d6ae7458c92899a02a4ec896e6cf5b91dee7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/id",
+      "current_value_sha256": "0ef64856ea6acb342db8080200ae334c06827dea200f1ec5a9c27c52a58728d9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/stem",
+      "current_value_sha256": "551ca6a6592eca1bdd4d56ee5cb5b10f96558154615bf60861b1a29a7e622a6c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/stem/html",
+      "current_value_sha256": "3de4833017e5648956a7e576fd55bd00d23fee716b3d0e02095c9eea1c2a1f3d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/options",
+      "current_value_sha256": "8dec0267a137a8bb26d065361a8bc64b0bb8be515cd2e8ea6ddf30f5c1e44c37"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/options/0",
+      "current_value_sha256": "2e33a619afcc47f130738a39aceeba7ca23e56f1a9d662b18e4a8caa27f1330e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/options/1",
+      "current_value_sha256": "6a066b74db1bf2f5c2d0ce416435f97f7988fb48fe2f7584165a6df80a28affe"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/options/2",
+      "current_value_sha256": "93842d0dbeb8c08746e46f8bb38892668b3f82ec8744c7da3cfa37964376dbb5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/options/3",
+      "current_value_sha256": "6e04a71d3b768c40d08036952d31b8eafa60bc3cda0edf10b759e87e1cdb2265"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q007",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q007",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "",
+      "current_value_sha256": "5f32a371861099405846366995567035f5d606f884a2098601a04b59100f9483"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/id",
+      "current_value_sha256": "0ed063495afb0a3863b76b6123c64e23a1249395e2c4a724be5932c98e527eac"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/stem",
+      "current_value_sha256": "1c36a96317a5be67b4f743550f562e2fd4b80f8e6bb6b210fd656e9da3b489ec"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/stem/html",
+      "current_value_sha256": "dc1ddb574593e231c2b34fe0454f227bf5bed265c6090f9ed5b9a6054efeab00"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options",
+      "current_value_sha256": "9b68913d4c65addda85eab77fa2750d9e2f3f26f3bf3e6db7aa5d5ea020f32f2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/0",
+      "current_value_sha256": "409dd8e1e5cf4d7a5edc0fc7c629bfc5d84c440767c7168ced4b19d9dba0b245"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/0/html",
+      "current_value_sha256": "3c4609498eb635c6d2fd188499bf5343b7951b347ca69cddaac5e1351dfb49f3"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/1",
+      "current_value_sha256": "ef4fdf97641661cfb787dedf1c8c4169c615925e77c5634b5e4addf036015f1f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/1/html",
+      "current_value_sha256": "dd3dc5c15caeb0129868676a5630b2c1c7f3957abfd4d29b16d3a31a669287fb"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/2",
+      "current_value_sha256": "cd394e88f911ffcb70bc66b0868acdefe44f4e204d313abe86c0d43ef688e200"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/2/html",
+      "current_value_sha256": "8d24d6d3630fe51ac9e2756a3dcd36e41e18a056742aa6cd19b58ae3e6c898fa"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/3",
+      "current_value_sha256": "8994800aa3a0f50ad7809ffa084b9df0eace53ffba7c92fd25088a9dac0e6282"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/options/3/html",
+      "current_value_sha256": "54bc78af3fde817a6f1f9abd83082bbbf93f7fc1977ee712c379ffb6b6ad5952"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q008",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q008",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "",
+      "current_value_sha256": "e88731f7a2e332bd24b74c74fc492818e7736744687e28cbf1b5d668be27e359"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/id",
+      "current_value_sha256": "e4505d64dae6af9b2752a0edbd423f09e742ea0a55ec559f1feac9c11aaaf488"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/stem",
+      "current_value_sha256": "c4e6567e6d0bb0149e95008b43051b8b03fb113bb152015bd6d7c91491aea961"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options",
+      "current_value_sha256": "9533f986027ca2ee2efd16bfabc7f32b5e8a1411ab98963a9df81091d0139c58"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/0",
+      "current_value_sha256": "7b3dab255add3f8f94180f56c231466984bb23a19085693d44b1e612ec47b91e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/0/html",
+      "current_value_sha256": "242ce9ae5156b06d756940e70bd4cd3a6d06d45c6602c10b6432dbddda7aa204"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/1",
+      "current_value_sha256": "81746dbf3f446dfcfe36c7e04769b84518a2af9ead53927900c321352f916357"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/1/html",
+      "current_value_sha256": "f754d8ad3180da1090643ebcdc941ba8cd2db91a2de28d9e3161e7d2eeead686"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/2",
+      "current_value_sha256": "bd38b12b04c6c9e5d595cfdf0d66943fa1b97fa8fa01e9c1c1e5dec9cb32ef83"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/2/html",
+      "current_value_sha256": "e3ab9e991d874cdc2eb24947da10178a2343fbb363ac242c459765953fd71c0c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/3",
+      "current_value_sha256": "c1dc51eae08adb4cdb049f9295470e864aadb840dee2c20cd7d2872c9a2927b8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/options/3/html",
+      "current_value_sha256": "960cc7186f0092321fd97b8736127534540f9776f9684acd93c907b878394cb8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q009",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q009",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "",
+      "current_value_sha256": "a699cabfc6d9695ce4b5600c2c2340af8cc7818ba32b384e96db1c021a69eaa9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/id",
+      "current_value_sha256": "91e0062a1fe6c42fec1cc4170c1cc1ed876fd76aa2905204d0e6a9765a3681c9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/stem",
+      "current_value_sha256": "3c0e981356fe319a635557b9ee4e58b3edda4d1e3e17ec6f6fc5e08d637a6571"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options",
+      "current_value_sha256": "a3b5a468c6f9faca9b0eda5d35efa1ba5acb365bcb9fc64000efe900b2f181ba"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/0",
+      "current_value_sha256": "5c65184cc0d875cd1898b0537d978345ddf9f939a907ed43dde75c7e36845062"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/0/html",
+      "current_value_sha256": "0001784d7023495a7d44d18562266d004e61f2601595bc389306ad2fdf6fcd0c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/1",
+      "current_value_sha256": "5493681767126caa1aef242a915d010dc1f003b6d2ca1f21f44147dcb93b4e7a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/1/html",
+      "current_value_sha256": "eaf79f2fc5cb363c541878bd2ab784863b7915e04f2b5432ff1870c5e4b4573c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/2",
+      "current_value_sha256": "447edd326a324e9c483c43dbc7b887ca011b8c3ff16050d08df7781eef25d2bf"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/2/html",
+      "current_value_sha256": "58a1469bc3e623f8dee456bc27a8c84892cdb5f4052ce317d4185d51313648e2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/3",
+      "current_value_sha256": "129d026345023dc2a18a059006ccd93b4fbf980f09a19306236b0a8a3ef76b40"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/options/3/html",
+      "current_value_sha256": "e110e4f92081c280130a4fa61794c7769cb8d7e4b25c777d48fc19310f9fcf0b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q010",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q010",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "",
+      "current_value_sha256": "80b3311e79ec9be44553cf5c87acf8df6ac21bf2f47ef05e05acd11813451b35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/id",
+      "current_value_sha256": "11addbc40156f40ef09181394642f0ba0bb7d959f403b38bf92a9ef8e5697241"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/stem",
+      "current_value_sha256": "3a11ee6e4a3906f4b253b1e9b542b452dd64ca150229579073f9b46cdecfccde"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/stem/html",
+      "current_value_sha256": "8a92034abd474c7d98eea7efb061c75fb49296e6ce7fb8741f5c190160bdcd50"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/options",
+      "current_value_sha256": "8420ceafeda350148ed166f5f79ca2890404465d67ccc5ad5bbc9898df899e21"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/options/0",
+      "current_value_sha256": "7f7a8cad516385bff02e27805f0fa746db4d7f92880d97d69c60dfa6ce449853"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/options/1",
+      "current_value_sha256": "bc1ab3cd3a104fbf546480ad37c9d0771d30f17b1435df601cbfdbf62b2ce70e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/options/2",
+      "current_value_sha256": "be7c6a6ee117dde2e4098c20bc847a6fc9bf81d4aeac896ec679dc2e400f7ece"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/options/3",
+      "current_value_sha256": "899052cd8afaaab8b9e1c3cf3e7870b8be0fedf154126af6990c022ef8eb73b1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q011",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q011",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "",
+      "current_value_sha256": "eea7e777b2cc40c78406d9a49dbb3a55e28d05365138888c3c04584b1230b7d6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/id",
+      "current_value_sha256": "28eb2e28ae61aedb54c3363a2bd6caf4d12887d130fa9d42d380bc856bb3109b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/stem",
+      "current_value_sha256": "46fa7c17a13664c75774b0880736337a763b0431205b0eba2d6c17c3154856c2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/stem/html",
+      "current_value_sha256": "e6ff93bb62e3757d92ffa79bbf54b4f5528b2604af3ee54590e33bfb1372812e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/options",
+      "current_value_sha256": "e0772e8218c1a7378cc2bee8d80ef0481a2990dcebfc67720c9adf3737366e43"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/options/0",
+      "current_value_sha256": "fc4893e127bd508d7d6041fd957103aa8334e3f5e140d408ea6f40cd945d389b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/options/1",
+      "current_value_sha256": "cd35300e355433e5f321ab03cbd193fda5aab4b95e905bc4b548b664c80608be"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/options/2",
+      "current_value_sha256": "81247d293d923c8af6f61938b6ae628f69c5d320865add1414baf00d4f56a432"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/options/3",
+      "current_value_sha256": "7ad373b19eb8d2e650f2905c0a41eaebf55d7daa91893ace3741d2172e79024b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q012",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q012",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "field": "",
+      "current_value_sha256": "f2a4bf657adf050fe7ab89147679bd3e48608b6134ed1c985b195aadfe5f059d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "field": "/id",
+      "current_value_sha256": "01226de8ad852de197813bf240c5008ec653c8e86fcdc28c1cd6a9ae8c42571d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "field": "/type",
+      "current_value_sha256": "2e23250164957d519115f2dd253384e487806e87cb3557eb1372b937dff93959"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "field": "/content",
+      "current_value_sha256": "63d6921f55a5da01603a71aa6ee56f7017586a0cf1c31aa764a1848ac24cca66"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b001",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b001",
+      "field": "/content/html",
+      "current_value_sha256": "c5874bc35b61522ed9f34d1f50f944ad674d9d21813c5bee1a7e2bbf99086cc0"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "",
+      "current_value_sha256": "638c4def97cdc2507e7ee0f62630ff50a04d4cf107f65af08835194fbde7c038"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/id",
+      "current_value_sha256": "c548e4a3e7906780f805d0463c39c0f2400e104a09718f09c3d6663735fb9ba9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/stem",
+      "current_value_sha256": "a43811552c1499038a682af42414d190111bdc81827a5b93e1409781ff925393"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/options",
+      "current_value_sha256": "8d174ac298a38b3ea94968ec62e6d78d7bfa16f72721d46dd7d75116561f359f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/options/0",
+      "current_value_sha256": "326efb48cb22aed78bcc66a4cce4e9a4a90f726394c64472801fe713f2a7e1d6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/options/1",
+      "current_value_sha256": "9adffa470090a76e45127958e62afb33c649acbaef29b38008ca4d812563fa91"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/options/2",
+      "current_value_sha256": "490cdfe98540bb296501d5d4aac014362ff06d86d1f2d07643b4ef2af95a199d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/options/3",
+      "current_value_sha256": "0468ee0ea96bce3dc77544e66d3ebe69139ff2a255ba28d6e1751025a8c04281"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q013",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q013",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "",
+      "current_value_sha256": "a0f5d143d4cb5af4a2cb51afd8a1fbf4a1b6989ce1cb69adc3b5183c4d918339"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/id",
+      "current_value_sha256": "fed314572cf85a9dd072d6f2ad5708feccc03172bf99f049ed95d6abae6d11ea"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/stem",
+      "current_value_sha256": "57df9d3383a6695551e4bb6b9c027d63d7da1539cf1a700c414fbd7fb6c97383"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/stem/html",
+      "current_value_sha256": "f07a49d06a72f1bb8444546d55769ba84f18c4b98b8279fa56bd77e7e2689ed1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/options",
+      "current_value_sha256": "646a225253b1318d2fd77411c7fb1d1912fbf1df1eb64726feac82df40dc7c14"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/options/0",
+      "current_value_sha256": "fd253e7b2e9aa3b14d5994f58bbcf257df42f77c87d811f05f84326e9252bf93"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/options/1",
+      "current_value_sha256": "ca1bf7adc126c25e673b6de1312e56539830657b2c4a4bd4d919b93fdea05b19"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/options/2",
+      "current_value_sha256": "0d89d7a25a406caf50936113a464e659f6449ce05d23c68d8d26699b234907e8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/options/3",
+      "current_value_sha256": "9abeb87f9252ef748c084ab6c73de55ac859101204a9b9e54244a4ce0b4ad005"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q014",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q014",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "field": "",
+      "current_value_sha256": "6940d30eb34a8b7ff10a9f5c629ac31d363b7c09118e946153ab6cf5307ab09c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "field": "/id",
+      "current_value_sha256": "dcf95e07cde834269d1e20b485ffa8ef2c1d29aeed6f87c990ce57dbb89e2168"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "field": "/content",
+      "current_value_sha256": "4e1ba9a623a7c97cafcdbfce95ea6ad2f2bd2651f9348070509e76f36137ffb0"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-b002",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-b002",
+      "field": "/content/html",
+      "current_value_sha256": "479d3747bf70fd0d61fbea4b9db8448057f0e46a6dce220b834cc0b22d469f80"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "",
+      "current_value_sha256": "39323b2095a534ecbc8a363f5d725cd27005140129b492eae9794a151c08764c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/id",
+      "current_value_sha256": "8d07c1faa4eb3c90c7a98404669162d9293742dc799189a7e6736d264897863e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/stem",
+      "current_value_sha256": "a8a6ddd314255a7d28e08604236fae6e6b4273df46c1b2753cdf86dd37d6f1b2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options",
+      "current_value_sha256": "2227cacf9b9463cbde6ce3da1227a9c894215c406baf011f5ff710653a3b2944"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/0",
+      "current_value_sha256": "fabd0e9fe4d938be238396d8502b457343381d4a38fa21a1dcf49faedfb646b8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/0/html",
+      "current_value_sha256": "d6ed8b210b180a24a9e3c386a8cb4be79d457d7193cecbd0490ceb1127f36dd1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/1",
+      "current_value_sha256": "3c3e57d737e7e94fff43aaade12062069df8cdc8f6048eb2a8046f48fdb18779"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/1/html",
+      "current_value_sha256": "d22b2d1fe8e799711b74f390ab27827a0e00cc3ad3981f0dfe310b889e5e89b4"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/2",
+      "current_value_sha256": "3573c2b79a5054e058fd7536a40a8bf75b16afcffa683883f3ecf94bbdc06bd9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/options/3",
+      "current_value_sha256": "6dee8a384dcfa0be26f6e510bdc47c17debf07a05c909eabefb286efcc56fe61"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q015",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q015",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "",
+      "current_value_sha256": "f5d1d0c596e04217c6986d7a87930d1a47f382fdb2de0eb816f0f91d44ebf31d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/id",
+      "current_value_sha256": "5539b2eb3a23f5a01b800ee055c38e3a389fc4fdfc672ad0bab32745a174f424"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/stem",
+      "current_value_sha256": "b76ad4e5782e08a8941f4f1cb52cf13e369057f7c19b3672c3fd6c82a8d94c69"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/options",
+      "current_value_sha256": "8d74467220acc782301ea337b846e4a34d4110f007eafa8eae5d2b3bc9bf756f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/options/0",
+      "current_value_sha256": "3579635259e19c833141c9ff852acb555da8f87e43db327b6df4dd745a5a6143"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/options/1",
+      "current_value_sha256": "9803612ee058d6bd4a2e6995410b06166e48df610c4919822207a50a59dce182"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/options/2",
+      "current_value_sha256": "59f68b552e167bfa3a0cfd09403b611fff1f4ba1c8b0713ef1da5ed4aa82d829"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/options/3",
+      "current_value_sha256": "27238006c47dcd333504da470e95f53abf99c7740c608631c56d8dd245582ada"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q016",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q016",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "",
+      "current_value_sha256": "33e2b6f83bf4b48e3ca7100586607bc25e25917ebd10d3805a8c72188c000469"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/id",
+      "current_value_sha256": "ec4d63f2e6ebf75cf878c7a134df21beb4062b9660e7242c085c858513aa4177"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/stem",
+      "current_value_sha256": "143514849099f92b308a6c59ab77139e373b04ce1eb2708f60a289897a230a18"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options",
+      "current_value_sha256": "9eb7812b6ef12aa4dfb3d91076a0c080fafa044d17b8e998ed6915262b81ac02"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options/0",
+      "current_value_sha256": "f1aeea18c0cf8693f22df384d97e9c500a127c1537a9f85222a84e7ebe5db906"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options/1",
+      "current_value_sha256": "356a9f4928558cc42391598e3b5889c13ed7e3a0c5a34b1119d5796173c209c7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options/2",
+      "current_value_sha256": "73960928ec2609d910ab46df12a2b30622063ff7532adfa6928274777d64e0ac"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options/2/html",
+      "current_value_sha256": "b04e99d45601ecb5e6903c3dc33dfc39d0b6e3c2a1ab2235353d81b92d9058b1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/options/3",
+      "current_value_sha256": "b748390ce4ae83475b4e64dbe867540fd1a9a7478e9aafb0c13738127a8e3a30"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q017",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q017",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "",
+      "current_value_sha256": "ec883b4dd458ef1903dc35deccbe5360b9fb868627fca451425d80ab247929f6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/id",
+      "current_value_sha256": "e0b47937c6d3f0073ca79cf97fd5185f917116743607a824fc8c0bf0a90c8937"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/stem",
+      "current_value_sha256": "2e454016d2904c0d4acc93a2f5aff12dec7fcf992e06363360ae5b5eda442c8b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options",
+      "current_value_sha256": "0e0f594c9233bf20560e440cd579c3060b0b17a7f00a5ae6cd198da639ddb026"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/0",
+      "current_value_sha256": "8082ad0827ab1ed9a0ecf6f6bd70fcbc49722e352b4f4f9e991f7e76f1689b68"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/0/html",
+      "current_value_sha256": "083650ba810004eb87c59af0421eaa38234394d94118774d1096df9b327cbf6e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/1",
+      "current_value_sha256": "d681a602f24f8e66a58c6819ec6ff09897112c9b9ea3fbb4fef0fd35d50617f1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/1/html",
+      "current_value_sha256": "f9ffc040fa7d817f596906eebb885bba6cbaf7f6cc35aa4ffef6c87b9e3f7485"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/2",
+      "current_value_sha256": "5967301da9512e721ad5621b133063598e2511ec8becefad0da63170502067d5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/2/html",
+      "current_value_sha256": "6842b5df9adc586ad5829226e2139036ef064fae0c84f6846bb5037aeaf32499"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/3",
+      "current_value_sha256": "da9cab6ef462cf8dd2e0fec699857f2d2da89ac26feb67dddb6d8d180527182d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/options/3/html",
+      "current_value_sha256": "d82c5050c9bea116b26cd01f2ab97ee3294f9be94623ac850728c09a1238a970"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q018",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q018",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "",
+      "current_value_sha256": "56dac4c6f5f7a0dc448905127d2aa23d9bf1733406f28c99b2bab1c36137ed2a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/id",
+      "current_value_sha256": "1a330b81695a536fc8988d2a3cebce5c529aa4f212c4319ce30a8b1029927e74"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/stem",
+      "current_value_sha256": "f08323170f04f5c39fc708c31b8ecea604cacf95fa6114c3e1bd107416883a77"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/options",
+      "current_value_sha256": "77958ff08f8e9c4f1abbb25c791f60ac537f9c5b690c1cb27d0b75a191d325b1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/options/0",
+      "current_value_sha256": "407c069807272b547857e3f480bca20ea66124241a9d6842ddcafe2a7390fdc3"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/options/1",
+      "current_value_sha256": "e7dfa6a1806c267ee6fb3db675f7632bc38fb3e220610a43f56f49ea79c15e37"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/options/2",
+      "current_value_sha256": "f55c92abf2255c3ec40729e4976ba5139b33a85067d1c28a978605c3c514d58d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/options/3",
+      "current_value_sha256": "995036c5465f8d09a490766ee55ebb18097cc999a68788d9b90db3ccf8ecd6f6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "vocab-q019",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "vocab-q019",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "field": "",
+      "current_value_sha256": "947d02d0d368964249fbd8c9b309d8faf15d26588c46f9b4c4764c79c5475ff5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "field": "/id",
+      "current_value_sha256": "8142c8411e649897da75807508042165d71a35277fc0ecaf9a02fb494a2a9778"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "field": "/content",
+      "current_value_sha256": "11e8d885b3bd07c3e5280e05a869d3a0116e86de735e10371cd3fa641eb462ce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b001",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b001",
+      "field": "/content/html",
+      "current_value_sha256": "f064a2b705e707316709f72219e2027acb3f72a0465043ecb47bfcbe036e8244"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "",
+      "current_value_sha256": "8dd9d84d92e17787b2a0743d01bd1e2fe3e330fd3921e10dccf61477a7c691a6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/id",
+      "current_value_sha256": "48a8e71562a3277baa7ffb62f23f7f2b9a02a21afe75b8d5956e62131e3ceb44"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/stem",
+      "current_value_sha256": "3f0595aa1ca25e171f72f6a349838c6fb179e0cfb48367fef1bea7d84dec6bbe"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options",
+      "current_value_sha256": "ebed6f22f53c29f4e523f2f8f0b939774c03158f033e94017453a518ea4bdaf9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/0",
+      "current_value_sha256": "40575afed512da464de4e4575d817e5a0d95309a4d5dbc03f5c100e29153e68e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/0/html",
+      "current_value_sha256": "f728b1f6ea0f0748c103eefe10f9390f0a97cc4127702bf2310d27afab981f88"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/1",
+      "current_value_sha256": "bb16ac63914e61d8b7b8053a382840ea90923657a00b2c3a1112dc954b862aa5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/1/html",
+      "current_value_sha256": "ec74a8b19465a491c2e0a4a426c4a09d34cb0a4bd0abb06b21055e6a450c63e7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/2",
+      "current_value_sha256": "e3a364523042eb605342aaeadbda9d873abfeacf36676891c71147c6d4c7c24c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/2/html",
+      "current_value_sha256": "55ce1e439361c81e21fee7d1265786d115aa7d2a15427fc71af3e74d443fc401"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/3",
+      "current_value_sha256": "7ed75178048f6343a1be04a0adad7990c0e5789341cc4daa48b3e58f65e798e2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/options/3/html",
+      "current_value_sha256": "528278172953733df4c39934c542b644a090aaf05c3c9c2c412d7dfaa01a0c49"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q001",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q001",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "field": "",
+      "current_value_sha256": "a98ab28eb896b28aa183d4de608ef2eb003f8105a3e944e6acfac9dc1615819a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "field": "/id",
+      "current_value_sha256": "a26fdb38da4459c06fd82c353e920b288b847929f39fdffbc551cf8958df4350"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "field": "/content",
+      "current_value_sha256": "336c2992bcc40f1cd07b6e82ffe610934da54d0867352217a4d11303f5760aea"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b002",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b002",
+      "field": "/content/html",
+      "current_value_sha256": "cdfa3c781dd83d46cc33ef6c9b78ba87d7d3f0cc65f25ffe9bef7ccee800065e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "",
+      "current_value_sha256": "722345ab44f13e0e69be4df185055c1ddf76b46cdffff8a8594b030ee566fbce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/id",
+      "current_value_sha256": "9a042100b8855e4842ea41f6b0e925a188436e6743b7f4b8422f84a152ed6b3f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/stem",
+      "current_value_sha256": "ec765b1007dbdcb34079a1b257823346b03d0da24e47dce499d0a735521d19c7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/stem/html",
+      "current_value_sha256": "7de43e3f19b65b7dc6dc04807e030dff367830cb9f6769f2609e33f0df7a3dbe"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options",
+      "current_value_sha256": "f7fc877ee2800261b2eb3077bd82a023d872c2fd6dcf90a988841b4320ecd949"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/0",
+      "current_value_sha256": "28da6f64be3972bfca80efd69ea8bee6bef56fa42400b659af6b694815e380d6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/0/html",
+      "current_value_sha256": "5cd755a5fe9a53ff18481024b2dde0d97f4163fbb50f65cb91020a2eb3245532"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/1",
+      "current_value_sha256": "2ee71235a928bbc62a060ff965904e9958c5cb21abd344366adc8529115adab4"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/1/html",
+      "current_value_sha256": "407f4583aa1075bc011f894cedcbe064bf3cda413bc368f8efe51cec64165279"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/2",
+      "current_value_sha256": "c107efa4e82b813c6de577aa12b64422b069f578167d02b6d34cd63f401ac898"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/2/html",
+      "current_value_sha256": "b8211b91ac22ae4a220c4f2991e962a3190ec45685300434f6958288f1f8b959"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/options/3",
+      "current_value_sha256": "baec0c7999b7fd18bac50e6c19ee9ade856d628b9ecedb3ae9010285369bc92c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q002",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q002",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "",
+      "current_value_sha256": "beeeb408914cacfd0db21a1bc357b7adb6efa1fccd414af3872dc054f9f014ce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/id",
+      "current_value_sha256": "91bcd81220d33787da24a9270cc82e0530af298e52ac1ab7921823dc0711ac01"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/stem",
+      "current_value_sha256": "453efdf74b882e69b47146b25483248ab5a76226323ea10621d8045108a671d6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options",
+      "current_value_sha256": "e1c53494404ca942b9bd657ca6296712eb51fb548e0861a337119fd40b07e196"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/0",
+      "current_value_sha256": "5fe982eb43983659902fdf58cb6cfab497e79bdb7e8147772f222b447c82d19e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/0/html",
+      "current_value_sha256": "61049c0db29901150abadc48b4acf0579028b1a2c0471ed407f1f597f7ae5895"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/1",
+      "current_value_sha256": "faf740b3dbf30a95c5a2169b5d581885550a49d0885aefae00fa251c9a4c504f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/1/html",
+      "current_value_sha256": "a1d466caf51a2679f30d504c5d67e0de7e1085df58cd0b3e367119f96fc5c90a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/2",
+      "current_value_sha256": "f36e139c63f517a47f04085d754ef9bd872c718e1e58a017cbef3e76ba14b31b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/options/3",
+      "current_value_sha256": "82e6760e2d32d4908635e6107a0c7f5f5a0a39ff1a85c47244023b76414d31c1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q003",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q003",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "",
+      "current_value_sha256": "272a3fbb300e98dbf383f1c214ae13095632eb9326f1647d51b0008c6a9cc26e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/id",
+      "current_value_sha256": "8881b3cf900ed5a8060ebabebbf6f80c1474833472452d375c5baeee90328b12"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/stem",
+      "current_value_sha256": "61721c24b259188d9ccd800f9067e2e442fab2973510769501ae322e720600a4"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options",
+      "current_value_sha256": "8cfde6ebac12e7d169394de2b55482c496dc84454c44178b684ad77bbeb8aa48"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/0",
+      "current_value_sha256": "37ff9eeb00357e60beff96aa07e1aa16fdeb6897c7f6403ddf9ec244d035f7c2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/0/html",
+      "current_value_sha256": "e5fd7829823ad98f167f3bb2be053d22020c407fa2ce992bf5f37cf31620f56b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/1",
+      "current_value_sha256": "6620fd0a3fa57cbb91cc5860735b9f8aeba8f7730017d013fb0a7787e707f955"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/1/html",
+      "current_value_sha256": "7c571bbe03dc5e4edd2b0931eadfe2e40f56b0c4e1ae763896e67103ce9ee797"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/2",
+      "current_value_sha256": "5228c63eb7a5b756d5d7834c5c0232967f26733690e88e91fb6f0e45665056b9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/3",
+      "current_value_sha256": "d0315f116b45d35b9a7abe59b48559ee1b0a69c530d6a2b2e1780c0f01bbacfc"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/options/3/html",
+      "current_value_sha256": "9b900afd4ea4bdc355803e3cd74ce083fe7b9ee3a5945a485d151ef3449a1c15"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q004",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q004",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "field": "",
+      "current_value_sha256": "7c1bfa53614e3e23a1cd495756ddf54d5bcaad7d31fdc84103061ceaab281d8f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "field": "/id",
+      "current_value_sha256": "f2b01aaf57051741abd8a4de72372b297fe9649dd6eecfd7a3f206fa34f6af0c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "field": "/content",
+      "current_value_sha256": "d59f2ad44defe44923d1aeccca7b52779e1d5db2874cc3f2f3f0603c4e81223a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b003",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b003",
+      "field": "/content/html",
+      "current_value_sha256": "57a5c6d8eea25af3459d726578e430fe174371a8d9fe83b0c222e37065b88125"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "field": "",
+      "current_value_sha256": "82ee78402f763de5286068f37b48c6429c81ed3496a219b05bc5a0bb8475b012"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "field": "/id",
+      "current_value_sha256": "15ffbd79aa160102f0e8954def7ebb4b470e92368d21c44e036f56523a2b5a5f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "field": "/content",
+      "current_value_sha256": "cce6c25c8aa00a5ba8f127babddaf85ef8db730ac31b2b78e0eea44a544bc4f8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b004",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b004",
+      "field": "/content/html",
+      "current_value_sha256": "d0cf0ece70b0fae0aa3cdf6c7099b3ffaa2d370e5ac07043c66e5d3c7c08d9ce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "field": "",
+      "current_value_sha256": "81838d7bb9381882a72ce6ed6173027782ecbf5c8c8c0935736902a5f258c68d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "field": "/id",
+      "current_value_sha256": "e86274bbcf25c03927b6de427632c678ca9541ff0995917c1c23b716a788874d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "field": "/type",
+      "current_value_sha256": "86a431bb16ad4fc733f6a10364bdc60497b32ce829109d65a18aed9cc8cf1b54"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "field": "/content",
+      "current_value_sha256": "4603f1dd5e324c6d7c2f2daad31a45b5f8ea091a5192ce4769bfd845f3307e59"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b005",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b005",
+      "field": "/content/html",
+      "current_value_sha256": "17a422755c70bbda17d076eca2721942be071f973f86a08ac0fd8c332240513a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "",
+      "current_value_sha256": "745f245e32a5412ad4742d0c18ff414c838e607730a8a2dbdeaf9e3a592d3b7d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/id",
+      "current_value_sha256": "9b72ef57559f0ece6a26b79d7e37f4d78d24698efb991a9c3be7b084e078cc28"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/stem",
+      "current_value_sha256": "466ea419dcb40a498ca3d5475faf83563e33a47db195eb29322b822926e03708"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/stem/html",
+      "current_value_sha256": "11023ee3dabfe4bd96c9d24982319731a9d66ca0330d6b3248a82daa8fa785e2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options",
+      "current_value_sha256": "786dc665232e63da4775e3cd40a79901a04cf6b2f8f609f452a963ae677a5dbf"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options/0",
+      "current_value_sha256": "3d3a5946bea64f6d41c7b505fd2806b75287b0eb97b603817f31d447d0f1f379"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options/1",
+      "current_value_sha256": "3659ca341a8eae8470b1de5c56dfa39fde142695d6b87291a64c8ccbde5e3e8d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options/1/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options/1/html",
+      "current_value_sha256": "884885966df7cc96faa0722e1a9d28fa8f6f2b1f3513da452d95a7600ffbdd28"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options/2",
+      "current_value_sha256": "2459bd55311d27c4ea372724e470a66136412701559ad2976cadca33b7955116"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/options/3",
+      "current_value_sha256": "e86dea0ec6aec0d5f94cc4fb0eb79c772c6a0591f33e2f9db7bfaf5afff026ff"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q005",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q005",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "",
+      "current_value_sha256": "50ae9f2411b13bbbcc23aff316caa3d9192ac87d6593ecd581d302149d16f489"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/id",
+      "current_value_sha256": "b3007116d2c59392bb1f0aab010c6682ae903c66c89c5df288de0a480ef35b26"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/stem",
+      "current_value_sha256": "de2a79caf136652008df3bc033332275d25eece6455a5eea2d6e3f694aaff070"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/stem/html",
+      "current_value_sha256": "29b41fa81dc3dab6a50bcdff5d6151aabb60649cb3a79c440e5ed85d1bcff61a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/options",
+      "current_value_sha256": "dc6a335a2705fc18df4841f40def296fd1de12f24db306cbf4c87b1eeafa31ba"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/options/0",
+      "current_value_sha256": "798640599597df7a8daa32b1132f07850a68b5e71bd295650399a38074f52804"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/options/1",
+      "current_value_sha256": "1690822964c05c3d2039ea8414af80b1f7e621303b32e8aea785cf907d54847d"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/options/2",
+      "current_value_sha256": "17146d72705b533e2c6c07be90a5c106bc31f633c22bde48d14a88f14dcf433a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/options/3",
+      "current_value_sha256": "d1dcd68dcbf12714becbe4350e0f84469e2f13a8b0c32e04e12ac2d7db7d309c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q006",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q006",
+      "field": "/key",
+      "current_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "",
+      "current_value_sha256": "b58a539c3c5422168c4d92081bf769c50248ae01ee6557058285811e37fe4a31"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/id",
+      "current_value_sha256": "f39bfebbde3ca34afe48d8f7a5c1f0cb3de72526f8f349bdbd9541a1228662e8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/stem",
+      "current_value_sha256": "fea31407289c42aa7ddc57648ae2a6fdbb452a5a01b777351acc2ccc353158e2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/stem/html",
+      "current_value_sha256": "b0483e3d1427b2e365cf827b4bcdbe82a87b4a314298a79287af065a65162950"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options",
+      "current_value_sha256": "3a0927071f75ad27ec38979775e50e518782a9a723b3d0d6f9665d4416ed6675"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/0",
+      "current_value_sha256": "aba46b13d4dbfe7dcae4c2b13df931500d18a808c5e04e373c81bd6af80c4fb2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/0/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/0/html",
+      "current_value_sha256": "452ffbc739bf01037b4f77a5e2b04c8f3b35025e0135886763ebeb7c253bca97"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/1",
+      "current_value_sha256": "0a26e3f6c0f5b347e8fe9892af698ea703d1aa2dacc6758afe89aa8736bf4048"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/2",
+      "current_value_sha256": "7f5509e98de9c085240ba864f7d345842f925ee092d9831f102f3f1a7a30e4e2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/2/html",
+      "current_value_sha256": "eff9465cadebdca7665fa61b2a64cedd00cc34bf440f0de7ca04a5f7cf75814a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/3",
+      "current_value_sha256": "38d88c4ccb3850c1f5d995922d3888b4e88dfe24cf7355246a3937e44ef190d9"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/options/3/html",
+      "current_value_sha256": "b8c74828c6b59a679a58b68885f9ae2b28f4240f4a289aaa10d8cd6250180f4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q007",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q007",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "",
+      "current_value_sha256": "6acc3aeeb7239d380c683535d04d3e06b000a705bdad52b4de3787f86bf69f0e"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/id",
+      "current_value_sha256": "61b4725dfb39303570719700f3fa1807c56c9e0e29d7ecd6f2fe6ea3379c5b63"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/stem",
+      "current_value_sha256": "cca427e87973443e15129d576dd8dad8790597475329902688e8d1c628917030"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/stem/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/stem/html",
+      "current_value_sha256": "5819adb3935370ad5945d6165312e021b5be12156e74391968cfc48141977851"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options",
+      "current_value_sha256": "1406f9b03f2278840ec1b03c6de1a8437c312ca8b4534d9f108d0b8230319033"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/0",
+      "current_value_sha256": "c512f27017f92845778016844ad5a4b39b3557a29571b1701b85a3fff439507a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/1",
+      "current_value_sha256": "cdbf9157274c3dccf893dfcfb16e4dc5a2908607a8f9b816bf090833688994ac"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/2",
+      "current_value_sha256": "e7028da93bb67c47a6bb20c15c726a2fe531560a84d4a270212ffb5861d4f6c7"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/2/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/2/html",
+      "current_value_sha256": "1e71c87837c7412c2a2d684d2bd1e109dc8cc4c06b2e014711d7159c854b6488"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/3",
+      "current_value_sha256": "1926134cf86f72cb8e1dd89d55cf383895c0db488ab8fda7f45f48698abd2d36"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/options/3/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/options/3/html",
+      "current_value_sha256": "0ec933ab3639f71b07b6afe2981548372fcfd7c0613b538a6ac90da0e03c113b"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q008",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q008",
+      "field": "/key",
+      "current_value_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "field": "",
+      "current_value_sha256": "2eee70e865f4ec15e067fd6e09f848c67e8902de69b0c9be40af8c7947ba0968"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "field": "/id",
+      "current_value_sha256": "5375f927294fd14c001bc6ee618a3855686126512d05ec47bd0a9e9edcb7a046"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "field": "/type",
+      "current_value_sha256": "711f82be4b4dfe1981c99bbd69f2f714f624ae8786260b4b6fcd758b6980e673"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "field": "/content",
+      "current_value_sha256": "2c6fd2bea076fd70816077670cfe7370bd136160af473ef28120a9c7aae42a36"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b006",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b006",
+      "field": "/content/html",
+      "current_value_sha256": "8df7f9b5910b316e5a5a71963415056528467949e6a15307ef3d365ba6fa130a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "field": "",
+      "current_value_sha256": "023ef8db20ba0644361ffbc06a4be653830570090baf0fd473bef4a2bfd992ea"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "field": "/id",
+      "current_value_sha256": "f6a5ba494dc80fad4535302ab18ca478afd4c0160d84ab9241466abdbd3c430f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "field": "/type",
+      "current_value_sha256": "8cf14017030734ad620982d3d2d80caa8c2826ccb859d12ecfd2caa3222633a2"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "field": "/content",
+      "current_value_sha256": "b0733a36df9babe1c561c889271745f0f191a07e73ae749f0bb055e81d538535"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b007",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b007",
+      "field": "/content/html",
+      "current_value_sha256": "ae98ff8fd320850e3aee21db2ded2995f1e9d996774a0545ebe131b528740594"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "field": "",
+      "current_value_sha256": "531a04ad760563c4232fd122c263d9cfe455fcac8a71cd1b945bc11570f9dcfa"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "field": "/id",
+      "current_value_sha256": "2051299bbc314021e6cc26309a3797c4376dda6f842fa68aa0e0b63b9876de33"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "legacy_field": "/type",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "field": "/type",
+      "current_value_sha256": "86a431bb16ad4fc733f6a10364bdc60497b32ce829109d65a18aed9cc8cf1b54"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "legacy_field": "/content",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "field": "/content",
+      "current_value_sha256": "f8911fd74152b1a2af153503f31361404b6bd30c70c6a67b4442e94fd9f871b8"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-b008",
+      "legacy_field": "/content/html",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-b008",
+      "field": "/content/html",
+      "current_value_sha256": "bba27706771c4878d03fdc04cf042740466dcc3e49837599a3acfc67a1b4df2a"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "",
+      "current_value_sha256": "2f9c51c5350eb0113bdc0cb50b7d0f6511acaeef3ce0cf5719e9eab22d3af113"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/id",
+      "current_value_sha256": "e88545bae1568a0af2a956a12a721ecf1848a4bc44f431f3dbb4fd2de2ebb70c"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/stem",
+      "current_value_sha256": "b6da2856d1b722a6b7c0fac3c8aacdaa2b3db654ba2c9370ea011e625d226304"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/options",
+      "current_value_sha256": "761b86bf5dd6972bd39ce7fdaae8e6a805ba8bb32b0fdbd258417fe1263eca3f"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/options/0",
+      "current_value_sha256": "62dca14e17e83b382f722daf948b000ddfbacfea3de2ed63e7bcb3f209077cc0"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/options/1",
+      "current_value_sha256": "e222f5d74be14c5010ad1e11493756c637d48d3d706bb1448b09aec82c1bc5f1"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/options/2",
+      "current_value_sha256": "18482d8ae3f63cddb90a3a9565937a046627492966c4877bc8533eb69c9fdf20"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/options/3",
+      "current_value_sha256": "f9eb91bcc78d66b044e3885e86bb18e49ea323c8a78173f8bf453ff0b54768fa"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q009",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q009",
+      "field": "/key",
+      "current_value_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "",
+      "current_value_sha256": "eadeef1102c6b80d6a0d40392448c99ef27039d7c9836f3c1f779ab02565b774"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/id",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/id",
+      "current_value_sha256": "11a3e453e112b39c21475b26bcc2e6aa518013f4d50ed0baee4dca62d9d45253"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/stem",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/stem",
+      "current_value_sha256": "2f554b0e16a58a9b69505b7d7399951158f4fb22989d6f2ea76ac277ed303555"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/options",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/options",
+      "current_value_sha256": "a8e69cc59be38beefc1dd0250cd04fbf7c7b8c930e03330af128ffe0ff01a9f5"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/options/0",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/options/0",
+      "current_value_sha256": "9979f5f932f68d14f832822b84fe510dd849253d0a0d42ac463af8a12144a194"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/options/1",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/options/1",
+      "current_value_sha256": "e78513bff35c64e8652733f8165fa77fe3f04876c6b08271d41214fd57c409cf"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/options/2",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/options/2",
+      "current_value_sha256": "5d5a457e29da2e8576fb2bbfc4c3eb7c39c79fcaf4853e23f3997bd5c629c9ff"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/options/3",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/options/3",
+      "current_value_sha256": "aab91bddb6fe5b7e21c15586c84d1793e75c30ab7dc4c08d0d1a1ffe6c9409f6"
+    },
+    {
+      "legacy_unit": "JLPT_SAMPLE_2009_N3",
+      "legacy_item_id": "reading-q010",
+      "legacy_field": "/key",
+      "content_unit": "N3_sample_2009",
+      "item_id": "reading-q010",
+      "field": "/key",
+      "current_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    }
+  ]
+}

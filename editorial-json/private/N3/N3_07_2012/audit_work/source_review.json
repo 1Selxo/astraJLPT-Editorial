@@ -1,0 +1,254 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2012-07\\N3-2012-07-真题.pdf",
+    "sha256": "6ab23adba2b2748441019f8c3735fd76b692ff2730d52782153efdaaf83e1097",
+    "scope": "All13-page contact sheet plus fullphysical5 and9 visuallyread; related fuller body, erroneous180-minute cover. Not a complete readable-body review.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2012-07\\N3-2012-07-答案.pdf",
+    "sha256": "30ad7dec92161a2d5f64ca57f59223937c1855aaed18dc46579e633f90c321be",
+    "scope": "Native extraction/contact generated for image-only answer file; contact not inspected. No absence claim or fullkeyreview.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\2012-07_N3.json",
+    "sha256": "5ec1e7b31c664f8c0ffcc13d873a9fbc897ca2626ef05f1bf32cac29afc0d3b6",
+    "scope": "All74questions,allfourchoices and keys aligned; all normalized question differences and all8native prose contexts fullyread. Email/venue image assets30/31 separately visuallyread.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2012\\Đáp án+Scrip N3 7-2012.pdf",
+    "sha256": "4ef87dc0c9ddc0c835f7a57f4e04057e74f05f9b4c554ecea5e70d5a153d6f84",
+    "scope": "Image-only answer/script contact generated but not viewed. No fullreview claim; listeningexcluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2012\\Đề N3 7-2012.pdf",
+    "sha256": "5a0f5c2aa138bccfb399dacfbfb2ec7eb871ea8cb74738e5ad2885c77c0f7002",
+    "scope": "All11-page contact plus fullwrittenphysical2–8 and upperphysical9 through39 visuallyread. Same-sitting workedexample and allmeaningful frames/underlines checked. Lower9–11listening excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\N3_07_2012_listening.html",
+    "sha256": "cf8ac8b7cd036e5e96aaa3fd7d1ad60dab632a5281a462257bd40f3ddb4e8da8",
+    "scope": "Listeningarchive excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\reading\\N3_07_2012_reading.html",
+    "sha256": "bce4dcfc6078938c20364e29058a90b5a638d38539ebfbe09707d1cd02aec627",
+    "scope": "Immutable readingHTML focused fullcloze/mail/Nagoya/piano/headings plus11/14/15/38/39 and comment references checked. Same import lineage, not independent testimony.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\vocab\\N3_07_2012_vocab.html",
+    "sha256": "66b8ffa5972a4e35752292fd40495dedf606d37124353eac322d26da7167fb1e",
+    "scope": "Immutable vocabularyHTML allfiveinstructions andquestion9 focused check; historical candidate strings separately read. Same import lineage.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.07\\2012年07月N3真题.pdf",
+    "sha256": "f28df39145a3808b9663671d6f390bab9308a72fd61875c2530919bef98b2d15",
+    "scope": "Fullcover1,written2–10,writtenkey13 visuallyread with target crops. Listening11–12excluded. Related to16.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N3听力原文.pdf",
+    "sha256": "a3b9343df48e1a9cf06df0d1cbc0896e084c55f94c2d81951be43da21157a5c4",
+    "scope": "Listening-only excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N3听力译文.pdf",
+    "sha256": "ded1307134801683fa0b0f4798f528746001ccffb858eb6dab854c457bb37a4b",
+    "scope": "Listeningtranslation excluded; aliaspreserved.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N3答案解析.pdf",
+    "sha256": "37b7f79ba6f4bd8674bbfd275089af5d07d26e47ca7ffe055b5e93245edd865b",
+    "scope": "Image-only answer file native extraction only; no full visualreview.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N3阅读译文.pdf",
+    "sha256": "61f5f4fcab5ed8caeb417a0598c4aab66b64df7aeda6b6c77d7febc1b51490f4",
+    "scope": "Indexed readingtranslation not consulted; not literalJapaneseprint testimony.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3分数计算说明.xls",
+    "sha256": "41ca46105be02fb10a68f4089462f70bd9c587299feaf8782250c093ba5a13c3",
+    "scope": "Scoring spreadsheet excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3答题卡.pdf",
+    "sha256": "bfbc89f3a6c67b5f2f96269af6c8bed60b47ef86f3aa26d37e08bc61f769dc4a",
+    "scope": "Blankanswerform excluded from question reconstruction.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年7月\\2012年07月N3阅读译文.pdf",
+    "sha256": "661f9da354779474846f262ba054a14e591afa03b32c7a0868314dd8b91ae1e6",
+    "scope": "Indexed translation not consulted.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年7月\\【1】2012年07月N3 真题.pdf",
+    "sha256": "6f7314252df917e6917fc09791aefe46d0c73745372c5dc12fd314c14e76ae36",
+    "scope": "All13-page contactsheet inspected; related spaciousbody with anothercover/keylayout. No separate fullbodyreview.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年7月\\【1】2012年07月N3答案解析+听力原文.pdf",
+    "sha256": "b3580bda8687fada4d50d68c02a32c105b8d92429ad612c713fe594bc6d1475c",
+    "scope": "Image-only answer file extraction only, not a visualkeyreview.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年7月\\【2】2012年07月N3 真题.pdf",
+    "sha256": "ebe4bb461cb8e43795c499c6023bd9f2117ad38c89ee40138fb1a531f33e6eba",
+    "scope": "SELECTED: fullcover1,written2–11,key14 visuallyread, repeated detailed crops onunderlines,punctuation,cloze andemail. Listening12–13excluded. NativeOCRmojibake not used for literal claims.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年7月\\【2】2012年07月N3答案解析+听力原文.pdf",
+    "sha256": "41b65593f3a3c38cbfd84d53d594c62b7aa13a8c5ededf31dbec6c0df8092f72",
+    "scope": "Answer-file nativefirstpage sampled; mojibake unreliable. No fullanswerreview or absenceclaim.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.07\\2012.7 N3听力原文2.pdf",
+    "sha256": "ca1cbc16be22c4db0702be98d7f8c396fd48d0caf2e552d0d973cf48ff07fd0a",
+    "scope": "Listening-only excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.07\\2012年7月\\2012年7月JLPT日本语能力测试N3真题.pdf",
+    "sha256": "ff18eb654aae7e603bb98c102443a988ddcc1adde26e609c0959a121889728df",
+    "scope": "All13-page contactsheet plus fullphysical5 visuallyread for11distractors,14star,15聞 and17ほど. No fullbodyreview; listeningexcluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.07\\2012年7月\\2012年7月N3词汇解析.pdf",
+    "sha256": "fd8bdfea0bc8b84036f553eaff54fad2a63dc44cefb94b46ece8e5ec05940b93",
+    "scope": "All14native-text vocabularyanalysis pages read, all35keys/choices aligned; explicit9要る reading considered.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.07\\2012年7月\\2012年7月N3语法解析.pdf",
+    "sha256": "ff06095143ff389f717ef3a45b919e3a5e15ae2d985e779336da6ee7c74e2d33",
+    "scope": "All10native-text grammaranalysis pages read; all23keys andfiveSTARsequences checked.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.07\\2012年7月\\2012年7月N3阅读解析.pdf",
+    "sha256": "392d947510a03eec62a588a89f5f989bdfe06fa2319fad8683644d88c112d6a8",
+    "scope": "All5native-text readinganalysis pages read; all16keys and question38count reasoningchecked.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_l-p1-q04-img01.jpg",
+    "sha256": "ea09104eae4d9850a106976e29d24a2355f5738fabf6a7d98b55d281f23063e0",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_l-p4-q01-img01.jpg",
+    "sha256": "948f2ec7ccf81f667ce5bd8d70d8ee871b1fd6e5ecd9c7ea6c8228ef2fa7a995",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 27,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_l-p4-q02-img01.jpg",
+    "sha256": "1c54dc6ae6103955ef15d6c093d2ee79c98b6f3b786677a19986b4e0dd010575",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 28,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_l-p4-q03-img01.jpg",
+    "sha256": "32b10908b69e742281bb26f7f3deac74ae67ad1fddf4094f861bd43a52e22a66",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 29,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_l-p4-q04-img01.jpg",
+    "sha256": "c7219cb10b67aee475ec56226b924efd02996302a04bf2ba44aac7dcfff39a46",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 30,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_s10-q02-img01.jpg",
+    "sha256": "d8910e8679ea732550a0a28e0ab44dfdd4602feeceb66839356916950c7d444e",
+    "scope": "Complete emailimage visuallyread; allcontacts/lines transcribed, principal linebreaks selected.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 31,
+    "path": "src\\munjaJLPT\\N3\\2012-07_N3\\images\\2012-07_N3_s12-q01-img01.jpg",
+    "sha256": "285e5889ffae9a75e1943b951abe11f28373f584a414212c2bfaceedb794b0fc",
+    "scope": "Completefourvenueimage visuallyread; all20conditions checked.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 32,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201207N31.png",
+    "sha256": "5eff0080cb446cb5d59c7eedf9309d82cd2a4ebafa9887d9b4923a4a657b4119",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 33,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201207N32.png",
+    "sha256": "129c8ab747ba069b0a09394d7cc8912c3313ddc35315fea3d1089694196fe183",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 34,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201207N33.png",
+    "sha256": "f2c3895d7624143ca4674ae71d22279ff0b86bafdc06c731be563caec6e6c215",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  },
+  {
+    "source_index": 35,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201207N34.png",
+    "sha256": "f016742b69184494d91ce70411a2559e7e3ffb1d674749feef287ddb2966b3d8",
+    "scope": "Listening-only image excluded.",
+    "independence": "Not inferred from distributor count, hash difference or layout."
+  }
+]

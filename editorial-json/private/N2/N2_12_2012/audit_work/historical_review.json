@@ -1,0 +1,416 @@
+[
+  {
+    "record": 1,
+    "historical_locator": "",
+    "historical_basis": "dakuten/handakuten OCR; verified against munjaJLPT",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 2,
+    "historical_locator": "",
+    "historical_basis": "katakana-for-kanji OCR; verified against munjaJLPT",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 3,
+    "historical_locator": "",
+    "historical_basis": "severely corrupted note; verified against munjaJLPT",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 4,
+    "historical_locator": "Problem 10 instruction",
+    "historical_basis": "Selected matching primary p6: The printed instruction removes OCR gaps and uses interpuncts between choice numbers. Candidate 2012-12-N2-R-001.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 5,
+    "historical_locator": "Problem 11 instruction",
+    "historical_basis": "Selected matching primary p8: The printed instruction confirms 一つ and interpunct choice separators. Candidate 2012-12-N2-R-002.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 6,
+    "historical_locator": "Problem 12 instruction",
+    "historical_basis": "Selected matching primary p10: The source contains the omitted 100メートル走 sentence and AとBの両方 wording, and confirms the separators. Candidate 2012-12-N2-R-003.",
+    "decision": "Supersede the copied100メートル走and later inferred旅topic phrase with directly attested generic A/B instruction."
+  },
+  {
+    "record": 7,
+    "historical_locator": "Problem 13 instruction",
+    "historical_basis": "Selected matching primary p11: The source removes OCR spaces, confirms 一つ, and uses interpunct separators. Candidate 2012-12-N2-R-004.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 8,
+    "historical_locator": "Problem 14 instruction",
+    "historical_basis": "Selected matching primary p12: The printed instruction begins 次は rather than 右のページ and confirms the choice separators. Candidate 2012-12-N2-R-005.",
+    "decision": "Supersede次はwith provisional右のページは; principal下のページはand distinct8次はremain bounded alternatives."
+  },
+  {
+    "record": 9,
+    "historical_locator": "Passage 1 critical-reading essay",
+    "historical_basis": "Selected matching primary p6: The source places both note markers before their terms, restores the title dash, and removes OCR spacing. Candidate 2012-12-N2-R-006.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 10,
+    "historical_locator": "Passage 2 notice introduction",
+    "historical_basis": "Selected matching primary p6: The source uses a parenthesized passage number on its own line. Candidate 2012-12-N2-R-007.",
+    "decision": "Supersedeデータ/今年もand imported alignment with preferred embedded-imageデー/今年は; all notice conditions preserved and historical rival public."
+  },
+  {
+    "record": 11,
+    "historical_locator": "Passage 2 water-quality notice",
+    "historical_basis": "Selected matching primary p6: The notice fixes データ, 今年も, 身の回り, 9時集合, and OCR word gaps while restoring the printed date/title layout. Candidate 2012-12-N2-R-008.",
+    "decision": "Supersedeデータ/今年もand imported alignment with preferred embedded-imageデー/今年は; all notice conditions preserved and historical rival public."
+  },
+  {
+    "record": 12,
+    "historical_locator": "Passage 3 company circular",
+    "historical_basis": "Selected matching primary p7: The source restores the date, addressee, manager, centered heading layout, and the printed 利用出来る spelling. Candidate 2012-12-N2-R-009.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 13,
+    "historical_locator": "Passage 4 color-constancy essay",
+    "historical_basis": "Selected matching primary p7: The source removes the stray quote before は, places the note before 知覚, and removes OCR spacing. Candidate 2012-12-N2-R-010.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 14,
+    "historical_locator": "Passage 5 teaching essay",
+    "historical_basis": "Selected matching primary pp7-8: The source places the note before 至言, restores the em dash and author 誼余夫, and removes OCR gaps. Candidate 2012-12-N2-R-011.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 15,
+    "historical_locator": "Passage 6 meeting essay",
+    "historical_basis": "Selected matching primary p8: The source fixes the 中略 brackets, places six note markers before their terms, restores アイディア, and removes source-wrap gaps. Candidate 2012-12-N2-R-012.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 16,
+    "historical_locator": "Passage 7 plate-glass essay",
+    "historical_basis": "Selected matching primary p9: The source places both note markers before their terms and preserves the three-paragraph layout without invalid break tags. Candidate 2012-12-N2-R-013.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 17,
+    "historical_locator": "Passage 8 possessions essay",
+    "historical_basis": "Selected matching primary pp9-10: The source restores なぁ, places all three note markers before their terms, fixes the title dash, and removes the spurious note period. Candidate 2012-12-N2-R-014.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 18,
+    "historical_locator": "Passage 9A travel argument",
+    "historical_basis": "Selected matching primary p10: The source has uninterrupted prose; the spaces inside words were PDF line-wrap artifacts. Candidate 2012-12-N2-R-015.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 19,
+    "historical_locator": "Passage 9B travel argument",
+    "historical_basis": "Selected matching primary pp10-11: The source fixes ぶたん to ふだん and removes PDF line-wrap spaces. Candidate 2012-12-N2-R-016.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 20,
+    "historical_locator": "Passage 10 ability-and-aptitude essay",
+    "historical_basis": "Selected matching primary p11: The source fixes 一致, 自嘲, 萎縮, 榎本, and the note text; places five note markers before their terms; and restores paragraph breaks. Candidate 2012-12-N2-R-017.",
+    "decision": "Prefer exact postposed principal note anchors with preposed8alternatives publicly retained. Preserve correct glossary words, citation repairs and typography distinctions."
+  },
+  {
+    "record": 21,
+    "historical_locator": "Q56 number separator",
+    "historical_basis": "Selected matching primary p7: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-018.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 22,
+    "historical_locator": "Q57 number separator",
+    "historical_basis": "Selected matching primary p7: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-019.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 23,
+    "historical_locator": "Q60 number separator",
+    "historical_basis": "Selected matching primary p8: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-020.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 24,
+    "historical_locator": "Q61 number separator",
+    "historical_basis": "Selected matching primary p8: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 25,
+    "historical_locator": "Q62 number separator",
+    "historical_basis": "Selected matching primary p8: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-022.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 26,
+    "historical_locator": "Q63 terminal punctuation",
+    "historical_basis": "Selected matching primary p9: The printed prompt ends with a Japanese full stop. Candidate 2012-12-N2-R-023.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 27,
+    "historical_locator": "Q64 number separator",
+    "historical_basis": "Selected matching primary p9: The printed boxed number is represented consistently with an ASCII dot and following space. Candidate 2012-12-N2-R-024.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 28,
+    "historical_locator": "Q66 underlined phrase",
+    "historical_basis": "Selected matching primary p10: The printed underlined phrase ends なぁ, not an OCR question mark. Candidate 2012-12-N2-R-025.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 29,
+    "historical_locator": "Q70 number separator",
+    "historical_basis": "Selected matching primary p11: The printed boxed number is represented consistently with the archive's number separator. Candidate 2012-12-N2-R-026.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 30,
+    "historical_locator": "Q56 choice 1 OCR gap",
+    "historical_basis": "Selected matching primary p7: The source has no text-node space after the comma. Candidate 2012-12-N2-R-027.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 31,
+    "historical_locator": "Q56 choice 2 OCR gap",
+    "historical_basis": "Selected matching primary p7: The source has no text-node space after the comma. Candidate 2012-12-N2-R-028.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 32,
+    "historical_locator": "Q61 choice 1 kanji",
+    "historical_basis": "Selected matching primary p8: The printed choice reads 先に; 左記 is an OCR substitution. Candidate 2012-12-N2-R-029.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 33,
+    "historical_locator": "Q62 choice 2 connective",
+    "historical_basis": "Selected matching primary p8: The printed choice uses 多く、 rather than 多くて、. Candidate 2012-12-N2-R-030.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 34,
+    "historical_locator": "Q66 choice 4 noun",
+    "historical_basis": "Selected matching primary p10: The source reads もの; もと is an OCR substitution. Candidate 2012-12-N2-R-031.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 35,
+    "historical_locator": "Q68 choice 1 kana",
+    "historical_basis": "Selected matching primary p10: The printed choice uses hiragana すべて. Candidate 2012-12-N2-R-032.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 36,
+    "historical_locator": "Q69 choice 2 prefix spacing",
+    "historical_basis": "Selected matching primary p10: The source visibly separates the choice number from the text. Candidate 2012-12-N2-R-033.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 37,
+    "historical_locator": "Q70 choice 4 spacing",
+    "historical_basis": "Selected matching primary p11: The source separates the choice number and has uninterrupted Aは. Candidate 2012-12-N2-R-034.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 38,
+    "historical_locator": "Q72 choice 1 prefix spacing",
+    "historical_basis": "Selected matching primary p11: The source visibly separates the choice number from the text. Candidate 2012-12-N2-R-035.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 39,
+    "historical_locator": "Q72 choice 2 missing text",
+    "historical_basis": "Selected matching primary p11: The source supplies the omitted らだ and terminal full stop. Candidate 2012-12-N2-R-036.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 40,
+    "historical_locator": "Q73 choice 4 terminal punctuation",
+    "historical_basis": "Selected matching primary p12: The printed choice ends with a Japanese full stop. Candidate 2012-12-N2-R-037.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 41,
+    "historical_locator": "Invalid closing br tags",
+    "historical_basis": "Selected matching primary pp4-5: Each occurrence represents a printed line break; a closing br tag is invalid HTML and has one layout-preserving repair. Candidate 2012-12-N2-V-001.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 42,
+    "historical_locator": "Problem 1 instruction",
+    "historical_basis": "Selected matching primary p2: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-002.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 43,
+    "historical_locator": "Problem 2 instruction",
+    "historical_basis": "Selected matching primary p2: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-003.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 44,
+    "historical_locator": "Problem 3 instruction",
+    "historical_basis": "Selected matching primary p2: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-004.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 45,
+    "historical_locator": "Problem 4 instruction",
+    "historical_basis": "Selected matching primary p2: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-005.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 46,
+    "historical_locator": "Problem 5 instruction",
+    "historical_basis": "Selected matching primary p3: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-006.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 47,
+    "historical_locator": "Problem 6 instruction",
+    "historical_basis": "Selected matching primary p3: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-007.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 48,
+    "historical_locator": "Problem 7 instruction",
+    "historical_basis": "Selected matching primary p4: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-008.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 49,
+    "historical_locator": "Problem 8 instruction",
+    "historical_basis": "Selected matching primary p5: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-009.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 50,
+    "historical_locator": "Problem 9 instruction",
+    "historical_basis": "Selected matching primary p5: The scan confirms the complete wording, source blank or star marker, boxed cloze numbers where applicable, and 1・2・3・4 separators. Candidate 2012-12-N2-V-010.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 51,
+    "historical_locator": "Q34 dialogue wording and layout",
+    "historical_basis": "Selected matching primary p4: The source says まだ rather than また, has no colons after the speaker labels, and prints the reply on the next line. Candidate 2012-12-N2-V-011.",
+    "decision": "Retainまだbut discloseprincipal/Word/archiveまた; unchanged key4does not decide this variant."
+  },
+  {
+    "record": 52,
+    "historical_locator": "Q39 dialogue layout",
+    "historical_basis": "Selected matching primary p4: The scan confirms the three speaker turns and their printed line boundaries. Candidate 2012-12-N2-V-012.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 53,
+    "historical_locator": "Q41 dialogue layout",
+    "historical_basis": "Selected matching primary p4: The scan confirms the two speaker turns and no full stop before the closing quote. Candidate 2012-12-N2-V-013.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 54,
+    "historical_locator": "Q44 homepage question-and-answer layout",
+    "historical_basis": "Selected matching primary p4: The source places the setting, Q line, and A line on separate printed lines. Candidate 2012-12-N2-V-014.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 55,
+    "historical_locator": "Q45 star position",
+    "historical_basis": "Selected matching primary p5: The printed star is in the third of four slots, after the first two blanks. Candidate 2012-12-N2-V-015.",
+    "decision": "Retain third-star/key1for current assembly2413. Reopen certainty of historical slot: archive second-star/key4is coherent and supplementary4does not by itself prove a key error."
+  },
+  {
+    "record": 56,
+    "historical_locator": "Q45 hidden answer key",
+    "historical_basis": "Selected matching primary p5 and answer table p16: The printed order is 行って／買って／きますから／待って, so the starred third slot is choice 1; the primary answer table independently gives Q45 as 1. Candidate 2012-12-N2-V-016.",
+    "decision": "Retain third-star/key1for current assembly2413. Reopen certainty of historical slot: archive second-star/key4is coherent and supplementary4does not by itself prove a key error."
+  },
+  {
+    "record": 57,
+    "historical_locator": "Q45 hidden explanation",
+    "historical_basis": "Selected matching primary p5 and answer table p16: The printed order is 行って／買って／きますから／待って, so the starred third slot is choice 1; the primary answer table independently gives Q45 as 1. Candidate 2012-12-N2-V-016.",
+    "decision": "Retain third-star/key1for current assembly2413. Reopen certainty of historical slot: archive second-star/key4is coherent and supplementary4does not by itself prove a key error."
+  },
+  {
+    "record": 58,
+    "historical_locator": "Q47 ビニール袋 glyph and layout",
+    "historical_basis": "Selected matching primary p5: The printed word is ビニール袋, and the scan confirms the four-slot star layout. Candidate 2012-12-N2-V-017.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 59,
+    "historical_locator": "Q49 source-wrap gap and layout",
+    "historical_basis": "Selected matching primary p5: The source prints もの continuously; the scan also confirms the four-slot star layout. Candidate 2012-12-N2-V-018.",
+    "decision": "Retain word/slot repair but provisionally removeparentheticalしょくたくusing three inspected printed layouts, retaining the digital/Word witness publicly."
+  },
+  {
+    "record": 60,
+    "historical_locator": "Q28 choice 3 displayed punctuation",
+    "historical_basis": "Selected matching primary p3: The printed choice ends with a full stop in both the displayed and submitted copies. Candidate 2012-12-N2-V-019.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 61,
+    "historical_locator": "Q28 choice 3 form-value punctuation",
+    "historical_basis": "Selected matching primary p3: The printed choice ends with a full stop in both the displayed and submitted copies. Candidate 2012-12-N2-V-019.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 62,
+    "historical_locator": "Q51 choice 3 number separator",
+    "historical_basis": "Selected matching primary p6: The printed alternative is choice 3; restore the missing separator in both copies. Candidate 2012-12-N2-V-020.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 63,
+    "historical_locator": "Q50 boxed cloze marker",
+    "historical_basis": "Selected matching primary p5: The source prints each passage slot as a boxed number, consistent with the repaired Problem 9 instruction. Candidate 2012-12-N2-V-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 64,
+    "historical_locator": "Q51 boxed cloze marker",
+    "historical_basis": "Selected matching primary p5: The source prints each passage slot as a boxed number, consistent with the repaired Problem 9 instruction. Candidate 2012-12-N2-V-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 65,
+    "historical_locator": "Q52 boxed cloze marker",
+    "historical_basis": "Selected matching primary p5: The source prints each passage slot as a boxed number, consistent with the repaired Problem 9 instruction. Candidate 2012-12-N2-V-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 66,
+    "historical_locator": "Q53 boxed cloze marker",
+    "historical_basis": "Selected matching primary p5: The source prints each passage slot as a boxed number, consistent with the repaired Problem 9 instruction. Candidate 2012-12-N2-V-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 67,
+    "historical_locator": "Q54 boxed cloze marker",
+    "historical_basis": "Selected matching primary p5: The source prints each passage slot as a boxed number, consistent with the repaired Problem 9 instruction. Candidate 2012-12-N2-V-021.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 68,
+    "historical_locator": "Cloze source-wrap gap after わかっています。",
+    "historical_basis": "Selected matching primary pp5-6: The sentence continues directly with 例えば; the raw PDF line wrap inserts an unintended HTML whitespace node. Candidate 2012-12-N2-V-022.",
+    "decision": "Retained substantive repair after full source/item review; preserve historical bytes. Harmless glyph/spacing normalization is not independent proof of original print; new departures and uncertainty supersede old blanket confidence."
+  },
+  {
+    "record": 69,
+    "historical_locator": "Problem 12 paired-text topic heading",
+    "historical_basis": "Selected matching primary p10 places a copied 100-meter-race topic above two travel passages. Both passages, Q69-Q70, all choices, and matching munja consistently concern travel; candidate 2012-12-N2-RB-001.",
+    "decision": "Supersede the copied100メートル走and later inferred旅topic phrase with directly attested generic A/B instruction."
+  }
+]

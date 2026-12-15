@@ -1336,7 +1336,7 @@
   },
   "render_overrides": {
     "content_frames": {
-      "vocab-b001": "none"
+      "vocab-b001": "box"
     },
     "block_styles": {
       "reading-b011": {

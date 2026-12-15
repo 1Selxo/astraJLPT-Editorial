@@ -1,0 +1,223 @@
+{
+  "at": "2026-10-27T22:28:49.344339+00:00",
+  "status": "both_covers_directly_read",
+  "source": {
+    "path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集1級.pdf",
+    "bytes": 6524220,
+    "mtime_ns": 1102394838000000000,
+    "sha256": "8560bf8ef92b4e2d58559b3e14882b76d3307586f5d55b0e7fa33cc2f5fa931f",
+    "tier": "unranked",
+    "aliases": [],
+    "vision": "",
+    "paddle": "",
+    "role": "approved_primary",
+    "pages": 447,
+    "native_text_characters": {
+      "54": 0,
+      "55": 0
+    }
+  },
+  "covers": [
+    {
+      "booklet_id": "vocabulary",
+      "section_ids": [
+        "vocab-s01",
+        "vocab-s02",
+        "vocab-s03",
+        "vocab-s04",
+        "vocab-s05",
+        "vocab-s06"
+      ],
+      "insert_before_section_id": "vocab-s01",
+      "cover": {
+        "unit": "N1_1992",
+        "historical_level": "1級",
+        "booklet_id": "vocabulary",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L1",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集1級.pdf",
+          "source_sha256": "8560bf8ef92b4e2d58559b3e14882b76d3307586f5d55b0e7fa33cc2f5fa931f",
+          "physical_pages": [
+            53
+          ],
+          "reference_id": "RC03_L1",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Complete directly read Japanese-only cover; seven registration cells observed. Running furniture excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1992",
+          "level_number": 1,
+          "title": "文字・語彙",
+          "score": 100,
+          "minutes": 45,
+          "source_body_pages": 9,
+          "notice_heading_observed": true,
+          "english_field_labels_observed": false,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "文字・語彙"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の欄に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で9ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "booklet_id": "reading_grammar",
+      "section_ids": [
+        "reading-s01",
+        "reading-s02",
+        "reading-s03",
+        "reading-s04"
+      ],
+      "insert_before_section_id": "reading-s01",
+      "cover": {
+        "unit": "N1_1992",
+        "historical_level": "1級",
+        "booklet_id": "reading_grammar",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L1",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集1級.pdf",
+          "source_sha256": "8560bf8ef92b4e2d58559b3e14882b76d3307586f5d55b0e7fa33cc2f5fa931f",
+          "physical_pages": [
+            73
+          ],
+          "reference_id": "RC03_L1",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Complete directly read Japanese-only cover; seven registration cells observed. Running furniture excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1992",
+          "level_number": 1,
+          "title": "読解・文法",
+          "score": 200,
+          "minutes": 90,
+          "source_body_pages": 13,
+          "notice_heading_observed": true,
+          "english_field_labels_observed": false,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "読解・文法"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の欄に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で13ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "registration_digit_cells": 7,
+  "source_ruby": 0,
+  "english_instructions": 0,
+  "english_field_labels": 0,
+  "findings": "Both1992/1級covers have four Japanese instructions; third uses解答用紙. Vocabulary100/45minutes/9pages,reading200/90minutes/13pages. No English labels. Seven-cell geometry remains a formal shared-cover followup; printed maxima are not itemweights."
+}

@@ -22,6 +22,7 @@ globalThis.AstraPracticeUI = function(context) {
         frame=0;
         const width=banner.clientWidth;
         banner.dataset.layout='full';
+        banner.removeAttribute('data-hide-correct');
         banner.style.removeProperty('--banner-extra-gap');
         const roomy=usedWidth();
         if(roomy<=width)return;
@@ -32,15 +33,29 @@ globalThis.AstraPracticeUI = function(context) {
           banner.style.setProperty('--banner-extra-gap',(16*(width-tight)/(roomy-tight))+'px');
           return;
         }
-        for(const layout of ['two-lines','timer-icons','top-icon','settings-icon','stacked']){
+        for(const layout of ['two-lines','timer-icons','top-icon','compact','settings-icon','stacked']){
           banner.dataset.layout=layout;
-          if(usedWidth()<=width)return;
+          const needed=usedWidth();
+          if(needed<=width)return;
+          if(layout==='compact'){
+            // Give settings priority, but keep "correct" if the second line
+            // already needs the entire width of the score.
+            banner.setAttribute('data-hide-correct','');
+            const shorter=usedWidth();
+            if(shorter<=width)return;
+            if(shorter===needed)banner.removeAttribute('data-hide-correct');
+          }
         }
         banner.dataset.layout='overflow';
       });
     };
     const observer=new ResizeObserver(fitBanner);
     for(const node of [banner,start,nav,actions])observer.observe(node);
+    // The second line can mask a shorter count from ResizeObserver.
+    const count=$('#progress-count',banner);
+    if(count)new MutationObserver(()=>{
+      if(banner.hasAttribute('data-hide-correct'))fitBanner();
+    }).observe(count,{childList:true,characterData:true,subtree:true});
     document.fonts.ready.then(fitBanner);
   }
   function showDialog(id){
@@ -71,7 +86,7 @@ globalThis.AstraPracticeUI = function(context) {
     <label><input type="radio" name="timer-reset-warning" value="show" checked><span>show<small>display warning first</small></span></label>
     <label><input type="radio" name="timer-reset-warning" value="hide"><span>hide<small>immediately ↺ reset</small></span></label></div></div>`);
   const scoreDialog=paper?$('#score-dialog'):null;
-  if(paper){
+  if($('[name=star-behavior]')){
     $('[name=star-behavior]').closest('.setting-row').insertAdjacentHTML('beforebegin',
       `<div class="setting-row"><div><h3>unclick answer</h3><p>Clear an answer to leave the question unanswered and reset its first try.</p></div>
       <div class="segmented grade-behavior" role="group" aria-label="unclick answer">
@@ -90,6 +105,8 @@ globalThis.AstraPracticeUI = function(context) {
       <div class="segmented grade-behavior" role="group" aria-label="clear/spoil warning">
       <label><input type="radio" name="clear-spoil-warning" value="show" checked><span>show<small>display warning first</small></span></label>
       <label><input type="radio" name="clear-spoil-warning" value="hide"><span>hide<small>clear or spoil immediately</small></span></label></div></div>`);
+  }
+  if(paper){
     const spoilButton='<button type="button" data-paper-action="spoil" hidden>spoil all</button>';
     $('[data-practice=top]').insertAdjacentHTML('afterbegin',spoilButton);
     $('[data-practice=top]').insertAdjacentHTML('beforeend','<button type="button" data-paper-action="clear" hidden>Clear answers</button>');

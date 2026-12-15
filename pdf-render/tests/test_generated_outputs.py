@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "pdf-render/web-tools")]
 import generated_files
 from practice_rankings import review_page
+from review_json import json_text, normalize_review
 
 
 class GeneratedOutputs(unittest.TestCase):
@@ -128,6 +129,34 @@ class GeneratedOutputs(unittest.TestCase):
                                          figure["question_id"], (uid, item))
         self.assertIn(("N1_1991", "reading-b006"), checked)
 
+    def test_review_json_normalization_is_confined_to_technical_text(self):
+        value = {"html": '<ruby>読<rt>よ</rt></ruby> "別" & \' </pre><script> &quot; &#x27;',
+                 "history": [None, True, 42]}
+        pretty = json.dumps(value, ensure_ascii=False, indent=2)
+        legacy = html.escape(pretty)
+        current = json_text(value)
+        self.assertEqual(current, html.escape(pretty, quote=False))
+        self.assertEqual(html.unescape(current), pretty)
+        self.assertNotIn("<", current)
+        link = '<a href="../assets/illustrations/' + 'a'*20 + '.png">image SHA-256 ' + 'a'*64 + '</a>'
+
+        def page(text):
+            return ('<details><summary>Assessment evidence and original source scores</summary>'
+                    f'<pre>{text}</pre></details>\r\n'
+                    '<div class="review-record" id="case-&quot;source&quot;">'
+                    f'<pre>{legacy}</pre><p>&#x27;</p>'
+                    '<details><summary>Full published record · case-&quot;source&quot;</summary>'
+                    f'<pre>{text.replace("別", link)}</pre></details></div>')
+
+        self.assertEqual(normalize_review(page(legacy)), page(current))
+        self.assertEqual(normalize_review(page(current)), page(current))
+        with self.assertRaisesRegex(ValueError, 'Unexpected markup'):
+            normalize_review(page(legacy).replace(link, '<span title="&quot;">a</span>'))
+        with self.assertRaisesRegex(ValueError, 'Missing or unexpected'):
+            normalize_review(page(legacy).replace('Full published record', 'Unrecognized'))
+        with self.assertRaises(json.JSONDecodeError):
+            normalize_review(page('broken'))
+
     def test_review_refreshes_evidence_with_an_unchanged_score(self):
         index = json.loads((ROOT / "editorial-json/uncertainty_index.json").read_bytes())
         for unit in ("N1_07_2010", "N1_set_2011_2012"):
@@ -140,6 +169,7 @@ class GeneratedOutputs(unittest.TestCase):
                 heading = "<summary>Assessment evidence and original source scores</summary><pre>"
                 history = updated.split(heading, 1)[1].split("</pre>", 1)[0]
                 self.assertNotIn("<source>", history)
+                self.assertNotIn("&quot;", history)
                 stored = json.loads(html.unescape(history))
                 expected = row.copy()
                 if "legacy_unit" in expected:

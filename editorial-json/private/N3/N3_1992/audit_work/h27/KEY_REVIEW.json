@@ -1,0 +1,956 @@
+{
+  "at": "2026-10-27T23:53:32.023454+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 2,
+      "selected_option": "さかな",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 3,
+      "selected_option": "ゆうはん",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 1,
+      "selected_option": "つかった",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "selected_option": "りょうり",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 1,
+      "selected_option": "おにいさん",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 4,
+      "selected_option": "たてもの",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 4,
+      "selected_option": "でぐち",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 2,
+      "selected_option": "ちゃいろ",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 3,
+      "selected_option": "ふく",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "selected_option": "きて",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 56,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 1,
+      "selected_option": "ゆうめいな",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 2,
+      "selected_option": "しゃしんか",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 4,
+      "selected_option": "せかい",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 3,
+      "selected_option": "とり",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 2,
+      "selected_option": "どうぶつ",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 4,
+      "selected_option": "おこなわれて",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 2,
+      "selected_option": "すんで",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 3,
+      "selected_option": "うみ",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 4,
+      "selected_option": "ちかくて",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 1,
+      "selected_option": "こうぎょう",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 57,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 2,
+      "selected_option": "時計",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 3,
+      "selected_option": {
+        "html": "<img alt=\"原本の選択肢字形 3\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAXAQAAAABPYAALAAAAdUlEQVR4nE2NMQqDUBBE3w4hWKRIZeVRAvFggbQew6OkswnoEQKmsZOQ4n/QrKxVphgYmHljDqwiJCLw4LrcRIdanTL20reuwUYqVpK5V5Y55re8YJpjWyKbKZCfd04Kz03Qov+UfWA4pJ0/prtf6H/ui/29b80dK49xk9eVAAAAAElFTkSuQmCC\"/>"
+      },
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 1,
+      "selected_option": "足りなかった",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 1,
+      "selected_option": "借り",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 3,
+      "selected_option": "大使館",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 2,
+      "selected_option": "帰り",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 1,
+      "selected_option": "会い",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 4,
+      "selected_option": "用事",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 3,
+      "selected_option": "急に",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 1,
+      "selected_option": "研究会",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 4,
+      "selected_option": "出席",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 58,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 2,
+      "selected_option": "暗い",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 59,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 4,
+      "selected_option": "山道",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 59,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 4,
+      "selected_option": "地図",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 59,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 1,
+      "selected_option": "歩き",
+      "reason": "Standard contextual reading or orthography; inspected actual printed choices and compared fallible88 key.",
+      "source_page": 59,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 3,
+      "selected_option": "アルバイト",
+      "reason": "アルバイトをする is working part time while attending university.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 4,
+      "selected_option": "こられます",
+      "reason": "The marked durationいちじかんで combines with ability to come,こられます;かかります would not take thisで.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 1,
+      "selected_option": "いちど",
+      "reason": "いちど invites a visit on one occasion.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 4,
+      "selected_option": "こわかった",
+      "reason": "こわかった describes a frightening film; the other adjectives do not fit this subject.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "selected_option": "きけん",
+      "reason": "Dangerきけん explains the prohibition on swimming.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q041",
+      "key": 3,
+      "selected_option": "なおして",
+      "reason": "テレビをなおしてもらう means having the television repaired.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q042",
+      "key": 1,
+      "selected_option": "くださった",
+      "reason": "The teacher is the giver and speaker the recipient,requiringくださった.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q043",
+      "key": 2,
+      "selected_option": "あいさつ",
+      "reason": "Saying good morning isあいさつ.",
+      "source_page": 60,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q044",
+      "key": 2,
+      "selected_option": "やっと",
+      "reason": "やっと expresses eventual completion after taking time.",
+      "source_page": 61,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q045",
+      "key": 4,
+      "selected_option": "おかえりなさい",
+      "reason": "The response to a family member returning home isおかえりなさい.",
+      "source_page": 61,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q046",
+      "key": 3,
+      "selected_option": "ここは ひこうきに のったり おりたり する ところです。",
+      "reason": "An airport is where passengers board and leave airplanes.",
+      "source_page": 62,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q047",
+      "key": 4,
+      "selected_option": "たなかさんの おじいさんも おばあさんも おげんきだそうです。",
+      "reason": "そふ/そぼ refer to grandfather and grandmother.",
+      "source_page": 62,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q048",
+      "key": 2,
+      "selected_option": "こどもは どんな ことが きらいですか。",
+      "reason": "いやがる expresses aversion,corresponding toきらい.",
+      "source_page": 62,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q049",
+      "key": 3,
+      "selected_option": "とうきょうでは バスや でんしゃが たくさん はしって います。",
+      "reason": "Frequent buses and trains explain convenient transport.",
+      "source_page": 63,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q050",
+      "key": 1,
+      "selected_option": "わたしは いま なにか のみたいです。",
+      "reason": "Thirst implies wanting something to drink.",
+      "source_page": 63,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q051",
+      "key": 2,
+      "selected_option": "しゅくだいは ほとんど すみました。",
+      "reason": "だいたい completed meansほとんど completed,not necessarily everything.",
+      "source_page": 63,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q052",
+      "key": 1,
+      "selected_option": "わたしは せんげつ いえが かわりました。",
+      "reason": "Moving house changes one’s residence.",
+      "source_page": 63,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q053",
+      "key": 3,
+      "selected_option": "わたしは きょう しけんに おくれました。",
+      "reason": "Failing to arrive in time means being late,not failing the examination.",
+      "source_page": 63,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q054",
+      "key": 1,
+      "selected_option": "すずきさんは びょうきが なおって、びょういんから うちへ もどったそうです。",
+      "reason": "退院 means leaving hospital after treatment;option1 is the intended contextual paraphrase.",
+      "source_page": 64,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q055",
+      "key": 2,
+      "selected_option": "これは りょこうを する ときに つかう ものです。",
+      "reason": "A suitcase is used for travel.",
+      "source_page": 64,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 2,
+      "selected_option": "だけ",
+      "reason": "Only the old things were discarded: affirmative restrictionだけ.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 4,
+      "selected_option": "か",
+      "reason": "Embedded yes/no clause usesかどうか.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 4,
+      "selected_option": "ほど",
+      "reason": "Negative comparison usesほど～ない.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 1,
+      "selected_option": "ので",
+      "reason": "The received apples explain the gift:ので.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 4,
+      "selected_option": "と",
+      "reason": "Quoted speech is markedと.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 2,
+      "selected_option": "を",
+      "reason": "Affected-person passive retains the affected body part withを.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 1,
+      "selected_option": "よ",
+      "reason": "よ supplies information to the listener.",
+      "source_page": 76,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 3,
+      "selected_option": "に",
+      "reason": "Time needed for an action: nominalized verb＋にかかる.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 4,
+      "selected_option": "でも",
+      "reason": "Even in summer is夏でも.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 1,
+      "selected_option": "とか",
+      "reason": "とか gives Vietnamese as one example in the set.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 2,
+      "selected_option": "し",
+      "reason": "し lists favorable reasons.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 2,
+      "selected_option": "から",
+      "reason": "Source material is markedから.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 3,
+      "selected_option": "で",
+      "reason": "で marks the cause of death.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 1,
+      "selected_option": "が",
+      "reason": "Sensory expressionにおいがする.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 3,
+      "selected_option": "ばかり",
+      "reason": "ばかり expresses doing only this activity with an affirmative predicate.",
+      "source_page": 77,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 3,
+      "selected_option": "病気な",
+      "reason": "Noun＋なのに expresses the concessive condition.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 2,
+      "selected_option": "ひき",
+      "reason": "Verb stem＋やすい:ひきやすい.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 3,
+      "selected_option": "ように",
+      "reason": "Adverbial simile usesように.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 2,
+      "selected_option": "食べ",
+      "reason": "Simultaneous action: verb stem＋ながら.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 3,
+      "selected_option": "あった",
+      "reason": "Reported past event usesあったそうです.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 4,
+      "selected_option": "わらわれました",
+      "reason": "Correct passive of笑う is笑われる; literal malformed distractors retained.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 3,
+      "selected_option": "行く",
+      "reason": "Conditionalなら takes the plain form行く.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 1,
+      "selected_option": "おわったら",
+      "reason": "When the work is finished:おわったら.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 4,
+      "selected_option": "帰らせました",
+      "reason": "The teacher lets/sends the pupil home: causative帰らせる.",
+      "source_page": 78,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 1,
+      "selected_option": "しずか",
+      "reason": "Na-adjective bare stem beforeかもしれない.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 4,
+      "selected_option": "行かなくても",
+      "reason": "Permission not to go:行かなくてもいい.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 3,
+      "selected_option": "走って",
+      "reason": "Manner/action followed by行く uses theてform.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 1,
+      "selected_option": "ふる",
+      "reason": "Plain nonpast form before evidentialらしい.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 2,
+      "selected_option": "見ると",
+      "reason": "Discovery upon looking:見ると.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 1,
+      "selected_option": "する",
+      "reason": "Purpose uses dictionary formするために.",
+      "source_page": 79,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 2,
+      "selected_option": "こと",
+      "reason": "Activities asked asどんなことをしますか.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 1,
+      "selected_option": "います",
+      "reason": "Intransitive入る retains a resulting state with入っています.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 4,
+      "selected_option": "どう",
+      "reason": "Manner of writing is asked withどう.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "selected_option": "どんなに",
+      "reason": "No matter how much practice:どんなに～ても.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 3,
+      "selected_option": "その",
+      "reason": "その modifiesとき and refers to the newly mentioned trip.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "selected_option": "こと",
+      "reason": "Past experience:行ったことがない.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 1,
+      "selected_option": "つもり",
+      "reason": "Intended future career usesつもり.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 3,
+      "selected_option": "します",
+      "reason": "Humble offerお持ちします.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 2,
+      "selected_option": "帰る",
+      "reason": "Borrowed at the office before returning home:帰るとき.",
+      "source_page": 80,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 4,
+      "selected_option": "しまいました",
+      "reason": "Undesired completed result usesしまいました.",
+      "source_page": 81,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 2,
+      "selected_option": "の",
+      "reason": "Perceived event is nominalized withの before見る.",
+      "source_page": 81,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 3,
+      "selected_option": "飲み物を 持って いく。",
+      "reason": "The notice explicitly requires bringing drinks; breakfast is at home, no money, and8a.m. gathering is at school.",
+      "source_page": 82,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 4,
+      "selected_option": "はじめて ヤンさんに あげた。",
+      "reason": "Introducing the unfamiliar food and explaining how to eat it supports a first gift; yesterday’s purchase and known taste reject the other factual alternatives.",
+      "source_page": 83,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 2,
+      "selected_option": {
+        "html": "さいふを 家に <ruby>忘<rt>わす</rt></ruby>れたと 思って 家に もどったから。"
+      },
+      "reason": "The mistaken belief that the wallet was at home caused a return trip; it was actually in the worn coat.",
+      "source_page": 83,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 1,
+      "selected_option": "それで",
+      "reason": "それで introduces the substitute pickup arrangement resulting from the business trip.",
+      "source_page": 84,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 4,
+      "selected_option": "妹",
+      "reason": "The reassuring statement says the substitute driver, the younger sister, drives better than the writer.",
+      "source_page": 84,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "selected_option": "わかる",
+      "reason": "Resemblance and the name placard make the sister recognizable:わかる.",
+      "source_page": 84,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 3,
+      "selected_option": "リーさんは、よし子さんと 会った ことが ありません。",
+      "reason": "The resemblance/name-sign explanation presupposes Lee has not met Yoshiko; Yoshiko will drive, and Kazuko will meet them at home.",
+      "source_page": 84,
+      "item_weight": null
+    }
+  ],
+  "complete_source_list": {
+    "page": 88,
+    "keys": {
+      "vocab": [
+        2,
+        3,
+        1,
+        2,
+        1,
+        4,
+        4,
+        2,
+        3,
+        3,
+        1,
+        2,
+        4,
+        3,
+        2,
+        4,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2,
+        1,
+        4,
+        3,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        3,
+        1,
+        2,
+        2,
+        4,
+        3,
+        4,
+        2,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "reading": [
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        1,
+        3,
+        4,
+        1,
+        2,
+        2,
+        3,
+        1,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        4,
+        3,
+        1,
+        4,
+        1,
+        4,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        3,
+        2,
+        4,
+        2,
+        3,
+        4,
+        2,
+        1,
+        4,
+        2,
+        3
+      ]
+    }
+  },
+  "independently_reasoned": true,
+  "key_disagreements_after_source_reinspection": 0,
+  "working_note_repairs": "Before canonical creation: q006option2 isけんもの, confirmed from the enlarged primary despite VisionOCRけもの; q020option4 is primaryこんごう, whereas retyped indexedPDF2/PDF6OCR sayこんごん. Primary retained.",
+  "unknown_item_weights": 103,
+  "verified_weighted_score_available": false,
+  "weight_research": {
+    "path": "preprocess/N3/N3_1992/audit_work/h27/WEIGHT_RESEARCH.json",
+    "bytes": 4681,
+    "mtime_ns": 1793145211810330900,
+    "sha256": "a089bec3cb1073e862651eabfd7a54bf65ce2dfa9b00489c26631f05a5774670"
+  }
+}

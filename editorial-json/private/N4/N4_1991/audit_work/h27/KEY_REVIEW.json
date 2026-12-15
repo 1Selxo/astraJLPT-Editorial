@@ -1,0 +1,819 @@
+{
+  "at": "2026-10-28T05:20:10.106796+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 2,
+      "selected_option": "くるま",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 1,
+      "selected_option": "なか",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 2,
+      "selected_option": "おとこのこ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 4,
+      "selected_option": "なんにん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 4,
+      "selected_option": "いちにち",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 3,
+      "selected_option": "にじゅうよじかん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 1,
+      "selected_option": "いっぷん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 16,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 2,
+      "selected_option": "あめ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 1,
+      "selected_option": "そと",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "selected_option": "でない",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 3,
+      "selected_option": "いえ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 4,
+      "selected_option": "やすみ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 4,
+      "selected_option": "さきに",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 3,
+      "selected_option": "たべて",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 1,
+      "selected_option": "あとで",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 17,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "selected_option": "前",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 3,
+      "selected_option": "南",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 4,
+      "selected_option": "行って",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 1,
+      "selected_option": "左",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 4,
+      "selected_option": "大きい",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 4,
+      "selected_option": "父",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 1,
+      "selected_option": "ネクタイ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 3,
+      "selected_option": "ワイシャツ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 18,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 3,
+      "selected_option": "今週",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 19,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 2,
+      "selected_option": "新聞",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible53 key compared.",
+      "source_page": 19,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 3,
+      "selected_option": "あした",
+      "reason": "Future invitation selects tomorrow; the other options are past times.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 2,
+      "selected_option": "ラジオ",
+      "reason": "A radio is listened to while studying.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 2,
+      "selected_option": "こうちゃ",
+      "reason": "Tea is the drink among the alternatives.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 1,
+      "selected_option": "にだい",
+      "reason": "Bicycles use the counter台.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 4,
+      "selected_option": "ちいさい",
+      "reason": "Small is the natural dictionary description in this lexical task.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 1,
+      "selected_option": "げんき",
+      "reason": "The contrast with old age concerns remaining healthy.",
+      "source_page": 20,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 3,
+      "selected_option": "さして",
+      "reason": "Opening/using an umbrella in rain isかさをさす.",
+      "source_page": 21,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 1,
+      "selected_option": "ならって",
+      "reason": "に marks the teacher from whom students learn.",
+      "source_page": 21,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 4,
+      "selected_option": "かぶって",
+      "reason": "Wearing a hat usesかぶる.",
+      "source_page": 21,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 2,
+      "selected_option": "すぐに",
+      "reason": "The sequence is taking a bath and immediately going to sleep.",
+      "source_page": 21,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 4,
+      "selected_option": "にちようびは しょくどうが しまって います。",
+      "reason": "A dining hall on holiday is closed.",
+      "source_page": 22,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 3,
+      "selected_option": "この えは すきでは ありません。",
+      "reason": "Dislike corresponds to not liking the picture.",
+      "source_page": 22,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 3,
+      "selected_option": "へやを あかるく しました。",
+      "reason": "Turning on the room light makes it bright.",
+      "source_page": 23,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "selected_option": "これは なにかを あらう ときに つかいます。",
+      "reason": "Soap is used to wash something.",
+      "source_page": 23,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "selected_option": "この もんだいは やさしいです。",
+      "reason": "Not difficult corresponds to easy.",
+      "source_page": 23,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 4,
+      "selected_option": "で",
+      "reason": "Transport means usesで.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 1,
+      "selected_option": "の",
+      "reason": "の substitutes for the black bag.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 2,
+      "selected_option": "に",
+      "reason": "Purpose of going usesに.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 3,
+      "selected_option": "は",
+      "reason": "The location question marks its topic withは.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 3,
+      "selected_option": "にも",
+      "reason": "だれにも with a negative means not meeting anyone.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 1,
+      "selected_option": "かへ",
+      "reason": "The yes response answers whether going somewhere:どこかへ.",
+      "source_page": 39,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 4,
+      "selected_option": "で",
+      "reason": "The location of taking a photograph usesで.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 3,
+      "selected_option": "から",
+      "reason": "Origin isどこから.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 4,
+      "selected_option": "が",
+      "reason": "Rain is the subject ofふる.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 2,
+      "selected_option": "も",
+      "reason": "なにもありません means nothing is here.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 4,
+      "selected_option": "を",
+      "reason": "The path traversed takesを.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 3,
+      "selected_option": "か",
+      "reason": "An embedded question ends withか.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 1,
+      "selected_option": "と",
+      "reason": "The companion is marked withと.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 1,
+      "selected_option": "に",
+      "reason": "The destination entered takesに.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "selected_option": "ぐらい",
+      "reason": "Approximate duration usesぐらい.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 1,
+      "selected_option": "しか",
+      "reason": "Only three with a negative predicate usesしか.",
+      "source_page": 40,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 2,
+      "selected_option": "ごろ",
+      "reason": "Approximate clock time is8じごろ.",
+      "source_page": 41,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 3,
+      "selected_option": "さむく なかったです",
+      "reason": "Only the negative past adjective is correctly formed.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 2,
+      "selected_option": "やすくて",
+      "reason": "Conjoinedい-adjectives useくて.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 4,
+      "selected_option": "じょうぶで",
+      "reason": "Conjoinedな-adjectives useで.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 2,
+      "selected_option": "きれいに",
+      "reason": "Making a place clean usesきれいにする.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 1,
+      "selected_option": "しずかでは ありません",
+      "reason": "あまり takes the negative description.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 3,
+      "selected_option": "行きませんでした",
+      "reason": "Yesterday and nowhere require the negative past.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 2,
+      "selected_option": "いません",
+      "reason": "The request to close it implies the door is not closed.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 1,
+      "selected_option": "あります",
+      "reason": "A deliberately written result usesてあります.",
+      "source_page": 42,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 4,
+      "selected_option": "みた",
+      "reason": "Yesterday requires the past plain relative-clause form.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 3,
+      "selected_option": "たべないで",
+      "reason": "Coming without eating isたべないで来る.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 4,
+      "selected_option": "した",
+      "reason": "あとで follows the completed action inた form.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 1,
+      "selected_option": "よみ",
+      "reason": "ながら follows the verb stem.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 1,
+      "selected_option": "かして くださいませんか",
+      "reason": "The speaker requests the listener to lend a dictionary; the polite request is appropriate.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 2,
+      "selected_option": "ありません",
+      "reason": "The present consequence of shopping is having no money now.",
+      "source_page": 43,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 1,
+      "selected_option": "どう",
+      "reason": "The response describes how Japanese is.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 4,
+      "selected_option": "どうして",
+      "reason": "からです gives the reason for not eating.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 3,
+      "selected_option": "どれ",
+      "reason": "どれ independently selects which bag.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 1,
+      "selected_option": "どこ",
+      "reason": "どこのくに asks the country of origin.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "selected_option": "どのぐらい",
+      "reason": "The response is a duration.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 2,
+      "selected_option": "それから",
+      "reason": "それから joins sequential evening activities.",
+      "source_page": 44,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 4,
+      "selected_option": "「だれのか わかりません。」",
+      "reason": "Not knowing whose umbrella it is is the only coherent response.",
+      "source_page": 45,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 2,
+      "selected_option": "「はい、わかりました。」",
+      "reason": "An acknowledgement accepts the request to open the window.",
+      "source_page": 45,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 3,
+      "selected_option": "「はい、3000円です。」",
+      "reason": "A price answersいくら.",
+      "source_page": 45,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 4,
+      "selected_option": "「そうしましょう。」",
+      "reason": "そうしましょう agrees to the suggestion.",
+      "source_page": 45,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 1,
+      "selected_option": "「はい、しましょう。」",
+      "reason": "はい、しましょう accepts the invitation.",
+      "source_page": 46,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 3,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 shoe-3\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALMAAAC4AQAAAACAqOCdAAAFk0lEQVR4nNWXX4gbRRzHv7NJL6kcl22l9A6uZlsFX4pEEBsfelmo0CLVqvggKJKCoI+nCFa4u8zVqn2Q9ooP9aHQ9MnXFnw4pPb2zoNW0ForiA/2uncNNCK0m3TFJO5mZGb/ZGd3YxH1wd/D7OSzv/xm5je/329mCUOarCvotR5fBm58u0xwdJ4QQtHHMCmaShzlqP+KpcjZpL4vQ7k2hOPf4i1CCHuBEELO8cZXzMIK/1WV9EdqfCWdYEmd0H6dP5vJcRv8eS7ByWwRcD8IQDbU1zcqlWxPQ2uWatfmJ0P+DdauggDWxSWrDDvkW6uNmezbQA5re5yJmdDc1Ncog+5G/pVNz5yCHnJtYUJv0N09FZYanaedVwkABrHjg/lYmObBkn1P00H93RWvKVnSnPHDZf77Db0d6D/0pQIHHeRMgkBdeHK1BBQKjk6h4Kz/Rnh4CoYKUGvJhubPUwGu4rPRpxtwMabShYib7CN1Pf8OG7Fzx37NQixBByq3l1m/WLFqzJqcKjLm8s25aaJy+zLv9Rnr1FiNMSeIw+5TRMFvI4TksXmeEH+94sG4H4B53mQCXmT/bRymy/+NuzSd2/V0vmClc2rjixTuAuv79SS34Wq1K0luAUV6McGZBpgoJfgGxgmkeid4yytCd+P8FJQmwKSlVRhzQBUQZqEm1z0bdA3oDpLOt3MN0MDyCT/osmsC7oY/DIk7KeqcNwHIxgf+6Yh2VeJm+MOVuBH0C9Zgk/204UIsZqTFyRjItSinflcNho/pa4hkWoSb0Y2R4rDhpHNN0qdBvxtR4fUWnqxHnaRACo8oHx3CM0M4rCG8QFO4nr7xCnetkfS60McQfRr8yv+jvGb31VeHcDOdF2Q7xOtmMB2zT0V3NLhShFwX3dJixKTwSCmeFb7+KG9yyfkrvCknOaEAMYBjkRcV/7AvMNZH/D6TM3MW0JvT4+st8gjvzldT/dBGKUzaKG8ArU2D8zqUAxZUpib0XRXbisGqI9wGHDNIsQhvneehqiX4rk40rgbmIVR/jnP7jnBrYtwfciM8ZhZjnB3MZtBE+1KMty2FXypOxcc9DX4V656IcXcRWDYu5C0WO18MoMpoEU0+Wyvk93jzIuA+uiHp13m4tE5O2527NMrP8+bDhfJpFIwIZ3w7tu3RJrxlqX48MOceY8zoMIsHQ+R+644AbN8vg5rg815Gx8bkWdGfjo6rLHd33jgjhhqPzp+Y+Sl7F+UJ7EWEN+7vvPmqWPyDsc5txk6a/s5Z40D3VWHZO2eUQSJeqb5U7gM/ivn7+g7A9nc2JgF2QFxdfa4C7SPY3u2NtHlSWUGdMYDTVNSTTwyLq/n2nwT7FMi+D/eMV2x8vl3vabwYPbvJ9IpBYH/1uFhcIygFvv6o+xF/vF6wZJ7xrO77yTsu/foGPqGqf4B5x3Dgt4pqAe5MHe5RHwQpe4sxc7rAjLGa9D1Ct1H34Y+n2aE7kn6/6ICf452KE/t+yfR5/W6ajXgeET73Om7JvOTFBXUPSpx8Lh6NTMMrfmEGzon2kck3j8h2KnwjWk9UPTzQ17gPthhTst+A8b0EZMdziPPsdyC4Hlbc0E7mwmvt5x8MD9RBRShvoB7s1iA+gRwj4W6FcSUkcY/yhX9VclFjvCg8viJKR/I82ivqUNo5lZfmA+D4SsutCPPSfDAzxxZFFIZxK4Q9dmKsi7cMeV0ADpSwch4dXkIlTvG9jbwoi1FOBtcZWf/6ajq/xDeZB7Iuc/1dOLisJeZfzjA9Wee5lFS1Fq1XQljHac9Sr3xHeX/rZi2/08uoqH0l64hzpBlf16ID7PBmGtVfPyzeIveyrF/FAzeXmHfriOrzL6jgcve37yF/dc9JiDHczsrEluAb//5SMBXzED/ws6MVFglnFX8ClOQ75uBgGzAAAAAASUVORK5CYII=\"/>"
+      },
+      "reason": "Only panel3 has black shoes reduced from3200to3000 yen and the other pair at3500yen.",
+      "source_page": 47,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 4,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 bar-4\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALcAAADAAQAAAABuMs9LAAACuklEQVR4nO2YvY7TQBDH/7teEkt8nBHNVShvgEQDEnBsxXNcySsgrvBJSKGgoKSCFBSUKamQkbgGXoHCJ52U4hqfFFAOHC/yV7y2Z+6yR040TJF4f579z3gzHnsjDCgzkqTfANOyaXVmR+WfX+/1pshDIUSD9Z1iWgYV58N3u11/5dEJySJA38g8IRiOy+cjJIx/7KgfMHzK8G2Gv6K5eUIGni1T07cdxWQq+fyd+YLhqaOOA49l6qpjHpFcZd9DiqfieTPaF7WPBHTDm5kSMorofCYueSoYS78JJJGNGZ3btI43mzvEla482JDOf77RdVDAs99E55DAqoY7XNbHdv1K4Ed5tC/sZi8Bn9EZMvUP+n7B3LdPNfzKfdofL2k+ZvTX6leRxX2La6f1DzfE4cwjR3/9j+JemGdYUlwBe94LUserj+0HugI+DvDz6lZCxT3uPcOkdWME7XyQ9cMmTP6BBAZUQ5fAY2qCAsYp4OdvU0lHP2uXqJV/kNA8oeKSVnGf5sHCUSfo8UI56SakJfXygFVcuMVN+tzfpH5u+m/r/JSpB1HeU9HZOkYUfVwChunDYPrwkMszpPkvxt+E9DooTefvMf6kUTxiuK64WlPnPP10NTr7d9dM3Oj8uKKrJcttk2H8G6tmMvqLta/XNNww+qIe0Dqqw40ulVpv5BLIdum4wnaOM+CzCHLRtHBZapwI4FA1dQURYFmNh8W2JmnyuREWpG4juZtHbEWZ9Rnl+U+IE3n71wQXC/I2mln6X8qv01En7qeyv4qptS8+AvAQMPlSbffzzN6s8ikXbNDot67riMg/ty0AD9Dn7y30weLXQuAAkE8B89rid6vDCTCMO/W8l6+Kw/q07JJ5TPSG63NgUPsvTm6KysrtUv95JN/6B5lY1A+SVnEZqW5VW+32JOHy/8wFrvcPyCnUJ+r3RxYAAAAASUVORK5CYII=\"/>"
+      },
+      "reason": "The stated A/B/C/D counts10/15/20/5 match only panel4.",
+      "source_page": 48,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 2,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 pie-2\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALUAAAC+AQAAAABb73PHAAAFa0lEQVR4nOVYz4scVRD+Xs9kdgjj7hw8TIKYVjyK7MHDCuI0ePB/EME9ehEWETz4Yx+INyHBUw4e5hACXsVDRDQjKrsHYcfg2fRqYBejpDezJD2z3f2kXr2fMxNz8WaxTPd8/U29qu9VV1cvlLY8Q2QDFNH3XaaprfaEgVYVXc8TDDUhhpEma2OssmQlivwRePrv/Fyu8j/Sf0v4uHg4Spc87Z0N9wp1WcW2hb1K7U3VxgI+aKNubQJLySVIUJVY8p+kFXpAf5kvMil2F+QHcKRMMEfRuoSTSQh1oJwNnD5ijBuxn13mnSzxNxumbEb8auPejCizCmsh/8EOL/KwjZlPL0EPxQM6K8RB8XuAN8A5ACptsHE7DfXBiQTuXwDw9HGgA8ruCJjklMTXBpY4atQ9imCtpvhLrjJ1lfh9APVA8zqThbo63Va0CeLdBXxijm8v4K+ZnezJCFfsHkhMJbX5MN/OWiz3W+Y6F34pKXyylyM/UyfyCyx6wo6uOcHW3g/9XHUV1B4HfoYpSoO38gD/Laif9wK8klR0bFsBfsHT8VSAfwl0LL4e4H9xchxogI8BloEClR6/oj+7zNQJJLryU01gPyJ3fEXhu1vY+2kkIFygmw6vzdpsA4eX7udkPYcn9GE3hgrTQKf04aTrxtTC4pRhkThG6gKSQD9xRVVamBJmvtR7YHGdcOJc9IM9YFz58LTtWH7Gi9tfZAZvTHg2UorAr+uNlvP9M5HWTw/ICK9LyInW1JvlD4RwQjcGLz9VcuTDZFmmSk0PanU2VTcfmqYxU2qf+MUTQNP4DSBBCW+3BDpTvwHBuhLn8+gJxPsisI9t30sk3495TRmPj7ne2AjvcsnHefm4e3ZnKMOEHgyVksUKfr8RpGhnKZ4jmbmk7LrnAXzzIeXUDiTSX+Sv+mbxz8ht9pMC+NGmvmP8m3K6rsW4UZRF0Ae6wKt0nHcLpLzZCSVfIvuY0mlPxrNR5vk9s97ZlfTWm5HO2uRstP2iuZ8SW4YA8p7sV7tvWNxZhpuvdD543umcGbxQz/zU6XT1rWP6JFvrkGvypdhPak/GMsJHtoAzje+PMRNktMlzumvPaT/V96ILXFKqwBX8+R3auKXx5/QzgjbmZDN/MmUhE2DgCm09++xe2tZNbWGuuNtVOL8CT/uyTU8twoW7IYQS8x9wOFrii49KCV0bkQ5KOrEivvCnj5hzEOJdeyJREi4XydxmYWuzfJwfODwP2k/Evx+mkTFeANfc4yXgZ6g/X8yDv7dWzmmLRm2f8MHSFcfPDncXLsz0pHRbNUN15vvPmPg9ysvvmuNPDS/g63myWXA9N+t2gck8bleub3cC/NT2N+Cr+cr465/vBtixwRPZyi4qH+c41KfhZyqZ7t80ow3VQVX/4eK/ZOJHjr5o1m0eKrV1KKnPrS/HU0TzauPWzSKqblsaH2CpejVeLcnGeD/CC4d3Irzt5wGEduzwdoSzUKRDw68nMyeD0UGEe65lMHrmYbqcZUk/vRz4qXQXYf5WKAPPM8HsxHZ328916/DGA1ISzE5sX/BBL1PpBGoXvl332dFC+MaP2HFym/DZz6U956fQzuz70UXnZ8oHU1cbDreTqPajqqH1w28+9r0sscrVZp41uDBjME6N5LZuXzfHXxD5V+UuK2xeMXKLNxt63Uqr4NeFeEcf7ridM3xVDMlPSy34UU1LVaowblTuSkd82/+77vsKs3xFarrXvOA9tFVgzU8FonIDb2gnYR+rg/MQr+Tj+7wI/Cux2r94hH/8j3Gxcl8UjXWxHdIkQdODfxm+E17Xt2L4xNS3Zhn2NvMOGuCfeMTh9l8mMS7i3mZt9l/p8A8A8VUo1rLuNgAAAABJRU5ErkJggg==\"/>"
+      },
+      "reason": "Only panel2 places nonsmokers at half,small smokers at a quarter,frequent smokers near19% and occasional smokers near6%.",
+      "source_page": 48,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 1,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 map-1\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK8AAAC8AQAAAAAmq8PtAAACVUlEQVR4nN1YzW7UMBCeMZFYJNTNASEOlYjUC8d9gIr6DXgBDhUvwIUzuLce+yi9g4RXVd+BE8qR25Y/EYltBjkJjeN8SeM2IMQnrdf59OnzeNaZnYSFAER1Lsv0iB1Sski981v9+Ew82GQJzRUi6X+gTY822o2X7VRVdJtGmeCtPUZjtQ1prj4aqaUaMz8SuZrn/SX/3XyP54SG6UxlOIM5Uud9tR72JvzrZHNsPv+Dic2uXVKq8Qud7bHOFH1mZlozK6KqNpQf3Znb8LOXD99mhx2TDW9S4L2ZZztFhPpD1OapuYvri32i7+aIOSPl9s3WVUUj58z3a4mivfdS0lJEiN6IlHQgklNCu7vElAY1QsXtkhAWDZ1do+ZqLBo6POVqmkmDiSbSoYNI6HaRCKYpqpjy7N4+1rxA9PLyOaJX6iRmyZ8JpM+x+hDS8gnSvMBqjdWnWE1YrQO6HA6QMS31l0+7Odc3FvBGammnPpgEp4r2IV0+wep3kL6DlmwwnU4wnUepH2HabBFtjqHaFPAMGhy3GQjwAqtXWH0MGigiegU7JUNbqC6w9zdoQu1N0jFZDfxoSZ3zLtZ8twDqAyluW8IazNgVWIqq32PqEqsVnPpQgYn0aQq99V/ZfI3UW7J6UuKe2is+5Ju8ht7bgZxY6F24PqvGhUfvvAgD7EGNlUcbSlTfwOEm3jqUqDETe+MlzfCS28jNp/H9iQ0DTKgNhdvmT409Mfag5qD5h/tbD/E10ttV6+lq1PGHJq6NdniQ3GsOOvLm9VP/xYIUPOWtxRV+Addoqi+yggKJAAAAAElFTkSuQmCC\"/>"
+      },
+      "reason": "From the upward arrow,two right turns lead south on the right-hand street;the bank on its east/left side is panel1.",
+      "source_page": 49,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 3,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 family-3\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "Panel3 places the grandfather beside the mother and father behind her.",
+      "source_page": 49,
+      "item_weight": null
+    }
+  ],
+  "complete_printed_lists": {
+    "page": 53,
+    "keys": {
+      "vocab": [
+        2,
+        1,
+        2,
+        4,
+        4,
+        3,
+        1,
+        2,
+        1,
+        3,
+        3,
+        4,
+        4,
+        3,
+        1,
+        2,
+        3,
+        4,
+        1,
+        4,
+        4,
+        1,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        1,
+        4,
+        1,
+        3,
+        1,
+        4,
+        2,
+        4,
+        3,
+        3,
+        1,
+        2
+      ],
+      "reading": [
+        4,
+        1,
+        2,
+        3,
+        3,
+        1,
+        4,
+        3,
+        4,
+        2,
+        4,
+        3,
+        1,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        4,
+        2,
+        1,
+        3,
+        2,
+        1,
+        4,
+        3,
+        4,
+        1,
+        1,
+        2,
+        1,
+        4,
+        3,
+        1,
+        4,
+        2,
+        4,
+        2,
+        3,
+        4,
+        1,
+        3,
+        4,
+        2,
+        1,
+        3
+      ]
+    }
+  },
+  "all87reasoned_keys_agree": true,
+  "independent_corroboration_claimed": false,
+  "unknown_keys": 0,
+  "provisional_task_fields": 0,
+  "unknown_item_weights": 87,
+  "verified_weighted_score_available": false,
+  "weight_research": {
+    "path": "preprocess/N4/N4_1991/audit_work/h27/WEIGHT_RESEARCH.json",
+    "bytes": 1801,
+    "mtime_ns": 1793164437577503200,
+    "sha256": "0166a42b9b7ee69fee0c1a8aed67699933ba358a249aa126a357e20a794d5c05"
+  }
+}

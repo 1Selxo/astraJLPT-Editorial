@@ -101,6 +101,19 @@ class WebFonts(unittest.TestCase):
 
 
 class FontSubsets(unittest.TestCase):
+    def test_role_omissions_are_limited_to_unchanged_papers(self):
+        from reader_font_extensions import unused_han
+        from shared_font_roles import FACES,han
+        model=rebuild.web.compose('N1_12_2026')
+        omissions=unused_han(model)
+        self.assertEqual(set(omissions),set(FACES))
+        for name,chars in omissions.items():
+            with self.subTest(name=name), TTFont(SITE/'assets/fonts'/name) as font:
+                self.assertTrue(chars and all(han(ord(ch)) for ch in chars))
+                self.assertTrue(set(map(ord,chars)).isdisjoint(font.getBestCmap()))
+        self.assertEqual(unused_han(dict(model,unit='future')), {})
+        self.assertEqual(unused_han(dict(model,document={'sections':[]})), {})
+
     def test_all_paper_faces_are_covered_and_ui_font_is_not_trimmed(self):
         import font_subsets as optimize
         from reader_font_extensions import CONTRACT

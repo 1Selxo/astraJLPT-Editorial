@@ -1,0 +1,119 @@
+[
+  {
+    "item_id": "vocab-b001",
+    "principal_pages": [
+      5,
+      6
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete blood-type argument,introduction,five paragraphs,eight blanks and five answer groups. Boxes restored and native Word/expanded outer frame recovered; no base wording change."
+  },
+  {
+    "item_id": "vocab-b002",
+    "principal_pages": [
+      5
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete TV/Yamada example,all four fragments,solved1-3-2-4 and marked2 recovered directly from compact5 and its sibling. Wrong solved labels in Word/overlaid edition not copied."
+  },
+  {
+    "item_id": "reading-b001",
+    "principal_pages": [
+      6
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Both halo-effect paragraphs,citation and later image examples fully checked. Four inherited kana/kanji differences disclosed; no forced normalization."
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_pages": [
+      6,
+      7
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Three paragraphs,citation,tree/water causal logic and complete target植林神話 checked. Preserve water-as-object correction and restore exact乾燥/枯/循環 readings."
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_pages": [
+      7
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole business letter,date,addressee,sender,title,greetings,product,anniversary,request andclosing checked. Recover enclosure/alignment/underlined subject plus各位/株式 readings; retain昨年 against昨日."
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_pages": [
+      7
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole space-station recycling paragraph,citation and both water uses checked. Only actual native宇宙/巨大/宇宙 occurrences restored; question stem宇宙 stays plain."
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_pages": [
+      8
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole praise/education argument,中略,citation and noteきわめて checked; retained方向 versus principal方法; five native reading aids restored."
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_pages": [
+      8,
+      9
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire conversation/driving analogy,two targets,citation and three notes reviewed. Underline includes first full stop; auxiliary入る repaired toいる; only glossary振 receives ruby,not the body occurrence."
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_pages": [
+      9,
+      10
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole newspaper/dictionary argument,two targets,citation and four notes checked. Three老眼鏡 plus glossary眼鏡/版 ruby; retained note3 reference missing in compact; inherited orthography disclosed."
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_pages": [
+      10
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete job-choice argument,two targets,citation and three notes. Restore all three pre-target notes;13 selective ruby features,leaving first誰しも and body胸 plain."
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_pages": [
+      11
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire A,citation and four native readings. Negative-intentionメモしまい restored after full-context,dictionary and Q70 checks. Own frame preserves full advice to select relevant notes."
+  },
+  {
+    "item_id": "reading-b010",
+    "principal_pages": [
+      11
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire B,citation and seven shared notes. Restoreおるす in body/gloss and correctauthor/work using publisher; eight ruby features and own frame with all shared notes outside."
+  },
+  {
+    "item_id": "reading-b011",
+    "principal_pages": [
+      12,
+      13
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete effort argument,opening maxim blank,full body target,citation and six notes.13 native ruby features; body underline extends throughわけ. CurrentQ72 shorter quote remains separately documented."
+  },
+  {
+    "item_id": "reading-b012",
+    "principal_pages": [
+      13
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire seminar notice,title,all eight table rows,eligibility,capacity,lottery,dates,times,venue,address,three application methods,maintenance window,deadline and three testimonials. Nestedframes/tableborders/URLunderline recovered; literal contact variant public."
+  }
+]

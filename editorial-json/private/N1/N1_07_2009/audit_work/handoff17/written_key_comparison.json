@@ -1,0 +1,69 @@
+{
+  "unit": "N1_07_2009",
+  "status": "complete",
+  "questions": 124,
+  "agreements": 115,
+  "conflicts": [
+    {
+      "item_id": "vocab-q005",
+      "DOC_key": 1,
+      "principal_and_editorial_key": 4,
+      "rationale": "訪れ is おとずれ; DOC key1 is not a Japanese reading."
+    },
+    {
+      "item_id": "vocab-q024",
+      "DOC_key": 1,
+      "principal_and_editorial_key": 4,
+      "rationale": "衰退 is economic decline; DOC key1哀退 is a misspelling."
+    },
+    {
+      "item_id": "vocab-q026",
+      "DOC_key": 1,
+      "principal_and_editorial_key": 2,
+      "rationale": "実態 denotes the actual condition; 事態 is じたい, so DOC key1 fails the tested reading."
+    },
+    {
+      "item_id": "vocab-q030",
+      "DOC_key": 4,
+      "principal_and_editorial_key": 2,
+      "rationale": "継続 is the spelling for continuation; DOC key4維続 fails."
+    },
+    {
+      "item_id": "vocab-q036",
+      "DOC_key": 4,
+      "principal_and_editorial_key": 2,
+      "rationale": "催促 and 促進 share 促; 推測 in DOC key4 has 測."
+    },
+    {
+      "item_id": "reading-q016",
+      "DOC_key": 3,
+      "principal_and_editorial_key": 4,
+      "rationale": "The remembered announcement has personal warmth and emotional flavor, rather than merely clearer or politer information. DOCkey3 is too narrow."
+    },
+    {
+      "item_id": "reading-q018",
+      "DOC_key": 3,
+      "principal_and_editorial_key": 2,
+      "rationale": "The possible annoyance depends on tone, timing and situation, so adapting content and delivery is the difficulty. DOCkey3 ignores that context."
+    },
+    {
+      "item_id": "reading-q025",
+      "DOC_key": 1,
+      "principal_and_editorial_key": 2,
+      "rationale": "理由のいかんにかかわらず means regardless of the reason, consistent with no returns. DOCkey1 would limit the rule by reason."
+    },
+    {
+      "item_id": "reading-q032",
+      "DOC_key": 2,
+      "principal_and_editorial_key": 4,
+      "rationale": "連休とあって explains the exceptional crowd; DOCkey2すると fails this construction."
+    }
+  ],
+  "DOC_key_locator": "Derived physical23; directly re-inspected at final comparison; listening excluded.",
+  "principal_key_pages": [
+    70,
+    71,
+    72
+  ],
+  "basis": "Compare by question and option text, then independent answer reasoning; no majority vote."
+}

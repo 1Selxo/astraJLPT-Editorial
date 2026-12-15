@@ -1,0 +1,72 @@
+[
+  {
+    "item_id": "reading-q014",
+    "sequence": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "star_position": 1,
+    "key": 3,
+    "assembled_sentence": "14. この家に引っ越してきて、もう半年になる のに まだ 住所を覚えていない。",
+    "explanation_exact": true,
+    "stem_provisional": true
+  },
+  {
+    "item_id": "reading-q015",
+    "sequence": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "15. 毎年、X社には多くの新入社員が入るが、仕事があまりに忙しくて 3年以内に やめてしまう 社員が多いそうだ。",
+    "explanation_exact": true,
+    "stem_provisional": false
+  },
+  {
+    "item_id": "reading-q016",
+    "sequence": [
+      4,
+      3,
+      1,
+      2
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "16. この島は、空から見ると 人の耳のような 形に 見えることから「耳島」と呼ばれています。",
+    "explanation_exact": true,
+    "stem_provisional": false
+  },
+  {
+    "item_id": "reading-q017",
+    "sequence": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "17. 一人暮らしを始めて3か月が過ぎたが、家に話し相手が 誰もいない のは 寂しいといつも思う。",
+    "explanation_exact": true,
+    "stem_provisional": false
+  },
+  {
+    "item_id": "reading-q018",
+    "sequence": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "18. 30日以上雨の 降らない 日が 続いているので、空気がかなり乾燥している。",
+    "explanation_exact": true,
+    "stem_provisional": true
+  }
+]

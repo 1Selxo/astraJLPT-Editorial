@@ -1,0 +1,3118 @@
+[
+  {
+    "history_row": 1,
+    "source_sequence": 34,
+    "source_line": 40,
+    "format": "legacy_plaintext",
+    "related_candidates": [],
+    "audit_disposition": "retained_legacy_kana_repair",
+    "rationale": "Retain正しくない without duplicatedい. Both classic/supplemental rows refer to the same issue; actual principal already matches the corrected form.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 2,
+    "source_sequence": 311,
+    "source_line": 357,
+    "format": "legacy_plaintext",
+    "related_candidates": [],
+    "audit_disposition": "retained_legacy_kana_repair",
+    "rationale": "Retain正しくない without duplicatedい. Both classic/supplemental rows refer to the same issue; actual principal already matches the corrected form.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 3,
+    "source_sequence": 7926,
+    "source_line": 9487,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-001"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 4,
+    "source_sequence": 7927,
+    "source_line": 9488,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-002"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 5,
+    "source_sequence": 7928,
+    "source_line": 9489,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-003"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 6,
+    "source_sequence": 7929,
+    "source_line": 9490,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-004"
+    ],
+    "audit_disposition": "retained_with_uncertainty",
+    "rationale": "Current次は matches compact; Word/expanded右のページは and alternate8下のページは remain public. Prior adaptation rationale does not settle historical wording.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 7,
+    "source_sequence": 7930,
+    "source_line": 9491,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-005"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 8,
+    "source_sequence": 7931,
+    "source_line": 9492,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-006"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 9,
+    "source_sequence": 7932,
+    "source_line": 9493,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-007"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 10,
+    "source_sequence": 7933,
+    "source_line": 9494,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-008"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 11,
+    "source_sequence": 7934,
+    "source_line": 9495,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-009"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 12,
+    "source_sequence": 7935,
+    "source_line": 9496,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-010"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 13,
+    "source_sequence": 7936,
+    "source_line": 9497,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-011"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 14,
+    "source_sequence": 7937,
+    "source_line": 9498,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-012"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 15,
+    "source_sequence": 7938,
+    "source_line": 9499,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-013"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 16,
+    "source_sequence": 7939,
+    "source_line": 9500,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-014"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 17,
+    "source_sequence": 7940,
+    "source_line": 9501,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-015"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Retain reviewed base reconstruction while restoring source-supported note positions,underlines,ruby,letter subject slot and meaningful enclosures/table. Earlier flattened whole-passage replacement is not formatting authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 18,
+    "source_sequence": 7941,
+    "source_line": 9502,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-016"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 19,
+    "source_sequence": 7942,
+    "source_line": 9503,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-017"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 20,
+    "source_sequence": 7943,
+    "source_line": 9504,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-018"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 21,
+    "source_sequence": 7944,
+    "source_line": 9505,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-019"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 22,
+    "source_sequence": 7945,
+    "source_line": 9506,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-020"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 23,
+    "source_sequence": 7946,
+    "source_line": 9507,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-021"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 24,
+    "source_sequence": 7947,
+    "source_line": 9508,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-022"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 25,
+    "source_sequence": 7948,
+    "source_line": 9509,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-023"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 26,
+    "source_sequence": 7949,
+    "source_line": 9510,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-024"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 27,
+    "source_sequence": 7950,
+    "source_line": 9511,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-025"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 28,
+    "source_sequence": 7951,
+    "source_line": 9512,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-026"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 29,
+    "source_sequence": 7952,
+    "source_line": 9513,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-027"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 30,
+    "source_sequence": 7953,
+    "source_line": 9514,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-028"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 31,
+    "source_sequence": 7954,
+    "source_line": 9515,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-029"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 32,
+    "source_sequence": 7955,
+    "source_line": 9516,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-030"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 33,
+    "source_sequence": 7956,
+    "source_line": 9517,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-031"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 34,
+    "source_sequence": 7957,
+    "source_line": 9518,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-032"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 35,
+    "source_sequence": 7958,
+    "source_line": 9519,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-033"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 36,
+    "source_sequence": 7959,
+    "source_line": 9520,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-034"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 37,
+    "source_sequence": 7960,
+    "source_line": 9521,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-035"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 38,
+    "source_sequence": 7961,
+    "source_line": 9522,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-036"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 39,
+    "source_sequence": 7962,
+    "source_line": 9523,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-037"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 40,
+    "source_sequence": 7963,
+    "source_line": 9524,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-038"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 41,
+    "source_sequence": 7964,
+    "source_line": 9525,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-039"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 42,
+    "source_sequence": 7965,
+    "source_line": 9526,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-040"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 43,
+    "source_sequence": 7966,
+    "source_line": 9527,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-041"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 44,
+    "source_sequence": 7967,
+    "source_line": 9528,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-042"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 45,
+    "source_sequence": 7968,
+    "source_line": 9529,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-043"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 46,
+    "source_sequence": 7969,
+    "source_line": 9530,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-044"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 47,
+    "source_sequence": 7970,
+    "source_line": 9531,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-045"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 48,
+    "source_sequence": 7971,
+    "source_line": 9532,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-046"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 49,
+    "source_sequence": 7972,
+    "source_line": 9533,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-047"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 50,
+    "source_sequence": 7973,
+    "source_line": 9534,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-048"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 51,
+    "source_sequence": 7974,
+    "source_line": 9535,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-049"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 52,
+    "source_sequence": 7975,
+    "source_line": 9536,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-050"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 53,
+    "source_sequence": 7976,
+    "source_line": 9537,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-051"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 54,
+    "source_sequence": 7977,
+    "source_line": 9538,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-052"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 55,
+    "source_sequence": 7978,
+    "source_line": 9539,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-053"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 56,
+    "source_sequence": 7979,
+    "source_line": 9540,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-054"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 57,
+    "source_sequence": 7980,
+    "source_line": 9541,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-055"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 58,
+    "source_sequence": 7981,
+    "source_line": 9542,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-056"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 59,
+    "source_sequence": 7982,
+    "source_line": 9543,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-057"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 60,
+    "source_sequence": 7983,
+    "source_line": 9544,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-058"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 61,
+    "source_sequence": 7984,
+    "source_line": 9545,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-059"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 62,
+    "source_sequence": 7985,
+    "source_line": 9546,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-060"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 63,
+    "source_sequence": 7986,
+    "source_line": 9547,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-061"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 64,
+    "source_sequence": 7987,
+    "source_line": 9548,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-062"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 65,
+    "source_sequence": 7988,
+    "source_line": 9549,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-063"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 66,
+    "source_sequence": 7989,
+    "source_line": 9550,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-064"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 67,
+    "source_sequence": 7990,
+    "source_line": 9551,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-065"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 68,
+    "source_sequence": 7991,
+    "source_line": 9552,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-066"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 69,
+    "source_sequence": 7992,
+    "source_line": 9553,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-067"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 70,
+    "source_sequence": 7993,
+    "source_line": 9554,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-068"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 71,
+    "source_sequence": 7994,
+    "source_line": 9555,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-069"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 72,
+    "source_sequence": 7995,
+    "source_line": 9556,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-070"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 73,
+    "source_sequence": 7996,
+    "source_line": 9557,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-071"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 74,
+    "source_sequence": 7997,
+    "source_line": 9558,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-072"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 75,
+    "source_sequence": 7998,
+    "source_line": 9559,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-073"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 76,
+    "source_sequence": 7999,
+    "source_line": 9560,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-074"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 77,
+    "source_sequence": 8000,
+    "source_line": 9561,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-075"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 78,
+    "source_sequence": 8001,
+    "source_line": 9562,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-076"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 79,
+    "source_sequence": 8002,
+    "source_line": 9563,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-077"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 80,
+    "source_sequence": 8003,
+    "source_line": 9564,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-078"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 81,
+    "source_sequence": 8004,
+    "source_line": 9565,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-079"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 82,
+    "source_sequence": 8005,
+    "source_line": 9566,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-080"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 83,
+    "source_sequence": 8006,
+    "source_line": 9567,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-081"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 84,
+    "source_sequence": 8007,
+    "source_line": 9568,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-082"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 85,
+    "source_sequence": 8008,
+    "source_line": 9569,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-083"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 86,
+    "source_sequence": 8009,
+    "source_line": 9570,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-084"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 87,
+    "source_sequence": 8010,
+    "source_line": 9571,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-085"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 88,
+    "source_sequence": 8011,
+    "source_line": 9572,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-086"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 89,
+    "source_sequence": 8012,
+    "source_line": 9573,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-087"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 90,
+    "source_sequence": 8013,
+    "source_line": 9574,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-088"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 91,
+    "source_sequence": 8014,
+    "source_line": 9575,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-089"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 92,
+    "source_sequence": 8015,
+    "source_line": 9576,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-090"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 93,
+    "source_sequence": 8016,
+    "source_line": 9577,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-091"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 94,
+    "source_sequence": 8017,
+    "source_line": 9578,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-092"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 95,
+    "source_sequence": 8018,
+    "source_line": 9579,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-093"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 96,
+    "source_sequence": 8019,
+    "source_line": 9580,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-094"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 97,
+    "source_sequence": 8020,
+    "source_line": 9581,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-095"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 98,
+    "source_sequence": 8021,
+    "source_line": 9582,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-096"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 99,
+    "source_sequence": 8022,
+    "source_line": 9583,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-097"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 100,
+    "source_sequence": 8023,
+    "source_line": 9584,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-098"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 101,
+    "source_sequence": 8024,
+    "source_line": 9585,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-099"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 102,
+    "source_sequence": 8025,
+    "source_line": 9586,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-100"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 103,
+    "source_sequence": 8026,
+    "source_line": 9587,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-101"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 104,
+    "source_sequence": 8027,
+    "source_line": 9588,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-102"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 105,
+    "source_sequence": 8028,
+    "source_line": 9589,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-103"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 106,
+    "source_sequence": 8029,
+    "source_line": 9590,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-104"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 107,
+    "source_sequence": 8030,
+    "source_line": 9591,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-105"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 108,
+    "source_sequence": 8031,
+    "source_line": 9592,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-106"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 109,
+    "source_sequence": 8032,
+    "source_line": 9593,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-107"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 110,
+    "source_sequence": 8033,
+    "source_line": 9594,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-108"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 111,
+    "source_sequence": 8034,
+    "source_line": 9595,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-109"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 112,
+    "source_sequence": 8035,
+    "source_line": 9596,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-110"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 113,
+    "source_sequence": 8036,
+    "source_line": 9597,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-111"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 114,
+    "source_sequence": 8037,
+    "source_line": 9598,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-112"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 115,
+    "source_sequence": 8038,
+    "source_line": 9599,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-113"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 116,
+    "source_sequence": 8039,
+    "source_line": 9600,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-114"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 117,
+    "source_sequence": 8040,
+    "source_line": 9601,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-115"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 118,
+    "source_sequence": 8041,
+    "source_line": 9602,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-116"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 119,
+    "source_sequence": 8042,
+    "source_line": 9603,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-117"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 120,
+    "source_sequence": 8043,
+    "source_line": 9604,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-118"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 121,
+    "source_sequence": 8044,
+    "source_line": 9605,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-119"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 122,
+    "source_sequence": 8045,
+    "source_line": 9606,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-120"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 123,
+    "source_sequence": 8046,
+    "source_line": 9607,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-121"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 124,
+    "source_sequence": 8047,
+    "source_line": 9608,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-122"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 125,
+    "source_sequence": 8048,
+    "source_line": 9609,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-123"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 126,
+    "source_sequence": 8049,
+    "source_line": 9610,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-124"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 127,
+    "source_sequence": 8050,
+    "source_line": 9611,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-125"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 128,
+    "source_sequence": 8051,
+    "source_line": 9612,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-126"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 129,
+    "source_sequence": 8052,
+    "source_line": 9613,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-127"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 130,
+    "source_sequence": 8053,
+    "source_line": 9614,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-128"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 131,
+    "source_sequence": 8054,
+    "source_line": 9615,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-129"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 132,
+    "source_sequence": 8055,
+    "source_line": 9616,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-130"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 133,
+    "source_sequence": 8056,
+    "source_line": 9617,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-131"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 134,
+    "source_sequence": 8057,
+    "source_line": 9618,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-132"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 135,
+    "source_sequence": 8058,
+    "source_line": 9619,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-133"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 136,
+    "source_sequence": 8059,
+    "source_line": 9620,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-134"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 137,
+    "source_sequence": 8060,
+    "source_line": 9621,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-135"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 138,
+    "source_sequence": 8061,
+    "source_line": 9622,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-136"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 139,
+    "source_sequence": 8062,
+    "source_line": 9623,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-137"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 140,
+    "source_sequence": 8063,
+    "source_line": 9624,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-138"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 141,
+    "source_sequence": 8064,
+    "source_line": 9625,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-139"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 142,
+    "source_sequence": 8065,
+    "source_line": 9626,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-140"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 143,
+    "source_sequence": 8066,
+    "source_line": 9627,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-141"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 144,
+    "source_sequence": 8067,
+    "source_line": 9628,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-142"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 145,
+    "source_sequence": 8068,
+    "source_line": 9629,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-143"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 146,
+    "source_sequence": 8069,
+    "source_line": 9630,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-144"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 147,
+    "source_sequence": 8070,
+    "source_line": 9631,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-145"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 148,
+    "source_sequence": 8071,
+    "source_line": 9632,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-146"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 149,
+    "source_sequence": 8072,
+    "source_line": 9633,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-147"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 150,
+    "source_sequence": 8073,
+    "source_line": 9634,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-148"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 151,
+    "source_sequence": 8074,
+    "source_line": 9635,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-149"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 152,
+    "source_sequence": 8075,
+    "source_line": 9636,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-150"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 153,
+    "source_sequence": 8076,
+    "source_line": 9637,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-151"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 154,
+    "source_sequence": 8077,
+    "source_line": 9638,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-152"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 155,
+    "source_sequence": 8078,
+    "source_line": 9639,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-153"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 156,
+    "source_sequence": 8079,
+    "source_line": 9640,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-154"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 157,
+    "source_sequence": 8080,
+    "source_line": 9641,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-155"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 158,
+    "source_sequence": 8081,
+    "source_line": 9642,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-156"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 159,
+    "source_sequence": 8082,
+    "source_line": 9643,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-157"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 160,
+    "source_sequence": 8083,
+    "source_line": 9644,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-158"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 161,
+    "source_sequence": 8084,
+    "source_line": 9645,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-159"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 162,
+    "source_sequence": 8085,
+    "source_line": 9646,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-160"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 163,
+    "source_sequence": 8086,
+    "source_line": 9647,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-R-161"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 164,
+    "source_sequence": 8087,
+    "source_line": 9651,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-001"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 165,
+    "source_sequence": 8088,
+    "source_line": 9652,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-002"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 166,
+    "source_sequence": 8089,
+    "source_line": 9653,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-003"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 167,
+    "source_sequence": 8090,
+    "source_line": 9654,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-004"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 168,
+    "source_sequence": 8091,
+    "source_line": 9655,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-005"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 169,
+    "source_sequence": 8092,
+    "source_line": 9656,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-006"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 170,
+    "source_sequence": 8093,
+    "source_line": 9657,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-007"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 171,
+    "source_sequence": 8094,
+    "source_line": 9658,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-008"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 172,
+    "source_sequence": 8095,
+    "source_line": 9659,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-009"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 173,
+    "source_sequence": 8096,
+    "source_line": 9660,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-010"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 174,
+    "source_sequence": 8097,
+    "source_line": 9661,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-011"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 175,
+    "source_sequence": 8098,
+    "source_line": 9662,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-012"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 176,
+    "source_sequence": 8099,
+    "source_line": 9663,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-013"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 177,
+    "source_sequence": 8100,
+    "source_line": 9664,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-014"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 178,
+    "source_sequence": 8101,
+    "source_line": 9665,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-015"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 179,
+    "source_sequence": 8102,
+    "source_line": 9666,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-016"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 180,
+    "source_sequence": 8103,
+    "source_line": 9667,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-017"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 181,
+    "source_sequence": 8104,
+    "source_line": 9668,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-018"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 182,
+    "source_sequence": 8105,
+    "source_line": 9669,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-019"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 183,
+    "source_sequence": 8106,
+    "source_line": 9670,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-020"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 184,
+    "source_sequence": 8107,
+    "source_line": 9671,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-021"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 185,
+    "source_sequence": 8108,
+    "source_line": 9672,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-022"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 186,
+    "source_sequence": 8109,
+    "source_line": 9673,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-023"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 187,
+    "source_sequence": 8110,
+    "source_line": 9674,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-024"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 188,
+    "source_sequence": 8111,
+    "source_line": 9675,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-025"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 189,
+    "source_sequence": 8112,
+    "source_line": 9676,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-026"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 190,
+    "source_sequence": 8113,
+    "source_line": 9677,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-027"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 191,
+    "source_sequence": 8114,
+    "source_line": 9678,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-028"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 192,
+    "source_sequence": 8115,
+    "source_line": 9679,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-029"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 193,
+    "source_sequence": 8116,
+    "source_line": 9680,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-030"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 194,
+    "source_sequence": 8117,
+    "source_line": 9681,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-031"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 195,
+    "source_sequence": 8118,
+    "source_line": 9682,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-032"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 196,
+    "source_sequence": 8119,
+    "source_line": 9683,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-033"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 197,
+    "source_sequence": 8120,
+    "source_line": 9684,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-034"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 198,
+    "source_sequence": 8121,
+    "source_line": 9685,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-035"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 199,
+    "source_sequence": 8122,
+    "source_line": 9686,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-036"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 200,
+    "source_sequence": 8123,
+    "source_line": 9687,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-037"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 201,
+    "source_sequence": 8124,
+    "source_line": 9688,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-038"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 202,
+    "source_sequence": 8125,
+    "source_line": 9689,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-039"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 203,
+    "source_sequence": 8126,
+    "source_line": 9690,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-040"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 204,
+    "source_sequence": 8127,
+    "source_line": 9691,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-041"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 205,
+    "source_sequence": 8128,
+    "source_line": 9692,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-042"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 206,
+    "source_sequence": 8129,
+    "source_line": 9693,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-043"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 207,
+    "source_sequence": 8130,
+    "source_line": 9694,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-044"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 208,
+    "source_sequence": 8131,
+    "source_line": 9695,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-045"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 209,
+    "source_sequence": 8132,
+    "source_line": 9696,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-046"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 210,
+    "source_sequence": 8133,
+    "source_line": 9697,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-047"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 211,
+    "source_sequence": 8134,
+    "source_line": 9698,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-048"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 212,
+    "source_sequence": 8135,
+    "source_line": 9699,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-049"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 213,
+    "source_sequence": 8136,
+    "source_line": 9700,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-050"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 214,
+    "source_sequence": 8137,
+    "source_line": 9701,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-051"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 215,
+    "source_sequence": 8138,
+    "source_line": 9702,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-052"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 216,
+    "source_sequence": 8139,
+    "source_line": 9703,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-053"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 217,
+    "source_sequence": 8140,
+    "source_line": 9704,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-054"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 218,
+    "source_sequence": 8141,
+    "source_line": 9705,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-055"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 219,
+    "source_sequence": 8142,
+    "source_line": 9706,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-056"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 220,
+    "source_sequence": 8143,
+    "source_line": 9707,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-057"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 221,
+    "source_sequence": 8144,
+    "source_line": 9708,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-058"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 222,
+    "source_sequence": 8145,
+    "source_line": 9709,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-059"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 223,
+    "source_sequence": 8146,
+    "source_line": 9710,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-060"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 224,
+    "source_sequence": 8147,
+    "source_line": 9711,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-061"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 225,
+    "source_sequence": 8148,
+    "source_line": 9712,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-062"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 226,
+    "source_sequence": 8149,
+    "source_line": 9713,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-063"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 227,
+    "source_sequence": 8150,
+    "source_line": 9714,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-064"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 228,
+    "source_sequence": 8151,
+    "source_line": 9715,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-065"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 229,
+    "source_sequence": 8152,
+    "source_line": 9716,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-066"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 230,
+    "source_sequence": 8153,
+    "source_line": 9717,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-067"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 231,
+    "source_sequence": 8154,
+    "source_line": 9718,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-068"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 232,
+    "source_sequence": 8155,
+    "source_line": 9719,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-069"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 233,
+    "source_sequence": 8156,
+    "source_line": 9720,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-070"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 234,
+    "source_sequence": 8157,
+    "source_line": 9721,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-071"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 235,
+    "source_sequence": 8158,
+    "source_line": 9722,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-072"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 236,
+    "source_sequence": 8159,
+    "source_line": 9723,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-073"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 237,
+    "source_sequence": 8160,
+    "source_line": 9724,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-074"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 238,
+    "source_sequence": 8161,
+    "source_line": 9725,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-075"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 239,
+    "source_sequence": 8162,
+    "source_line": 9726,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-076"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 240,
+    "source_sequence": 8163,
+    "source_line": 9727,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-077"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 241,
+    "source_sequence": 8164,
+    "source_line": 9728,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-078"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 242,
+    "source_sequence": 8165,
+    "source_line": 9729,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-079"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 243,
+    "source_sequence": 8166,
+    "source_line": 9730,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-080"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 244,
+    "source_sequence": 8167,
+    "source_line": 9731,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-081"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 245,
+    "source_sequence": 8168,
+    "source_line": 9732,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-082"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 246,
+    "source_sequence": 8169,
+    "source_line": 9733,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-083"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 247,
+    "source_sequence": 8170,
+    "source_line": 9734,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-084"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 248,
+    "source_sequence": 8171,
+    "source_line": 9735,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-085"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 249,
+    "source_sequence": 8172,
+    "source_line": 9736,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-086"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 250,
+    "source_sequence": 8173,
+    "source_line": 9737,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-087"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 251,
+    "source_sequence": 8174,
+    "source_line": 9738,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-088"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 252,
+    "source_sequence": 8175,
+    "source_line": 9739,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-089"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 253,
+    "source_sequence": 8176,
+    "source_line": 9740,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-090"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 254,
+    "source_sequence": 8177,
+    "source_line": 9741,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-091"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 255,
+    "source_sequence": 8178,
+    "source_line": 9742,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-092"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 256,
+    "source_sequence": 8179,
+    "source_line": 9743,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-093"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 257,
+    "source_sequence": 8180,
+    "source_line": 9744,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-094"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 258,
+    "source_sequence": 8181,
+    "source_line": 9745,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-095"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 259,
+    "source_sequence": 8182,
+    "source_line": 9746,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-096"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 260,
+    "source_sequence": 8183,
+    "source_line": 9747,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N1-V-097"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Full item/context review supports the underlying correction or equivalent v2 representation. New exact edits independently refine lost source formatting; inherited confidence alone was not authority.",
+    "history_preserved": true
+  }
+]

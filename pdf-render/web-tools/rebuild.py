@@ -105,6 +105,8 @@ def prepare(units,refresh_reviews=False):
     from renditions import select
     from image_html import artwork,inventory
     from question_data import asset_path,export_asset,read_page_data,reader_page_data
+    from practice_pages import document_navigation,refresh_set_identity
+    from release_contract import registered_workbooks
     outputs={};results=[]
     for unit in units:
         m=select(web.compose(unit),'regular');orders=web.star_data([m])
@@ -127,6 +129,8 @@ def prepare(units,refresh_reviews=False):
                 raise ValueError('Installed illustration differs: '+str(target))
         name=html_path(unit);page=web.SITE/name
         installed=page.read_text('utf-8')
+        if unit in registered_workbooks():
+            installed=document_navigation(page,installed)
         # Rebuild the clipboard material together with its reader, retaining the validated answer bindings.
         saved_questions=read_page_data(installed)['questions']
         export_version,script=export_asset(unit,saved_questions)
@@ -148,6 +152,7 @@ def prepare(units,refresh_reviews=False):
         if len(profiles)!=1:raise ValueError('Expected one reader font profile: '+name)
         profiles[0]['href']='../'+font_name
         node=soup.select_one('#page-data');data=json.loads(node.string)
+        refresh_set_identity(data['paper'])
         data['paper']['public_path']=name
         data['paper']['pdf_path']=site_pdf(unit)
         data['paper']['release_sha256']=web.sha(pdf)

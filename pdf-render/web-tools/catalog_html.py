@@ -1,10 +1,10 @@
 """One catalog presentation with separate modern and old-level groups."""
 import html
-from catalog_coverage import question_summary
+from catalog_coverage import official_warning, question_summary
 from collection import CONFIG, HISTORICAL
 from practice_rankings import sort_key
 from public_paths import html_path
-from source_links import official_link, principal_target, repository_principal_link
+from source_links import launch_links
 
 COLLECTION_NOTE='Written components only, check GitHub README for Listening.'
 QUALITY_NOTE='Ordered with higher quality papers presented first.'
@@ -58,28 +58,21 @@ def cards(rows, level, principal_assets):
         u = c['unit']
         regular=html_path(u)
         title = (c['level'] + ' · ' if c['content_kind'] == 'sample' else '') + c['sitting']
-        badge = 'Partial paper' if c['partial'] else 'Modern official sample' if c['content_kind'] == 'sample' else 'Old written paper' if c['generation'] == HISTORICAL else 'Written paper'
+        title = html.escape(title).replace(' · ', '&nbsp;· ').replace('Vol. ', 'Vol.&nbsp;')
         uncertainty = c['uncertainty'] if c['uncertainty'] is not None else 'Unassessed'
         ruby = c['ruby']
-        target = principal_target(c, principal_assets)
-        source_links = official_link(u, 'start-link')
-        if target:
-            source_links += f'<a class="start-link" href="../{html.escape(target, quote=True)}" target="_blank" rel="noopener">Open principal source ↗</a>'
-        else:
-            source_links += repository_principal_link(principal_assets[u])
         diagnostics = (
-            '<p class="ruby-diagnostics">'
-            f'<span data-ruby-stat="original" title="Original source/editorial ruby groups">rubi: {ruby["original"]:,}</span><br>'
-            f'<span data-ruby-stat="restored" title="Added ruby groups in the selected release">restored rubi: {ruby["restored"]:,}</span><br>'
-            f'<span data-ruby-stat="kanji-coverage" title="Authored kanji occurrences covered by original or restored ruby / all authored kanji occurrences × 100 (report coverage definition). Image text and generated examples are excluded.">%rubi: {percent(ruby["annotated_kanji"], ruby["kanji"])}</span></p>'
+            f'<div class="metrics"><span>Uncertainty index: {uncertainty}</span>'
+            f'<span data-ruby-stat="original" title="Original source/editorial ruby groups">rubi: {ruby["original"]:,}</span>'
+            f'<span data-ruby-stat="restored" title="Added ruby groups in the selected release">restored rubi: {ruby["restored"]:,}</span>'
+            f'<span data-ruby-stat="kanji-coverage" title="Authored kanji occurrences covered by original or restored ruby / all authored kanji occurrences × 100 (report coverage definition). Image text and generated examples are excluded.">%rubi: {percent(ruby["annotated_kanji"], ruby["kanji"])}</span></div>'
         )
         result += (f'<article class="paper-card" data-rank="{rank}" data-year="{c["year"]}" data-month="{c["month"] or 0}"><a class="paper-cover" href="../{regular}"><img src="../assets/covers/{u}.png" alt="{level} {c["sitting"]} PDF cover"></a>'
-                   f'<div class="paper-card-info"><span class="badge">{badge}</span><h2><a href="../{regular}">{title} <span>↗</span></a></h2>'
-                   + question_summary(u, c['questions'], ', '.join(c['domains']))
-                   + f'<div class="developer-only"><p>Uncertainty index: {uncertainty}</p>{diagnostics}<a href="../reviews/{u}.html">Cases & principal differences →</a></div>'
-                   f'<div class="paper-launch-links"><a class="start-link" href="../{regular}">Start paper →</a>'
-                   + source_links +
-                   '</div></div></article>')
+                   f'<div class="paper-card-info"><h2><a href="../{regular}">{title}&nbsp;<span>↗</span></a></h2>'
+                   + question_summary(u, c['questions'], ', '.join(c['domains']),
+                                      sample=c['content_kind']=='sample', partial=c['partial'])
+                   + f'<div class="developer-only inline-audit">{diagnostics}<a class="review" href="../reviews/{u}.html">Cases & principal differences →</a></div>'
+                   + launch_links(c, principal_assets) + official_warning(u) + '</div></article>')
     return result
 
 
@@ -95,4 +88,4 @@ def level_pages(catalog, themes, shell, write, principal_assets):
         body = (f'<main id="content" class="catalog"><div class="catalog-navigation"><a class="back-link" href="../index.html">← All levels</a>'+SORT+f'</div><div class="catalog-heading"><div><h1>{level}</h1></div><p>{scope}</p></div>'
                 + f'<p class="collection-note"><span id="catalog-order-note">{QUALITY_NOTE}</span>{historical_note}</p>'
                 + f'<div class="paper-grid">{content}</div>' + historical_section(catalog, '../') + '</main>')
-        write(f'levels/{group}.html', shell(level + ' papers', body, themes, '../', catalog=True, data=catalog_timer_example(rows)))
+        write(f'levels/{group}.html', shell(level + ' papers', body, themes, '../', initial='behavior', data=catalog_timer_example(rows)))

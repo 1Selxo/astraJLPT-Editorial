@@ -1,0 +1,111 @@
+[
+  {
+    "item_id": "reading-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Warm-toilet narrative: centered title, repaired byline/right alignment, four paragraphs, all five numbered slots, host-family noun, grandmother’s physical comfort and final wish retained. No ruby added.",
+    "edit_ids": [
+      "N3_12_2012-AUD-080"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Recover the printed explanatory introduction and sender signature. Native two-row framed email preserves address, subject, send date/time, addressee, meeting December11 14–16, venue, Tanaka joining15:00, all five participants and sample-arrival request.",
+    "edit_ids": [
+      "N3_12_2012-AUD-081"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Park area200000m², majority lawn, cherry trees, two ponds, city location and weekend visitors checked. Retain full stop after 有名だ against principal comma; public case/departure.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_12_2012-reading-b003-content"
+    ]
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_physical_pages": [
+      6,
+      7
+    ],
+    "review": "Train-toy birthday narrative and target meaning checked; underline ends before のだ as printed. Do not adopt structured copy’s longer underline including のだ。.",
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "Native notice frame, centered title without added full stop, three service-change bullets and right date/issuer recovered. January5 effective date,5:30first train, weekday7–9/10-minute service and5/3-minute reductions preserved. Two punctuation positions remain public.",
+    "edit_ids": [
+      "N3_12_2012-AUD-082"
+    ],
+    "case_ids": [
+      "N3_12_2012-reading-b005-content-html"
+    ]
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "All ski narrative sentences, three principal paragraphs, both exact underline endpoints, circled references and postposed ガイド(注1)/防水の(注2) anchors with both glossary definitions retained. Denser copies omit notes; do not discard recoverable notes.",
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_physical_pages": [
+      8
+    ],
+    "review": "Shopping narrative, three buying checks, 財布を開く/アドバイス underlines, circled references and final blank retained. An extra final-paragraph break in baseline is harmless reflow; no invented meaning difference.",
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_physical_pages": [
+      8
+    ],
+    "review": "Vegetable factory narrative: five principal paragraphs, exact target underlines excluding final stops, circled references, postposed 農薬(注) and definition, costs/environment/ergonomic benefits/future research retained. Dense layout/Word/structured copy divides first two paragraphs; no wording lost.",
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Complete native framed recycling advertisement with boxed category list. Preserve all cleaning/function/unused cookware conditions, photo-ID and under18 restriction, fee warning, collection booking and postal-phone rules. Phone6789 verified against principal/dense/image; spacious copy drops final9 and is rejected. Title exclamation retained as witnessed variant.",
+    "edit_ids": [
+      "N3_12_2012-AUD-083"
+    ],
+    "case_ids": [
+      "N3_12_2012-reading-b009-content-html"
+    ]
+  },
+  {
+    "item_id": "reading-b010",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Complete same-sitting STAR demonstration restored from physical5: question, four choices, both instructions, native assembled-row table and answer-sheet table with second bubble filled. Worked numbers2/3 corrected by internal mapping; historical presentation remains provisional.",
+    "edit_ids": [
+      "N3_12_2012-AUD-084"
+    ],
+    "case_ids": [
+      "N3_12_2012-reading-b010-item"
+    ]
+  }
+]

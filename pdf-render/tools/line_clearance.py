@@ -1,6 +1,7 @@
 """Measure opposing ink after line breaking. All policy distances are PDF points."""
 from dataclasses import dataclass
 from functools import lru_cache
+from hashlib import sha256
 from math import ceil, sqrt
 
 from fontTools.pens.basePen import BasePen
@@ -136,6 +137,15 @@ def plan(work):
 def write_plan(work, targets):
     (work / 'clearance-targets.tsv').write_text(
         ''.join(f'{k}\t{v}\n' for k,v in sorted(targets.items())), encoding='ascii')
+
+
+def check_body_streams(pages, expected):
+    """Bind the ordered, uncompressed drawing and text commands, excluding PDF container IDs."""
+    digest = sha256()
+    for page in pages:
+        digest.update(sha256(page.read_contents()).digest())
+    if digest.hexdigest() != expected:
+        raise ValueError('Adjusted body differs from its approved page streams')
 
 
 def boundaries(work):

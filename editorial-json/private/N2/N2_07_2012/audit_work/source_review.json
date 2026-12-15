@@ -1,0 +1,251 @@
+{
+  "unit": "N2_07_2012",
+  "sources": [
+    {
+      "source_index": 0,
+      "path": "src\\JLPT N1-N5, Past papers\\N2\\N2-2012-07\\N2-2012-07-真题.pdf",
+      "sha256": "57804d351fd16caa1e072dcfdb6b621ab1a237b88f826786b89ac5896978af0f",
+      "reviewed_scope": "All17page contact sheet inspected for structure; not full readable body review.",
+      "aliases": []
+    },
+    {
+      "source_index": 1,
+      "path": "src\\JLPT N1-N5, Past papers\\N2\\N2-2012-07\\N2-2012-07-答案.pdf",
+      "sha256": "5da7cacb4f4320b8bf98820c595baae7dfb031c7e0fdc29a84aa3054e5d07b23",
+      "reviewed_scope": "Native-text targeted search only; no matches for19/topic/example. Contact generated but not inspected; no absence inference.",
+      "aliases": []
+    },
+    {
+      "source_index": 2,
+      "path": "src\\munjaJLPT\\N2\\2012-07_N2\\2012-07_N2.json",
+      "sha256": "add9fb97c0a1b6be33e6a30af06d33b2c1479c603ed8d01b733fd36709f94cc3",
+      "reviewed_scope": "All75question/key alignment and all32normalized differences reviewed; not every separate structured passage claimed fully read.",
+      "aliases": []
+    },
+    {
+      "source_index": 3,
+      "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\N2 7-2012\\Đáp án+Script N2 7-2012.pdf",
+      "sha256": "ce9ed5bff48c83bb5f8ba94aee58f814d09baad0fa2178049662f2c309588697",
+      "reviewed_scope": "Top half of physical1 visually checked; other key/explanation pages not fully reviewed. Listening excluded.",
+      "aliases": []
+    },
+    {
+      "source_index": 4,
+      "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\N2 7-2012\\Đề N2 7-2012.pdf",
+      "sha256": "4241d503fdaf77df7916ab8217e5eaf1d71a2fdffe7ad943d968b3d266ba9dec",
+      "reviewed_scope": "All14page contact and full written physical2–11 plus physical12 upper region questions74–75 visually read. Lowerphysical12–13 listening and14advertisement excluded. Focused crops rechecked sample,19,underlines,bazaar,citation and notice.",
+      "aliases": []
+    },
+    {
+      "source_index": 5,
+      "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\listening\\N2_07_2012_listening.html",
+      "sha256": "a9110101e2ce66692ac00286ff8d1aee8852968bf9cd04042549a29c80f5a8a4",
+      "reviewed_scope": "Listening archive excluded.",
+      "aliases": []
+    },
+    {
+      "source_index": 6,
+      "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\reading\\N2_07_2012_reading.html",
+      "sha256": "63a5d75ece36cc6f9ea5c299ed0e62410e816f5f73ea0a98178ea85355a22b4d",
+      "reviewed_scope": "Focused original archived HTML: bazaar, task12 and escape passages, task14/notice, citation and duplicated19comments. Reveals imported lineage and existing defects; not an independent witness.",
+      "aliases": []
+    },
+    {
+      "source_index": 7,
+      "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\vocab\\N2_07_2012_vocab.html",
+      "sha256": "5ea24c02b1abeea50bda7d46103e5e0d6bcf6a4230878ff695291f651ac6eca8",
+      "reviewed_scope": "Focused original archived HTML: question19kana,usage30,STARheading and45–49explanations,cloze. Same imported lineage; all historical candidate strings separately reviewed.",
+      "aliases": []
+    },
+    {
+      "source_index": 8,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2012\\2012.07\\2012年07月N2真题.pdf",
+      "sha256": "02f46a1abf61435882f3a299e8e7befc903b8d7fd62395fd453dc1d24f091104",
+      "reviewed_scope": "Selected principal: fullphysical1–12 and complete written keyphysical16 visually read, with focused enlargements. Listening13–15 excluded. All75scored questions present; STARexample absent.",
+      "aliases": []
+    },
+    {
+      "source_index": 9,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N2听力原文.pdf",
+      "sha256": "464ce780f98decac9c37cc573ff35a7cf80170bd168bd1b981a2dde3d5721684",
+      "reviewed_scope": "Listening-only file excluded.",
+      "aliases": []
+    },
+    {
+      "source_index": 10,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N2听力译文.pdf",
+      "sha256": "fbb80071f1b706c0cde3b9a246c739132775241b1d1ffea9bac1185bedd2982d",
+      "reviewed_scope": "Listening translation excluded; alias preserved.",
+      "aliases": [
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\2012年07月N2听力译文.pdf"
+      ]
+    },
+    {
+      "source_index": 11,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N2答案解析.pdf",
+      "sha256": "72c96b2b6dc7e87a0628e121d66f361744c43851da6eeabaac10c3c775d67787",
+      "reviewed_scope": "Native-text targeted search only, no matches; image-only content not represented as absence or full review.",
+      "aliases": []
+    },
+    {
+      "source_index": 12,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2012\\2012.07\\答案解析和听力原文\\2012年07月N2阅读译文.pdf",
+      "sha256": "4e2166a0776b23ed8acd2333c27b7169b4a80e9417bfb6009ec9e2d1390c7e3f",
+      "reviewed_scope": "Indexed reading translation not consulted; translation is not literal Japanese print testimony.",
+      "aliases": [
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\2012年07月N2阅读译文.pdf"
+      ]
+    },
+    {
+      "source_index": 13,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\N2答题卡.pdf",
+      "sha256": "6b583e2fa2e820bd954eb6e7b287b230f51c5ed959407ef9c4dd09e7ddadda1d",
+      "reviewed_scope": "Blank answer sheet excluded from question content.",
+      "aliases": [
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\N2答题卡.pdf"
+      ]
+    },
+    {
+      "source_index": 14,
+      "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\N2能力考试计算方法.xlsx",
+      "sha256": "2b980a522e7e6145d3e1d0a6da683190ea73c1515f0d2d7e78a601d304f9924e",
+      "reviewed_scope": "Scoring spreadsheet excluded from written reconstruction.",
+      "aliases": [
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\N2能力考试计算方法.xlsx",
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\N2能力考试计算方法.xlsx"
+      ]
+    },
+    {
+      "source_index": 15,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【1】2012年07月N2 真题.pdf",
+      "sha256": "c7275ddae54eaaa36ca88fdbeeaf9149e304114c6ab7529bd02432c10a31a4c8",
+      "reviewed_scope": "All16page contact sheet inspected; same spacious page family as8, not another independent full review.",
+      "aliases": []
+    },
+    {
+      "source_index": 16,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【1】2012年07月N2答案解析+听力原文.pdf",
+      "sha256": "1c67fd421da35c12aa7b6497a3c775de80ca6ae04c011b258777a6563e5ede19",
+      "reviewed_scope": "Native-text targeted search only, no matches; no full review or visual absence claim.",
+      "aliases": []
+    },
+    {
+      "source_index": 17,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【2】2012年07月N2 真题.pdf",
+      "sha256": "9efcf40478b7d9312f12f68615154a415dc6bccc19e5e76742b018d5fdc3bf22",
+      "reviewed_scope": "All18page contact sheet inspected; related extended page family to0; no full reading claim.",
+      "aliases": []
+    },
+    {
+      "source_index": 18,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【2】2012年7月N2答案解析+听力原文.pdf",
+      "sha256": "a1997305cb776a3f74b594f32a84c6a5d01d508570523b65233e5fbd3bb33b0b",
+      "reviewed_scope": "Native-text targeted search only, no matches; no full review or visual absence claim.",
+      "aliases": []
+    },
+    {
+      "source_index": 19,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【3】2012年07月N2 真题.pdf",
+      "sha256": "f8a35d203d32a3089c4e301371078d422b6d07af947e4df2928c189de942767f",
+      "reviewed_scope": "All18page contact inspected; all native written physical2–14 read in full and physical3 fully viewed to confirm19ruby. Points/format establish a secondary retype, not issuer custody.",
+      "aliases": []
+    },
+    {
+      "source_index": 20,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2012年7月\\【3】2012年07月N2答案解析+听力原文+译文.pdf",
+      "sha256": "05b2f694786e3b66a9945297bbf9ed60b1b67359d914aaa1c5a49543fc7af95c",
+      "reviewed_scope": "Nativephysical3–4 fully read for lexical19explanation and surrounding14–23items. Confirms distinctだく/いだく/かかえる/だきしめる andkey3; dictionary-form explanations are not proof of original inflection. Other28pages not fully reviewed.",
+      "aliases": []
+    },
+    {
+      "source_index": 21,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010-2017.12高清无水印\\N2 2010.7-2017.12（真题试题）\\n2 2012.7真题.pdf",
+      "sha256": "fcdf06b4f4dce0f0bf9e74926f9cc9edd16c9105e4bbe19a74c59ce8b0efbea8",
+      "reviewed_scope": "All12page contact inspected: compact family without cover/advertisement, including same erroneous worked labels; not counted as independent.",
+      "aliases": []
+    },
+    {
+      "source_index": 22,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010-2017.12高清无水印\\N2 2010.7-2017.12（解析+听力原文+答案）\\n2 2012.7解析+听力原文+答案.pdf",
+      "sha256": "5f919ad24a17b67e6ff1bdbb136d5fb7a38c023d4ce30b3a5af2184ed8d18235",
+      "reviewed_scope": "Native-text targeted search only, no matches; contact generated but not inspected. Alias preserved, no full review claimed.",
+      "aliases": [
+        "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\n2 2012.7解析+听力原文+答案.pdf"
+      ]
+    },
+    {
+      "source_index": 23,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\2012年7月 N2真题.doc",
+      "sha256": "ea902b598ddf1609f9c00fc97c098f281cfa18c45b1c44026e85129a45cef23f",
+      "reviewed_scope": "Legacy Word native extraction14937characters from11segments; focused19andgrammar/cloze spans reviewed. No ruby/layout testimony inferred from plain extraction.",
+      "aliases": []
+    },
+    {
+      "source_index": 24,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\2012年7月日语二级听力原文.pdf",
+      "sha256": "0886baf468ba50c64e40714bdeb33df92a99675b5ab291a1d429b88721afbed1",
+      "reviewed_scope": "Listening key excluded.",
+      "aliases": []
+    },
+    {
+      "source_index": 25,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\答案\\2012年7月N2听解答案.pdf",
+      "sha256": "93e3956c29b3292299d8a72c8d9e5cb781c50e80add0302f55827560a8b68ea6",
+      "reviewed_scope": "Listening key excluded.",
+      "aliases": []
+    },
+    {
+      "source_index": 26,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\答案\\2012年7月N2文法答案.pdf",
+      "sha256": "38d2451a535d9afbfadaf0c7b686e251f859d8a998bab9f48218d3f9f5409f60",
+      "reviewed_scope": "All native text on both grammar-key pages read:33–54answers and all five STARexplanations. Preserve source option以降 despite this explanation’s以後.",
+      "aliases": []
+    },
+    {
+      "source_index": 27,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\答案\\2012年7月N2词汇答案.pdf",
+      "sha256": "c3cc3ca59cb0f85f984dd4c2490b94dce7ce818a1220cd42337a9ad94010a8f4",
+      "reviewed_scope": "Entire native vocabulary key1–32 read; agrees by item/answer.",
+      "aliases": []
+    },
+    {
+      "source_index": 28,
+      "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2012.07\\答案\\2012年7月N2读解答案.pdf",
+      "sha256": "9c5429895fe14b6b9ab1df531549b2c928cc5ef59468e41a8ad5076f37558c30",
+      "reviewed_scope": "Entire native reading key55–75 read; agrees by item/answer.",
+      "aliases": []
+    },
+    {
+      "source_index": 29,
+      "path": "src\\munjaJLPT\\N1\\2012-07_N1\\images\\2012-07_N1_l-p1-q01-img01.jpg",
+      "sha256": "72914ecd70df354f466c77099e3aa595129472053c2fe109c2e124b3bba531c0",
+      "reviewed_scope": "Listening image excluded; alias preserved.",
+      "aliases": [
+        "src\\munjaJLPT\\N2\\2012-07_N2\\images\\2012-07_N2_l-p1-q03-img01.jpg"
+      ]
+    },
+    {
+      "source_index": 30,
+      "path": "src\\munjaJLPT\\N2\\2012-07_N2\\images\\2012-07_N2_s14-q01-img01.jpg",
+      "sha256": "11b809cb3e4bcf7f559bc7f80437888c039c4beea739144c11737730e2fae44f",
+      "reviewed_scope": "Full tourist-pass image visually read. Useful2day/Kyoto readings, but own22日間 and小学生!以下 corruptions demonstrate that it is not literal authority for every cell.",
+      "aliases": []
+    },
+    {
+      "source_index": 31,
+      "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\listening\\listening_images\\201207N21.png",
+      "sha256": "57d14d02c61edad315da682a1cf88c220dcfaed393f0cd8a25c8b837e89cb883",
+      "reviewed_scope": "Listening image excluded.",
+      "aliases": []
+    }
+  ],
+  "independence": "Different layouts and keys can share transcripts. No issuer custody or acquisition independence established; matching hashes are aliases, not votes.",
+  "layout_preview": "All23pages of local headless Edge PDF visually read: headings,ruby,20usageunderlines,fiveSTARitems,completeexample,13contexts,andreadingtarget/task14page. All text, table prices, glossary boundaries and frames legible; no missing or clipped spans.",
+  "preview_runtime": "Hidden headless Edge completed exit0. Prior Chrome attempt failed and supplied no QA artifact. Windows process enumeration was denied, so no claim of process-list verification. No interactive browser or site build.",
+  "retired_false_comparisons": [
+    "All three inspected papers print電気製品, not家電製品",
+    "Compact19choice2 readsいだいて, notいただいて",
+    "Compactwritten74–75continue in upperphysical12, beyondphysical11",
+    "Source20dictionary forms explain lexical identity, not original inflection"
+  ]
+}

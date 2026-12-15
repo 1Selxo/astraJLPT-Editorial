@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "vocab-b002",
+    "type": "example",
+    "decision": "Recover absent complete example; options1テレビ/2見ている/3を/4人, worked1-3-2-4, key2, both山田 readings, both solving steps and answer demonstration. Reject Yuuki swapped worked labels.",
+    "complete": true
+  },
+  {
+    "item_id": "vocab-b001",
+    "type": "passage",
+    "decision": "Full title, six paragraphs, all five gap labels and selective ruby. Preserve compact-edition introduction and modern様. Principal 描き rubyかき versus issuer 描 rubyか is recorded.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b001",
+    "type": "passage",
+    "decision": "Complete environmental argument and glossary; 破壊 twice and壊; note-anchor variant disclosed.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b002",
+    "type": "passage",
+    "decision": "Complete enclosed customer email, both discount terms, URL and purchase glossary. Three購入 occurrences have ruby; address remains inert historical content.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b003",
+    "type": "passage",
+    "decision": "Full fear/brake metaphor, both notes and attribution; 防げる retained, publisher講談社 recovered.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b004",
+    "type": "passage",
+    "decision": "Full paragraph, two notes and attribution; underline excludes full stop; 大部/何気 both prose and note, publisherサイエンス社.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b005",
+    "type": "passage",
+    "decision": "Full painting paragraph, all three notes and attribution, thirteen passage ruby occurrences including超える; publisher新潮社.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b006",
+    "type": "passage",
+    "decision": "Five prose paragraphs, five notes, citation and exact target. Retain不ぞろいな, new values and environmental/economic argument; publisher not invented for newspaper.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b007",
+    "type": "passage",
+    "decision": "Five prose paragraphs, two reference targets with circled numbers outside underline, all five notes and講談社 citation.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b008",
+    "type": "passage",
+    "decision": "Seven prose paragraphs, full running argument, five notes and citation. Restore腕の振り,それを体感する, printed繰 ruby, and講談社. No unprinted ruby on byline誰.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b009",
+    "type": "passage",
+    "decision": "Complete A(two paragraphs), B(one paragraph), both enclosures, glossary and four printed reading aids. Glossary final stop absent in issuer/archive but present in principal is disclosed.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b010",
+    "type": "passage",
+    "decision": "Seven prose paragraphs, exact target, five notes and attribution. Both積 readings, distinct狭める/狭く, 得手/不得手; no unprinted悔 or注 aids. Retain singleを and modern元来/石黒; restore講談社.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b011",
+    "type": "passage",
+    "decision": "All30 cells of ten-row table, four plans, all quantities/prices, three A footnotes; complete four-leaf B decision tree and two footnotes. Correct principal/issuer branches retained. Reject Yuuki Japanese-staff reversal and Munja ten-box threshold reversal; enlarged issuer footer confirmsIII/IV, notII/IV.",
+    "complete": true
+  }
+]

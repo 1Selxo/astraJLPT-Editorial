@@ -1,0 +1,633 @@
+{
+  "headings": [
+    "問題Ⅰ　次の文章を読んで、後の問に答えなさい。答えは1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅱ　次の（1）から（3）の文章を読んで、それぞれの問に対する答えとして最も適当なものを1・2・3・4から一つ選びなさい。",
+    "問題Ⅲ　次の（1）から（5）の文章を読んで、それぞれの問に対する答えとして最も適当なものを1・2・3・4から一つ選びなさい。"
+  ],
+  "contexts": [
+    {
+      "id": "reading-b001",
+      "section_number": 1,
+      "question_start": 1,
+      "question_end": 7,
+      "content": {
+        "html": "<p>最近、人間の<ruby>認知<rt>にんち</rt></ruby>、つまり、「人がどのようにものを見、どのようにものを感じるか」についての研究が進んでいて、それについて勉強する機会が増えました。</p><p><u data-reference-label=\"①\">そこで知ったこと</u>なのですが、人間は起こっているすべてのことを見たり、感じたりするのではなく、そのほんの一部の情報のみを処理するということです。</p><p>ちょっと言葉が難しくなりましたが、<u data-reference-label=\"②\">時計を見ている人</u>には時計のことはよくわかっていても、同じ部屋の、たとえばテレビの番組には目もやっていなければ、音がしていてもほとんど何を聴いているのかを無視してしまうのです。</p><p><u data-reference-label=\"③\"><ruby>記憶<rt>きおく</rt></ruby>についても同じことが言えて</u>、やはり自分の中で気になっていることはよく覚えているし、よく思い出すのですが、そうでないことはほとんど覚えていなかったり、覚えていたとしても思い出すことがほとんどないのです。</p><p>④こういうことが起こります。</p><p>たとえば、自分が気に入っている人や好きな人については、いい面ばかりが見えるし、やってもらったいいことばかりを思い出すのに、<ruby>嫌<rt>きら</rt></ruby>いな人については悪い面ばかりが見えたり感じられたりする。<u data-reference-label=\"⑤\">その人</u>がしたことについては、悪いことばかりを思い出すのです。たとえば<u data-reference-label=\"⑥\">意地悪な<span data-note-label=\"（注1）\"><ruby>上司<rt>じょうし</rt></ruby></span></u>がいたとしても、意地悪だけをしていたら、仕事にはなりません。</p><p>たぶん、<span data-note-label=\"（注2）\"><ruby>通常業務<rt>つうじょうぎょうむ</rt></ruby></span>の命令や指導もしているはずなのに、そのことは全く目に入らなかったり、記憶に残らないのに、その人のきついことばや、その人にされたことだけを思い出すのです。</p><p>つまり、自分のことを不運だ、不幸だと思っている人は、今いる世界の中で、不運なことや嫌なことばかりが目についたり、感じられたりするし、記憶の中の不幸なこと・不運なことばかりが思い出されるのに、幸運だ、幸せだと思っている人は、同じような<span data-note-label=\"（注3）\"><ruby>体験<rt>たいけん</rt></ruby></span>の中からでも、幸せなこと、幸運なことを感じ取るし、記憶の中でもいいことを思い出すということなのです。</p><p>これは、本人の<span data-note-label=\"（注4）\"><ruby>主観<rt>しゅかん</rt></ruby></span>的な幸福や不幸につながるのですが、それだけではありません。</p><p>幸福で幸運だと思う人は、より積極的に行動をしようとするので、実際の幸運や幸福をつかみやすいのに、不運で不幸と思う人は、どうせやっていても<ruby>無駄<rt>むだ</rt></ruby>、うまくいくわけがないと思ってしまって、行動まで消極的になって、現実を<span data-note-label=\"（注5）\"><ruby>打開<rt>だかい</rt></ruby></span>するチャンスを失ってしまうのです。</p><p class=\"citation\">（和田秀樹『あなたは、絶対幸運をつながる！心理学』による）</p><p class=\"footnote\">（注1）<ruby>上司<rt>じょうし</rt></ruby>：職場で立場が上で、指示を与える人</p><p class=\"footnote\">（注2）<ruby>通常業務<rt>つうじょうぎょうむ</rt></ruby>：普段の仕事</p><p class=\"footnote\">（注3）<ruby>体験<rt>たいけん</rt></ruby>：自分自身で経験したこと</p><p class=\"footnote\">（注4）<ruby>主観<rt>しゅかん</rt></ruby>的な：自分個人だけの考え方や感じ方による</p><p class=\"footnote\">（注5）<ruby>打開<rt>だかい</rt></ruby>する：問題を解決して先に進む</p>"
+      },
+      "physical_pages": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "reading-b002",
+      "section_number": 2,
+      "question_start": 8,
+      "question_end": 11,
+      "content": {
+        "html": "<p>（1）忘れがたい<ruby>記憶<rt>きおく</rt></ruby>として心に残っている親子がいる。勉強が苦手で、運動も苦手。場の<span data-note-label=\"（注1）\">空気もうまく読めない</span>。いじめの対象にならないか心配で私もその子の<ruby>状態<rt>じょうたい</rt></ruby>に注意しながら、指導していた。</p><p>ある日、<span data-note-label=\"（注2）\">家庭訪問</span>をした。お母さんと話をしていたところ「私は親というものがどうすべきものか分からない。いつも迷ってばかりで、<u data-reference-label=\"①\">子供といるのがつらい</u>」と言う。<span data-note-label=\"（注3）\"><ruby>幼少<rt>ようしょう</rt></ruby></span>のころ家庭環境に恵まれず、家庭や家庭に幸せなイメージを持てないでいるつらさが伝わってきた。</p><p>私は<span data-note-label=\"（注4）\"><ruby>衝撃<rt>しょうげき</rt></ruby></span>を受けた。それまで<u data-reference-label=\"②\">家庭の喜び</u>を、当たり前のものとして考えていたからだ。だが、そのお母さんの言葉は、家庭のいる幸福が決して当たり前でなく、学習や経験をして初めて得られるものだということを示していた。</p><p>以後思う。子供に大人になっても幸福な生活を送らせたいなら、まず子供の今を幸せに生かしてやることだ。</p><p>ところが、受験戦争の中で睡眠時間を削って勉強し、成功をつかんだ若者は、<u data-reference-label=\"③\">睡眠時間を削ることを恐れない</u>。<span data-note-label=\"（注5）\">ビジネスマン</span>となっても、睡眠時間を削って働く。子供のころ<span data-note-label=\"（注6）\">家庭だんらん</span>などに<span data-note-label=\"（注7）\">縁のない</span>まま育ったとすると、親になっても、その必要を感じないことだってあるだろう。</p><p class=\"citation\">（陰山英男「子供と伸びる」日本経済新聞2008年5月10日付朝刊による）</p><p class=\"footnote\">（注1）空気が読めない：周りの人の考えや気持ちを感じ取れない</p><p class=\"footnote\">（注2）家庭訪問：親と話し合うために学校の教師が子供の家を訪問すること</p><p class=\"footnote\">（注3）<ruby>幼少<rt>ようしょう</rt></ruby>のころ：こどものころ</p><p class=\"footnote\">（注4）<ruby>衝撃<rt>しょうげき</rt></ruby>を受ける：とても驚く</p><p class=\"footnote\">（注5）ビジネスマン：ここでは、サラリーマン</p><p class=\"footnote\">（注6）家庭だんらん：家族が集まり、楽しい時間を過ごすこと</p><p class=\"footnote\">（注7）縁がない：ここでは、実際に経験したことがない</p>"
+      },
+      "physical_pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "reading-b003",
+      "section_number": 2,
+      "question_start": 12,
+      "question_end": 15,
+      "content": {
+        "html": "<p>（2）嫌いだった野菜が食べられるようになったときのことを思い出してください。嫌いな野菜を食べるときにも、大人への段階を意識することがあったのではないでしょうか。</p><p>ぼくが子供の頃は卵が貴重品だったのですが、その大好きな卵料理に、大嫌いなニンジンやピーマンが入っているときは正直悲しかった。子供心に「なんてことしてくれるんだ」と思うわけですが、それでも我慢して食べなければならない。半分は大好きな卵ですから、全部嫌いになったわけではない。</p><p>そして嫌いなものと好きなものと一緒になっている料理を食べているうちに、なんとなく「大人になったなあ」という気分を味わったものです。ある種の<span data-note-label=\"（注1）\">誇らしさ</span>を覚えたといってもいいでしょう。</p><p><u data-reference-label=\"①\">こういう経験</u>から、子供は未来を<span data-note-label=\"（注2）\">自覚</span>していくのかもしれません。</p><p>今は何でもあるから、嫌いなものを無理にして子供に食べさせることはないだろうと考える人が増えました。卵が好きな子には卵だけ食べさせる。ニンジンやピーマンは大人になれば自然に食べるようになるだろう……というのは大きな間違いで、子供向きのものばかりを与えられてきた彼らには、それを好きになるチャンスがありません。</p><p>情報や<span data-note-label=\"（注3）\">エンタテイメント</span>もそう。<u data-reference-label=\"②\">「子供向き」</u>というものをわざわざ作って、大人の世界と<span data-note-label=\"（注4）\">隔離</span>してしまうから、大人になってからも、情報に<span data-note-label=\"（注5）\">偏り</span>があることのおかしさに<u data-reference-label=\"③\">気づかない。</u></p><p>何でもあるから自由に選べる。自由に選ぼう、という態度でいては、結局のところ、好きなものしか選べない状況を作り出すだけなのです。食べ物が<span data-note-label=\"（注6）\">偏食</span>なら、情報だって偏食。いつまで経っても、自分の好きなものにしか興味を持たない。結果的に世界が広がっていくのを<span data-note-label=\"（注7）\">阻害</span>している。</p><p>ぼくは随分前から「情報の偏食時代が始まった」と言い続けてきたのですが、その傾向はますます加速する一方です。</p><p class=\"citation\">（大林宣彦「なぜ若者は老人に席をゆずれなくなったのか」による）</p><p class=\"footnote\">（注1）誇らしさ：誇りに思う気持ち</p><p class=\"footnote\">（注2）自覚する：自分で感じ取る</p><p class=\"footnote\">（注3）エンタテイメント：娯楽</p><p class=\"footnote\">（注4）隔離する：離す</p><p class=\"footnote\">（注5）偏りがある：バランスが取れていない</p><p class=\"footnote\">（注6）偏食：好きなものしか食べないこと</p><p class=\"footnote\">（注7）阻害する：じゃまをする</p>"
+      },
+      "physical_pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "id": "reading-b004",
+      "section_number": 2,
+      "question_start": 16,
+      "question_end": 19,
+      "content": {
+        "html": "<p>（3）何が原因だったか、<u data-reference-label=\"①\">私は弟とけんかになった。</u>列車は向き合って座る<span data-note-label=\"（注1）\">四人掛け</span>だったから、<span data-note-label=\"（注2）\">進行方向向きの席</span>の奪い合いだったのだと思う。前に座っていた弟が私の帽子をいきなりつかむと、窓から放り投げた。一瞬何が起きたのか分からなかった。<span data-note-label=\"（注3）\">ぼーぜん</span>と外を見た私の目に、青い空を逃げるように飛んでいく白い帽子が見えた。そのとたん私は火がついたように<u data-reference-label=\"②\">泣き出した</u>。でも驚いて見上げたときの空の色は今でも忘れられない。青く、明るくどこまでも広がっていた。その中を私の帽子は喜んでいるように飛んでいったのだ。</p><p>あの時から、帽子は私の目の中で、空を飛び続けている。どこかに落ちて、さびしく汚れていくなんて考えるのはいやだったから、<u data-reference-label=\"③\">少しずつ大きく立派になりながら。</u>今頃はきっと宇宙船になっているだろう……あのときの悲しい気持ちが忘れられなくって、こんなふうに<span data-note-label=\"（注4）\">しつっこく</span>思い続けている。（中略）</p><p>青いきれいな空を見るたびに、私はこの白い帽子のことを思い出す。このことがあってから空は私にとって特別なものになってしまった。<u data-reference-label=\"④\">そこは過ぎた時間と今の時間が重なっているところなのだ</u>。今見ている景色っていったいなんだろう。昔が入りこむと、今がいっそう今らしく見えてくるから不思議だ。</p><p class=\"citation\">（角野栄子『ファンタジーはが生まれるとき』による）</p><p class=\"footnote\">（注1）四人掛け：4人用の席</p><p class=\"footnote\">（注2）進行方向むきの席：進む方に向かって座る席</p><p class=\"footnote\">（注3）ぼーぜんと：何か起こったか、よく分からない様子で。</p><p class=\"footnote\">（注4）しつっこく：普通「しつこく」と書く</p>"
+      },
+      "physical_pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "reading-b005",
+      "section_number": 3,
+      "question_start": 20,
+      "question_end": 20,
+      "content": {
+        "html": "<p>（1）現代に生きる私たちが美術館へ行くことの社会的な意味は、自分とは違った人が<span data-note-label=\"（注1）\">この世</span>の中にはたくさんいて、彼らは自分とは違った世界を見ている……ということを知ることにある。世界は<span data-note-label=\"（注2）\"><ruby>均質<rt>きんしつ</rt></ruby></span>でも<span data-note-label=\"（注3）\"><ruby>均一<rt>きんいつ</rt></ruby></span>でもない。世の中には人の数だけ違った<ruby>価値観<rt>かちかん</rt></ruby>が存在し、一枚の絵を見ても、誰一人として、まったく同じことを感じたりはしないはずなのだ。</p><p class=\"citation\">（岩淵潤子『美術館で愛を語る』による）</p><p class=\"footnote\">（注1）この世：この世界</p><p class=\"footnote\">（注2）均質：同じ性質を持っていること。</p><p class=\"footnote\">（注3）均一：すべてが等しいこと</p>"
+      },
+      "physical_pages": [
+        22
+      ]
+    },
+    {
+      "id": "reading-b006",
+      "section_number": 3,
+      "question_start": 21,
+      "question_end": 21,
+      "content": {
+        "html": "<p>（2）（次の文章は、自然の中に生きるサルについて述べたものである。）</p><p>サルにエサを与える人は、<span data-note-label=\"（注1）\"><ruby>野生<rt>やせい</rt></ruby>動物</span>をペットと<ruby>勘<rt>かん</rt></ruby>違いし、食べ物をやることによって楽しい気分になったり、いいことをしたような気持ちになったりする。人とサルは<span data-note-label=\"（注2）\"><ruby>接触<rt>せっしょく</rt></ruby></span>することなく暮らすのが自然な<ruby>姿<rt>すがた</rt></ruby>だ。（中略）エサをやる人が、サルに「どうしたの」と話しかけたり、連れの人を横に立たせて楽しそうに写真を撮ったりする。それはペットと勘違いしている<span data-note-label=\"（注3）\"><ruby>証拠<rt>しょうこ</rt></ruby></span>だ。</p><p class=\"citation\">（毎日新聞科学環境部『生き物たちのシングル』による）</p><p class=\"footnote\">（注1）野生動物：人間に飼われていない自然のままの動物</p><p class=\"footnote\">（注2）接触する：ここでは、近づいたり触ったりする</p><p class=\"footnote\">（注3）証拠：あることが正しいことを明らかにするもの、証明するもの</p>"
+      },
+      "physical_pages": [
+        23
+      ]
+    },
+    {
+      "id": "reading-b007",
+      "section_number": 3,
+      "question_start": 22,
+      "question_end": 22,
+      "content": {
+        "html": "<p>（3）旅に出る時はいつも、少し気が重いのです。面白くて<ruby>刺激<rt>しげき</rt></ruby>的な出来事が旅先で待っているであろうことは理解しているけれど、<span data-note-label=\"（注1）\">何ら</span>不便を感じることのない日常世界から少しのあいだ離れなくてはならないのが、不安であり<span data-note-label=\"（注2）\">おっくう</span>であり。</p><p>一方で旅は、日常生活から逃げるという<span data-note-label=\"（注3）\">行為</span>でもあります。面倒<ruby>臭<rt>くさ</rt></ruby>い諸問題や<span data-note-label=\"（注4）\"><ruby>憂鬱<rt>ゆううつ</rt></ruby></span>な気分から一時的に<span data-note-label=\"（注5）\"><ruby>足抜<rt>あしぬ</rt></ruby></span>けするために、人は旅に出るのでもありましょう。</p><p>ぬるま湯から出るときのような「このままでいたいのに」という気分が、半分。できるだけ早く遠くまで逃げたい気分も、半分。<u>そんな気分</u>で私は、出発の日を迎えました。</p><p class=\"citation\">（酒井順子「韓流鉄道ぐるり旅『旅』2004年8月号による」）</p><p class=\"footnote\">（注1）何ら：少しも</p><p class=\"footnote\">（注2）おっくうだ：面倒で気が進まない</p><p class=\"footnote\">（注3）行為：行うこと</p><p class=\"footnote\">（注4）憂鬱な：気持ちが沈んで暗い</p><p class=\"footnote\">（注5）足抜け：逃げること</p>"
+      },
+      "physical_pages": [
+        23
+      ]
+    },
+    {
+      "id": "reading-b008",
+      "section_number": 3,
+      "question_start": 23,
+      "question_end": 23,
+      "content": {
+        "html": "<p>（4）昔から金庫は黒いものが多い。会社に置いてある大きな金庫も、映画に出てくる巨大な金庫も黒いものが中心。総務（注1）においてある小さい金庫も深い緑色。これはどうしてだろうか。盗難防止用の金庫は、簡単に壊せない構造になっていて、簡単に持っていかれないように重くできている。しかし、物理的に重くするのには限界がある。そこで心理的に重く感じる色にしておき、簡単に持っていけなさそうな効果を狙っているのだ。白と黒では心理的に2倍近く重さの差を感じる。色を黒くするだけで、金庫は盗難防止効果が期待できるのだ。</p><p class=\"citation\">（ポーポー・ポロダクション「マンガで分かる色のおもいろ心理学　青い車は事故が多い？子供に見せるとよい色とは」による）</p><p class=\"footnote\">（注）総務：会社などで人事管理などをするところ</p>"
+      },
+      "physical_pages": [
+        24
+      ]
+    },
+    {
+      "id": "reading-b009",
+      "section_number": 3,
+      "question_start": 24,
+      "question_end": 24,
+      "content": {
+        "html": "<p>（5）日本の自然科学研究において、基礎研究が弱いと言われることが多い。右のグラフは2006年に行われた自然科学研究費の支出割合の調査の結果を示したものであるが、確かに「総額」を見ると、基礎研究費と応用研究費と<span data-note-label=\"（注1）\">開発</span>研究費の割合は基礎研究費が最も小さく開発研究費が最も大きい。</p><p>しかし、「大学等」では、基礎研究費の割合が最も大きく、逆に、開発研究費の割合が最も小さい。したがって、機関によってその割合が異なることが分かる。</p><p>一方、「<span data-note-label=\"（注2）\">非営利</span>的団体・<span data-note-label=\"（注3）\">公的</span>機関」と「企業等」は共に「総額」と同じように開発研究費の割合が最も大きい。特に「企業等」は開発研究費が基礎研究費の10倍以上で、その割合の大きさが目立つ。また、「非営利団体・公的機関」は「大学等」の次に、基礎研究費の割合が最も大きいものの、開発研究費の2分の1もない。</p><p>このことから、「非営利団体・公的機関」と「企業等」がもっと基礎研究費を増やせば、「総額」の基礎研究費の割合が大きくなることが予測できる。ただ「企業等」は特に利益を上げることが求められているので、すぐには利益を生み出さない基礎研究の費用を大きくするのは難しそうだ。</p><p class=\"footnote\">（注1）開発：新しいっものを考え、実際に使えるようにする。</p><p class=\"footnote\">（注2）非営利：金儲けを目的としない</p><p class=\"footnote\">（注3）公的：公共の</p>"
+      },
+      "physical_pages": [
+        24,
+        25
+      ],
+      "figure_literal": {
+        "values": [
+          [
+            13.9,
+            22.2,
+            63.9
+          ],
+          [
+            6.6,
+            18.6,
+            4.8
+          ],
+          [
+            20.7,
+            38.3,
+            47.0
+          ],
+          [
+            54.9,
+            36.3,
+            9.6
+          ]
+        ],
+        "missing_percent": [
+          3,
+          1
+        ],
+        "physical_page": 25,
+        "categories": [
+          "基礎研究費",
+          "応用研究費",
+          "開発研究費"
+        ],
+        "labels": [
+          "ア",
+          "イ",
+          "ウ",
+          "エ"
+        ],
+        "note": "Printed geometry is approximately plausible; labels are not normalized or corrected at this literal stage."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "reading-q001",
+      "number": 1,
+      "local_label": "問1",
+      "stem": {
+        "html": "①「<u>そこで知ったこと</u>」とあるが、筆者は何を知ったのか。"
+      },
+      "options": [
+        "人間は、勉強する機会が増えると処理する情報も増えること。",
+        "人間は、起こっているすべてのことを見たり感じたりすること。",
+        "人間は、すべての情報を利用しているわけではないこと。",
+        "人間は、一部の情報しか使わないのにすべてを理解していること。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        18
+      ],
+      "independent_key_reason": "The next clause says only a small portion of information is processed; option 3 states that limitation."
+    },
+    {
+      "id": "reading-q002",
+      "number": 2,
+      "local_label": "問2",
+      "stem": {
+        "html": "②「<u>時計を見ている人</u>」の説明として、正しいものはどれか。"
+      },
+      "options": [
+        "テレビも時計も目に入っているが、時計からの情報がより正確だと思っている。",
+        "テレビも時計も見ているが、どちらが正しいかはあまり考えていない。",
+        "テレビも時計もどちらも気になるが、時計しか見ている余裕がない。",
+        "テレビも時計も同じ部屋にあるが、テレビからの情報は意識していない。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        18
+      ],
+      "independent_key_reason": "The clock-directed observer ignores television information despite its presence in the room."
+    },
+    {
+      "id": "reading-q003",
+      "number": 3,
+      "local_label": "問3",
+      "stem": {
+        "html": "③「<u>記憶についても同じことが言えて</u>」とあるが、何と同じなのか。"
+      },
+      "options": [
+        "認知",
+        "情報",
+        "勉強",
+        "処理"
+      ],
+      "key": 1,
+      "physical_pages": [
+        19
+      ],
+      "independent_key_reason": "Memory is selective in the same way as the previously described cognition, 認知."
+    },
+    {
+      "id": "reading-q004",
+      "number": 4,
+      "local_label": "問4",
+      "stem": {
+        "html": "④に入る最も適当な言葉はどれか。"
+      },
+      "options": [
+        "すると",
+        "しかし",
+        "それに",
+        "または"
+      ],
+      "key": 1,
+      "physical_pages": [
+        19
+      ],
+      "independent_key_reason": "The following liked/disliked-person examples are consequences of selective cognition and memory: すると."
+    },
+    {
+      "id": "reading-q005",
+      "number": 5,
+      "local_label": "問5",
+      "stem": {
+        "html": "⑤「<u>その人</u>」とは、だれのことか。"
+      },
+      "options": [
+        "好きな人",
+        "嫌な人",
+        "気に入っている人",
+        "ほとんど覚えていない人"
+      ],
+      "key": 2,
+      "physical_pages": [
+        19
+      ],
+      "independent_key_reason": "The immediately preceding contrasting clause concerns disliked people; retain the shorter principal 嫌な人."
+    },
+    {
+      "id": "reading-q006",
+      "number": 6,
+      "local_label": "問6",
+      "stem": {
+        "html": "⑥「<u>意地悪な<ruby>上司<rt>じょうし</rt></ruby></u>」の説明として、本文に合っているものはどれか。"
+      },
+      "options": [
+        {
+          "html": "いつも意地悪しかしないので、仕事にならないことが多く、部下は<ruby>嫌<rt>いや</rt></ruby>な思いをしている。"
+        },
+        {
+          "html": "部下に意地悪な上司だと言われているので、<ruby>通常業務<rt>つうじょうぎょうむ</rt></ruby>の命令や指導を聞いてもらえない。"
+        },
+        "いい人なのだが、きつい言葉で言うことが多いので、部下から意地悪な上司だと思われてしまう。",
+        {
+          "html": "通常業務の命令や指導もしているが、意地悪もするので、そればかりが部下の<ruby>記憶<rt>きおく</rt></ruby>に残ってしまう。"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        19
+      ],
+      "independent_key_reason": "The boss also performs ordinary duties; the employee selectively remembers the unkind conduct, exactly option 4."
+    },
+    {
+      "id": "reading-q007",
+      "number": 7,
+      "local_label": "問7",
+      "stem": {
+        "html": "筆者の考えと合っているものはどれか。"
+      },
+      "options": [
+        "自分のことを幸運だ、幸せだと思っていても、悪いことばかり思い出すと、実際より不幸になってしまう。",
+        "自分のことを幸運だ、幸せだと思っていると、積極的に行動できるので、実際に幸福になれることが多い。",
+        "自分のことを不運だ、不幸だと思っていると、積極的に行動しても、実際に幸福になれるチャンスは少なくない。",
+        "自分のことを不運だ、不幸だと思っていても、いいことを思い出すようにすれば、実際に不幸にはならない。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        19
+      ],
+      "independent_key_reason": "The final paragraph explicitly links perceived happiness to active behavior and actual fortunate outcomes. Option 3 says chances are not few, a principal variant retained as a false claim."
+    },
+    {
+      "id": "reading-q008",
+      "number": 8,
+      "local_label": "問1",
+      "stem": {
+        "html": "この母親が①「<u>こどもといるのがつらい</u>」と感じていたのはなぜか。"
+      },
+      "options": [
+        "子供が勉強も運動も苦手で場の空気も読めないから。",
+        "こどもが学校でいじめの対象になっているから。",
+        "親としてどうすべきなのかが分からないから。",
+        "親がこどもに勉強をどう教えたらいいか知らないから。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        20
+      ],
+      "independent_key_reason": "The mother expressly says she does not know how a parent should act; neither academic tutoring nor actual bullying is the stated cause."
+    },
+    {
+      "id": "reading-q009",
+      "number": 9,
+      "local_label": "問2",
+      "stem": {
+        "html": "②「<u>家族の喜び</u>」とは、どのようなものか。"
+      },
+      "options": [
+        "家族のために自分にも何かできることがあるという喜び。",
+        "家族のメンバーが受験や仕事などで成功して感じる喜び。",
+        "家族と一緒に楽しく過ごすことによって感じる喜び。",
+        "家族が学校に幸せなイメージを持っているという喜び。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        20
+      ],
+      "independent_key_reason": "The family-time explanation points to enjoying time together. The school-image distractor is literal in both witness families and the source explanation."
+    },
+    {
+      "id": "reading-q010",
+      "number": 10,
+      "local_label": "問3",
+      "stem": {
+        "html": "③「<u>睡眠時間を削ることを恐れない</u>」とあるが、なぜか。"
+      },
+      "options": [
+        "睡眠時間を削ってでも、家族団らんの時間を作ろうとしているから。",
+        "睡眠時間を削って勉強することによって、それまで成功してきたから。",
+        "睡眠時間を削らないと、大人になって幸せになれないと信じているから。",
+        "睡眠時間を削ることが当たり前で、それが家族にとって幸せだから。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        20
+      ],
+      "independent_key_reason": "Success acquired by sacrificing sleep establishes the habit; the passage does not say it benefits family time."
+    },
+    {
+      "id": "reading-q011",
+      "number": 11,
+      "local_label": "問4",
+      "stem": {
+        "html": "筆者が本文中の親子から学んだことはどんなことか。"
+      },
+      "options": [
+        "家族のいる幸福は、どんな家庭においても、普段の生活の中で感じられるものだということ。",
+        "家族のいる幸福は、受験勉強や仕事を通して、一生懸命努力しないと持てないものだということ。",
+        "家族のいる幸福は、いじめられたり家庭環境に恵まれないこどもほど、強く感じるものだということ。",
+        "家族のいる幸福は、当たり前のものではなく、学習や経験をして得られるものだということ。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        20
+      ],
+      "independent_key_reason": "The teacher learns family happiness is acquired through learning and experience rather than automatically given."
+    },
+    {
+      "id": "reading-q012",
+      "number": 12,
+      "local_label": "問1",
+      "stem": {
+        "html": "①「<u>こういう経験</u>」とは、どのようなものか。"
+      },
+      "options": [
+        "嫌いなものが入った料理を食べられたことで、大人になったと感じた経験。",
+        "好きな卵料理に嫌いな食べ物が入っていて、とても悲しく思った経験。",
+        "卵が貴重であることを知って、ありがたく思いながら味わって食べた経験。",
+        "大人になった気分を味わうために、嫌いなものも我慢して食べた経験。"
+      ],
+      "key": 1,
+      "physical_pages": [
+        21
+      ],
+      "independent_key_reason": "The author felt grown up after eating the mixed dish; the feeling is a result, not the motive asserted in option 4."
+    },
+    {
+      "id": "reading-q013",
+      "number": 13,
+      "local_label": "問2",
+      "stem": {
+        "html": "筆者の述べている②「<u>子供向き</u>」のものとは、どのようなものか。"
+      },
+      "options": [
+        "大人への階段を上がるチャンスとなるもの。",
+        "大人も子供も一緒に興味を持てるもの。",
+        "子供が好きなものだけ寄せ集めたもの。",
+        "子供が自分の判断で自由に選んだもの。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        21
+      ],
+      "independent_key_reason": "The text defines child-oriented material by adults selecting only what children already like."
+    },
+    {
+      "id": "reading-q014",
+      "number": 14,
+      "local_label": "問3",
+      "stem": {
+        "html": "③「<u>気づかない</u>」とあるが、なぜ気づかないのか。"
+      },
+      "options": [
+        "大人になるまで大人の世界のことしか知らなかったから。",
+        "大人になって初めて「子供向き」のものを知ったから。",
+        "子供の時から嫌いなものも一緒に与えられてきたから。",
+        "子供のころから好きなものしか与えられなかったから。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        21
+      ],
+      "independent_key_reason": "A childhood restricted to liked things prevents recognizing the resulting information bias."
+    },
+    {
+      "id": "reading-q015",
+      "number": 15,
+      "local_label": "問4",
+      "stem": {
+        "html": "筆者の考えと合っているものはどれか。"
+      },
+      "options": [
+        "子供の世界は広がるように、好きなものも嫌いなものも全て一緒に与えるべきだ。",
+        "子供に広く興味を持たせるためには、「子供向き」とされるものが一番である。",
+        "子供が好きなものを選べないのは、大人の世界と大きく隔離されているからだ。",
+        "子供の情報に偏りがあるのは、食べ物に偏りがあることが原因だと考えられる。"
+      ],
+      "key": 1,
+      "physical_pages": [
+        21
+      ],
+      "independent_key_reason": "Exposure to both liked and disliked things expands children’s world. Food is an analogy, not the causal claim in option 4. Principal option 1 は is separately reviewed."
+    },
+    {
+      "id": "reading-q016",
+      "number": 16,
+      "local_label": "問1",
+      "stem": {
+        "html": "①「<u>私は弟とけんかになった。</u>」とあるが、どんなけんかだったのか。"
+      },
+      "options": [
+        "白い帽子を2人ともかぶりたくて、列車の中で取り合いになった。",
+        "2人が席を取り合って、弟が筆者の帽子を列車の外に放り投げた。",
+        "好きな席に座れなかった弟が、怒って自分の帽子を外に放り投げた。",
+        "帽子を奪い合いになり、お互いの帽子を列車の窓から放り投げた。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        22
+      ],
+      "independent_key_reason": "The quarrel concerned seats, and the brother threw the author’s hat, matching option 2."
+    },
+    {
+      "id": "reading-q017",
+      "number": 17,
+      "local_label": "問2",
+      "stem": {
+        "html": "②「<u>泣き出した</u>」とあるが、筆者がなぜ泣いたと考えられるか。"
+      },
+      "options": [
+        "帽子はどこかに落ちて、汚れてしまうと思ったから。",
+        "帽子の白と青い空とが、とても美しいと思ったから。",
+        "空を高く飛んでいる帽子を見て、すごいと思ったから。",
+        "窓の外の帽子は、もう戻ってこないと思ったから。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        22
+      ],
+      "independent_key_reason": "The immediate loss of the hat explains crying; the later imagination of dirt or beauty does not."
+    },
+    {
+      "id": "reading-q018",
+      "number": 18,
+      "local_label": "問3",
+      "stem": {
+        "html": "③「<u>少しずつ大きく立派になりながら。</u>」とあるが、何が大きく立派になっているのか。"
+      },
+      "options": [
+        "帽子",
+        "弟",
+        "筆者",
+        "列車"
+      ],
+      "key": 1,
+      "physical_pages": [
+        22
+      ],
+      "independent_key_reason": "The imagined flying hat grows into a spaceship, not the people or train."
+    },
+    {
+      "id": "reading-q019",
+      "number": 19,
+      "local_label": "問4",
+      "stem": {
+        "html": "④「<u>そこは過ぎた時間と今の時間が重なっているところなのだ</u>」とあるが、筆者の気持ちは次のどれか。"
+      },
+      "options": [
+        "昔帽子が飛んでいった青い空を見て、筆者は今も弟とけんかをしてしまったことを悲しく思っている。",
+        "昔列車の窓から飛んでいった帽子が、筆者の心の中では宇宙船となり、筆者は今それをとても喜んでいる。",
+        "今見上げる青空は、昔列車の窓から飛んでいった帽子を思い出させ、今と昔が結びついているように思われる。",
+        "昔白い帽子がなくなったときはとても悲しかったが、今は美しい思い出として受け止められるようになった。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        22
+      ],
+      "independent_key_reason": "The current sky evokes the old hat scene and joins present and past; the underlined sentence does not claim a completed emotional reconciliation."
+    },
+    {
+      "id": "reading-q020",
+      "number": 20,
+      "local_label": "【問い】",
+      "stem": {
+        "html": "筆者の考えと合っているものはどれか。"
+      },
+      "options": [
+        "人はまったく同じことを感じることはないが、美術館へ行けば同じ絵を好む人と出会える。",
+        "人はそれぞれに価値観が異なるため、人それぞれに絵を見て感じるものが異なる。",
+        "人は美術館へ行くことで、普段自分が生きている世界とは違った世界が見られる。",
+        "人は異なる価値観を持つため、違った世界が見たくなったとき美術館に集まる。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        23
+      ],
+      "independent_key_reason": "The conclusion is diversity of values and responses to the same painting, explicitly option 2."
+    },
+    {
+      "id": "reading-q021",
+      "number": 21,
+      "local_label": "【問い】",
+      "stem": {
+        "html": "筆者の意見として、最も適当なものはどれか。"
+      },
+      "options": [
+        "サルに話しかけるのは、サルとヒトとの自然の姿として理想的だ。",
+        "ペットと同じようにサルに接するのは、自然な姿ではない。",
+        "エサをサルにやるのは自然な姿の一つで、見ていて楽しい。",
+        "エサをサルに与えないのは、野生動物に対する自然な姿ではない。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        23
+      ],
+      "independent_key_reason": "The author opposes treating wild monkeys like pets and states that natural living involves no contact."
+    },
+    {
+      "id": "reading-q022",
+      "number": 22,
+      "local_label": "【問い】",
+      "stem": {
+        "html": "「<u>そんな気分</u>」とはどんな気分のことか。"
+      },
+      "options": [
+        {
+          "html": "日常生活から<ruby>離<rt>はな</rt></ruby>れたくない一方で、その中の面倒なことから逃げたい気分。"
+        },
+        {
+          "html": "普段の生活の中にはない<ruby>刺激<rt>しげき</rt></ruby>的な出来事を、旅で見つけてみたい気分。"
+        },
+        "日常生活を不安に思いながらも、旅に出るのはおっくうだという気分。",
+        "普段の生活では楽しめないことを、旅の間は大切にしようという気分。"
+      ],
+      "key": 1,
+      "physical_pages": [
+        23
+      ],
+      "independent_key_reason": "The half-and-half feeling combines staying in familiar life with escaping its difficulties, precisely option 1."
+    },
+    {
+      "id": "reading-q023",
+      "number": 23,
+      "local_label": "【問い】",
+      "stem": {
+        "html": "本文の内容と合っているものはどれか。"
+      },
+      "options": [
+        "黒い金庫は物理的に壊れにくく見える。",
+        "黒い金庫は白い金庫の2倍近くある。",
+        "金庫は黒ければ黒いほど盗まれなくなる。",
+        "黒い金庫は重そうなので盗まれにくい。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        24
+      ],
+      "independent_key_reason": "A darker color creates perceived heaviness and deters theft. Option 2’s underspecified comparison is retained literally; it does not state the psychological-weight claim."
+    },
+    {
+      "id": "reading-q024",
+      "number": 24,
+      "local_label": "【問い】",
+      "stem": {
+        "html": "この文章の内容とグラフが合う組み合いはどれか。"
+      },
+      "options": [
+        "ア：企業等　イ：総額　ウ：大学等　エ：非営利団体・公的機関",
+        "ア：企業等　イ：大学等　ウ：総額　エ：非営利団体・公的機関",
+        "ア：総額　イ：企業等　ウ：非営利団体・公的機関　エ：大学等",
+        "ア：総額　イ：非営利団体・公的機関　ウ：企業等　エ：大学等"
+      ],
+      "key": 3,
+      "physical_pages": [
+        24,
+        25
+      ],
+      "independent_key_reason": "ア has the total distribution, イ the overwhelmingly development-heavy enterprises, ウ the intermediate nonprofit/public distribution, and エ the basic-research-heavy universities. The source label defects need separate correction; the mapping remains 3."
+    }
+  ],
+  "source_note": "Literal compilation; source defects retained here for explicit current-editorial decisions. No new ruby inferred."
+}

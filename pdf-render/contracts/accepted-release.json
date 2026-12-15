@@ -518,8 +518,8 @@
         "unit": "N1_07_2022",
         "editorial": {
           "path": "editorial-json/N1/N1_07_2022/editorial_N1_07_2022.json",
-          "sha256": "166bde443244b42caee269a22282966e2ea60ee1fb429b1bb6431b0c4ad0f57d",
-          "bytes": 124143
+          "sha256": "4fbe89e0d43a77742d943c203ff5361887c1b7f78aaa4990d394bad5e6337fd6",
+          "bytes": 124142
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_07_2022/ruby_N1_07_2022.json",
@@ -538,7 +538,7 @@
         "unit": "N1_07_2022",
         "canonical_editorial": "preprocess/N1/N1_07_2022/editorial_N1_07_2022.json",
         "canonical_sha256": "3c02409d09442bc822882b48b5380fa85728627dc0d55c5e977f40922952275e",
-        "canonical_current_sha256": "166bde443244b42caee269a22282966e2ea60ee1fb429b1bb6431b0c4ad0f57d",
+        "canonical_current_sha256": "4fbe89e0d43a77742d943c203ff5361887c1b7f78aaa4990d394bad5e6337fd6",
         "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道一/日语N1真题/2022年7月/【2】2022年07月N1 真题.pdf",
         "source_sha256": "3cf8055acfb2291fe1cc0709eb98f75c8d60024d6efc0ccec4257e3c82f92337",
         "scored_questions": 68,
@@ -1071,8 +1071,8 @@
         "unit": "N1_12_2020",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2020/editorial_N1_12_2020.json",
-          "sha256": "4aab053506ab89135f67b1ede8b601c7d88dfff71d59b341a8778b5a9dc0edc9",
-          "bytes": 119909
+          "sha256": "68b7d264848d24b5b3e4b461ae5358f97f4e8e732ccc59ca3a42ed59b2aa3f7a",
+          "bytes": 119908
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2020/ruby_N1_12_2020.json",
@@ -1091,7 +1091,7 @@
         "unit": "N1_12_2020",
         "canonical_editorial": "preprocess/N1/N1_12_2020/editorial_N1_12_2020.json",
         "canonical_sha256": "c3a0b2e1c212f3f786db6fcf8e66eedf9ebe8c8a633d2991b307b5750934f944",
-        "canonical_current_sha256": "4aab053506ab89135f67b1ede8b601c7d88dfff71d59b341a8778b5a9dc0edc9",
+        "canonical_current_sha256": "68b7d264848d24b5b3e4b461ae5358f97f4e8e732ccc59ca3a42ed59b2aa3f7a",
         "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道二/N1历年真题/2020.12（7月没考）/2020年12月N1试卷_解析_听力原文_高清扫描.PDF",
         "source_sha256": "a879307dba35b135bd32d700c929c49e042303f7fd0368f3a47ab3c2d6a21d20",
         "scored_questions": 68,
@@ -1592,8 +1592,8 @@
         "unit": "N1_12_2024",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2024/editorial_N1_12_2024.json",
-          "sha256": "a74f5c2d053d9b510fba6c1a8e6c38f37f563137af0ab7413dd9092754d76e49",
-          "bytes": 118768
+          "sha256": "4784b384c77be3144cf5837a49fa65080c1d0529433d53faae42400ac090fce6",
+          "bytes": 118767
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2024/ruby_N1_12_2024.json",
@@ -1612,7 +1612,7 @@
         "unit": "N1_12_2024",
         "canonical_editorial": "preprocess/N1/N1_12_2024/editorial_N1_12_2024.json",
         "canonical_sha256": "193c71debe5a86d10b7d4e21a0fae0e439e1c5762836c1a02b46343039257a36",
-        "canonical_current_sha256": "a74f5c2d053d9b510fba6c1a8e6c38f37f563137af0ab7413dd9092754d76e49",
+        "canonical_current_sha256": "4784b384c77be3144cf5837a49fa65080c1d0529433d53faae42400ac090fce6",
         "source_path": "src/日语JLPT真题1992～2025.12（及时转存，避免丢失）/渠道二/N1历年真题/2024.12/2024年12月JLPT-N1真题（完整版）/2024年12月N1真题（完整版）.pdf",
         "source_sha256": "3c8ee1356b2a8527edef1a9e8bfe241452b3db28c3d883b9e1c266fa2293b053",
         "scored_questions": 66,
@@ -6800,7 +6800,7 @@
         },
         "accepted": 0,
         "render_edition": "base",
-        "public_filename": "N1_set_2011_2012.restored.pdf"
+        "public_filename": "N1_set_2011_2012.workbook.pdf"
       },
       "admission": {
         "unit": "N1_set_2011_2012",
@@ -6904,9 +6904,8 @@
         "active_editorial": "editorial-json/N1/N1_set_2011_2012/editorial_N1_set_2011_2012.json"
       },
       "public_output": {
-        "class": "restored",
-        "basis": "no_approved_exact_reference",
-        "historical_appearance": "editorial_restoration_not_authenticated",
+        "class": "workbook",
+        "basis": "verified_workbook_containment",
         "unit": "N1_set_2011_2012",
         "internal_render_edition": "base",
         "approval_registry": {
@@ -6917,9 +6916,23 @@
           "path": "preprocess/publication_registry.json",
           "sha256": "97578d113f091318581a3fbd6e445807ea5d446cf33e2e20aa4eeba796c96651"
         },
-        "complete_path": "output/N1_set_2011_2012.restored.pdf",
-        "body_path": "diagnostics/bodies/N1_set_2011_2012.restored.body-only.pdf",
-        "public_title": "N1 — expanded practice set (2011/2012 sources)"
+        "complete_path": "output/N1_set_2011_2012.workbook.pdf",
+        "body_path": "diagnostics/bodies/N1_set_2011_2012.workbook.body-only.pdf",
+        "public_title": "N1 — expanded practice set (2011/2012 sources)",
+        "publication": {
+          "kind": "practice_set",
+          "publication_id": "N1_set_2011_2012",
+          "year": 2011,
+          "title": "N1 — expanded practice set (2011/2012 sources)",
+          "sitting": null,
+          "contains_publication": {
+            "publication_id": "JLPT_WORKBOOK_2012_N1",
+            "publication_year": 2012,
+            "content_kind": "workbook",
+            "relationship": "contained_set",
+            "title": "Official Practice Workbook"
+          }
+        }
       },
       "allowed_annotation_releases": [
         "rubi-pass4-20261106-v1",
@@ -9185,8 +9198,8 @@
         "unit": "N1_12_2019",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2019/editorial_N1_12_2019.json",
-          "sha256": "90ce6e9a0d3be41fd584ea417c3eb6724c9a4286aee74add549b8a11a8e6550e",
-          "bytes": 123189
+          "sha256": "72f9ec56f82f449645c89be4d0050f88b7c2d4b44b7e2deb0f089211c2c42836",
+          "bytes": 123188
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2019/ruby_N1_12_2019.json",
@@ -9205,7 +9218,7 @@
         "unit": "N1_12_2019",
         "canonical_editorial": "preprocess/N1/N1_12_2019/editorial_N1_12_2019.json",
         "canonical_sha256": "694c5840562963cc0d685d53162462dc89d71ff9c69ae5e031d9a67e86e3db8f",
-        "canonical_current_sha256": "90ce6e9a0d3be41fd584ea417c3eb6724c9a4286aee74add549b8a11a8e6550e",
+        "canonical_current_sha256": "72f9ec56f82f449645c89be4d0050f88b7c2d4b44b7e2deb0f089211c2c42836",
         "source_path": "src/Yuuki Bui/Đề thi N1 các năm Yuuki Bùi/N1 12-2019/N1 12-2019.pdf",
         "source_sha256": "0b01a4b4c7fbb8861e2937ff6c9c60af848fef953829e74fbf2ac9372d5c4d0e",
         "scored_questions": 69,
@@ -12173,7 +12186,7 @@
         },
         "accepted": 0,
         "render_edition": "base",
-        "public_filename": "N3_set_2011_2012.restored.pdf"
+        "public_filename": "N3_set_2011_2012.workbook.pdf"
       },
       "admission": {
         "unit": "N3_set_2011_2012",
@@ -12265,9 +12278,8 @@
         "active_editorial": "editorial-json/N3/N3_set_2011_2012/editorial_N3_set_2011_2012.json"
       },
       "public_output": {
-        "class": "restored",
-        "basis": "no_approved_exact_reference",
-        "historical_appearance": "editorial_restoration_not_authenticated",
+        "class": "workbook",
+        "basis": "verified_workbook_containment",
         "unit": "N3_set_2011_2012",
         "internal_render_edition": "base",
         "approval_registry": {
@@ -12278,9 +12290,23 @@
           "path": "preprocess/publication_registry.json",
           "sha256": "97578d113f091318581a3fbd6e445807ea5d446cf33e2e20aa4eeba796c96651"
         },
-        "complete_path": "output/N3_set_2011_2012.restored.pdf",
-        "body_path": "diagnostics/bodies/N3_set_2011_2012.restored.body-only.pdf",
-        "public_title": "N3 — attributed July 2011 set"
+        "complete_path": "output/N3_set_2011_2012.workbook.pdf",
+        "body_path": "diagnostics/bodies/N3_set_2011_2012.workbook.body-only.pdf",
+        "public_title": "N3 — attributed July 2011 set",
+        "publication": {
+          "kind": "practice_set",
+          "publication_id": "N3_set_2011_2012",
+          "year": 2011,
+          "title": "N3 — attributed July 2011 set",
+          "sitting": null,
+          "contains_publication": {
+            "publication_id": "JLPT_WORKBOOK_2012_N3",
+            "publication_year": 2012,
+            "content_kind": "workbook",
+            "relationship": "contained_set",
+            "title": "Official Practice Workbook"
+          }
+        }
       },
       "allowed_annotation_releases": [
         "rubi-pass4-20261106-v1",
@@ -25564,6 +25590,9 @@
           "questions_sha256": "7f2bd0751189128482ff6efa5709de2b05597805dffa7313548d628d2d22c853",
           "answer_tokens_sha256": "4b50a004e9a6866e9bbaffdbc26f0331a3a4d704705e4ea7c015e89ebbae91b9"
         }
+      },
+      "clearance_body_sha256": {
+        "regular": "24059a0ecc1ef7c0e4599543177bb2875384b67ca5943ef034d7557481f2f19f"
       }
     },
     "N3_2006": {
@@ -37279,19 +37308,19 @@
         "unit": "N1_12_2026",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
-          "sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
-          "bytes": 125176
+          "sha256": "864b124b92106a6131e0fae8066d6c192436bfc6162d2ba09db76ad2537c962c",
+          "bytes": 141150
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2026/ruby_N1_12_2026.json",
-          "sha256": "772494c0dd83db54de9e4018a0eb74812c6b20c6695f2d3d2d9b9245d7e5c082",
-          "bytes": 32131
+          "sha256": "27f2e66afc4fb5475e9752abcef7076b3cc7b7a27cf8b8c558bf1a19f75098bf",
+          "bytes": 33805
         },
         "defaults": {
           "path": "pdf-render/schema/N1/defaults.json",
           "sha256": "cd628957d680727be14d2c8228d5e4d4f08b059acabb76bb4470597d3cb6a9a2"
         },
-        "accepted": 38,
+        "accepted": 40,
         "render_edition": "restored",
         "public_filename": "N1_12_2026.restored.pdf"
       },
@@ -37302,7 +37331,7 @@
         "new_staging_required": false,
         "canonical_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
         "active_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
-        "canonical_current_sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
+        "canonical_current_sha256": "864b124b92106a6131e0fae8066d6c192436bfc6162d2ba09db76ad2537c962c",
         "edition": "restored",
         "scored_questions": 66,
         "publication_identity": {
@@ -37364,20 +37393,74 @@
       "allowed_annotation_releases": [
         "rubi-december-20261210-v1"
       ],
-      "annotations_sha256": "38b4f9027ca6138bfde5465ded2e503b2342f38e5c5efaaba5a5404cf67579da",
-      "annotation_count": 38,
+      "annotations_sha256": "b2feeedbcebee952f1a46e981591460e725cee00c67d915a431dff05fc63e20c",
+      "annotation_count": 40,
       "question_count": 66,
       "source_ruby_groups": 0,
       "style_rebindings": [],
       "reader_binding_format": "authored-question-v1",
       "reader_semantics": {
         "regular": {
-          "questions_sha256": "da6c918a7ea05232b2061522d320918c1b473d67f5227a1b1ec579f760fdc241",
-          "answer_tokens_sha256": "c21059bbf63160ab05da5892b8ef4df1261adf6d959401d8e5c8fe79b88a5b64"
+          "questions_sha256": "41f91a28d2542278356fbf5b032e4e4d7d97f3098682f9ae6572b9f4be257c44",
+          "answer_tokens_sha256": "886d91fa088bafda1f5c655e00e0cbb4e999008c1dd48eda61fab1770a2647e6"
         },
         "norubi": {
-          "questions_sha256": "da6c918a7ea05232b2061522d320918c1b473d67f5227a1b1ec579f760fdc241",
-          "answer_tokens_sha256": "c21059bbf63160ab05da5892b8ef4df1261adf6d959401d8e5c8fe79b88a5b64"
+          "questions_sha256": "41f91a28d2542278356fbf5b032e4e4d7d97f3098682f9ae6572b9f4be257c44",
+          "answer_tokens_sha256": "886d91fa088bafda1f5c655e00e0cbb4e999008c1dd48eda61fab1770a2647e6"
+        }
+      },
+      "previous_answer_tokens": {
+        "vocab-q020": {
+          "key": 1,
+          "binding": "14572a2bcda1bf5fe8ad7c30c877b3ac44820154a106a55daf5931b45826746b"
+        },
+        "vocab-q021": {
+          "key": 4,
+          "binding": "9bd413ccd8cd06b1478711d9e8e6e66d8708ec3e3af84b347bb66d37f5487f54"
+        },
+        "vocab-q022": {
+          "key": 4,
+          "binding": "b6decdfbd7e0b3510360b40433b7b57700db738b555eda2bfd33681346e51792"
+        },
+        "vocab-q023": {
+          "key": 2,
+          "binding": "0c76623ee6330f5480deced3ea10776234fb9d36102ec0bd00f32986ddf4285d"
+        },
+        "vocab-q024": {
+          "key": 3,
+          "binding": "0c53fc795e8e69f8afa7883b47533eeb75bd0b48a9864b5544f50314f9025685"
+        },
+        "vocab-q025": {
+          "key": 2,
+          "binding": "ec529786f8df9a37f6986f765466dc6aca6662a70b69d22dafafb429d9a12167"
+        },
+        "vocab-q031": {
+          "key": 2,
+          "binding": "e288de057f8f33f7621ca2cab8ddb3e51057bf29c95bff0f8a4672e0dc3d3676"
+        },
+        "reading-q045": {
+          "key": 4,
+          "binding": "4c3ca701e17d5a7047ed07589e929a24baff1cb8fed9a31122f359dc9a311e43"
+        },
+        "reading-q049": {
+          "key": 1,
+          "binding": "8b960b680cb2487d52162cc5bf63c1fbeca0c5f261d60c5d211000b5dd280a0a"
+        },
+        "reading-q051": {
+          "key": 4,
+          "binding": "f1f6909d0cf5ef0b1114994fb7559ab924116ea5822eca24c4504768202f4459"
+        },
+        "reading-q055": {
+          "key": 3,
+          "binding": "a1ef7f76076de1b704927e345cb611928d6ee9b3b123e5643976614fb294e4ed"
+        },
+        "reading-q057": {
+          "key": 2,
+          "binding": "9a0d39cdee91038fd3ee1d067a369e9ee8f9bcdc292c7d1a80a7cc6e6eb0839f"
+        },
+        "reading-q059": {
+          "key": 4,
+          "binding": "13e861c52edf1f67b6f5ad8027ece34894e0c3ec958cbba752d83e5c9fae2efb"
         }
       }
     },
@@ -37388,8 +37471,8 @@
         "unit": "N2_12_2026",
         "editorial": {
           "path": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
-          "sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
-          "bytes": 127611
+          "sha256": "789c1a65bef4b72fa7635b5a43e05fac13f4f602307fdc35a75d3d34b37fe96d",
+          "bytes": 127610
         },
         "sidecar": {
           "path": "editorial-json/N2/N2_12_2026/ruby_N2_12_2026.json",
@@ -37411,7 +37494,7 @@
         "new_staging_required": false,
         "canonical_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
         "active_editorial": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
-        "canonical_current_sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
+        "canonical_current_sha256": "789c1a65bef4b72fa7635b5a43e05fac13f4f602307fdc35a75d3d34b37fe96d",
         "edition": "restored",
         "scored_questions": 71,
         "publication_identity": {
@@ -45124,7 +45207,7 @@
         "new_staging_required": false,
         "canonical_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
         "active_editorial": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
-        "canonical_current_sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
+        "canonical_current_sha256": "864b124b92106a6131e0fae8066d6c192436bfc6162d2ba09db76ad2537c962c",
         "edition": "restored",
         "scored_questions": 66,
         "publication_identity": {
@@ -47192,14 +47275,14 @@
       "source_id": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
       "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
       "bytes": 1656572,
-      "packaged_path": "astraJLPT/assets/principals/N1_12_2026.pdf",
+      "packaged_path": "additional-assets/principals/N1_12_2026.pdf",
       "role": "available_source"
     },
     "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf": {
       "source_id": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
       "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
       "bytes": 19634563,
-      "packaged_path": "astraJLPT/assets/principals/N2_12_2026.pdf",
+      "packaged_path": "additional-assets/principals/N2_12_2026.pdf",
       "role": "available_source"
     }
   },
@@ -47211,10 +47294,10 @@
     "pdf-render/config/norubi-cover-spans.json": "251327bb9f0185b1660ca8833503864d73a60325b18fa097a54366b66c60031a",
     "pdf-render/config/norubi-raster-assets.json": "2cc80a9ff72242b0b45984a225fc455cede41cea30b33c1d55faec3c4b32e058",
     "pdf-render/config/norubi-retained-image-exceptions.json": "e41576dc5bc599252ec39d89487dbfd5f0e7559bc19db5cd2f10115b62cc2f5d",
-    "pdf-render/config/typography_policy.json": "d245b891a331a65bf6dbdc6d7048af66e61f8bfcefea80980435221fa39d414b",
+    "pdf-render/config/typography_policy.json": "b5cfe329138bfc3fb3e5ea7b8e3475267f638c62a74c0713c10e3dcebb13a0de",
     "pdf-render/config/workbook_typography.json": "20f35528f9aaa3f9eff5ec71d7cf47fa509b5528d0496e2d70912ef6a097667d",
     "pdf-render/contracts/reference-approvals.json": "70ed8d41a9ca84eaffe039789b551cf8c1cd2d10cba48260a4f448b27dce3cb6",
-    "pdf-render/contracts/resource-map.json": "86133b17af5489520813ad8ac414032f3ead072c47339e0e2c687b42e2d8a2c4",
+    "pdf-render/contracts/resource-map.json": "1c67e05154ba62ff446c086e101cfb76e84e8efe4d7c5b0bee31c022f19befd9",
     "pdf-render/editorial-tools/workbook_transition.py": "e3961f5314187697754cbb88a40a094d5c424dcb81840cea4d325259ceacf701",
     "pdf-render/fonts/05817e8ecde2-NotoSansJP-Regular.ttf": "05817e8ecde2662112f922ec6c4d9f49f417ec70b631f04a46b1b6392a64fbdb",
     "pdf-render/fonts/0a314d5e5f29-shingo_pro_bold.otf": "0a314d5e5f29d41a1c6633d6637a05b9c32e9d95abc79414541fb8eafa5f1bd7",
@@ -47318,7 +47401,7 @@
     "pdf-render/schema/historical-1991-2009/shared/defaults.json": "7f06deaf48aed837331c1b8d07d33fdee72fe899b419a27bd2f9e56138ba1597",
     "pdf-render/schema/historical-1991-2009/shared/title-page.json": "5c18b57e9e657c43c8faeddd2c8c6a0f1088c375782e5ea5812c64f618d6ea0d",
     "pdf-render/schema/shared/defaults.json": "0501059d1a33e6d046ddc04676dea0d67370aff0c661a7d94496a415c249f0f4",
-    "pdf-render/tex/components.tex": "4d506d40d91b1272b85a8f80b6866cb4be7048e6d1fafe9abd3dca1dbfbcc57a",
+    "pdf-render/tex/components.tex": "587a9b7d2fdc9d353f63c22a6c058127a3015ca1b6fd5a77088357f4e8dc78e2",
     "pdf-render/tex/cover-components.tex": "2dbfb74bf4788355c4aff94c8836144a9857e2f7207dd84c580adf3fced85bc5",
     "pdf-render/tex/font-cache.lua": "e069c80661d7cc45f496d112919a6f5a544c2b5c4c39a66d17cde5a5d760b059",
     "pdf-render/tex/historical-2009.tex": "4e3dec0d75fc56ac72082e88f4cb4a1ca25f98ff40d8827cc61d713ba8750bc6",
@@ -47413,11 +47496,11 @@
     "pdf-render/tools/intake_roles.py": "3914b9cc8a2f5df79603bf9493407764bb25bbe291e79ed5294d249474fc52a0",
     "pdf-render/tools/label_separators.py": "873e64ba010bf7a2dff59aeaff74b0db92d010209a6510ae7ed8e29afa72a4fd",
     "pdf-render/tools/label_values.py": "0542a979640a03f606a1f8318a7a40d8753ab0cf167999cbda1db6e19b55ee43",
-    "pdf-render/tools/line_clearance.py": "7d37ab38860060b74df7618ffe2b6e9c98af2594bb02d86fe9d4ca9612482750",
-    "pdf-render/tools/model.py": "f5907734d6114cb85220acfb0ce355aa65d969ea573f87b3fd89a13176d12255",
+    "pdf-render/tools/line_clearance.py": "2fc0d093b3f855770cdd1f5b8578d134619bb7279fc3954870294c168fa095d6",
+    "pdf-render/tools/model.py": "ab4994b10b1d13b272ab46f6ba1dc23e1146859c9212510087f14ea2d25cf795",
     "pdf-render/tools/modern_era.py": "c1e0c510a4abdf7306ebd0985ed131963a1b527269fa59f9bbf10064bd2dfbe7",
     "pdf-render/tools/modern_presentation.py": "0905126e8d069bd11026f92257ac739f4a8edc5ff4013ec505bcada97d993935",
-    "pdf-render/tools/modern_public_output.py": "a99342e7fa6f9db75d565343171222c32bc18bcb933d8d9749008925a15354b9",
+    "pdf-render/tools/modern_public_output.py": "00df9a49561f361534b9dbf9111b9091b1701bcbf1d208f20a27e0afc44900a8",
     "pdf-render/tools/modern_running_matter.py": "a19f693f021d57959548afb305f0984e7c08a4baa28775b206377dbbbd374845",
     "pdf-render/tools/norubi_covers.py": "2b1af49e04175cc6fb2cc628963c0794a2cc13546193e75c2209be91251b5823",
     "pdf-render/tools/note_definitions.py": "4f50ad23a9ff8831fb3a43e3bd60bfb6fa76b7411fb2c0425dbaf31eec88fa10",
@@ -47442,18 +47525,18 @@
     "pdf-render/tools/passage_spacing.py": "f2458907f7ff80159abdfe15456091da44bde8765d86c748c134265a7d843b15",
     "pdf-render/tools/plain_rich_breaks.py": "116054609b312e5643f3f4d587f84e09423f28d5e99ed561cc8bfb7e9847b718",
     "pdf-render/tools/presentation.py": "b137b8e1bc345f712ae4096233e21ed86ae6402c8e46b5cc0d8b6275d4e46982",
-    "pdf-render/tools/public_output.py": "4d190702b20803a901198cee6abda76ec09aeff14ef1a8e813cc0e24a616a208",
-    "pdf-render/tools/public_paths.py": "4ff9a6d00bf13b87e0c01d660f847052fc6ebed34ec91d0871ef3481925a28a6",
+    "pdf-render/tools/public_output.py": "85580fd35e1d83c39194375085de1638766fe1b5b64d644d304068949667754a",
+    "pdf-render/tools/public_paths.py": "85ffe99dd7935afceaf71a7aeaddd2d2330f30fd8973339d4d60829ab5bfaf50",
     "pdf-render/tools/question_displays.py": "eafd6bd4e0cd4cc5585df9f3691d19def91ebdd84f9f5b5f1a3dda499f767282",
     "pdf-render/tools/question_tables.py": "7fdeb525b11c26ff9ad84b2bfa0531f2cc7ed4d1929c5e021e95d77e6f6b2ddc",
     "pdf-render/tools/range_tokens.py": "d12c1d56299e6845e4751cd2bcd8eafc5524539736c1c3f27b2e880cada16de1",
     "pdf-render/tools/reference_approvals.py": "d05d2af983d7730b99686b1237c1b294cec76b1f62f8f2455b8ddb77485f72ad",
     "pdf-render/tools/registered_notice.py": "9399607c99d081da98327ed64d32f578d7b779e99b003f065324951c5e44a0a4",
-    "pdf-render/tools/release_contract.py": "9eb366d1789b45b48bc80de241586c46c49cb615c21b36cd05f769968cb9a4b3",
+    "pdf-render/tools/release_contract.py": "d7d2623458a9cd5a39de1c0af728c32053f97104907a93df0d44ef7d9e45d5ac",
     "pdf-render/tools/render_scope.py": "065a85c550196c7d60e2e6e6500f6fff8a5a24ecfbdf2c33da650ca6879f8668",
     "pdf-render/tools/rendition_assets.py": "0ab2c1f60ccd05e0efe33d2efb79cd2ec329c863ac269060132f45805fe9e91a",
     "pdf-render/tools/renditions.py": "2c3446bca859ea753ccda08332791a48b897c29be3d62cdbd6f4814430585055",
-    "pdf-render/tools/richtex.py": "3e701157cd0735cff0fb638f51d4654ccd63f7e1caf2169a748d6a5ca913a868",
+    "pdf-render/tools/richtex.py": "5aeef31259634f60fe652de5e0f92b6c8fcee9fe7f91d1f3679d6982d7567d87",
     "pdf-render/tools/rules.py": "1aec33f7fdcf7a2ed203c997ac3bfc79fefcf4ebdc310f2a101846c699c45b98",
     "pdf-render/tools/running_matter.py": "91d391a4d2f87b67ea140fc9525857c0b1ec96cda7d36a0d019e3466aab5ec95",
     "pdf-render/tools/section_flow.py": "bee542639422813a0c0a62573f55790a7a9dc28cb2b6deddf289d8c028bc2584",
@@ -47490,10 +47573,12 @@
     "pdf-render/fonts/AMS-OFL.txt": "a2875081d2e54c189dd204d857fb02d5250fcc77c9c1138ecc13e8d07c36fa15",
     "pdf-render/tools/wakachi.py": "41bde087fc6e738699cc3af7a45ef00fa76a794852c8be746297fb1bd0372cdd",
     "pdf-render/contracts/reader-font-extensions.json": "59a656451de6db37394a3572442f081cc6211caa134acd8347d53fad512ccd4e",
-    "pdf-render/web-tools/reader_font_extensions.py": "236382b9405c5fd19818dfb13e3f74af93cbb1ef32ae30f27b8a2a4c79a1c919",
-    "pdf-render/web-tools/reader_contract.py": "1e665e869bc1655a3b18d3bc94ff51c4325d554a3ca8cae6c6578dd5dc1ecb76",
-    "pdf-render/web-tools/first_reader.py": "99dd3c360eb4d2c70df2d76ed1f61e27bd594eb5451cdf75b57ba3adadfb9100",
-    "pdf-render/web-tools/font_profiles.py": "d232c86937b4817413f6c9a927ffc45434dced30b32a7835460072f2fe2a1bee"
+    "pdf-render/web-tools/reader_font_extensions.py": "bf29ea48155658f6ef5258c4e98d5b7b210efe4ca07d83717a8e7d59587eaec3",
+    "pdf-render/web-tools/reader_contract.py": "26950177baa708efafbe86695b80d2f5e7a2859b2496722cc8e2d4ad7edfc504",
+    "pdf-render/web-tools/first_reader.py": "5de39a1e6483c5550e3f2fa3a04136196a12f679c0e756b5c0937bd630cf5905",
+    "pdf-render/web-tools/font_profiles.py": "d232c86937b4817413f6c9a927ffc45434dced30b32a7835460072f2fe2a1bee",
+    "pdf-render/contracts/reader-font-roles.json": "c6e085a9c563742a162179da856266c85e2b1eaead2a2235f42f2f1675771b05",
+    "editorial-json/publication_registry.json": "cd45a1aac16a4d0fc677f7efc9d397d2e22347a7e094f7b256b140a706ae1999"
   },
   "editorial_schema_version": "4.1.0",
   "schema_migration_baseline": "321b9a3dcb39ba995131b77605c40411dd71d69e",

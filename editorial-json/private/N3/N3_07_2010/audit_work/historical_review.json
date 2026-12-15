@@ -1,0 +1,794 @@
+[
+  {
+    "history_row": 1,
+    "source_sequence": 8315,
+    "source_line": 9888,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-001"
+    ],
+    "audit_disposition": "retained_with_command_refinement",
+    "rationale": "Retain prior kana demonstrative/punctuation; now restore N3えらびなさい. Principal actually has次/選び; disclose the departure rather than inherit prior exact-print testimony.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 2,
+    "source_sequence": 8316,
+    "source_line": 9889,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-002"
+    ],
+    "audit_disposition": "retained_with_command_refinement",
+    "rationale": "Retain prior kana demonstrative/punctuation; now restore N3えらびなさい. Principal actually has次/選び; disclose the departure rather than inherit prior exact-print testimony.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 3,
+    "source_sequence": 8317,
+    "source_line": 9890,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-003"
+    ],
+    "audit_disposition": "retained_with_command_refinement",
+    "rationale": "Retain prior kana demonstrative/punctuation; now restore N3えらびなさい. Principal actually has次/選び; disclose the departure rather than inherit prior exact-print testimony.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 4,
+    "source_sequence": 8318,
+    "source_line": 9891,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-004"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "に答える is the correct construction; principal printsを. Same task scaffold and alternate supportに.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 5,
+    "source_sequence": 8319,
+    "source_line": 9892,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-005"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 6,
+    "source_sequence": 8320,
+    "source_line": 9893,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-006"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 7,
+    "source_sequence": 8321,
+    "source_line": 9894,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-007"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 8,
+    "source_sequence": 8322,
+    "source_line": 9895,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-008"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 9,
+    "source_sequence": 8323,
+    "source_line": 9896,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-009"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 10,
+    "source_sequence": 8324,
+    "source_line": 9897,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-010"
+    ],
+    "audit_disposition": "retained_with_uncertainty",
+    "rationale": "Retain alternateこれは against malformedどれは;principalそれは remains a coherent public rival.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 11,
+    "source_sequence": 8325,
+    "source_line": 9898,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-011"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Full context and directly inspected span support existing title！,平和,range value,ending/quote. Equivalent width alone does not establish a wording correction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 12,
+    "source_sequence": 8326,
+    "source_line": 9899,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-012"
+    ],
+    "audit_disposition": "superseded_with_public_inference",
+    "rationale": "Earlier中で was inferred,not printed. Prefer source-particle中から with public medium reconstruction;literal中集まった and other possible repairs remain disclosed.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 13,
+    "source_sequence": 8327,
+    "source_line": 9900,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-013"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 14,
+    "source_sequence": 8328,
+    "source_line": 9901,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-014"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 15,
+    "source_sequence": 8329,
+    "source_line": 9902,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-015"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 16,
+    "source_sequence": 8330,
+    "source_line": 9903,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-016"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 17,
+    "source_sequence": 8331,
+    "source_line": 9904,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-017"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 18,
+    "source_sequence": 8332,
+    "source_line": 9905,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-018"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 19,
+    "source_sequence": 8333,
+    "source_line": 9906,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-019"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 20,
+    "source_sequence": 8334,
+    "source_line": 9907,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-020"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 21,
+    "source_sequence": 8335,
+    "source_line": 9908,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-021"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 22,
+    "source_sequence": 8336,
+    "source_line": 9909,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-022"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 23,
+    "source_sequence": 8337,
+    "source_line": 9910,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-023"
+    ],
+    "audit_disposition": "represented_semantically",
+    "rationale": "Notice labels and values preserved in an11-row table. Colons/spacing are representation;clipped operative text is investigated and provisionally restored separately.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 24,
+    "source_sequence": 8338,
+    "source_line": 9911,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-024"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 25,
+    "source_sequence": 8339,
+    "source_line": 9912,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-025"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 26,
+    "source_sequence": 8340,
+    "source_line": 9913,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-026"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 27,
+    "source_sequence": 8341,
+    "source_line": 9914,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-027"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 28,
+    "source_sequence": 8342,
+    "source_line": 9915,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-028"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 29,
+    "source_sequence": 8343,
+    "source_line": 9916,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-029"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 30,
+    "source_sequence": 8344,
+    "source_line": 9917,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-030"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 31,
+    "source_sequence": 8345,
+    "source_line": 9918,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-031"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 32,
+    "source_sequence": 8346,
+    "source_line": 9919,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-032"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 33,
+    "source_sequence": 8347,
+    "source_line": 9920,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-033"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 34,
+    "source_sequence": 8348,
+    "source_line": 9921,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-034"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 35,
+    "source_sequence": 8349,
+    "source_line": 9922,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-035"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 36,
+    "source_sequence": 8350,
+    "source_line": 9923,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-036"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 37,
+    "source_sequence": 8351,
+    "source_line": 9924,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-037"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 38,
+    "source_sequence": 8352,
+    "source_line": 9925,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-038"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 39,
+    "source_sequence": 8353,
+    "source_line": 9926,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-039"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 40,
+    "source_sequence": 8354,
+    "source_line": 9927,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-040"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 41,
+    "source_sequence": 8355,
+    "source_line": 9928,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-041"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 42,
+    "source_sequence": 8356,
+    "source_line": 9929,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-042"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 43,
+    "source_sequence": 8357,
+    "source_line": 9930,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-043"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 44,
+    "source_sequence": 8358,
+    "source_line": 9931,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-044"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 45,
+    "source_sequence": 8359,
+    "source_line": 9932,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-045"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 46,
+    "source_sequence": 8360,
+    "source_line": 9933,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-R-046"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Restore only option stops directly printed in the current principal. Earlier blanket stop deletion was unsupported;R32option3 andR34option4 correctly remain without stops.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 47,
+    "source_sequence": 8361,
+    "source_line": 9937,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-001"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Earlier accepted kanji command/言葉 normalization is reversed:principal vocabulary visibly usesことば/えらび and matched N3 scaffold supports it.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 48,
+    "source_sequence": 8362,
+    "source_line": 9938,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-002"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Earlier accepted kanji command/言葉 normalization is reversed:principal vocabulary visibly usesことば/えらび and matched N3 scaffold supports it.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 49,
+    "source_sequence": 8363,
+    "source_line": 9939,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-003"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Earlier accepted kanji command/言葉 normalization is reversed:principal vocabulary visibly usesことば/えらび and matched N3 scaffold supports it.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 50,
+    "source_sequence": 8364,
+    "source_line": 9940,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-004"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Earlier accepted kanji command/言葉 normalization is reversed:principal vocabulary visibly usesことば/えらび and matched N3 scaffold supports it.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 51,
+    "source_sequence": 8365,
+    "source_line": 9941,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-005"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Earlier accepted kanji command/言葉 normalization is reversed:principal vocabulary visibly usesことば/えらび and matched N3 scaffold supports it.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 52,
+    "source_sequence": 8366,
+    "source_line": 9942,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-006"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 53,
+    "source_sequence": 8367,
+    "source_line": 9943,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-007"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 54,
+    "source_sequence": 8368,
+    "source_line": 9944,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-008"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 55,
+    "source_sequence": 8369,
+    "source_line": 9945,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-009"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 56,
+    "source_sequence": 8370,
+    "source_line": 9946,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-010"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 57,
+    "source_sequence": 8371,
+    "source_line": 9947,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-011"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 58,
+    "source_sequence": 8372,
+    "source_line": 9948,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-012"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 59,
+    "source_sequence": 8373,
+    "source_line": 9949,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-013"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 60,
+    "source_sequence": 8374,
+    "source_line": 9950,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-014"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 61,
+    "source_sequence": 8375,
+    "source_line": 9951,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-015"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 62,
+    "source_sequence": 8376,
+    "source_line": 9952,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-016"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 63,
+    "source_sequence": 8377,
+    "source_line": 9953,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-017"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 64,
+    "source_sequence": 8378,
+    "source_line": 9954,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-018"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 65,
+    "source_sequence": 8379,
+    "source_line": 9955,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-019"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 66,
+    "source_sequence": 8380,
+    "source_line": 9956,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N3-V-020"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Preserve legitimate whitespace/blank repairs and corrected17 numbering. Restore only source-printed reading aids;do not change tested wording or intentional distractors.",
+    "history_preserved": true
+  }
+]

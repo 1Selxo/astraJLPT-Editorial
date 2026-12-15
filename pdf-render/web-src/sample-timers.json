@@ -1,0 +1,59 @@
+{
+  "samples": {
+    "N1_sample_2009": {
+      "baseline_git": "b7eda990ce74a7b3711e962131c5a07b71f9d11e",
+      "minutes": 63,
+      "written_minutes": [110],
+      "sample": {"vocab": 408, "grammar": 1012, "reading": 6657},
+      "references": {
+        "N1_07_2010": {"vocab": 1226, "grammar": 1734, "reading": 9674},
+        "N1_12_2010": {"vocab": 1273, "grammar": 2359, "reading": 10563},
+        "N1_set_2011_2012": {"vocab": 1234, "grammar": 2074, "reading": 11079}
+      }
+    },
+    "N2_sample_2009": {
+      "baseline_git": "b7eda990ce74a7b3711e962131c5a07b71f9d11e",
+      "minutes": 56,
+      "written_minutes": [105],
+      "sample": {"vocab": 496, "grammar": 931, "reading": 4762},
+      "references": {
+        "N2_07_2010": {"vocab": 1282, "grammar": 1789, "reading": 8423},
+        "N2_12_2010": {"vocab": 1219, "grammar": 1864, "reading": 8472},
+        "N2_12_2011": {"vocab": 1351, "grammar": 1895, "reading": 8290}
+      }
+    },
+    "N3_sample_2009": {
+      "baseline_git": "c56230c485e37d848aaa8bc6b12cae098829f802",
+      "minutes": 48,
+      "written_minutes": [30, 70],
+      "sample": {"vocab": 414, "grammar": 640, "reading": 3054},
+      "references": {
+        "N3_07_2010": {"vocab": 1388, "grammar": 1683, "reading": 4958},
+        "N3_set_2011_2012": {"vocab": 1391, "grammar": 1798, "reading": 4853},
+        "N3_12_2011": {"vocab": 1439, "grammar": 1775, "reading": 4765}
+      }
+    },
+    "N4_sample_2009": {
+      "baseline_git": "c56230c485e37d848aaa8bc6b12cae098829f802",
+      "minutes": 44,
+      "written_minutes": [30, 60],
+      "sample": {"vocab": 573, "grammar": 591, "reading": 1549},
+      "references": {
+        "N4_07_2010": {"vocab": 1817, "grammar": 1378, "reading": 2307},
+        "N4_07_2013": {"vocab": 1849, "grammar": 1167, "reading": 2394},
+        "N4_12_2013": {"vocab": 1639, "grammar": 1312, "reading": 2679}
+      }
+    },
+    "N5_sample_2009": {
+      "baseline_git": "c56230c485e37d848aaa8bc6b12cae098829f802",
+      "minutes": 30,
+      "written_minutes": [25, 50],
+      "sample": {"vocab": 332, "grammar": 502, "reading": 667},
+      "references": {
+        "N5_12_2012": {"vocab": 1313, "grammar": 1261, "reading": 1368},
+        "N5_07_2013": {"vocab": 1327, "grammar": 1213, "reading": 1298},
+        "N5_12_2021": {"vocab": 724, "grammar": 848, "reading": 1198}
+      }
+    }
+  }
+}

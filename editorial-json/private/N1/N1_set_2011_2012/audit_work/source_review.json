@@ -1,0 +1,96 @@
+{
+  "principal_index": 7,
+  "principal_written_physical_pages": "2-13",
+  "principal_scope": "2-12 complete,13 jobtable continuation only. Cover1 inspected; listening13 belowtable through14 and advertisement15 excluded.",
+  "full_materially_different_witness": {
+    "source_index": 11,
+    "physical_pages": "2-13",
+    "scope": "All written questions/passages/options/underlines/table. Cover1 and nativekey17 checked separately."
+  },
+  "additional_scopes": [
+    {
+      "source_index": 6,
+      "physical_pages": [
+        1
+      ],
+      "scope": "Written answer grid only; wrong62=4."
+    },
+    {
+      "source_index": 18,
+      "scope": "Contact inventory and nativekey26; key62=2 and completeSTARsequences. Full body not claimed visually reviewed."
+    },
+    {
+      "source_index": 19,
+      "physical_pages": [
+        10,
+        11
+      ],
+      "scope": "Native STAR explanations and cloze/pottery fragments only."
+    },
+    {
+      "source_index": 20,
+      "physical_pages": [
+        3
+      ],
+      "scope": "Contact inventory plus enlarged STAR example; same swapped worked labels."
+    },
+    {
+      "source_index": 16,
+      "scope": "Contact inventory establishes near-identical compact body; not a separate full reading."
+    },
+    {
+      "source_index": 21,
+      "scope": "Entire standalone job-table image viewed, all cells compared."
+    },
+    {
+      "source_index": 22,
+      "scope": "Entire archived job-table image viewed, all cells compared."
+    }
+  ],
+  "official2012": {
+    "vocabulary_physical_pages": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "grammar_physical_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "reading_physical_pages": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ],
+    "key_physical_pages": [
+      1,
+      2
+    ],
+    "matching_scored_questions": 67,
+    "matched_unit_numbers": "1-47,49-68",
+    "not_matched": "Unit48 tyre notice and69-70 job table; workbook68-69 art contest are different. No wholesale workbook reclassification."
+  },
+  "official2009": "Contact survey of written sample1-19 checked as a bounded identity lead; final table is scholarships, not this job table. Incidental listening thumbnails20-23 not adjudicated.",
+  "unused": "Legacy Word, unrelated translations/analyses, blank forms/listening and archived complete HTML were not promoted to authorities merely for being indexed. No alternative source is counted as independent from matching distributors."
+}

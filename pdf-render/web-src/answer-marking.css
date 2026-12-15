@@ -50,7 +50,7 @@
 }
 
 /* Each tile has its own 48-unit square. Circles occupy the top row, crosses the bottom. */
-.reader-page { --number-sheet: url("number-marks.svg"); }
+body { --number-sheet: url("number-marks.svg"); }
 .answer-radio[data-correct=false] + .option, .sample-option[data-correct=false] { --number-row: 100%; }
 .option-number:not(.sr-only)::before, .printed-choice::before,
 .question-no:not(.sr-only)::after, .inline-question-no::after {
@@ -117,7 +117,7 @@ body[data-grades-hidden=true] .spoiled-margin { color: var(--neutral); }
 
 @media (forced-colors: active) {
   :is(body:not([data-grades-hidden=true]), .settings-panel) :is(.option-number, .printed-choice)::before,
-  .reader-page :is(.question-no, .inline-question-no)::after {
+  :is(.reader-page, .catalog-page) :is(.question-no, .inline-question-no)::after {
     forced-color-adjust: none;
     background-color: CanvasText;
   }

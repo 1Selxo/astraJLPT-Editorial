@@ -197,3 +197,17 @@ Both issued PDFs contain 32 physical pages. Their bilingual precaution 4 correct
 The fresh same-level scoring pass evaluated 2,287 occurrences. The reviewer checked 129 occurrences and admitted 127 groups covering 212 of 3,443 kanji in the text projection, against a section-level allowance totaling 226. The remaining 14 units belong to the protected usage task. Both rendering paths checked field hashes, occurrence spans, overlaps and protected answer targets. Removing the readings restores exactly the authored base text. [Section coverage](rubi_coverage_N2_12_2026.json) · [Occurrence decisions](rubi_review_N2_12_2026.json)
 
 Both installed readers were exercised at 1280 and 390 pixels in Chromium. The practice reader exposed all 71 questions with their four choices in order, and its five STAR rows revealed the verified solutions. Switching rubi visibility exposed all 127 groups and preserved the base text. The four-column contest table and both readers fit the mobile viewport. The links from the level page, both downloads and the review’s source-page links opened locally. The saved baseline, case and difference snapshots, two installed PDFs and AI export passed their individual checks. [Release verification](release_verification_N2_12_2026.json)
+
+## Independent answer review on 12 December 2026
+
+A fresh offline reviewer received the 71 written questions, headings and passages with the printed STAR slots. Keys, solved orders, source comments and previous decisions were withheld. The [review and individual explanations](blind_key_review_N2_12_2026.json) agree with all 71 current grades and all five STAR orders. The published question text, keys, fixlog, cases and principal differences remain unchanged.
+
+| Local items | Retained choices | Adjudication |
+|---|---|---|
+| Q26–30 | 3, 1, 2, 3, 4 | The separate PDF’s usage grid duplicates the preceding section. Its explanations and the independent usage judgments support the current sequence. |
+| Q43–47 | 4, 3, 4, 3, 1 | Each printed star is in slot three. The competing grid has 3, 1, 2, 3, 4. For Q43 the principal and several recall keys give 2, but 息子が・小さかったころは・よく家族で出かけたものだが・今では places the family-outing fragment third. |
+| Q63 | 1 | The claim that supervisors experienced only praise as children is unsupported. The passage describes their belief in other ways of motivating people. |
+| Q68 | 2 | A single greeting made the learner feel noticed. The competing claim of frequent encouragement exceeds the anecdote. |
+| Q69 | 4 | The delayed effects of teaching support patience. The reviewer gave this inference medium confidence because two glossary entries have no anchor. Case C007 remains open. |
+
+The review evaluates the written reconstruction. The historical answer sheet and the missing educational passage material remain unverified.

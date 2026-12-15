@@ -277,7 +277,8 @@ def vertical(soup,m,item,meta):
         # source-bound columns; the exterior citation/notes remain horizontal.
         add_style(body,display='contents')
         exclusion=soup.new_tag('span',attrs={'class':'visual-only vertical-inset-exclusion','aria-hidden':'true'})
-        add_style(exclusion,float='right',width=em(g['column_pitch_em']*g['inset_columns']),height=em(g['inset_height_em']),shape_outside='inset(0) content-box',margin_top=em(g['extent_em']-g['inset_height_em']))
+        # The float reaches the bottom on its own. A top margin blocks whole columns in WebKit.
+        add_style(exclusion,float='right',width=em(g['column_pitch_em']*g['inset_columns']),height=em(g['inset_height_em']),shape_outside='inset(0) content-box')
         body.insert(0,exclusion)
         add_style(inset,position='absolute',right=em(.25),bottom=em(.25),width=em((g['inset_columns']-.6)*g['column_pitch_em']),height=em(g['inset_height_em']),writing_mode='horizontal-tb',display='grid',place_items='end center')
         for image in inset.select('.source-image'):add_style(image,width='100%',height='auto',margin='0')

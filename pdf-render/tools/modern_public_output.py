@@ -45,17 +45,56 @@ def approved_paths(text):
     return result
 
 
+def workbook_identity(unit, record):
+    """Classify only the admitted direct editions and verified larger owners."""
+    from h28_identity import PRACTICE
+    from public_paths import CONTAINED, publication
+    from unit_identity import canonical_unit
+    pub = publication(unit)
+    if (not pub or canonical_unit(unit) != unit or record.get('content_unit') != unit
+            or record.get('content_kind') != 'workbook'):
+        raise ValueError('Unexpected workbook owner: ' + unit)
+    expanded = unit in CONTAINED
+    year = CONTAINED[unit][0] if expanded else pub['year']
+    title = 'Official Practice Workbook' + (' Vol. 2' if year == 2018 else '')
+    if (record.get('level') != pub['level'] or type(record.get('publication_year')) is not int
+            or record['publication_year'] != year
+            or record.get('publication_id') != f'JLPT_WORKBOOK_{year}_{pub["level"]}'
+            or record.get('title') != title or not record.get('canonical_content_revision')):
+        raise ValueError('Invalid workbook registry identity: ' + unit)
+    if expanded:
+        if (record.get('relationship') != 'contained_set'
+                or record.get('source_review_status') != 'complete_scored_set_containment_verified'
+                or record.get('scored_questions') != PRACTICE[unit]['questions']
+                or record.get('publication_scored_questions') != CONTAINED[unit][1]
+                or not re.fullmatch('[0-9a-f]{64}', record.get('mapping', {}).get('sha256', ''))):
+            raise ValueError('Unverified workbook containment: ' + unit)
+        contained = {key: record[key] for key in
+                     ('publication_id', 'publication_year', 'content_kind', 'relationship', 'title')}
+        return {'class': 'workbook', 'basis': 'verified_workbook_containment',
+                'publication': {'kind': 'practice_set', 'publication_id': unit, 'year': pub['year'],
+                                'title': pub['title'], 'sitting': None, 'contains_publication': contained}}
+    if record.get('relationship') not in (None, 'authenticated_equality'):
+        raise ValueError('Expected a direct workbook edition: ' + unit)
+    return {'class': 'workbook', 'basis': 'registered_workbook_owner',
+            'publication': {'kind': 'workbook', 'publication_id': record['publication_id'],
+                            'year': year, 'title': title}}
+
+
 def classify(unit, witness, publications, approvals):
     """Pure classifier. approvals are exact path/hash/page records, never labels."""
     from h28_identity import SAMPLES
+    from public_paths import RENAMED
+    from unit_identity import canonical_unit
+    if unit != canonical_unit(unit) or any(unit in p.get('legacy_aliases', []) for p in publications):
+        raise ValueError('A historical alias cannot become a public content owner')
+    owned = [p for p in publications if p.get('content_unit') == unit and p.get('content_kind') == 'workbook']
+    if owned or unit in RENAMED:
+        if len(owned) != 1:
+            raise ValueError('Missing or ambiguous workbook ownership: ' + unit)
+        return workbook_identity(unit, owned[0])
     if not re.fullmatch(r'N[1-5]_\d{2}_\d{4}', unit) and unit not in SAMPLES:
         raise ValueError('Invalid immutable unit identity')
-    owned = [p for p in publications if p.get('content_unit') == unit and p.get('content_kind') == 'workbook'
-             and p.get('relationship') != 'contained_set']
-    if len(owned) > 1:
-        raise ValueError('Ambiguous workbook ownership')
-    if any(unit in p.get('legacy_aliases', []) for p in publications):
-        raise ValueError('A historical alias cannot become a public content owner')
     if unit in SAMPLES:
         samples = [p for p in publications if p.get('content_unit') == unit and p.get('content_kind') == 'sample']
         if len(samples) != 1 or samples[0]['publication_id'] != SAMPLES[unit]['id']:
@@ -63,13 +102,6 @@ def classify(unit, witness, publications, approvals):
         return {'class': 'sample', 'basis': 'registered_official_sample_owner',
                 'publication': {'kind': 'sample', 'publication_id': SAMPLES[unit]['id'],
                                 'year': 2009, 'title': samples[0]['title']}}
-    if owned:
-        p = owned[0]
-        if not p.get('publication_id') or not isinstance(p.get('publication_year'), int) or not p.get('canonical_content_revision'):
-            raise ValueError('Incomplete workbook identity')
-        return {'class': 'workbook', 'basis': 'registered_workbook_owner',
-                'publication': {'kind': 'workbook', 'publication_id': p['publication_id'],
-                                'year': p['publication_year'], 'title': p['title']}}
     approved = approvals.get(unit)
     if approved and witness.get('source_path') == approved['path']:
         if witness.get('source_sha256') != approved['sha256']:

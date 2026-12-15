@@ -1,0 +1,56 @@
+[
+  {
+    "historical_row": 1,
+    "scope": "listening preserved out of scope",
+    "candidate_id": null,
+    "current_disposition": "Preserved byte-for-byte; listening excluded."
+  },
+  {
+    "historical_row": 2,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-R-001",
+    "current_disposition": "Retain valid reference identity; correct historical overly broad underline and circled-marker inclusion to exact publisher target. First target isホテルonly; markers are outside underlines."
+  },
+  {
+    "historical_row": 3,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-R-002",
+    "current_disposition": "Retain valid reference identity; correct historical overly broad underline and circled-marker inclusion to exact publisher target. First target isホテルonly; markers are outside underlines."
+  },
+  {
+    "historical_row": 4,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-R-003",
+    "current_disposition": "Retain valid reference identity; correct historical overly broad underline and circled-marker inclusion to exact publisher target. First target isホテルonly; markers are outside underlines."
+  },
+  {
+    "historical_row": 5,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-V-001",
+    "current_disposition": "Neither楊nor揚approximation reproduces every deliberately altered stroke. Exact publisher option crops now preserve allfourglyphidentities."
+  },
+  {
+    "historical_row": 6,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-V-002",
+    "current_disposition": "Neither楊nor揚approximation reproduces every deliberately altered stroke. Exact publisher option crops now preserve allfourglyphidentities."
+  },
+  {
+    "historical_row": 7,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-V-003",
+    "current_disposition": "Historical顔はcorrection verified; discard candidate reversion to顔に. Restore printed ruby separately."
+  },
+  {
+    "historical_row": 8,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-V-004",
+    "current_disposition": "Historical removal of empty underline is valid; actualSTARline and selective ruby recovered."
+  },
+  {
+    "historical_row": 9,
+    "scope": "written reviewed",
+    "candidate_id": "2012-07-N4-V-005",
+    "current_disposition": "山田recipient verified. Publisher uses山田さん。; earliercommafromcompactretype is superseded. No田中self-address."
+  }
+]

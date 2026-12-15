@@ -1,0 +1,633 @@
+{
+  "at": "2026-10-27T15:54:19.565960+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 1,
+      "reason": "Correct contextual reading/orthography for 毎日; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for 車; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for 大学; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for 先週; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for 母; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for 見せました; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for 朝; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for 七時; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 1,
+      "reason": "Correct contextual reading/orthography for 雨; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for 飲みました; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for 駅; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 1,
+      "reason": "Correct contextual reading/orthography for 南; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for 川; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for 入って; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for 休んで; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for かめら; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for すこし; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 2,
+      "reason": "Correct contextual reading/orthography for たかい; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 1,
+      "reason": "Correct contextual reading/orthography for みぎ; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for でんき; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for すいっち; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 3,
+      "reason": "Correct contextual reading/orthography for しんぶん; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for かいます; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 4,
+      "reason": "Correct contextual reading/orthography for むいか; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 1,
+      "reason": "Correct contextual reading/orthography for きます; all distractor forms independently inspected.",
+      "raw_points": 1,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 1,
+      "reason": "まがります turns right at the corner.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 4,
+      "reason": "しめる collocates with a necktie.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 3,
+      "reason": "A bicycle can be new and clean.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 1,
+      "reason": "Frequency three times isさんかい.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 3,
+      "reason": "たくさん counts many shops;おおぜい is for people.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 1,
+      "reason": "A location near the station is convenient.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 4,
+      "reason": "Reading a newspaper supplies the news.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 2,
+      "reason": "しつれいします is the departure formula.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 1,
+      "reason": "A child turning one this year was born last year.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 4,
+      "reason": "Bad weather motivates taking an umbrella.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 2,
+      "reason": "An overseas student came to study.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 4,
+      "reason": "09:30 plus ten minutes is09:40.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 3,
+      "reason": "Clean means not dirty.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 2,
+      "reason": "Not difficult means easy.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 1,
+      "reason": "Learning from Fukuda means Fukuda taught the speaker.",
+      "raw_points": 2,
+      "source_key_page": 204
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 3,
+      "reason": "Repeatedも joins meat and fish under a negative.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 1,
+      "reason": "で marks the location of meeting.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 2,
+      "reason": "と marks accompaniment by the mother.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 3,
+      "reason": "から marks the foreign origin of the letter.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 2,
+      "reason": "Frequency three times per day usesに.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 3,
+      "reason": "Leaving the train usesを.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 4,
+      "reason": "ぐらい approximates a duration.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 4,
+      "reason": "で marks transport by taxi.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 3,
+      "reason": "どこにも with a negative means nowhere.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 1,
+      "reason": "せいがたかい predicates height.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 2,
+      "reason": "ごろ approximates clock time.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 4,
+      "reason": "に marks the place to sit.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 3,
+      "reason": "で marks a cold as the cause of the headache.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 2,
+      "reason": "かどうか embeds the yes/no question.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "reason": "の substitutes for the red necktie.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 4,
+      "reason": "Negative na-adjective constructionじょうずではありません.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 3,
+      "reason": "Correct i-adjective negative isおいしくないです.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 2,
+      "reason": "Verb stemかえし precedes purposeに.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 3,
+      "reason": "Past modifierとった describes last year’s photo.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 4,
+      "reason": "きれいに is the adverbial form.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 1,
+      "reason": "Dictionary form precedesまえに.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 4,
+      "reason": "あらわないで means without washing.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 2,
+      "reason": "大きく is the correct adverbial form.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 1,
+      "reason": "Dictionary formよむ modifiesとき.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 3,
+      "reason": "しずかで connects quiet with good.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 3,
+      "reason": "Written resulting state isかいてあります.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 4,
+      "reason": "Past form precedesあとで.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 3,
+      "reason": "しまっています is the continuing closed state.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 2,
+      "reason": "Adjectiveく form precedesなる.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 4,
+      "reason": "Pastわすれた gives the reason for not doing homework.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 3,
+      "reason": "どんな modifies the type of film.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 4,
+      "reason": "だれにも with negative means nobody.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 2,
+      "reason": "どの modifies人.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "reason": "しか requires the negativeありません.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 2,
+      "reason": "Objectを followed by a bare quantity is grammatical.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 3,
+      "reason": "どう asks for evaluation of the test.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 3,
+      "reason": "ちがいます denies the identification.",
+      "raw_points": 3,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 2,
+      "reason": "Of the offered formulas,どういたしまして responds graciously to the apology.",
+      "raw_points": 3,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 1,
+      "reason": "さようなら is the departure response.",
+      "raw_points": 3,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 4,
+      "reason": "わかりました acknowledges the instruction.",
+      "raw_points": 3,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 4,
+      "reason": "Returning home from work isかえって.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 2,
+      "reason": "Television and songs are described as enjoyable.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 3,
+      "reason": "しかし contrasts past reading with present non-reading.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 3,
+      "reason": "The tired speaker watches television then soon sleeps.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 2,
+      "reason": "Nine cups minus five returned leaves four.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 3,
+      "reason": "Day before yesterday through tomorrow inclusive is four days.",
+      "raw_points": 4,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 1,
+      "reason": "Usually the speaker sleeps earlier; other choices reverse or invent routine details.",
+      "raw_points": 4,
+      "source_key_page": 205
+    }
+  ],
+  "totals": {
+    "vocab": 55,
+    "reading": 112
+  },
+  "weights": {
+    "vocab": "ProblemsI/II1point;III/IV2points.",
+    "reading": "ProblemsI–III2points;IV3points;V/VI4points."
+  },
+  "conversions": {
+    "vocab": "raw/55*100",
+    "reading": "raw/112*200"
+  },
+  "rounding": "Round first decimal digit to nearest whole point.",
+  "source_key_pages": [
+    204,
+    205
+  ],
+  "authority": "Separate fallible collection key evidence outside approved question-page range; written cells only.",
+  "independently_reasoned": true
+}

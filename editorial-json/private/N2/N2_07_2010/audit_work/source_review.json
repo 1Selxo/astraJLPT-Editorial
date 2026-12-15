@@ -1,0 +1,233 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N2\\2010.07\\2010年7月 N2真题.doc",
+    "sha256": "bb93ba4c6c0c51f4b86a2bcd3fff606e7f8d09b5a1a2fdd737f5f739b92d70fa",
+    "initial_tier": "unranked",
+    "review": "Native question Word: all written derived1–19 visually read, including native table paragraphs. Derived20 blank; listening21–24 excluded. All148 actual OOXML ruby components mapped to91 features/35 fields. Stable question/paragraph locators used; derived pagination is not intrinsic."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N2\\2010.07\\2010年7月 N2真题答案.doc",
+    "sha256": "4efe4a5e4010f0e1e0bbbda686a0bde0292fca6de47b0cb20cbe162838235c30",
+    "initial_tier": "unranked",
+    "review": "Native answer Word: fullpage1 and written upperpage2 inspected; all75 written keys agree. Listening lower2 excluded."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N2\\2010.07\\词汇语法阅读\\文字解析.pdf",
+    "sha256": "8a5eb1b9024f8c3ed9da5d1bd52408bea3a90b0b8c0789824e62cdfea049ee76",
+    "initial_tier": "unranked",
+    "review": "Native9-page lexical analysis characterized and relevantQ12 companion commentary used elsewhere; no full fresh visual review claim."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\JLPT N1-N5, Past papers\\N2\\2010.07\\词汇语法阅读\\语法部分解析.pdf",
+    "sha256": "326d4d2807ff1f66728f4bab565591c56f73dd1e8bca63fece7ca5349af790cb",
+    "initial_tier": "unranked",
+    "review": "Native11-page grammar analysis characterized; no full fresh visual review claim."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\JLPT N1-N5, Past papers\\N2\\2010.07\\词汇语法阅读\\读解解析.pdf",
+    "sha256": "82558c5456d1c2a531b47f0bb77aa9da80faed4b41eace3c27ddd4257469102c",
+    "initial_tier": "unranked",
+    "review": "Native4-page reading analysis: all four pages read through native text,including Q55–75 reasoning. Not used as independent authority for typography."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\munjaJLPT\\N2\\2010-07_N2\\2010-07_N2.json",
+    "sha256": "9ebc9a650063f41305a4af1d5e828f67e22f060a7240f9caba197ff0d87fce90",
+    "initial_tier": "unranked",
+    "review": "All75 Munja questions,300choices and keys programmatically compared; eleven parent contexts read,including combinedA/B. Separate notice image31 reviewed. Q48 coherent reordered version is publicly retained as a rival."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\2010.7~2016.7 N2 bản nhẹ.pdf",
+    "sha256": "8133ba39124ac3e316fe0b5d54ca332ea1b1b3ba62af69cd917a28f4d9ae5994",
+    "initial_tier": 3,
+    "review": "282-page school compilation: boundary navigation currentcover5,written6–17/19–21,separator18,listening22–24,Decemberstarts25. Only currentphysical17A/B fully visually inspected. No unrelated question-body or whole-bundle review claim."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\File tổng hợp T7-2010~T7-2017 N2.pdf",
+    "sha256": "5f69eb14b813b2862ba137d020c70deba158ff50e3f20b0b42ddb25a79dcd8e1",
+    "initial_tier": 3,
+    "review": "306-page school compilation: currentcover4,written5–16/18–20,separator17,listening21–23,Decemberstarts24. Navigation only; preparedpage16 not claimed visually inspected."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\N2 7-2010\\Đáp Án+Script N2 7-2010.pdf",
+    "sha256": "9b2cff64ca1a31549643a53c2576b1cf8723a9a9faa1477dbff40be7ecb7b2f8",
+    "initial_tier": "unranked",
+    "review": "16-page overlaidanswer/script: fullpage1 inspected,including keys1–15 andQ12城 with incompatibleいき gloss. No full written-commentary review claim; listening excluded."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\N2 7-2010\\Đề N2 7-2010.pdf",
+    "sha256": "bc131e0698a54b000b4fe63fc6ceb4c8933cdd489385e7e50f50d9003bd0cac5",
+    "initial_tier": 1,
+    "review": "14-page overlaidquestion: cover1 and all written2–12 upper fully visually read. Listeninglower12–14 excluded. Complete75questions and relevant example compared; solved example labels malformed."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\Yuuki Bui\\Đề thi N2 các năm Yuuki Bùi\\Tổng hợp Script Nghe N2 từ T7-2010 đến T7-2017 N2原文10年7月～17年7月.pdf",
+    "sha256": "a1d763ade65916b9db57095ebec5c47cb0bb795e784d3e003b88f61c98ce7051",
+    "initial_tier": "unranked",
+    "review": "152-page listening compilation excluded."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\listening\\N2_07_2010_listening.html",
+    "sha256": "e936b33468778b342864c350d08385b93049c8eba721e27db68869db4041ad7b",
+    "initial_tier": "unranked",
+    "review": "Archived listeningHTML excluded."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\reading\\N2_07_2010_reading.html",
+    "sha256": "d59067fa8980344c563c77be20b27c820b32b56589701b4da90b4d5b9bcdf77e",
+    "initial_tier": "unranked",
+    "review": "Immutable archived readingHTML supplies imported lineage/legacy evidence. Not freshly fully read and not the principal; no working website touched."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N2\\vocab\\N2_07_2010_vocab.html",
+    "sha256": "9d6aacefe4d29af7ea0ead2b50214058909202511dac0d402c6eb75c3b36b475",
+    "initial_tier": "unranked",
+    "review": "Immutable archived vocabularyHTML supplies imported lineage/legacy evidence. Not freshly fully read and not the principal."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2010\\2010.07\\2010年07月N2真题.pdf",
+    "sha256": "8eea003904dfde2edbb998df79f971473f7396505a889a3590f1758db62e4d41",
+    "initial_tier": 2,
+    "review": "Selected compact17-page question/key edition: cover1,allwritten2–14 and upperkey17 fully visually read,with enlarged consequential spans. Listening15–16/lower17 excluded. Complete75questions/13contexts/correctSTARexample; allruby absent. Cover claims31pages."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N2听力原文.pdf",
+    "sha256": "1b31e77d289567386dc664e8c29418ad4e1494115b980cf2452ac668c3543dc2",
+    "initial_tier": "unranked",
+    "review": "Listening transcript excluded."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N2听力译文.pdf",
+    "sha256": "9fd37b757eb78ac4a594dba7db9b5169491cfede74bcced92dda4ec31bdec25e",
+    "initial_tier": "unranked",
+    "review": "Listening translation excluded."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N2答案解析.pdf",
+    "sha256": "88e1997a23e6e36b5676d07e6a4b62999dafd7a7be3ae4cfcab66bd1799cbdd9",
+    "initial_tier": "unranked",
+    "review": "Six-page written answeranalysis: all six pages fully visually read. All semantic answers agree; Q48 numeric1 follows Munjaorderedfragments,not currentnumeric3. Commentary not authority for exact whole-passage wording."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N2阅读译文.pdf",
+    "sha256": "e66de06ef71856a13164168ce13f52c35cdddcdc8fe6a2150d9aa475ccd09aee",
+    "initial_tier": "unranked",
+    "review": "Ten-page raster readingtranslation characterized,alias preserved; no full visualreview claim."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\N2答题卡.pdf",
+    "sha256": "6b583e2fa2e820bd954eb6e7b287b230f51c5ed959407ef9c4dd09e7ddadda1d",
+    "initial_tier": "unranked",
+    "review": "Blank answercard excluded,alias preserved."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\日语JLPT历年真题\\N2真题（2010-2026.07）\\N2能力考试计算方法.xlsx",
+    "sha256": "2b980a522e7e6145d3e1d0a6da683190ea73c1515f0d2d7e78a601d304f9924e",
+    "initial_tier": "unranked",
+    "review": "Scoring spreadsheet excluded,2aliases preserved; no literal question-source authority."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\2010年07月N2听力译文.pdf",
+    "sha256": "b412eb665921c8b7c081ddc032db5c6c8cc4df36d919ec28b0d363121d2b1217",
+    "initial_tier": "unranked",
+    "review": "Listening translation excluded."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【1】2010年07月N2 真题.pdf",
+    "sha256": "f2b8092275de323f0e4365c97c1675f7fa87e190900ff87ad9e3cf03643f08b1",
+    "initial_tier": 2,
+    "review": "Expanded20-page 【1】question edition: physical2,6,15,16 fully visually read; native/visionnavigation used forwritten2–16,key20/listen17–19. Other preparedpages not claimed inspected. Q12域,clozeframe,effortruby andnotice下/gayama checked."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【1】2010年07月N2答案解析+听力原文+译文.pdf",
+    "sha256": "fe5dc0a95c057ebbf5a82156d767a84335402135f954c314fe145800d32f0fe1",
+    "initial_tier": "unranked",
+    "review": "Expanded35-page 【1】analysis: nativewritten1–19 navigation and Q12域（いき）on3 inspected. Listening20–35excluded; no completecommentary visualreview claim."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【2】2010年07月N2 真题.pdf",
+    "sha256": "1d7c6769a9573126df16f763dc899d4ea0365c6e7a7c1102a785af7b2177b8fc",
+    "initial_tier": 2,
+    "review": "18-page 【2】question edition: physical5 fully visuallyread,Q48りかい/samecurrentorder,noexample. Other preparedpages not claimed inspected."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【2】2010年07月N2答案解析+听力原文.pdf",
+    "sha256": "e99f48a29c8a348dc4d3d47ff46e78d180072aea04ff14543e4077eb10bfd14b",
+    "initial_tier": "unranked",
+    "review": "11-page 【2】rastercommentary characterized only; no fresh fullreview claim."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【3】2010年07月N2 真题.pdf",
+    "sha256": "1d2262f234fd26080ab21985f7666bbd0fd2e1c4ede76610490ef22fb21442be",
+    "initial_tier": 2,
+    "review": "17-page 【3】compact sibling: physical5 fully visuallyread,correctworkedexample,Q48理解/たしか/currentorder. Samecompactfamily,not independent extra vote."
+  },
+  {
+    "source_index": 27,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N2真题\\2010年-2020年\\2010年7月\\【3】2010年07月N2答案解析+听力原文.pdf",
+    "sha256": "0546a454372a04507534800fc8fa9917a1742ba88d717ceb54e2f84788b39de1",
+    "initial_tier": "unranked",
+    "review": "12-page 【3】rastercommentary characterized only."
+  },
+  {
+    "source_index": 28,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010-2017.12高清无水印\\N2 2010.7-2017.12（真题试题）\\n2 2010.7真题.pdf",
+    "sha256": "c95e93d64310ca603cea802673fe1dae70e50bf5a3f18483785d77c3bb1af71e",
+    "initial_tier": 3,
+    "review": "12-page unoverlaidquestions match source9body sequence atoffset-1; existing navigation characterizes written1–11upper. Preparedpage1 not claimed visuallyread."
+  },
+  {
+    "source_index": 29,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010-2017.12高清无水印\\N2 2010.7-2017.12（解析+听力原文+答案）\\n2 2010.7解析+听力原文+答案.pdf",
+    "sha256": "dfb5a5e3595d51baaf8b607946fbc45f9d487cfdfb671ea9de0cdd9679539ab0",
+    "initial_tier": "unranked",
+    "review": "16-page unoverlaidanswers characterized; preparedpage1 not claimed visuallyread."
+  },
+  {
+    "source_index": 30,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010.07\\2010年07月听力原文+答案.doc",
+    "sha256": "75e0a31b9396ce5c3319dafcc732e71d86e5f72b93fd9f26ab8aa84c78d20bca",
+    "initial_tier": "unranked",
+    "review": "ListeningkeyDOCexcluded."
+  },
+  {
+    "source_index": 31,
+    "path": "src\\munjaJLPT\\N2\\2010-07_N2\\images\\2010-07_N2_s14-q01-img01.jpg",
+    "sha256": "7efd79d4803f46c6ef713eb78a38c1c026862624ea6cd2f8e51ffea0258c21dc",
+    "initial_tier": "unranked",
+    "review": "Whole separate Munja seminarnotice image visuallyread. All eligibility,date,schedule,capacity,lottery,application,maintenance andcontact fields checked; URL omitswww while keyconditionsagree."
+  },
+  {
+    "source_index": 32,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N2历年真题\\2010-2017.12高清无水印\\N2 2010.7-2017.12（解析+听力原文+答案）\\17.12听力答案.jpg",
+    "sha256": "8c57a50b727a2e970828028400378ab87f1b3878cdfe2b2be0966f703f57ce6e",
+    "initial_tier": "unranked",
+    "review": "Wrong-date17.12listeninganswerJPEG excluded byidentity andlistening scope."
+  }
+]

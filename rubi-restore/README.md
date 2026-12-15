@@ -43,7 +43,7 @@ The December release `rubi-december-20261210-v1` generated fresh candidate spans
 
 | Unit | Candidates scored | Occurrences reviewed | Restored groups | Kanji covered | Kanji allowance |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| N1 December 2026 | 2,850 | 38 | 38 | 66 | 69 |
+| N1 December 2026 | 2,952 | 41 | 40 | 70 | 73 |
 | N2 December 2026 | 2,287 | 129 | 127 | 212 | 226 |
 
 The scorer uses the historical 58-column model. A print analogy requires an observed occurrence with the same original level, base, proposed reading, task and field role. Section forecasts use approved same-era, same-level donors with lineage weighting. The restricted July 2018 N2 paper remains excluded from full-paper estimation. The remaining allowances were in the two usage sections, where the lexical prompts and alternative example sentences are protected.

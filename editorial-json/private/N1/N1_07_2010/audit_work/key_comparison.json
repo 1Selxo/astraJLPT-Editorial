@@ -1,0 +1,186 @@
+{
+  "keys": [
+    4,
+    2,
+    4,
+    3,
+    1,
+    1,
+    3,
+    2,
+    3,
+    1,
+    2,
+    4,
+    2,
+    2,
+    4,
+    1,
+    2,
+    3,
+    4,
+    1,
+    1,
+    3,
+    2,
+    4,
+    3,
+    4,
+    1,
+    3,
+    2,
+    3,
+    4,
+    1,
+    2,
+    2,
+    3,
+    1,
+    2,
+    4,
+    3,
+    1,
+    3,
+    1,
+    4,
+    2,
+    1,
+    2,
+    4,
+    3,
+    4,
+    1,
+    4,
+    1,
+    3,
+    3,
+    1,
+    2,
+    4,
+    4,
+    1,
+    2,
+    4,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    3,
+    2,
+    4,
+    1
+  ],
+  "key_changes": [],
+  "star_sequences": {
+    "36": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "37": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "38": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "39": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "40": [
+      3,
+      1,
+      4,
+      2
+    ]
+  },
+  "star_positions": {
+    "36": 3,
+    "37": 3,
+    "38": 3,
+    "39": 3,
+    "40": 2
+  },
+  "principal_key_pages": [
+    16
+  ],
+  "contrary_keys": "Source7p1Q48=4 rejected by closure-letter content; Wordkey28Q11 malformed42 rejected by lexical reading and complete other keys. Principal,Munja and commentary21 all71keys agree. Word question body omits58; complete principal/alternate8 supply it.",
+  "base_choice_changes": [],
+  "base_stem_changes": [],
+  "explanation_changes": [],
+  "ruby_occurrences": {
+    "vocab-q031/stem": [
+      [
+        "空",
+        "す"
+      ],
+      [
+        "空",
+        "す"
+      ]
+    ],
+    "reading-b004/content": [
+      [
+        "琴線",
+        "きんせん"
+      ],
+      [
+        "琴線",
+        "きんせん"
+      ]
+    ],
+    "reading-b005/content": [
+      [
+        "惹",
+        "ひ"
+      ],
+      [
+        "真似",
+        "まね"
+      ]
+    ],
+    "reading-q006/options/2": [
+      [
+        "真似",
+        "まね"
+      ]
+    ],
+    "reading-b008/content": [
+      [
+        "仕草",
+        "しぐさ"
+      ],
+      [
+        "真似",
+        "まね"
+      ]
+    ],
+    "reading-b009/content": [
+      [
+        "眉",
+        "まゆ"
+      ]
+    ],
+    "reading-b010/content": [
+      [
+        "嬉",
+        "うれ"
+      ],
+      [
+        "愕然",
+        "がくぜん"
+      ]
+    ]
+  }
+}

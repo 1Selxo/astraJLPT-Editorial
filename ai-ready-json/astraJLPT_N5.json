@@ -1,7 +1,7 @@
 {
   "guide": {
     "scope": "N5 written vocabulary, grammar and reading. Includes historical 4級. Use exam.generation and exam.historical_level to distinguish eras.",
-    "identity": "provenance.publication_identity identifies the sitting or publication. A practice_set contains the named workbook's scored questions plus additional material. For sittings, provenance.collection_class is base (some project-approved scan coverage) or restored.",
+    "identity": "provenance.collection_class is base (some project-approved scan coverage), restored, workbook or sample. provenance.publication_identity identifies the sitting or publication. A practice_set is classified as workbook and contains every scored written question from the workbook named in contains_publication plus extra questions outside that publication.",
     "uncertainty_index": "evidence_base groups papers for practice. The bases are 0 for an authenticated edition, 100 for predominantly issuer-corroborated material, 500 for a user-approved reference scan within its approved pages, and 1000 for Restored papers. uncertainty_index adds uncapped points for documented source concerns such as missing questions or blocks, including gaps later repaired in the editorial. For Restored papers, principal_history.provenance_status is unverified when the selected source’s provenance is unestablished, or known_reconstruction when the audit found specific evidence that its content was reconstructed, such as an instruction spliced in from another task. Use the source evidence to qualify claims about original wording or printing.",
     "coverage": "For whole-exam estimates, check the unit kind and exam.coverage. partial_available_written indicates a known gap. whole_available_written covers all available written material. Use the booklet time for the applicable sitting when present.",
     "text": "Search headings, stems, passage content and options in sections. Join base text across inline HTML, skip rt/rp and retain paragraph/table breaks. Count shared passages once. Cite unit and item IDs and distinguish tested words, examples, passages and distractors.",
@@ -1331,7 +1331,8 @@
           "title": "Official Practice Workbook",
           "sitting": null,
           "level": "N5"
-        }
+        },
+        "collection_class": "workbook"
       }
     },
     {
@@ -4805,7 +4806,8 @@
           "title": "Official Practice Workbook Vol. 2",
           "sitting": null,
           "level": "N5"
-        }
+        },
+        "collection_class": "workbook"
       }
     },
     {
@@ -38375,7 +38377,8 @@
           "sitting": null,
           "level": "N5",
           "title": "2009 N5 Official Sample Questions — revised 2010 JLPT"
-        }
+        },
+        "collection_class": "sample"
       }
     }
   ],

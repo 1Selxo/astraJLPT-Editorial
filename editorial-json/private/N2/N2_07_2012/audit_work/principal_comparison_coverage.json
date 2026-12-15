@@ -1,0 +1,1459 @@
+[
+  {
+    "item_id": "vocab-s01",
+    "kind": "heading",
+    "principal_physical_pages": [
+      2
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-001"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q001",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "装置 is そうち; distinguish the initial mora and final unvoiced ち from the distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "占める is しめる, occupying the stated share; retain the distractor readings.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "削除 is さくじょ; neither さくじょう nor しょう readings fit this compound.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "焦点 is しょうてん. Existing small よ and the underlined target are correct.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "略して is りゃくして, shortening a name or expression.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s02",
+    "kind": "heading",
+    "principal_physical_pages": [
+      2
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-002"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "みちびいて is 導いて. The other supplied characters do not write this verb.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "あつかって is 扱って, handling the matter.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "せっきょくてき is 積極的. Restore the full target underline through てき, visible in the compact paper; the principal stops too early.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N2_07_2012-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q009",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ていこう is 抵抗. Preserve the deliberately confusable alternatives.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "かた is 肩 in this bodily context.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s03",
+    "kind": "heading",
+    "principal_physical_pages": [
+      2
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ビジネスマン風 means in a businessperson-like style; the suffix 風 fits the noun and description.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "仮採用 is provisional employment before a final decision.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "国際色 is an international character or atmosphere; 色 is the appropriate suffix.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "諸外国 refers to various foreign countries, fitting the report comparison.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "低価格 is the established compound for a low price.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s04",
+    "kind": "heading",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "散らかって describes toys lying in disorder after children have played. 飛び越えて is already repaired correctly as a distractor.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "代表を辞退する means declining the selection because of injury, rather than evacuation, escape or leaving an event.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "調査で得た結果 means the results obtained from the survey.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "kind": "question",
+    "principal_physical_pages": [
+      2
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "抱えて describes carrying a large parcel with the arms occupied. The distinct readings だ/いだ/かか/だ are witnessed in source19 and kana in source4/archive. Restore all four choices provisionally; principal 抱く remains a genuine rival for option1. All key witnesses select3, not the curator suggestion1.",
+    "edit_ids": [
+      "N2_07_2012-AUD-026",
+      "N2_07_2012-AUD-027",
+      "N2_07_2012-AUD-028",
+      "N2_07_2012-AUD-029"
+    ],
+    "case_ids": [
+      "N2_07_2012-vocab-q019-options-0",
+      "N2_07_2012-vocab-q019-options-1",
+      "N2_07_2012-vocab-q019-options-2",
+      "N2_07_2012-vocab-q019-options-3"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-002",
+      "N2_07_2012-PD-003",
+      "N2_07_2012-PD-004",
+      "N2_07_2012-PD-005"
+    ]
+  },
+  {
+    "item_id": "vocab-q020",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "法律が改正される means the law is amended; the other change/exchange verbs do not collocate with this legal reform.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "読書に夢中になる means becoming absorbed in reading and forgetting an appointment.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ベッドでごろごろしていた means lying around in bed; the alternatives imply strolling, swaying or wandering.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s05",
+    "kind": "heading",
+    "principal_physical_pages": [
+      3
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-003"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ただちに means すぐに, immediately. Preserve the already corrected くわしく distractor.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "奇妙な means 変な, strange; it need not be loud, lively or unpleasant.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "仕上げて means 完成させて, completing the material.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "日中 means 昼間, daytime, not weekday or night.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "しめっている means まだ乾いていない, still damp; cleanliness is a separate property.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s06",
+    "kind": "heading",
+    "principal_physical_pages": [
+      3
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "とぼしい appropriately describes a shortage of natural resources. Preserve the intentional misuse in the other three choices and underline each occurrence through its actual inflected ending.",
+    "edit_ids": [
+      "N2_07_2012-AUD-006",
+      "N2_07_2012-AUD-007",
+      "N2_07_2012-AUD-008",
+      "N2_07_2012-AUD-009"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "矛盾 appropriately describes a statement conflicting with an earlier statement. The other choices concern disobedience, seasonal opposition or an unexpected taste.",
+    "edit_ids": [
+      "N2_07_2012-AUD-010",
+      "N2_07_2012-AUD-011",
+      "N2_07_2012-AUD-012",
+      "N2_07_2012-AUD-013"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "問い合わせ is appropriate for contacting the stated telephone number for information. Asking directions, inviting a sister and looking in a dictionary need other expressions. Underline only 問い合わせ, excluding お and following inflection.",
+    "edit_ids": [
+      "N2_07_2012-AUD-014",
+      "N2_07_2012-AUD-015",
+      "N2_07_2012-AUD-016",
+      "N2_07_2012-AUD-017"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "交代 appropriately describes changing the driver. Batteries, appointment times and companies call for different change expressions.",
+    "edit_ids": [
+      "N2_07_2012-AUD-018",
+      "N2_07_2012-AUD-019",
+      "N2_07_2012-AUD-020",
+      "N2_07_2012-AUD-021"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "合同 appropriately describes universities jointly holding a sports event. Cooperation, municipal merger and shared facilities require different terms.",
+    "edit_ids": [
+      "N2_07_2012-AUD-022",
+      "N2_07_2012-AUD-023",
+      "N2_07_2012-AUD-024",
+      "N2_07_2012-AUD-025"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s07",
+    "kind": "heading",
+    "principal_physical_pages": [
+      4
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "夕飯も食べないで uses emphatic も with negation: the speaker was too tired even to eat dinner.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "初心者、経験者を問わず includes people regardless of prior experience.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q035",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "もっとも adds the qualification that the child may not mind the scolding so much.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q036",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "わかった expresses the father’s just-achieved realization of the パパイヤ riddle.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "どうなったってかまわない expresses willingness to accept any personal consequence for a friend.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q038",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ようこそお越しくださいました is the employees’ respectful welcome to guests who have arrived.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q039",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "一度登っている marks a prior ascent whose experience motivates choosing another mountain.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q040",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "世界へと広げる marks the direction of expansion of the band’s activities.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q041",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "講師になったおかげで presents becoming an instructor as the beneficial cause of learning that teaching is hard but enjoyable.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q042",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "やらなくてはいけないことが supplies the required thing that one sometimes cannot do; the nominalized clause is the subject of やれない.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q043",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "聞かなければならないとしたら states the hypothetical burden of having to listen for a long time.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "親に無理やり別れさせられそうになる is causative passive: parents nearly force the couple to separate. The other voices reverse or omit that relationship.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s08",
+    "kind": "heading",
+    "principal_physical_pages": [
+      4
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-004"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-b002",
+    "kind": "example",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Recovered complete same-sitting STAR example before45: あそこで, optionsテレビ/見ている/を/人, key2, worked row and answer-marking row. Source4physical4–5 has the original-style sample but swaps worked labels2/3. Resolve row1-3-2-4 by exact option identity, complete sentence and marked answer2; retain public medium uncertainty and principal absence. No foreign-sitting sample or unwitnessed ruby added.",
+    "edit_ids": [
+      "N2_07_2012-AUD-037"
+    ],
+    "case_ids": [
+      "N2_07_2012-vocab-b002-item"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-006"
+    ]
+  },
+  {
+    "item_id": "vocab-q045",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR2-4-3-1: 必ずといっていいほど. Third-slot key3. Correct the optional explanation’s inherited 2-1-3-4 order; preserve all four option identities.",
+    "edit_ids": [
+      "N2_07_2012-AUD-030",
+      "N2_07_2012-AUD-035"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q046",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR3-4-1-2: ここで待ち合わせて一緒に行くことになっていたのに一人で行っちゃった. Third-slot key1.",
+    "edit_ids": [
+      "N2_07_2012-AUD-031"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q047",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR2-1-4-3: 行くだけ行って入れてもらえないか交渉してみようか. Third-slot key4.",
+    "edit_ids": [
+      "N2_07_2012-AUD-032"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q048",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR4-3-2-1: よろしければ4時以降に変更していただけるとありがたいんですが. Third-slot key2. Restore missing よ in the optional explanation; do not substitute the separate explanation’s 以後 for the supplied 以降.",
+    "edit_ids": [
+      "N2_07_2012-AUD-033",
+      "N2_07_2012-AUD-036"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q049",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR3-4-2-1: 警備員が20人もいれば十分です. Third-slot key2; も emphasizes the sufficiency of twenty.",
+    "edit_ids": [
+      "N2_07_2012-AUD-034"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s09",
+    "kind": "heading",
+    "principal_physical_pages": [
+      5
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-005"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-b001",
+    "kind": "passage",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full lunch-price article read: all paragraphs, five blanks50–54, title and closing cost/customer argument. Preserve all monetary examples and complete word獲得. Restore source frame and boxed references. Source4 option52その店の場 is a defective alternative; full場合 is preserved from principal/current.",
+    "edit_ids": [
+      "N2_07_2012-AUD-038"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q050",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "たとえば introduces the concrete examples of lower lunch prices.",
+    "edit_ids": [
+      "N2_07_2012-AUD-039"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q051",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "もちろんない denies that inferior ingredients or carelessness explain the price; the next sentence explains the reputational cost.",
+    "edit_ids": [
+      "N2_07_2012-AUD-040"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q052",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ランチの場合 introduces how reducing menu choices cuts lunch costs; retain full 場合 in the distractor as well despite compact source その店の場.",
+    "edit_ids": [
+      "N2_07_2012-AUD-041"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q053",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "いうわけだ concludes the cost-and-turnover explanation, within the preceding という construction.",
+    "edit_ids": [
+      "N2_07_2012-AUD-042"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q054",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ランチなのである identifies the meal arrangement that achieves the described customer/business benefit.",
+    "edit_ids": [
+      "N2_07_2012-AUD-043"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s01",
+    "kind": "heading",
+    "principal_physical_pages": [
+      6
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b001",
+    "kind": "passage",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full robot report read, including the plate-learning example and the difference from older robotic processing. All four alternatives distinguish understanding from pre-programmed vocabulary and first-use claims.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The robot differs by understanding human speech/actions and doing the corresponding action; merely storing grammar or being first is not the stated innovation.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b002",
+    "kind": "notice",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full bazaar notice and glossary read. Correct historical 家電製品 to visibly printed 電気製品; reconstruct frame with glossary outside and notice type. Preserve10月24日（日）10:00–14:00, unused-only goods, rejected categories, pickup, donation destination, contact and attribution. Request spelling, note placement and9:00–17:00 hours differ materially across layouts and remain one public field case.",
+    "edit_ids": [
+      "N2_07_2012-AUD-044",
+      "N2_07_2012-AUD-045",
+      "N2_07_2012-AUD-046"
+    ],
+    "case_ids": [
+      "N2_07_2012-reading-b002-content"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-007"
+    ]
+  },
+  {
+    "item_id": "reading-q002",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Only the never-worn sale clothing meets the unused-item condition. Appliances are excluded even unused, and the cups/plates were used. Restore 電気製品, confirmed in all three paper layouts.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b003",
+    "kind": "passage",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full unconscious-language/proverb passage, all three note links/glossaries and 森本哲郎 citation read. Preserve the statement that unintentional words reveal the real heart; do not adopt the archive’s corrupted book title.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Unconscious words convey the speaker’s real feelings; the proverb and psychoanalysis example support this inference.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b004",
+    "kind": "passage",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full father/mail passage, two notes, quotation and 家族の絆をつくる家 bibliography read. Preserve inherited subtitle dash versus principal space as literal non-material punctuation departure.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N2_07_2012-PD-008"
+    ]
+  },
+  {
+    "item_id": "reading-q004",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The father feels his social presence diminishing because less mail arrives for him than for the narrator, rather than objecting to mail itself.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b005",
+    "kind": "passage",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full organization/talent-evaluation passage, three notes, 評価 and 自由と秩序 bibliography read through question59 continuation onphysical8. Preserve inherited subtitle dash versus principal space.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": [
+      "N2_07_2012-PD-009"
+    ]
+  },
+  {
+    "item_id": "reading-q005",
+    "kind": "question",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Failure to assess people fairly prevents the organization from sustaining vitality; competition without fair recognition undermines participation.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s02",
+    "kind": "heading",
+    "principal_physical_pages": [
+      8
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b006",
+    "kind": "passage",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire friendship passage,①quoted target,②彼ら,中略, two notes and 池田晶子 citation read. Restore underlines through circled numbers and quoted span. Inner full stop is present in compact/third layout and currentquestion60, although absent in principal body; retain as a witnessed punctuation departure without a separate uncertainty charge.",
+    "edit_ids": [
+      "N2_07_2012-AUD-047"
+    ],
+    "case_ids": [],
+    "difference_ids": [
+      "N2_07_2012-PD-010"
+    ]
+  },
+  {
+    "item_id": "reading-q006",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The quoted disagreement concerns intentionally making true friends. Restore the complete underlined reference, including the circled number and quotation.",
+    "edit_ids": [
+      "N2_07_2012-AUD-048"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "彼ら refers back to friends met while at school, not every person the writer has met. Restore the numbered target underline.",
+    "edit_ids": [
+      "N2_07_2012-AUD-049"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Friends still provide emotional support in adult life; the passage does not require current work or frequent meetings.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b007",
+    "kind": "passage",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire mouth-evolution passage, blank64 context, 原島博 citation and both glossaries read. Preserve distinction between eating and attacking, the free-hand explanation, and all four options for the inserted clause.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q009",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Other mammals have a hard projecting mouth to grasp food and attack by biting; both functions are explicitly explained.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q010",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Using hands to bring food to the mouth removes the need for the mouth to protrude at the very front.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Upright walking frees the hands for both food handling and attack, reducing the corresponding mouth functions.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b008",
+    "kind": "passage",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire childcare-leave report acrossphysical9–10, all dates, eligibility, paid/unpaid ages,5/10days, application requirements, participation statistics, citation and three glossaries read. No numeric normalization or inference from present policy.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "kind": "question",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The new leave scheme relaxes conditions to support employees’ childcare, including school events and male participation.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "kind": "question",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Employees with children up through elementary-school age qualify; paid versus unpaid status depends on the child’s age but does not narrow basic eligibility to under-three children.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q014",
+    "kind": "question",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The new scheme requires an application without the former medical/event supporting documents.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s03",
+    "kind": "heading",
+    "principal_physical_pages": [
+      10
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [
+      "N2_07_2012-reading-s03-heading"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-011"
+    ]
+  },
+  {
+    "item_id": "reading-b009",
+    "kind": "passage",
+    "principal_physical_pages": [
+      10
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full A passage, including どうしようもない時には、逃げればいい and all four reference links read. Preserve text omitted in structured rival. Restore separate frame with A outside and citation inside. Complete URL restored provisionally from source4physical9; existing author/ONLINE/取得 repairs preserved against principal 所得 and shortened bibliography.",
+    "edit_ids": [
+      "N2_07_2012-AUD-052",
+      "N2_07_2012-AUD-053"
+    ],
+    "case_ids": [
+      "N2_07_2012-reading-b009-content"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-013"
+    ]
+  },
+  {
+    "item_id": "reading-b010",
+    "kind": "passage",
+    "principal_physical_pages": [
+      10
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full B passage, both arguments about escape and four shared notes read. Restore separate B frame with shared notes outside. Retain first two とき spellings witnessed in source19/archive despite principal/compact 時; public unresolved case records the coherent alternatives.",
+    "edit_ids": [
+      "N2_07_2012-AUD-054"
+    ],
+    "case_ids": [
+      "N2_07_2012-reading-b010-content"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-014"
+    ]
+  },
+  {
+    "item_id": "reading-q015",
+    "kind": "question",
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Both texts accept that escaping is not invariably bad. The inherited 100-metre-race heading is false for both texts; exact replacement topic remains public uncertainty.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "kind": "question",
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "A permits keeping escape as an option; B asks the reader to examine the desire carefully before deciding whether escape solves the problem.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s04",
+    "kind": "heading",
+    "principal_physical_pages": [
+      11
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b011",
+    "kind": "passage",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire design essay, target重要なもの, Japanese-culture argument, gum-product metaphor, opposing-elements conclusion, 奥山清行 title and four glossaries read. Preserve full-sizeや in later quotation; restore reliable line breaks between glossary2/3 instead of collapsed raw whitespace.",
+    "edit_ids": [
+      "N2_07_2012-AUD-055"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "kind": "question",
+    "principal_physical_pages": [
+      11
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "重要なもの refers to 悩み, the difficulty/struggle eliminated too readily during design. Restore the question’s target underline.",
+    "edit_ids": [
+      "N2_07_2012-AUD-050"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q018",
+    "kind": "question",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Japanese culture looks simple after complex opposing elements have been refined; the author rejects literal absence of complexity.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "kind": "question",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Design should thoughtfully reconcile opposing elements to create depth, rather than cutting them away merely to look simple. Preserve the full-size や in the passage and the actually printed option punctuation.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s05",
+    "kind": "heading",
+    "principal_physical_pages": [
+      12
+    ],
+    "comparison": "Complete instruction compared with principal and compact witness, including task number, command, meaningful linework and references. Task12 retained reconstructed topic and task14 fuller spatial instruction are explicitly public; STAR example separately recovered.",
+    "edit_ids": [
+      "N2_07_2012-AUD-051"
+    ],
+    "case_ids": [
+      "N2_07_2012-reading-s05-heading"
+    ],
+    "difference_ids": [
+      "N2_07_2012-PD-012"
+    ]
+  },
+  {
+    "item_id": "reading-b012",
+    "kind": "notice",
+    "principal_physical_pages": [
+      12
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire Kyoto tourist-pass notice and alternate image read. Preserve native two-row price table:1day1500/1000/500/1000;2day2500/1800/800/1800. Retain inherited2日/京都 and JR delimiter against principal duplicate1日/東京. Restore frame, purchase/price/title labels, three楽遊marks and notice type. Verify four benefits,2000yen5% shopping condition,100yen admission discount, same-day restriction, possible extra-distance fare, age proof, purchase outlets,0120-34-567 and9–18 footer; glossary remains outside. Reject source30’s22日間 and stray! in 小学生!以下.",
+    "edit_ids": [
+      "N2_07_2012-AUD-056",
+      "N2_07_2012-AUD-057"
+    ],
+    "case_ids": [],
+    "difference_ids": [
+      "N2_07_2012-PD-015"
+    ]
+  },
+  {
+    "item_id": "reading-q020",
+    "kind": "question",
+    "principal_physical_pages": [
+      12
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The purchase paragraph names tourist offices, stations, hotels and other outlets. Buying is distinct from the guidebook’s benefits or showing the pass.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "kind": "question",
+    "principal_physical_pages": [
+      12
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The pass reduces admission by100yen at designated museums. Shopping has a2000yen threshold, benefits②–④ must coincide with transport use, and extra-distance fares can still apply.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  }
+]

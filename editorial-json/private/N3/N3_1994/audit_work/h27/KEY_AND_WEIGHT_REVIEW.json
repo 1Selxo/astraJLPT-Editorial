@@ -1,0 +1,757 @@
+{
+  "at": "2026-10-27T18:22:21.364312+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 1,
+      "reason": "Standard reading of 会社 is かいしゃ.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 3,
+      "reason": "Standard reading of 黒い is くろい.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 3,
+      "reason": "Standard reading of 洋服 is ようふく.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "reason": "Standard reading of 着て is きて.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 2,
+      "reason": "Standard reading of 品物 is しなもの.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 4,
+      "reason": "Standard reading of 自分 is じぶん.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 1,
+      "reason": "Standard reading of 住所 is じゅうしょ.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 3,
+      "reason": "Standard reading of 有名な is ゆうめいな.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 2,
+      "reason": "Standard reading of 写真家 is しゃしんか.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 4,
+      "reason": "Standard reading of 夕方 is ゆうがた.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 3,
+      "reason": "Standard reading of 食事 is しょくじ.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 1,
+      "reason": "Standard reading of 町 is まち.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 4,
+      "reason": "Standard reading of 工場 is こうじょう.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 2,
+      "reason": "Standard reading of 多くて is おおくて.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 3,
+      "reason": "Standard reading of 空気 is くうき.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "Standard reading of 近く is ちかく.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 1,
+      "reason": "Standard reading of 公園 is こうえん.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 4,
+      "reason": "Standard reading of 運動 is うんどう.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 3,
+      "reason": "Standard reading of 切手 is きって.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 4,
+      "reason": "Standard reading of 送って is おくって.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 2,
+      "reason": "Correct original orthography for おもい; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 1,
+      "reason": "Correct original orthography for もって; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 3,
+      "reason": "Correct original orthography for えき; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 2,
+      "reason": "Correct original orthography for あさ; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 3,
+      "reason": "Correct original orthography for ひろば; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 4,
+      "reason": "Correct original orthography for あつまって; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 1,
+      "reason": "Correct original orthography for ふるい; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 3,
+      "reason": "Correct original orthography for えいが; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 4,
+      "reason": "Correct original orthography for おんがく; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 2,
+      "reason": "Correct original orthography for しぬ; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 4,
+      "reason": "Correct original orthography for せかい; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 1,
+      "reason": "Correct original orthography for りょこう; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 4,
+      "reason": "Correct original orthography for しんせつな; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 2,
+      "reason": "Correct original orthography for てんいん; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 1,
+      "reason": "Correct original orthography for おしえて; preserve the four printed forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 1,
+      "reason": "しんぱい expresses concern about a poor test score after little study.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 2,
+      "reason": "Rain stops withやむ.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 3,
+      "reason": "うれしかった expresses happiness at entering university.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "reason": "Aかんごふ works in a hospital.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "reason": "だいじょうぶです asks whether the river water is safe to drink.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q041",
+      "key": 3,
+      "reason": "Gasoline is obtained at aガソリンスタンド.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q042",
+      "key": 1,
+      "reason": "とくに emphasizes apples as a particular favorite.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q043",
+      "key": 2,
+      "reason": "A school’sきそく requires classroom cleaning.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q044",
+      "key": 4,
+      "reason": "わすれてしまう means leaving a hat behind.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q045",
+      "key": 3,
+      "reason": "のうちで selects among the three dishes.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q046",
+      "key": 2,
+      "reason": "Marrying Taro makes Yumiko his wife,おくさん.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q047",
+      "key": 4,
+      "reason": "あやまる means sayingごめんなさい.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q048",
+      "key": 1,
+      "reason": "Washing one’s hair is washing the head.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q049",
+      "key": 2,
+      "reason": "Hospital discharge is closest to recovering from illness among the offered alternatives.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q050",
+      "key": 3,
+      "reason": "A birthday present is anおくりもの.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q051",
+      "key": 1,
+      "reason": "ひく means looking up or investigating with a dictionary.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q052",
+      "key": 1,
+      "reason": "Aびじゅつかん is a place to view art.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q053",
+      "key": 4,
+      "reason": "むり expresses inability to go to the film tomorrow.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q054",
+      "key": 3,
+      "reason": "Stopping by on the way home means visiting before reaching home.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "vocab-q055",
+      "key": 4,
+      "reason": "にほんせい means made in Japan.",
+      "raw_points": 2,
+      "source_key_page": 165
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 3,
+      "reason": "The recipient of water, the flowers, takesに.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 4,
+      "reason": "Quoted written wording is marked withと.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 2,
+      "reason": "どこででも means anywhere, completing the already printedで.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 3,
+      "reason": "のに marks the contrast between innocence and the father’s accusation.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 1,
+      "reason": "Comparative XよりYのほうが selectsが.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 2,
+      "reason": "においがする is the smell construction.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 3,
+      "reason": "ばかり expresses eating only sweets in this affirmative sentence.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 4,
+      "reason": "し adds poor taste and high price as parallel complaints.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 2,
+      "reason": "までに gives the deadline for returning.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 4,
+      "reason": "かどうか introduces whether the library is open.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 1,
+      "reason": "ぐらい approximates the frequency of twice annually.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 1,
+      "reason": "も emphasizes the large quantity of over100 universities.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 3,
+      "reason": "The person made to help takesに in this transitive causative.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 1,
+      "reason": "ので explains leaving first because of another engagement.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "reason": "でも offers the magazine as a suggestion while waiting.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 2,
+      "reason": "A na-adjective takesな beforeので.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 1,
+      "reason": "Appearanceそう attaches to the adjective stemたのし.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 3,
+      "reason": "ように modifies the adjectiveあかるい.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 4,
+      "reason": "Verb stemつかい combines withかた.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 2,
+      "reason": "ふえていく expresses the continuing future increase.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 2,
+      "reason": "The plain formできる precedesらしい.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 1,
+      "reason": "Verb stemし precedesやすい.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 4,
+      "reason": "出なくてもかまいません asks permission not to attend.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 3,
+      "reason": "Verb stem飲み precedesすぎる; ruby is printed only on option1.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 2,
+      "reason": "行ってみる means to try going.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 1,
+      "reason": "Nonpastこしょうすると expresses the conditional breakdown.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 4,
+      "reason": "Volitionalおりようとした means was about to get off.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 1,
+      "reason": "Humbleおききする uses the verb stem.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 4,
+      "reason": "The speaker was made by the mother to clean: causative passiveさせられた.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 3,
+      "reason": "読んではいけません expresses prohibition.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 3,
+      "reason": "どんなコンピュータでも means any kind of computer.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 3,
+      "reason": "ことがある describes occasional inability to recall a name.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 1,
+      "reason": "にします expresses selecting juice.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 4,
+      "reason": "ために expresses the purpose of winning.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 2,
+      "reason": "たところ describes having just finished reading.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "reason": "ことにする marks the decision to stop smoking.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 1,
+      "reason": "Verb dictionary form plusことができる expresses possibility.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 2,
+      "reason": "ほしがる reports another person’s desire and governsを.",
+      "raw_points": 2,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 3,
+      "reason": "The teacher refers to their own presence withいます, not the honorificいらっしゃいます.",
+      "raw_points": 3,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 2,
+      "reason": "見たら describes discovering the flowers had not bloomed on looking this morning.",
+      "raw_points": 3,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 1,
+      "reason": "The hotel person gave the speaker the map:くれた.",
+      "raw_points": 3,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 4,
+      "reason": "書いてある describes the resulting state of a deliberately written name.",
+      "raw_points": 3,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 1,
+      "reason": "March is warm spring with longer days, so it is not cold.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 4,
+      "reason": "The contrast is between having no study time at work and finally being able to study after dinner.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 2,
+      "reason": "Conversation was enjoyable; the problem was drinking too much tea at night and losing sleep.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 3,
+      "reason": "Textbooks and notes are explicitly forbidden; dictionaries are allowed and the other two actions required.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "reason": "その refers back to the station just reached and modifies駅.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 1,
+      "reason": "The final building near the department store is the workplace.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q049",
+      "key": 3,
+      "reason": "Crowded transport and a long trip make the commute difficult, contrasted with interesting work.",
+      "raw_points": 4,
+      "source_key_page": 166
+    },
+    {
+      "item_id": "reading-q050",
+      "key": 4,
+      "reason": "The speaker intends to continue working here until the children grow up.",
+      "raw_points": 4,
+      "source_key_page": 166
+    }
+  ],
+  "totals": {
+    "vocab": 75,
+    "reading": 120
+  },
+  "conversions": {
+    "vocab": "raw/75*100",
+    "reading": "raw/120*200"
+  },
+  "rounding": "Source166 note: round the first decimal digit to the nearest whole point.",
+  "source_key_pages": [
+    165,
+    166
+  ],
+  "authority": "Fallible collection key evidence outside UARS; written cells only.",
+  "independently_reasoned": true,
+  "key_disagreements": 0,
+  "working_note_corrections": "Initial visual notes reversed q003 options2/3 and mistook q024choice4 for the correct朝. Native-pixel reinspection resolved both before canonical creation; all105 canonical keys match separately reasoned source tables."
+}

@@ -30,6 +30,13 @@ function measureReaderNotes(){
     }
     return out;
   }
+  for(const port of document.querySelectorAll('.vertical-scroll')){
+    const first=textNodes(port)[0];
+    if(!first||port.scrollWidth<=port.clientWidth+1)continue;
+    const glyph=firstGlyph(first),box=port.getBoundingClientRect();
+    if(glyph.right>box.right+1||glyph.left<box.left-1)
+      failures.push('vertical opening off screen '+where(port));
+  }
   function firstGlyph(n){
     const i=n.data.search(/\S/u);
     range.setStart(n,i);range.setEnd(n,i+String.fromCodePoint(n.data.codePointAt(i)).length);

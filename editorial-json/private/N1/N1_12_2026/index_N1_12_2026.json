@@ -18,7 +18,7 @@
       ],
       "role": "Detached answer grid, Digital Era Education; written and listening sections.",
       "locator": "1_answers.jpg, 問題1–13 above 聴解",
-      "alignment": "Different question and option order; no answer text. Never transfer its ordinal to the accompanying images."
+      "alignment": "Unattached grid. Comparing its ordinals after matching stems and options to the supplemental order yields 63 of 66. Treat the association as a hypothesis only."
     },
     {
       "path": "src/2026_12/facebook download/N1/2.jpg",
@@ -1302,6 +1302,13 @@
       "physical_pages": 10,
       "role": "Listening only; inventoried and excluded.",
       "locator": "Member title and opening title / contents; no written question recovery."
+    },
+    {
+      "path": "src/2026_12/N1_2026-12-1.pdf",
+      "sha256": "7c4cb0142af672815f063ee552d778891ed875c20dc16033e38792a4e87ef840",
+      "bytes": 1317032,
+      "role": "Supplementary reconstruction. Shared ancestry possible. Typst 0.15.1. No priority over the principal by date or question number.",
+      "locator": "Cover 1, written 2–27, listening 28–43 outside scope. Fee schedule is an embedded image on 26."
     }
   ],
   "web_sources": [
@@ -1381,5 +1388,7 @@
   ],
   "source_ruby": "audit_work/source_ruby_inspection_N1_12_2026.json",
   "underlying_evidence": "OCR, text-layer, public guest JSON and the Facebook versions of the same retypes were aligned and counted as related witnesses.",
-  "question_comparison": "audit_work/item_review_N1_12_2026.json"
+  "question_comparison": "audit_work/item_review_N1_12_2026.json",
+  "supplementary_comparison": "audit_work/supplementary_comparison_N1_12_2026.json",
+  "blind_key_review": "audit_work/blind_key_review_N1_12_2026.json"
 }

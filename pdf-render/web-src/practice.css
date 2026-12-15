@@ -108,15 +108,17 @@
 .timer-banner[data-paused=true] #timer-display{color:var(--muted)}
 #timer-banner-controls{display:flex;gap:0}
 .timer-action-icon{min-width:1em;text-align:center}
-.reader-subbar[data-layout]:not([data-layout=full]) .progress-correct{display:none}
 .reader-subbar[data-layout]:not([data-layout=full]) #progress-detail{display:block;line-height:1.3}
 .reader-subbar[data-layout]:not([data-layout=full]) #progress-detail:before{content:none}
-.reader-subbar:is([data-layout=timer-icons],[data-layout=top-icon],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .timer-action-label,
-.reader-subbar:is([data-layout=top-icon],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .return-top-label,
+.reader-subbar[data-layout]:not([data-layout=full]) .settings>summary{padding-inline:2px}
+.reader-subbar:is([data-layout=timer-icons],[data-layout=top-icon],[data-layout=compact],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .timer-action-label,
+.reader-subbar:is([data-layout=top-icon],[data-layout=compact],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .return-top-label,
+.reader-subbar:is([data-hide-correct],[data-layout=overflow]) .progress-correct,
 .reader-subbar:is([data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .settings-label-text{display:none}
-.reader-subbar:is([data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]){--group-gap:2px;padding-inline:2px}
-.reader-subbar:is([data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .return-top{min-width:20px;padding-inline:2px}
-.reader-subbar:is([data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .settings>summary{padding-inline:2px}
+.reader-subbar:is([data-layout=compact],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]){--group-gap:2px;padding-inline:2px}
+.reader-subbar:is([data-layout=compact],[data-layout=settings-icon],[data-layout=stacked],[data-layout=overflow]) .return-top{min-width:20px;padding-inline:2px}
+.reader-subbar[data-layout=compact] .section-nav{gap:3px}
+.reader-subbar[data-layout=compact] .settings>summary{gap:2px}
 .reader-subbar:is([data-layout=stacked],[data-layout=overflow]) :is(.section-nav,.timer-banner){gap:2px}
 .reader-subbar:is([data-layout=stacked],[data-layout=overflow]) #timer-banner-controls{display:grid}
 .reader-subbar:is([data-layout=stacked],[data-layout=overflow]) .timer-banner button{height:23px}
@@ -195,7 +197,7 @@ body[data-grades-hidden=true][data-marking=number] .paper .printed-choice::befor
 .js .catalog-sort{display:flex}
 .catalog-sort select{max-width:100%;padding:8px;border:1px solid var(--edge-strong);border-radius:3px;background:var(--bg);color:var(--text);font:inherit}
 @media(max-width:650px){
- .reader-page .settings-tabs{column-gap:min(16px,2.75vw)}
+ .settings-panel .settings-tabs{column-gap:min(16px,2.75vw)}
  .js .grade-toolbar[data-practice=top]:has(button:not([hidden])){padding-inline:10px}
  html:not(.js) .reader-subbar{--banner-extra-gap:0px}
  html:not(.js) .reader-subbar :is(.return-top-label,.settings-label-text){display:none}
@@ -203,8 +205,11 @@ body[data-grades-hidden=true][data-marking=number] .paper .printed-choice::befor
  .catalog-sort{gap:5px;font-size:11px}.catalog-sort select{padding:5px;max-width:160px}
 }
 @media(max-width:360px){
+ .settings-panel .settings-tabs{column-gap:4px;justify-content:space-between}
+ .settings-panel .settings-tabs label{font-size:10.5px}
  .grade-toolbar [data-grade]{padding-inline:10px}
  .grade-toolbar [data-paper-action],.paper-end button{padding-inline:7px}
+ .catalog-navigation{display:flow-root}
  .catalog-sort{position:static;transform:none;float:right}.catalog-sort select{max-width:140px}
 }
 @media(prefers-reduced-motion:reduce){.grade-button{transition:none}}

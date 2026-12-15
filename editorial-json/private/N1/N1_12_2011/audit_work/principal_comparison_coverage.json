@@ -1,0 +1,885 @@
+[
+  {
+    "item_id": "vocab-s01",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s02",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s03",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s04",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s05",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s06",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-s07",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-013"
+    ]
+  },
+  {
+    "item_id": "reading-s01",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-s02",
+    "principal_physical_pages": [
+      7
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-s03",
+    "principal_physical_pages": [
+      9
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-s04",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-s05",
+    "principal_physical_pages": [
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-s06",
+    "principal_physical_pages": [
+      12
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-052"
+    ]
+  },
+  {
+    "item_id": "vocab-q001",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q005",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "principal_physical_pages": [
+      2
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q020",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-003"
+    ]
+  },
+  {
+    "item_id": "vocab-q021",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-004"
+    ]
+  },
+  {
+    "item_id": "vocab-q022",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-005"
+    ]
+  },
+  {
+    "item_id": "vocab-q023",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-006"
+    ]
+  },
+  {
+    "item_id": "vocab-q031",
+    "principal_physical_pages": [
+      3
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-007",
+      "N1_12_2011-PD-008"
+    ]
+  },
+  {
+    "item_id": "vocab-q035",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-009"
+    ]
+  },
+  {
+    "item_id": "vocab-q036",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-010"
+    ]
+  },
+  {
+    "item_id": "vocab-q038",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-011"
+    ]
+  },
+  {
+    "item_id": "vocab-q039",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q040",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q041",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q042",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q043",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q045",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "principal_physical_pages": [
+      7
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "principal_physical_pages": [
+      7
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "principal_physical_pages": [
+      7
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-024"
+    ]
+  },
+  {
+    "item_id": "reading-q009",
+    "principal_physical_pages": [
+      8
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-025",
+      "N1_12_2011-PD-026",
+      "N1_12_2011-PD-027",
+      "N1_12_2011-PD-028"
+    ]
+  },
+  {
+    "item_id": "reading-q010",
+    "principal_physical_pages": [
+      8
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-029"
+    ]
+  },
+  {
+    "item_id": "reading-q011",
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "principal_physical_pages": [
+      9
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q014",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-034"
+    ]
+  },
+  {
+    "item_id": "reading-q015",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-035",
+      "N1_12_2011-PD-036",
+      "N1_12_2011-PD-037",
+      "N1_12_2011-PD-038"
+    ]
+  },
+  {
+    "item_id": "reading-q017",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-039",
+      "N1_12_2011-PD-040",
+      "N1_12_2011-PD-041",
+      "N1_12_2011-PD-042"
+    ]
+  },
+  {
+    "item_id": "reading-q018",
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "principal_physical_pages": [
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-043",
+      "N1_12_2011-PD-044",
+      "N1_12_2011-PD-045"
+    ]
+  },
+  {
+    "item_id": "reading-q020",
+    "principal_physical_pages": [
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "principal_physical_pages": [
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-051"
+    ]
+  },
+  {
+    "item_id": "reading-q023",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "principal_physical_pages": [
+      12,
+      13
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-053"
+    ]
+  },
+  {
+    "item_id": "reading-q025",
+    "principal_physical_pages": [
+      12,
+      13
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-054"
+    ]
+  },
+  {
+    "item_id": "vocab-b002",
+    "principal_physical_pages": [
+      4
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-012"
+    ]
+  },
+  {
+    "item_id": "vocab-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-014",
+      "N1_12_2011-PD-015",
+      "N1_12_2011-PD-016",
+      "N1_12_2011-PD-017"
+    ]
+  },
+  {
+    "item_id": "reading-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-018"
+    ]
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-019"
+    ]
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_physical_pages": [
+      6
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_physical_pages": [
+      7
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-020",
+      "N1_12_2011-PD-021"
+    ]
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-022",
+      "N1_12_2011-PD-023"
+    ]
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_physical_pages": [
+      8
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-030"
+    ]
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_physical_pages": [
+      9
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-031",
+      "N1_12_2011-PD-032",
+      "N1_12_2011-PD-033"
+    ]
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b010",
+    "principal_physical_pages": [
+      10
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b011",
+    "principal_physical_pages": [
+      11
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-046",
+      "N1_12_2011-PD-047",
+      "N1_12_2011-PD-048",
+      "N1_12_2011-PD-049",
+      "N1_12_2011-PD-050"
+    ]
+  },
+  {
+    "item_id": "reading-b012",
+    "principal_physical_pages": [
+      12,
+      13
+    ],
+    "compared": "All applicable content-bearing fields and meaningful formatting, including inherited variants. Printed keys absent from the question booklet are supplied separately; optional explanations and metadata are editorial.",
+    "principal_difference_ids": [
+      "N1_12_2011-PD-055",
+      "N1_12_2011-PD-056",
+      "N1_12_2011-PD-057",
+      "N1_12_2011-PD-058"
+    ]
+  }
+]

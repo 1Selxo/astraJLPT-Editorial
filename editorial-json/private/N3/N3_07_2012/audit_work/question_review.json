@@ -1,0 +1,1008 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "汗 is あせ in the sweat-and-shower context. Preserve the other noun distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "配って is くばって, distributing the announcement to everyone.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "完成 is かんせい, the approaching completion of a road; construction and perfection distractors differ.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "島 is しま, the visible islands.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "困って is こまって, appearing troubled; do not normalize the other verbs.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "平日 is へいじつ, weekdays; keep all pronunciation distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "卒業 is そつぎょう, graduating from university three years earlier.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "固く is かたく, tightly/firmly closing the lid; it is not readきつく.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "まもる is 守る in keeping a promise. Key3 is certain; choice2要/要る is a genuine secondary-source conflict, with要る adopted provisionally from the principal and explicit analysis.",
+    "edit_ids": [
+      "N3_07_2012-AUD-009"
+    ],
+    "case_ids": [
+      "N3_07_2012-vocab-q009-options-1"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "しゅうかんし is 週刊誌. All four choices test both週刊/週間 and誌/議. Retain the complete target underline rather than the principal’s shorterしゅうかん.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-010"
+    ]
+  },
+  {
+    "item_id": "vocab-q011",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "そうだん is 相談, discussing travel with friends; distinguish all four graph distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "じしん is 自信, confidence in physical fitness, not持信/持心/自心.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "あたためました is 温めました for heating milk. Keep intentionally confusable 湯/熟/熱 spellings.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "げんりょう is 原料, imported raw materials;材料 is a different reading.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "principal_physical_pages": [
+      2
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "川のながれが速い explains why swimming is forbidden. Other nouns do not name the current.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "外食 costs money, so the speaker eats at home; tableware/tasting/appetite do not fit.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "一点差 is winning by a one-point margin.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "目覚まし時計をセットする is setting two alarms to avoid oversleeping.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "意志が強い describes persisting despite repeated failure.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "ホストファミリーとわかれて means parting at the airport and becoming alone.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "問題が起きなくなった states that problems stopped occurring after the work method changed.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "応援に行った means going to support the senior playing soccer; the speaker is not participating, instructing or competing.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-011"
+    ]
+  },
+  {
+    "item_id": "vocab-q023",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "締め切りをのばしてもらった is obtaining a one-day extension.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "手をふって見送った is waving goodbye until the car disappears.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "バイクにカバーをかけた is covering a parked motorcycle against rain.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "共通点 means 同じところ, features the methods share.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "整理した means 片付けた here. Retain principal/current full predicate underline; compact/spacious shorter整理 remains an open endpoint variant.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-vocab-q027-stem"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "ぜったいに means かならず, certainly;たぶん is weaker.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "ないしょにして means だれにも話さないで. Keep the full witnessed predicate underline, with principal shorter endpoint disclosed.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-vocab-q029-stem"
+    ],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q030",
+    "principal_physical_pages": [
+      3
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "気に入っている means 好きな, the speaker’s favorite track, not necessarily popular or well remembered.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "principal_physical_pages": [
+      3,
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "緊張 appropriately describes being nervous during a TV interview. Excitement, a packed plan and complexity require other words; keep all four deliberate distractors and occurrence underlines.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "暗記 describes memorizing textbook sentences. A landscape, person recognition and remembering a storage location need other expressions.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "通り過ぎる properly means passing the shop unnoticed in choice1. Exceeding height/time or overtaking an athlete is not this usage. Preserve the four full inflected targets provisionally as retained uncertainty; no choice wording or key changes.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-vocab-q033-options-0",
+      "N3_07_2012-vocab-q033-options-1",
+      "N3_07_2012-vocab-q033-options-2",
+      "N3_07_2012-vocab-q033-options-3"
+    ],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-002",
+      "N3_07_2012-PD-003",
+      "N3_07_2012-PD-004",
+      "N3_07_2012-PD-005"
+    ]
+  },
+  {
+    "item_id": "vocab-q034",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "訪問 applies to visiting a senior’s company for job seeking. A letter/chance cannot visit; an ordinary family trip to the sea is not this institutional/personal visiting sense.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q035",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "翻訳 applies to rendering a novel in more than ten languages. Kana conversion, summarizing and same-language paraphrasing are different operations.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "わたしにとって marks what is most important from the speaker’s perspective.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "食事でもしませんか usesでも to make a casual example/suggestion.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "増えるだろうと思い expresses the grandparent’s prediction about writing opportunities after school entry.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "principal_physical_pages": [
+      4
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "雨が降ったとしても marks concession: the sports event will proceed even if it rains.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "こんなに refers to the cheese the speaker has just tasted and finds this delicious.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "おすしにカレーにラーメン enumerates the varied food available.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "近ければ近いほど forms the proportional comparison: the closer to the station, the more expensive.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "思い出せなくて is inability to recall the title, giving the context for asking about the film.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q009",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "借りられます is the library’s polite potential answer about residents borrowing books; the other honorific constructions misassign the action.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q010",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "お隣にまで聞こえる means the sound reaches even the neighbors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "ついたり消えたりしている describes the light repeatedly going on and off, using intransitive verbs. The two non-keyたり/て variants remain open; correct option2 and all answer witnesses agree.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-reading-q011-options-0",
+      "N3_07_2012-reading-q011-options-2"
+    ],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-006",
+      "N3_07_2012-PD-007"
+    ]
+  },
+  {
+    "item_id": "reading-q012",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "動かなくなるまえに means traveling before the body loses mobility with age.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "行われるところです is the passive event about to occur; the opening ceremony has not yet begun.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q014",
+    "principal_physical_pages": [
+      5
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "STAR3-2-4-1: 時間は多分家にいると思う. Star is the second slot, so key2. Principal and Hujiang preserve slot2; compact/spacious place it incorrectly in slot3. Do not change the key to fit that layout error.",
+    "edit_ids": [
+      "N3_07_2012-AUD-010"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q015",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "STAR4-3-1-2: お名前は聞いたことがありますが会ったことはありません. Third-slot key1. Correct inherited開いた to聞いた in choice3 and optional explanation, as printed in all main layouts.",
+    "edit_ids": [
+      "N3_07_2012-AUD-011",
+      "N3_07_2012-AUD-015",
+      "N3_07_2012-AUD-016"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "STAR3-1-4-2: もっとも行ってみたい寺のひとつに京都の高山寺がある. Third-slot key4.",
+    "edit_ids": [
+      "N3_07_2012-AUD-012"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "STAR1-3-2-4: この映画ほど人生について考えさせられる映画はない. Third-slot key2. Retain fullほど, rejecting spaciousど corruption; film quotation brackets are a disclosed nonmaterial variant.",
+    "edit_ids": [
+      "N3_07_2012-AUD-013"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-012"
+    ]
+  },
+  {
+    "item_id": "reading-q018",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "STAR2-4-3-1: 友だちからのメールが来るまで今日がレポートのしめ切り日だったということをすっかり忘れていた. Third-slot key3. Restore the final full stop in the scored prompt.",
+    "edit_ids": [
+      "N3_07_2012-AUD-014"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "それとも introduces the alternative question: are the friends wrong, or was what the writer learned wrong?",
+    "edit_ids": [
+      "N3_07_2012-AUD-019"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q020",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "言われました makes the narrator the recipient of the senior’s greeting; the following initial inference concerns why that senior spoke.",
+    "edit_ids": [
+      "N3_07_2012-AUD-020"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "気がついたのです reports noticing the same usage among other friends. Cause/blame/benefit continuations do not complete the narration.",
+    "edit_ids": [
+      "N3_07_2012-AUD-021"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "その refers back to the senior who usedおはよう in the afternoon; the following convenience-store employment explains it.",
+    "edit_ids": [
+      "N3_07_2012-AUD-022"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q023",
+    "principal_physical_pages": [
+      6
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "知りました reports the writer’s new understanding from the incident; prior knowledge, expectation and conjecture do not fit.",
+    "edit_ids": [
+      "N3_07_2012-AUD-023"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "principal_physical_pages": [
+      7
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "一生の仕事だな fits the three-year threshold after which work can continue indefinitely. The passage is not making a new three-year promise or counting customers.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-020"
+    ]
+  },
+  {
+    "item_id": "reading-q025",
+    "principal_physical_pages": [
+      7
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "The hospital may keep toys for longer repair, and the repair is free. It is not a child hospital, not limited to immediate repairs, and the library does not stop lending books.",
+    "edit_ids": [
+      "N3_07_2012-AUD-030",
+      "N3_07_2012-AUD-031",
+      "N3_07_2012-AUD-032",
+      "N3_07_2012-AUD-033"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q026",
+    "principal_physical_pages": [
+      7
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "Lessons can be taken at home. Duration is flexible, prices differ by level, and observation requires a telephone reservation. Preserve both2000/2500yen values and correct the option’s2.000 separator.",
+    "edit_ids": [
+      "N3_07_2012-AUD-034",
+      "N3_07_2012-AUD-035",
+      "N3_07_2012-AUD-036",
+      "N3_07_2012-AUD-037"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q027",
+    "principal_physical_pages": [
+      7
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "People use candles to rest their minds and bodies. The passage contrasts the stimulating fluorescent light with relaxing orange light. Restore the underlined body reference.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q028",
+    "principal_physical_pages": [
+      8
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 3,
+    "answer_reasoning": "The sleepy father wants to sleep a little longer, so寝させてほしい fitsもうすこし. The quote-delimiter endpoint remains disclosed.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-reading-q028-stem"
+    ],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-008"
+    ]
+  },
+  {
+    "item_id": "reading-q029",
+    "principal_physical_pages": [
+      8
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "The daughter knows夕焼け and uses it to describe dawn, not knowing朝焼け. The fuller noun-phrase target is retained with uncertainty.",
+    "edit_ids": [],
+    "case_ids": [
+      "N3_07_2012-reading-q029-stem"
+    ],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-009"
+    ]
+  },
+  {
+    "item_id": "reading-q030",
+    "principal_physical_pages": [
+      8
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "The father is moved by how the child conveys the beautiful scene using familiar words. He did wake in the morning; the view is dawn, and she already can express herself.",
+    "edit_ids": [
+      "N3_07_2012-AUD-038",
+      "N3_07_2012-AUD-039",
+      "N3_07_2012-AUD-040",
+      "N3_07_2012-AUD-041"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q031",
+    "principal_physical_pages": [
+      9
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "The passage advises deliberately making email easy to read, rather than claiming email is inherently hard to read or focusing on sender convenience.",
+    "edit_ids": [
+      "N3_07_2012-AUD-042",
+      "N3_07_2012-AUD-043",
+      "N3_07_2012-AUD-044",
+      "N3_07_2012-AUD-045"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q032",
+    "principal_physical_pages": [
+      9
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "The text says repeat important time/place information at the end, not put it at the very beginning. Short lines, blank lines between topics and complete contact details are stated.",
+    "edit_ids": [
+      "N3_07_2012-AUD-046",
+      "N3_07_2012-AUD-047",
+      "N3_07_2012-AUD-048",
+      "N3_07_2012-AUD-049"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q033",
+    "principal_physical_pages": [
+      9
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "The sample already repeats meeting details and includes contact information; its first line is too long. Restore the required complete email with seven explicit lines while preserving the defect, so option2 remains correct.",
+    "edit_ids": [
+      "N3_07_2012-AUD-028",
+      "N3_07_2012-AUD-050",
+      "N3_07_2012-AUD-051",
+      "N3_07_2012-AUD-052",
+      "N3_07_2012-AUD-053"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q034",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 4,
+    "answer_reasoning": "The narrator approaches to find out what the white things are; at that moment they are not yet known to be flowers.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q035",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "The narrator thought cherry trees bloomed only in spring and is surprised by an autumn/winter variety.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q036",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "The narrator is hungry and pleased that toast, egg and salad come with the coffee price. Do not reverse which item is free.",
+    "edit_ids": [],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q037",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "The closing sentence anticipates more interesting discoveries in Japanese life; the unexpected experiences are enjoyable, not merely inconvenient or unsettling.",
+    "edit_ids": [
+      "N3_07_2012-AUD-054",
+      "N3_07_2012-AUD-055",
+      "N3_07_2012-AUD-056",
+      "N3_07_2012-AUD-057"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q038",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 1,
+    "answer_reasoning": "Only venue4 permits bringing drinks without a required food order, with space for about30people and Thursday-afternoon availability. The question asks how many, so1つ/key1; principal key4 is wrong. Recover count choices, not venue-number choices.",
+    "edit_ids": [
+      "N3_07_2012-AUD-060",
+      "N3_07_2012-AUD-061",
+      "N3_07_2012-AUD-062",
+      "N3_07_2012-AUD-063"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-026",
+      "N3_07_2012-PD-027"
+    ]
+  },
+  {
+    "item_id": "reading-q039",
+    "principal_physical_pages": [
+      10
+    ],
+    "stem_and_all_four_options_reviewed": true,
+    "key": 2,
+    "answer_reasoning": "Venue2 opens at Saturday noon, holds20people, is15minutes on foot and offers food from1500yen. Venue1 is30minutes away, venue3 food starts3000yen, venue4 has no catering. Recover venue choices and the memo frame; key2.",
+    "edit_ids": [
+      "N3_07_2012-AUD-064",
+      "N3_07_2012-AUD-065",
+      "N3_07_2012-AUD-066",
+      "N3_07_2012-AUD-067",
+      "N3_07_2012-AUD-068"
+    ],
+    "case_ids": [],
+    "principal_difference_ids": [
+      "N3_07_2012-PD-028"
+    ]
+  }
+]

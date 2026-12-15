@@ -1,0 +1,110 @@
+[
+  {
+    "item_id": "vocab-b001",
+    "principal_pages": [
+      5
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire father-role argument,citation and five numbered blanks41–45; bounded passage and boxes restored without base wording changes."
+  },
+  {
+    "item_id": "reading-b001",
+    "principal_pages": [
+      5
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole communication paragraph,citation and unnumbered full targetコミュニケーションの全体像."
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_pages": [
+      6
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete anonymity passage with four glossary definitions,2ちゃんねる numeral and pre-target note markers."
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_pages": [
+      6
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole customer letter,date,addressee,company,URL,greeting,closure period,記/以上 and missing subject blank. Full framed body preserves online-order availability and deferred response."
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_pages": [
+      7
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire naming argument,citation and three glossaries; both actual琴線/きんせん ruby occurrences and pre-target notes."
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_pages": [
+      7
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete speaking/listening argument,target,citation and three notes. Printed惹/ひ and真似/まね restored. The comma after聞き上手から already matches principal; no phantom departure."
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_pages": [
+      8
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire swallow migration text,中略,citation and one note. Retain source8-supported暮 forms against principalくら; no normalization by preference."
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_pages": [
+      8,
+      9
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Complete consumption/production argument and citation; restore full target行為の中身からひどくズレています. Principal already matches正しくない; Word omission of Q58 is secondary-source incompleteness."
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_pages": [
+      9,
+      10
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Whole psychology/robot argument,numbered targets,citation and three notes. Body circles remain outside target; selective仕草/しぐさ and真似/まね restored."
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_pages": [
+      10,
+      11
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Both whole A/B passages,labels,citations,中略 and common glossary. Separate enclosures and external notes restored. Body眉 stays unannotated; only glossary眉/まゆ is ruby. Principal already matchesとり入れ."
+  },
+  {
+    "item_id": "reading-b010",
+    "principal_pages": [
+      11,
+      12
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "All external/internal reward paragraphs,numbered targets,citation and four notes.嬉/うれ and愕然/がくぜん recovered; inherited奨励金 retained against principal賞励金, and情報給与/脅される preserved."
+  },
+  {
+    "item_id": "reading-b011",
+    "principal_pages": [
+      13
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Entire contest notice,eligibility,dates,judges,address,URL,telephone,awards,result/ceremony dates and sponsors. Meaningful label/value table plus original3x3 award table; full outer enclosure.賞 label is supplied by Word/image but absent in principal."
+  },
+  {
+    "item_id": "vocab-b002",
+    "principal_pages": [
+      4
+    ],
+    "complete_available_context_reviewed": true,
+    "finding": "Same-packet locally witnessed TV/Yamada example restored, with four options,solved1-3-2-4 and marked2. Source solved labels conflict; correct labels inferred from supplied fragment identities. Historical placement remains public/provisional."
+  }
+]

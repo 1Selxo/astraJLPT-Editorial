@@ -1,0 +1,1454 @@
+{
+  "unit": "N2_07_2009",
+  "status": "final_literal_review_complete",
+  "principal": "source2",
+  "headings": [
+    "問題Ⅰ　次の文の下線をつけた言葉は、どのように読みますか、最も適切な読み方を1・2・3・4から一つ選びなさい。",
+    "問題Ⅱ　次の文の下線をつけた言葉は、どのような漢字を書きますか。その漢字を1・2・3・4から一つ選びなさい。",
+    "問題Ⅲ　次の文の＿＿＿＿の部分に入れる最も適切なものを1・2・3・4から一つ選びなさい。",
+    "問題Ⅳ　次の51から55は、言葉の意味や使い方を説明したものです。その説明に最も合う言葉を1・2・3・4から一つ選びなさい。",
+    "問題Ⅴ　次の56から60の言葉の使い方として最も適切なものを1・2・3・4から一つ選びなさい。",
+    "問題Ⅵ　次の61から65の下線をつけた言葉の意味に最も近いものを1・2・3・4から一つ選びなさい。"
+  ],
+  "groups": [
+    {
+      "id": "vocab-b001",
+      "section_number": 1,
+      "label": 1,
+      "question_start": 1,
+      "question_end": 3,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問1　この船は、長年<u>貨物</u><sub>1</sub>の<u>運送</u><sub>2</sub>に使われてきたが、今年その<u>役目</u><sub>3</sub>を終えることになった。</p>"
+      }
+    },
+    {
+      "id": "vocab-b002",
+      "section_number": 1,
+      "label": 2,
+      "question_start": 4,
+      "question_end": 6,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問2　<u>地震</u><sub>4</sub>に<u>備え</u><sub>5</sub>、食料を<u>貯蔵</u><sub>6</sub>しておかなければならない。</p>"
+      }
+    },
+    {
+      "id": "vocab-b003",
+      "section_number": 1,
+      "label": 3,
+      "question_start": 7,
+      "question_end": 8,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問3　<u>印刷</u><sub>7</sub>会社に正社員として<u>雇われる</u><sub>9</sub>ことになった。</p>"
+      }
+    },
+    {
+      "id": "vocab-b004",
+      "section_number": 1,
+      "label": 4,
+      "question_start": 9,
+      "question_end": 11,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問4　<u>幼い</u><sub>9</sub>娘と一緒に、<u>植木</u><sub>10</sub>に水をやるのを<u>日課</u><sub>11</sub>にしている。</p>"
+      }
+    },
+    {
+      "id": "vocab-b005",
+      "section_number": 1,
+      "label": 5,
+      "question_start": 12,
+      "question_end": 13,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問5　最近<u>出版</u><sub>12</sub>されたこの<u>著者</u><sub>13</sub>の本はすべて読みました。</p>"
+      }
+    },
+    {
+      "id": "vocab-b006",
+      "section_number": 1,
+      "label": 6,
+      "question_start": 14,
+      "question_end": 15,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問6　住民たちは<u>協力</u><sub>14</sub>して、井戸を<u>掘る</u><sub>15</sub>ことにした。</p>"
+      }
+    },
+    {
+      "id": "vocab-b007",
+      "section_number": 1,
+      "label": 7,
+      "question_start": 16,
+      "question_end": 18,
+      "physical_pages": [
+        47
+      ],
+      "content": {
+        "html": "<p>問7　<u>順調</u><sub>16</sub>に<u>回復</u><sub>17</sub>しているので、もうすぐ<u>退院</u><sub>18</sub>できるでしょう。</p>"
+      }
+    },
+    {
+      "id": "vocab-b008",
+      "section_number": 1,
+      "label": 8,
+      "question_start": 19,
+      "question_end": 20,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問8　子どものころは、空を見上げて、<u>宇宙</u><sub>19</sub>のことをいろいろ<u>想像</u><sub>20</sub>したものです。</p>"
+      }
+    },
+    {
+      "id": "vocab-b009",
+      "section_number": 2,
+      "label": 1,
+      "question_start": 21,
+      "question_end": 22,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問1　道で<u>さいふ</u><sub>21</sub>を<u>ひろった</u><sub>22</sub>。</p>"
+      }
+    },
+    {
+      "id": "vocab-b010",
+      "section_number": 2,
+      "label": 2,
+      "question_start": 23,
+      "question_end": 25,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問2　このプリントに<u>あやまり</u><sub>23</sub>がないか、<u>じむしょ</u><sub>24</sub>に行って<u>ちょくせつ</u><sub>25</sub>聞いてみた。</p>"
+      }
+    },
+    {
+      "id": "vocab-b011",
+      "section_number": 2,
+      "label": 3,
+      "question_start": 26,
+      "question_end": 26,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問3　<u>しょくよく</u><sub>26</sub>がないようですね。どうしたんですか。</p>"
+      }
+    },
+    {
+      "id": "vocab-b012",
+      "section_number": 2,
+      "label": 4,
+      "question_start": 27,
+      "question_end": 28,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問4　<u>しんや</u><sub>27</sub>に、階段から落ちて<u>こっせつ</u><sub>28</sub>してしまった。</p>"
+      }
+    },
+    {
+      "id": "vocab-b013",
+      "section_number": 2,
+      "label": 5,
+      "question_start": 29,
+      "question_end": 30,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問5　今日は<u>すずしい</u><sub>29</sub>が日ざしが強かったので、<u>ぼうし</u><sub>30</sub>をかぶって行った。</p>"
+      }
+    },
+    {
+      "id": "vocab-b014",
+      "section_number": 2,
+      "label": 6,
+      "question_start": 31,
+      "question_end": 33,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問6　この<u>そうち</u><sub>31</sub>は、<u>じょうき</u><sub>32</sub>の<u>いきおい</u><sub>33</sub>が強くなると止まります。</p>"
+      }
+    },
+    {
+      "id": "vocab-b015",
+      "section_number": 2,
+      "label": 7,
+      "question_start": 34,
+      "question_end": 36,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問7　あの<u>いずみ</u><sub>34</sub>の水には、体によい<u>せいぶん</u><sub>35</sub>が多く<u>ふくまれて</u><sub>36</sub>いる。</p>"
+      }
+    },
+    {
+      "id": "vocab-b016",
+      "section_number": 2,
+      "label": 8,
+      "question_start": 37,
+      "question_end": 39,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問8　<u>ほうりつ</u><sub>37</sub>で<u>きんし</u><sub>38</sub>されていることは、国によって<u>ことなり</u><sub>39</sub>ます。</p>"
+      }
+    },
+    {
+      "id": "vocab-b017",
+      "section_number": 2,
+      "label": 9,
+      "question_start": 40,
+      "question_end": 40,
+      "physical_pages": [
+        48
+      ],
+      "content": {
+        "html": "<p>問9　今、彼は<u>ぼうえき</u><sub>40</sub>関係の仕事をしている。</p>"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "vocab-q001",
+      "number": 1,
+      "stem": "貨物",
+      "options": [
+        "にもつ",
+        "こくもつ",
+        "さくもつ",
+        "かもつ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 貨物 is かもつ; checked against all four choices."
+    },
+    {
+      "id": "vocab-q002",
+      "number": 2,
+      "stem": "運送",
+      "options": [
+        "うんそう",
+        "ゆそう",
+        "てんそう",
+        "りんそう"
+      ],
+      "key": 1,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 運送 is うんそう; checked against all four choices."
+    },
+    {
+      "id": "vocab-q003",
+      "number": 3,
+      "stem": "役目",
+      "options": [
+        "やきめ",
+        "やくもく",
+        "やくめ",
+        "やきもく"
+      ],
+      "key": 3,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 役目 is やくめ; checked against all four choices."
+    },
+    {
+      "id": "vocab-q004",
+      "number": 4,
+      "stem": "地震",
+      "options": [
+        "じじん",
+        "ちしん",
+        "じしん",
+        "ちじん"
+      ],
+      "key": 3,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 地震 is じしん; checked against all four choices."
+    },
+    {
+      "id": "vocab-q005",
+      "number": 5,
+      "stem": "備え",
+      "options": [
+        "そなえ",
+        "むかえ",
+        "くわえ",
+        "あたえ"
+      ],
+      "key": 1,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 備え is そなえ; checked against all four choices."
+    },
+    {
+      "id": "vocab-q006",
+      "number": 6,
+      "stem": "貯蔵",
+      "options": [
+        "ちょうそう",
+        "ちょぞう",
+        "ちょうぞう",
+        "ちょそう"
+      ],
+      "key": 2,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 貯蔵 is ちょぞう; checked against all four choices."
+    },
+    {
+      "id": "vocab-q007",
+      "number": 7,
+      "stem": "印刷",
+      "options": [
+        "いんしつ",
+        "いんそつ",
+        "いんさつ",
+        "いんせつ"
+      ],
+      "key": 3,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 印刷 is いんさつ; checked against all four choices."
+    },
+    {
+      "id": "vocab-q008",
+      "number": 8,
+      "stem": "雇われる",
+      "options": [
+        "やとわれる",
+        "すくわれる",
+        "いわわれる",
+        "ねがわれる"
+      ],
+      "key": 1,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 雇われる is やとわれる; checked against all four choices."
+    },
+    {
+      "id": "vocab-q009",
+      "number": 9,
+      "stem": "幼い",
+      "options": [
+        "おさない",
+        "かしこい",
+        "こまかい",
+        "かわいい"
+      ],
+      "key": 1,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 幼い is おさない; checked against all four choices."
+    },
+    {
+      "id": "vocab-q010",
+      "number": 10,
+      "stem": "植木",
+      "options": [
+        "しょくぼく",
+        "うえぎ",
+        "しょくもく",
+        "うえき"
+      ],
+      "key": 4,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 植木 is うえき; checked against all four choices."
+    },
+    {
+      "id": "vocab-q011",
+      "number": 11,
+      "stem": "日課",
+      "options": [
+        "にっき",
+        "にっか",
+        "にちか",
+        "にちき"
+      ],
+      "key": 2,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 日課 is にっか; checked against all four choices."
+    },
+    {
+      "id": "vocab-q012",
+      "number": 12,
+      "stem": "出版",
+      "options": [
+        "しゅつはん",
+        "しゅつへん",
+        "しゅっぺん",
+        "しゅっぱん"
+      ],
+      "key": 4,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 出版 is しゅっぱん; checked against all four choices."
+    },
+    {
+      "id": "vocab-q013",
+      "number": 13,
+      "stem": "著者",
+      "options": [
+        "ひっしゃ",
+        "ちょしゃ",
+        "ちょっしゃ",
+        "ひしゃ"
+      ],
+      "key": 2,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 著者 is ちょしゃ; checked against all four choices."
+    },
+    {
+      "id": "vocab-q014",
+      "number": 14,
+      "stem": "協力",
+      "options": [
+        "きょりょく",
+        "どりょく",
+        "どうりょく",
+        "きょうりょく"
+      ],
+      "key": 4,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 協力 is きょうりょく; checked against all four choices."
+    },
+    {
+      "id": "vocab-q015",
+      "number": 15,
+      "stem": "掘る",
+      "options": [
+        "ほる",
+        "える",
+        "さぐる",
+        "けずる"
+      ],
+      "key": 1,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 掘る is ほる; checked against all four choices."
+    },
+    {
+      "id": "vocab-q016",
+      "number": 16,
+      "stem": "順調",
+      "options": [
+        "しゅんちょ",
+        "しゅんちょう",
+        "じゅんちょう",
+        "じゅんちょ"
+      ],
+      "key": 3,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 順調 is じゅんちょう; checked against all four choices."
+    },
+    {
+      "id": "vocab-q017",
+      "number": 17,
+      "stem": "回復",
+      "options": [
+        "かいふう",
+        "かいほく",
+        "かいふく",
+        "かいほう"
+      ],
+      "key": 3,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 回復 is かいふく; checked against all four choices."
+    },
+    {
+      "id": "vocab-q018",
+      "number": 18,
+      "stem": "退院",
+      "options": [
+        "たんいん",
+        "だいいん",
+        "だんいん",
+        "たいいん"
+      ],
+      "key": 4,
+      "physical_pages": [
+        47
+      ],
+      "independent_key_reason": "The conventional reading of 退院 is たいいん; checked against all four choices."
+    },
+    {
+      "id": "vocab-q019",
+      "number": 19,
+      "stem": "宇宙",
+      "options": [
+        "うっちょう",
+        "うちゅう",
+        "うちょう",
+        "うっちゅう"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "The conventional reading of 宇宙 is うちゅう; checked against all four choices."
+    },
+    {
+      "id": "vocab-q020",
+      "number": 20,
+      "stem": "想像",
+      "options": [
+        "そうぞう",
+        "しょうぞう",
+        "そうじょう",
+        "しょうじょう"
+      ],
+      "key": 1,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "The conventional reading of 想像 is そうぞう; checked against all four choices."
+    },
+    {
+      "id": "vocab-q021",
+      "number": 21,
+      "stem": "さいふ",
+      "options": [
+        "財袋",
+        "材布",
+        "財布",
+        "材袋"
+      ],
+      "key": 3,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "財布 is the spelling of さいふ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q022",
+      "number": 22,
+      "stem": "ひろった",
+      "options": [
+        "拾った",
+        "捨った",
+        "払った",
+        "授った"
+      ],
+      "key": 1,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "拾った is the spelling of ひろった that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q023",
+      "number": 23,
+      "stem": "あやまり",
+      "options": [
+        "限り",
+        "誤り",
+        "残り",
+        "余り"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "誤り is the spelling of あやまり that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q024",
+      "number": 24,
+      "stem": "じむしょ",
+      "options": [
+        "治務所",
+        "事勤所",
+        "治勤所",
+        "事務所"
+      ],
+      "key": 4,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "事務所 is the spelling of じむしょ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q025",
+      "number": 25,
+      "stem": "ちょくせつ",
+      "options": [
+        "直説",
+        "直接",
+        "触説",
+        "触接"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "直接 is the spelling of ちょくせつ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q026",
+      "number": 26,
+      "stem": "しょくよく",
+      "options": [
+        "食好",
+        "食探",
+        "食求",
+        "食欲"
+      ],
+      "key": 4,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "食欲 is the spelling of しょくよく that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q027",
+      "number": 27,
+      "stem": "しんや",
+      "options": [
+        "真夜",
+        "進夜",
+        "深夜",
+        "寝夜"
+      ],
+      "key": 3,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "深夜 is the spelling of しんや that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q028",
+      "number": 28,
+      "stem": "こっせつ",
+      "options": [
+        "肯切",
+        "骨切",
+        "肯接",
+        "骨折"
+      ],
+      "key": 4,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "骨折 is the spelling of こっせつ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q029",
+      "number": 29,
+      "stem": "すずしい",
+      "options": [
+        "凍しい",
+        "涼しい",
+        "寒しい",
+        "冷しい"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "涼しい is the spelling of すずしい that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q030",
+      "number": 30,
+      "stem": "ぼうし",
+      "options": [
+        "帽支",
+        "冒子",
+        "帽子",
+        "冒支"
+      ],
+      "key": 3,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "帽子 is the spelling of ぼうし that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q031",
+      "number": 31,
+      "stem": "そうち",
+      "options": [
+        "装置",
+        "総池",
+        "装池",
+        "総置"
+      ],
+      "key": 1,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "装置 is the spelling of そうち that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q032",
+      "number": 32,
+      "stem": "じょうき",
+      "options": [
+        "乗気",
+        "暑気",
+        "蒸気",
+        "昇気"
+      ],
+      "key": 3,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "蒸気 is the spelling of じょうき that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q033",
+      "number": 33,
+      "stem": "いきおい",
+      "options": [
+        "慕い",
+        "労い",
+        "勇い",
+        "勢い"
+      ],
+      "key": 4,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "勢い is the spelling of いきおい that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q034",
+      "number": 34,
+      "stem": "いずみ",
+      "options": [
+        "湖",
+        "泉",
+        "沓",
+        "潮"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "泉 is the spelling of いずみ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q035",
+      "number": 35,
+      "stem": "せいぶん",
+      "options": [
+        "成分",
+        "清分",
+        "正分",
+        "性分"
+      ],
+      "key": 1,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "成分 is the spelling of せいぶん that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q036",
+      "number": 36,
+      "stem": "ふくまれて",
+      "options": [
+        "含まれて",
+        "組まれて",
+        "込まれて",
+        "包まれて"
+      ],
+      "key": 1,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "含まれて is the spelling of ふくまれて that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q037",
+      "number": 37,
+      "stem": "ほうりつ",
+      "options": [
+        "法立",
+        "放立",
+        "放律",
+        "法律"
+      ],
+      "key": 4,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "法律 is the spelling of ほうりつ that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q038",
+      "number": 38,
+      "stem": "きんし",
+      "options": [
+        "停止",
+        "禁止",
+        "制止",
+        "防止"
+      ],
+      "key": 2,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "禁止 is the spelling of きんし that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q039",
+      "number": 39,
+      "stem": "ことなり",
+      "options": [
+        "反なり",
+        "違なり",
+        "異なり",
+        "差なり"
+      ],
+      "key": 3,
+      "physical_pages": [
+        48
+      ],
+      "independent_key_reason": "異なり is the spelling of ことなり that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q040",
+      "number": 40,
+      "stem": "ぼうえき",
+      "options": [
+        "貿易",
+        "賃易",
+        "貿営",
+        "賃営"
+      ],
+      "key": 1,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "貿易 is the spelling of ぼうえき that fits the shared sentence; other choices differ in relevant characters."
+    },
+    {
+      "id": "vocab-q041",
+      "number": 41,
+      "stem": "練習でうまくできても、試合で実力を＿＿＿＿するのは難しいものだ。",
+      "options": [
+        "発行",
+        "発射",
+        "発表",
+        "発揮"
+      ],
+      "key": 4,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "実力を発揮する means demonstrate ability."
+    },
+    {
+      "id": "vocab-q042",
+      "number": 42,
+      "stem": "和室にふとんを＿＿＿＿寝る。",
+      "options": [
+        "かぶせて",
+        "ひっぱって",
+        "しいて",
+        "のばして"
+      ],
+      "key": 3,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Futons are laid down with しく."
+    },
+    {
+      "id": "vocab-q043",
+      "number": 43,
+      "stem": "父は子供のころ＿＿＿＿、食べるものに困っているそうだ。",
+      "options": [
+        "けわしくて",
+        "あやしくて",
+        "まずしくて",
+        "こいしくて"
+      ],
+      "key": 3,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Poverty explains difficulty getting food; the shared present-tense anomaly is investigated separately."
+    },
+    {
+      "id": "vocab-q044",
+      "number": 44,
+      "stem": "このガラスびんの＿＿＿＿は2リットルです。",
+      "options": [
+        "濃度",
+        "容積",
+        "水圧",
+        "重量"
+      ],
+      "key": 2,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Litres measure volume."
+    },
+    {
+      "id": "vocab-q045",
+      "number": 45,
+      "stem": "海＿＿＿＿の道を通って家に帰った。",
+      "options": [
+        "沿い",
+        "建て",
+        "向け",
+        "付き"
+      ],
+      "key": 1,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "海沿い means along the coast."
+    },
+    {
+      "id": "vocab-q046",
+      "number": 46,
+      "stem": {
+        "html": "A：「部長、遅くなってすみません。先日の会議のレポートができました。」<br>B：「それは＿＿＿＿」"
+      },
+      "options": [
+        "ごくろうさま",
+        "えんりょなく",
+        "おまちどおさま",
+        "おきのどくに"
+      ],
+      "key": 1,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "A superior acknowledges completed work with ごくろうさま."
+    },
+    {
+      "id": "vocab-q047",
+      "number": 47,
+      "stem": "緊張していたので、＿＿＿＿に話せなかった。",
+      "options": [
+        "エチケット",
+        "スタイル",
+        "アクセント",
+        "スムーズ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Nervousness prevents smooth speech."
+    },
+    {
+      "id": "vocab-q048",
+      "number": 48,
+      "stem": "夏になると、この山には＿＿＿＿と登山客がやってくる。",
+      "options": [
+        "別々",
+        "続々",
+        "点々",
+        "着々"
+      ],
+      "key": 2,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "続々 describes successive arrivals."
+    },
+    {
+      "id": "vocab-q049",
+      "number": 49,
+      "stem": "あさまで寝ないで勉強していたので、授業中に眠くて何度も＿＿＿＿が出た。",
+      "options": [
+        "あくび",
+        "せき",
+        "しゃっくり",
+        "くしゃみ"
+      ],
+      "key": 1,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Sleeplessness causes yawning."
+    },
+    {
+      "id": "vocab-q050",
+      "number": 50,
+      "stem": "長期にわたって＿＿＿＿してきた二国間で、先週、初のトップ会談が行われた。",
+      "options": [
+        "対照",
+        "対策",
+        "対面",
+        "対立"
+      ],
+      "key": 4,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Opposing countries hold a first summit."
+    },
+    {
+      "id": "vocab-q051",
+      "number": 51,
+      "stem": "学習して完全にできるようになる。",
+      "options": [
+        "コーチする",
+        "セットする",
+        "マスターする",
+        "プラスする"
+      ],
+      "key": 3,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "マスターする means acquire full proficiency."
+    },
+    {
+      "id": "vocab-q052",
+      "number": 52,
+      "stem": "気づかれないように何かをするようす。",
+      "options": [
+        "ぎっしり",
+        "こっそり",
+        "そっくり",
+        "ぐっすり"
+      ],
+      "key": 2,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "こっそり means secretly."
+    },
+    {
+      "id": "vocab-q053",
+      "number": 53,
+      "stem": "肉などが焼けすぎて黒くなる。",
+      "options": [
+        "こげる",
+        "さびる",
+        "とける",
+        "くさる"
+      ],
+      "key": 1,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "Overcooking blackens food: こげる."
+    },
+    {
+      "id": "vocab-q054",
+      "number": 54,
+      "stem": "数えきれないほど多い。",
+      "options": [
+        "整数",
+        "複数",
+        "無数",
+        "偶数"
+      ],
+      "key": 3,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "無数 means countless."
+    },
+    {
+      "id": "vocab-q055",
+      "number": 55,
+      "stem": "その状態を変えないで続ける。",
+      "options": [
+        "普及する",
+        "特定する",
+        "保証する",
+        "維持する"
+      ],
+      "key": 4,
+      "physical_pages": [
+        49
+      ],
+      "independent_key_reason": "維持する means maintain."
+    },
+    {
+      "id": "vocab-q056",
+      "number": 56,
+      "stem": "正直",
+      "options": [
+        {
+          "html": "かくさないで、<u>正直</u>な気持ちを話してほしい。"
+        },
+        {
+          "html": "あの角を曲がって、10分ほど<u>正直</u>に行ってください。"
+        },
+        {
+          "html": "この問題は難しいから、<u>正直</u>な答えがわかりません。"
+        },
+        {
+          "html": "市場ではなく、農家から<u>正直</u>に野菜を買いたい。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "正直な気持ち is honest feeling; the other uses confuse direction/correctness/directness."
+    },
+    {
+      "id": "vocab-q057",
+      "number": 57,
+      "stem": "たしか",
+      "options": [
+        {
+          "html": "次の電車に間に合うかどうか、<u>たしか</u>をしてください。"
+        },
+        {
+          "html": "引き受けた仕事は、<u>たしか</u>がんばりたい。"
+        },
+        {
+          "html": "田中さんと初めて会ったのは<u>たしか</u>3年前のことだった。"
+        },
+        {
+          "html": "人から聞いた話なので、<u>たしか</u>はわからない。"
+        }
+      ],
+      "key": 3,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "たしか here marks uncertain recollection, unlike the three malformed substitutes."
+    },
+    {
+      "id": "vocab-q058",
+      "number": 58,
+      "stem": "展開",
+      "options": [
+        {
+          "html": "親友に悩みを<u>展開</u>して、気持ちが楽になった。"
+        },
+        {
+          "html": "あの店のパンは、<u>展開</u>して2時間後に売切れてしまう。"
+        },
+        {
+          "html": "美術館へ古い絵画の<u>展開</u>を見に行った。"
+        },
+        {
+          "html": "このドラマは話の<u>展開</u>が単純なのでおもしろくない。"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "Plot development is 展開; the other substitutes confuse confiding, opening and exhibition."
+    },
+    {
+      "id": "vocab-q059",
+      "number": 59,
+      "stem": "散らかる",
+      "options": [
+        {
+          "html": "部屋が<u>散らかって</u>いたので、子どもに片付けさせた。"
+        },
+        {
+          "html": "この花は咲いてから四、五日で<u>散らかる</u>。"
+        },
+        {
+          "html": "うっかりコップを倒してしまい、水が<u>散らかった</u>。"
+        },
+        {
+          "html": "もう夜も遅いから、<u>散らかって</u>明日また集まろう。"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "A room can be 散らかる; flowers scattering, spills and dispersing people need other verbs."
+    },
+    {
+      "id": "vocab-q060",
+      "number": 60,
+      "stem": "分解",
+      "options": [
+        {
+          "html": "ケーキを買ってきたから、みんなで<u>分解</u>して食べましょう。"
+        },
+        {
+          "html": "ラジオを<u>分解</u>して、音が出なくなった原因を調べてみた。"
+        },
+        {
+          "html": "図書館の本は分解ごとに<u>分解</u>してならべてあります。"
+        },
+        {
+          "html": "この虫は東部から南部にかけて広く<u>分解</u>している。"
+        }
+      ],
+      "key": 2,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "A radio is dismantled to investigate its defect; the other uses need divide/classify/distribute."
+    },
+    {
+      "id": "vocab-q061",
+      "number": 61,
+      "stem": {
+        "html": "父は、とても<u>頭にきている</u>ようだ。"
+      },
+      "options": [
+        "驚いている",
+        "悔やんでいる",
+        "怒っている",
+        "悲しんでいる"
+      ],
+      "key": 3,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "頭にくる means get angry."
+    },
+    {
+      "id": "vocab-q062",
+      "number": 62,
+      "stem": {
+        "html": "その話は<u>単なる</u>うわさですから、信じてはいけません。"
+      },
+      "options": [
+        "むだな",
+        "ただの",
+        "うその",
+        "ばかな"
+      ],
+      "key": 2,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "単なる means mere."
+    },
+    {
+      "id": "vocab-q063",
+      "number": 63,
+      "stem": {
+        "html": "この内容でよろしければ、<u>サイン</u>をいただけますか。"
+      },
+      "options": [
+        "許可",
+        "署名",
+        "承認",
+        "注文"
+      ],
+      "key": 2,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "サイン here means signature."
+    },
+    {
+      "id": "vocab-q064",
+      "number": 64,
+      "stem": {
+        "html": "先週の出張を中止したのは<u>やむをえない</u>ことだった。"
+      },
+      "options": [
+        "しかたがない",
+        "みっともない",
+        "もったいない",
+        "とんでもない"
+      ],
+      "key": 1,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "やむをえない means unavoidable."
+    },
+    {
+      "id": "vocab-q065",
+      "number": 65,
+      "stem": {
+        "html": "オリンピックが<u>契機</u>となり、スポーツがさかんになった。"
+      },
+      "options": [
+        "ささえ",
+        "すくい",
+        "つながり",
+        "きっかけ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        50
+      ],
+      "independent_key_reason": "契機 means trigger/opportunity."
+    }
+  ],
+  "source_reconciliation": [
+    {
+      "field": "vocab-b001/q002",
+      "principal": "運送; key1うんそう",
+      "secondary": "輸送; implied key2ゆそう",
+      "decision": "Retain principal運送/key1 as a coupled internally consistent item. Bothwebcopiesrepeat source1輸送; shared secondaryerrorspreventindependentvote. Exactadministeredword/keyunresolved."
+    },
+    {
+      "field": "vocab-b003 marker for 雇われる",
+      "principal": "9",
+      "secondary": "8",
+      "decision": "Repair to8; the principal question box is8 and subsequent group begins9."
+    },
+    {
+      "field": "vocab-q006 option3",
+      "principal": "ちょうぞう",
+      "secondary": "ちょうそう",
+      "decision": "Retainprincipalちょうぞう; explanation彫像supportsit. Duplicatedちょうそう in source1andwebfamilydoesnotresolveoriginaldistractor."
+    },
+    {
+      "field": "vocab-q011 option4",
+      "principal": "にちき",
+      "secondary": "にちぎ",
+      "decision": "Retain principal; both are wrong readings."
+    },
+    {
+      "field": "vocab-q013 option4",
+      "principal": "ひしゃ",
+      "secondary": "ひし",
+      "decision": "Retain principal; explanation identifies 飛車; secondary truncation."
+    },
+    {
+      "field": "vocab-q015 option4",
+      "principal": "けずる",
+      "secondary": "けする",
+      "decision": "Retain principal; explanation identifies 削る; secondary missing dakuten."
+    },
+    {
+      "field": "vocab-q028 option3",
+      "principal": "肯接",
+      "secondary": "肯切",
+      "decision": "Retain principal; secondary repeats option1."
+    },
+    {
+      "field": "vocab-q029 option4",
+      "principal": "冷しい",
+      "secondary": "寒しい",
+      "decision": "Retain principal; secondary repeats option3."
+    },
+    {
+      "field": "vocab-q032 option2",
+      "principal": "暑気",
+      "secondary": "景気",
+      "decision": "Retain principal; both wrong and viable distractors."
+    },
+    {
+      "field": "vocab-q033 option2",
+      "principal": "労い",
+      "secondary": "苦い",
+      "decision": "Retain principal; both wrong and viable distractors."
+    },
+    {
+      "field": "vocab-q034 option3",
+      "principal": "沓",
+      "secondary": "沓",
+      "decision": "Same; enlarged source image resolves top水 bottom日. OCR/display 杏 is not testimony."
+    },
+    {
+      "field": "vocab-q039 all fields",
+      "principal": "ことなり / 反なり 違なり 異なり 差なり; context underline excludesます",
+      "secondary": "ことなります / 反なります 違なります 異なります 差なります",
+      "decision": "Retain exact principal boundary; scoring unchanged."
+    },
+    {
+      "field": "vocab-q040 options3,4",
+      "principal": "貿営 / 賃営",
+      "secondary": "貿昜 / 賃昜",
+      "decision": "Retain principal; wrong-character alternatives remain uncertain."
+    },
+    {
+      "field": "vocab-q042 option1",
+      "principal": "かぶせて",
+      "secondary": "かぶせる",
+      "decision": "Retain principal; both distractors viable."
+    },
+    {
+      "field": "vocab-q043 stem",
+      "principal": "困っているそうだ",
+      "secondary": "困っているそうだ",
+      "decision": "Retain shared困っているそうだ; historical-present or imperfect recollection remains possible. Past困っていたそうだ is plausible but not witnessed. Publicuncertainty, nofluency-onlyrepair."
+    },
+    {
+      "field": "vocab-q043 option4",
+      "principal": "こいしくて",
+      "secondary": "こいして",
+      "decision": "Retain principal; secondary is malformed inflection outside target distinction."
+    },
+    {
+      "field": "vocab-q059 option4",
+      "principal": "明日また",
+      "secondary": "明日まで",
+      "decision": "Retain principal; future reunion matches explanation; secondary malformed."
+    },
+    {
+      "field": "vocab-q060 option1",
+      "principal": "みんなで分解",
+      "secondary": "みんな分解",
+      "decision": "Retain principal; instrumental group marker present."
+    },
+    {
+      "field": "vocab-q060 option3",
+      "principal": "分解ごとに分解",
+      "secondary": "分野ごとに分解",
+      "decision": "Provisionalrepairununderlined分解ごと→分野ごと supportedbysource1. Underlinedwrongusage分解remainsintact; key2unchanged."
+    },
+    {
+      "field": "vocab-q059 option3",
+      "principal": "水が散らかった",
+      "secondary": "氷が散らかった",
+      "decision": "Retainprincipalwater: onlyoption1hasstandard散らかるuse. Secondaryicecouldallowanadditionalacceptableusage; originalwordunverified."
+    }
+  ],
+  "coverage": "All65questions,17groups,6headings; no worked examples on either witness. All written vocabulary keys/explanations reviewed at63–67. No printed vocabulary ruby.",
+  "reviewed_at": "2026-10-23T03:48:41.691250+00:00"
+}

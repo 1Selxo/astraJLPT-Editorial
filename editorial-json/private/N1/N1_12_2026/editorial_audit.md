@@ -93,3 +93,48 @@ The regular and no-rubi PDFs changed on physical pp8, 12, 16, 24, 27, 29 and 31 
 The other 202 installed readers contain 2,407 section headings. Their native TeX heading commands, authored label settings and installed HTML were examined. A Chromium check included the heading label, its ancestors, children and pseudo-elements to catch a frame supplied by CSS. None of those other readers encloses the section label. A separate check of printed text and surrounding PDF lines found no frame around 問題 or もんだい labels across the 202 other regular PDFs (5,322 pages) or their 202 no-rubi editions (5,318 pages). The same check detected all six frames in the superseded December N1 PDF.
 
 The 2018 official N1 practice workbook’s reading member prints 問題8–13 unboxed on physical pp1, 5, 11, 13, 15 and 19. Individual answer numbers and the information notice have their own rules. This provides a same-level comparison for the distinction. The survey found no other installed section label requiring removal. [Official workbook reading member](../../../../astraJLPT/assets/principals/N1_2018_Workbook_Reading.pdf)
+
+## Supplementary review on 12 December 2026
+
+This section supersedes the earlier decisions where the readings or evidence have changed. Earlier entries preserve the original investigation.
+
+The [question comparison](audit_work/supplementary_comparison_N1_12_2026.json) maps all 66 items to `N1_2026-12-1.pdf` by wording and ordered options. The 43-page copy has a cover, written material on physical pages 2–27 and listening material on 28–43. Physical page 26 supplies the fee schedule as an image. The new typesetting and changed order leave its independence uncertain. Xianyu remains the principal. The current edition retains its question numbers, all 264 option positions and the five scored STAR orders.
+
+### Text and presentation
+
+| Editorial items | Supplemental physical pages | Decision |
+|---|---|---|
+| Q20–25 | 5 | Underline all 24 uses including inflected forms. Adopt 注文するときに provisionally. Retain 20世紀初め in Q23. |
+| Q31 | 7 | The predicate 励ましてくれた and new sentence その温かい言葉 restore the link between the teammates and their encouragement. |
+| 問題6 | 8 | Reinstate the unscored example before Q36. Its order is 1–3–2–4, with the second choice marked. 山田 has no source reading. |
+| Q41–44 | 10–11 | Restore the comma after blank 43 and the note for 途方に暮れる. The library passage keeps its frame. |
+| Q45 | 13 | Restore お金という経済の象徴が、 and underline the final judgment. The examinee recalls tategaki and reports similar recollections from others. Xianyu p. 12 and the supplementary copy show horizontal retypes. The body is set vertically by inference. The label, note definition, stem and answers remain horizontal. |
+| Q46–48 | 12, 14–15 | Preserve 何の, 斜に構えて and 何でもかんでも. Adopt the fuller critical reading criterion, distinction about agreement and fourth definition provisionally. |
+| Q49–50 | 19 | Reinstate the translator introduction, 媒材 analogy, book sentence and all six references. The ending with ひとつの言語 and 認識 remains provisional. |
+| Q51–56 | 16–18 | Keep 摘まれる in the vegetable passage. Distinguish 同一性 from 斉一性 at note 2. Mark the weekly interval, excerpt break and 過不足 as provisional. Match 今いる会社 in the question to the passage. |
+| Q57–59 | 24–25 | Recover the local value clause and the shift from interviews to planning for diverse needs. Preserve the three prior author-supported emendations provisionally. Fix the first two Q59 options, keeping 優先的に provisional. Retain 把握せずに in Q58. |
+| Q60–61 | 22–23 | Retain で in Q60 option 2 despite the repetition of 捨てて. Provisionally restore the advice to wait until the player asks. |
+| Q62–64 | 20–21 | Restore the final paragraph on the relative value of human fallibility. Retain ゴッホ. |
+| Q65–66 | 26–27 | Restore ④ over the fourth period. Hours, all twenty prices and the eligibility rules stand. |
+
+The two editions have 44 inline glossary markers and four matched references in passages and stems at Q45, Q51, Q55 and Q57. The [supplemental snapshot](audit_work/layout_before_supplement_N1_12_2026.json) binds the revised layout fields separately from Q35 and the reading headings. The fixlog preserves its first 91 entries and appends 63 typed edits. The public registers contain 63 principal differences and 21 cases, including eight resolved, eleven provisional and two open cases. The open cases concern 摘まれる and original typography.
+
+The assessment now totals 1078. The 78 concern points count two metadata flags, the absent unscored example, ten major fields, five minor fields and four disputed fields. The assessment describes the selected source even after repairs. Pure changes to presentation carry no additional penalty.
+
+### Blind answer review
+
+A fresh offline reviewer received only the projected questions, headings and passages. The [item decisions](audit_work/blind_key_review_N1_12_2026.json) match all 66 published keys and all five STAR orders. No key was changed.
+
+The detached Digital Era Education grid matches 12 questions in local numerical order and 63 under the supplemental order. That alignment is useful evidence but the grid has no attached question text. The three mismatches and the earlier conflicting claims were adjudicated as follows.
+
+| Editorial item | Keep | Reason |
+|---|---|---|
+| Q23 | 2 | 政府を樹立する is the intended collocation. A company is normally 設立する. The grid gives 3. |
+| Q24 | 3 | Cutting living costs frees money for the car, 費用を捻出する. Extracting oil is a different sense. The grid gives 2. |
+| Q31 | 2 | 涙が出る思いだった expresses an emotional response. The rival ようなものだった expresses near equivalence. Supplementary Q32 and the mapped grid support 2. |
+| Q38 | 1 | Order 4–3–1–2 places その旨 third in 食材がある場合はその旨お伝えいただければ. The grid gives 2 at its Q40. |
+| Q39 | 4 | Order 2–1–4–3 puts 言い聞かせながら before 努力し続けて, outside the quoted self-assurance. |
+
+The reviewer assigned medium confidence to Q13, Q41 and Q64. 貫禄がある fits the description of composure in Q13 (4). The trailing 並んでいて echoes 続いていて in Q41 (3). In Q64 (3), AI changes how readers value human weakness. Option 4 shifts the claim to the personal worth of someone who fails.
+
+Both PDFs now have 34 physical pages. The worked example appears on p. 9, the framed library passage on p. 11, the vertical reading on p. 13 and the fee table on p. 34. The updated overlay selects 40 readings covering 70 kanji. The suffix 等 in アレルギー等 remains unmarked because either とう or など is possible. The reader accepts earlier saved selections for all 13 revised questions. See the [release checks](release_verification_N1_12_2026.json).

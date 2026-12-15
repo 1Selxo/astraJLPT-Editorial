@@ -1,30 +1,49 @@
+## workload and current state of translations
+
+A complete translation requires both a short README in the project root and a `.json` file in this folder. You can help with either one. Indonesian README is reviewed, json is partially reviewed. Traditional Chinese README is partially reviewed. Vietnamese json is partially reviewed. the rest are pending, won't get installed to the website yet for now (im going on vacation until january byebyebyebye).
+
 # Translating astraJLPT
 
-Start with [en.json](en.json). Copy it into this folder as `id.json` for Indonesian, `zh.json` for Chinese, or `vi.json` for Vietnamese. Use `zh-Hans.json` if the translation is specifically for Simplified Chinese. These files are for translation work. The website currently displays English.
+Choose one feature in [en.json](en.json) and edit the corresponding values in your language file. A single correction is welcome. The site still displays English. These dictionaries are for translation and review.
 
-## Voice and accuracy
+| Language | File |
+| --- | --- |
+| Indonesian | [id.json](id.json) |
+| Vietnamese | [vi.json](vi.json) |
+| Simplified Chinese (Mainland China) | [zh-Hans.json](zh-Hans.json) |
+| Traditional Chinese (Taiwan) | [zh-Hant.json](zh-Hant.json) |
 
-- **User-facing text keeps a friendly default tone.** Use the words you would use to help someone practise on their phone. Keep buttons short. When a message asks the reader to confirm an action, say what it will do. Use the same name for a setting in its button, help text and confirmation.
-- **Developer-facing text and technical explanations can keep their AI-written wording.** A clear, accurate explanation can stay as written. If it gets a detail wrong, flag the English key and suggest the smallest correction that makes it accurate. This keeps a fix available to every language.
-- **Developer evidence stays in its original language.** Translate the review interface, including headings, filters, status labels and confidence labels. Preserve the records those controls display, including source quotations, alternatives, editorial rationales, uncertainty assessments, filenames, hashes and raw JSON. Keep the English values of `review.paperNote.N1_2002` and `review.paperNote.N3_2000` when copying the template. They are developer coverage notes. The eight `paperNote.*` messages are reader notices and belong in each translation.
+The [review guide](REVIEW.md) suggests small groups of related messages and explains what the controls do. For the [root README](../../README.md), translate everything through the summary except the [paragraph for developers and auditors](../../README.md#developers-and-auditors).
 
 ## Working with the JSON
 
-1. Edit the string values. Keep every key exactly once, including separate entries that happen to use the same English words. Save as UTF-8 JSON. Keep questions for the maintainer outside the JSON file.
-2. Keep each named placeholder, including its spelling, braces and number of occurrences. Move it to wherever your language needs it. For example, in `Q{first}–{last}` both numbers are supplied by the paper. In `{month} {year}`, the month comes from the July or December entry. The `One` and `Other` entries can have identical translations if your language uses the same form.
-3. In the LLM prompt and its help text, keep the literal token `{unit_name}`. The website replaces it with the paper title. The braces around the ellipsis in `Prompt → { … }` show where the JSON goes. Keep those braces, arrows and the direction of the example. Use `\n` for an intentional line break and `\"` for a double quote inside a string.
-4. Keep `astraJLPT`, JLPT level identifiers, paper IDs, palette names and Japanese exam content intact. Preserve question numbers, counts, scores, paths and keyboard shortcuts. For reader notices that quote Japanese choices, retain the Japanese exactly.
+1. Use the **408 keys in `en.json`** as the translation template. For a new language, copy the keys you can translate into a UTF-8 JSON object. For an existing language, leave other contributors’ entries in place. An omitted key is fine in a partial translation. Avoid blank values, duplicate keys and comments.
+2. Keep each placeholder exactly as written, including its braces and number of occurrences. Move it to suit your language. In `Q{first}–{last}`, both numbers come from the paper. Separate `One` and `Other` keys can have identical translations.
+3. In export prompts and help, keep `{unit_name}` for the paper title. In `Prompt → { … }` and `{ … } → Prompt`, keep the arrow and the order of the two parts. Use `\n` for a line break and `\"` for a quotation mark inside a string.
+4. Preserve astraJLPT, level identifiers, palette names, shortcuts, numbers, paths and Japanese exam text. In `paperNote.N4_2006`, both choices read `来年`. Keep those exact characters in every language.
+5. Keep buttons short. Use the same name in a button, its help and its confirmation. Say what the action changes and which data it affects. Read screen-reader announcements aloud with real values.
 
-## Where a string appears
+## What to translate
 
-| Keys | Where to look |
-|---|---|
-| `catalog.*`, `coverage.*`, `paper.*` | Level cards, paper titles, dates and missing-question lists. Historical 1級–4級 use their original labels. |
-| `browser.*`, `settings.*`, `theme.*` | Saving, appearance and controls in Settings. Some short strings are labels for assistive technology. |
-| `grade.*`, `practice.*`, `export.*` | Answer behaviour, timers, the **Grade now** report and LLM export. `export.firstTryNotRecorded` is a sentence inside the copied export. Machine-readable export field names keep their original spelling. |
-| `reader.*` | Paper controls, tab titles, announcements and accessibility descriptions. Read announcements aloud once. For `reader.zoomValue*`, `{percent}` is the number alone and `{layout}` is the translated “screen layout” or the paper size A4. |
-| `redirect.*` | Old paper and review links. The final sentence contains a clickable link to the current unit. |
-| `review.*` | Developer review pages. The shared interface is translatable. The two evidence notes listed above stay in English. |
+| Keys | Where they appear |
+| --- | --- |
+| `catalog.*`, `coverage.*`, `paper.*` | Level selection, paper titles, document links, rubi hints and missing-question lists. |
+| `paperNote.*` | Eight learner notices. Preserve the distinction between missing scored questions and missing examples. |
+| `browser.*`, `settings.*`, `theme.*` | Saving, controls and appearance. The developer switch also reveals older papers. |
+| `grade.*`, `practice.*`, `export.*` | Answering, timers, grading and LLM export. Translate the prompt and the first-try notice. Keep machine-readable export field names unchanged. |
+| `reader.*`, `redirect.*` | Navigation, accessibility, status announcements and moved links. This includes the links that take learners to English review pages. |
+
+The level-card artwork keeps the Japanese name `hanafuda` in every language. Translate the action on the card, such as `Choose {level}`.
+
+The labels `rubi` and `%rubi` stay fixed. Translate the three explanations (`catalog.rubiHint`, `catalog.restoredHint`, `catalog.kanjiHint`). In `catalog.restored`, `reader.noRubi` and `reader.tabTitleNoRubi`, translate the surrounding words and keep `rubi` literal. Use the natural term for furigana in instructions.
+
+## For maintainers
+
+Each English message has one home. [en.json](en.json) defines which keys a translation may contain. [internal/english-only.json](internal/english-only.json) holds the other 48 entries, including the fixed labels, review interface, review counter and developer explanation. The [review builder](../../pdf-render/web-tools/review_ui.py) reads its two coverage notes from that file. Leave source quotations, editorial evidence and raw records in their original languages.
+
+English is the fallback for missing translations when language selection is implemented. Keep internal keys out of every translation. Files under `astraJLPT/` are included in the website deployment, so keep private working copies elsewhere.
+
+Run the [locale checks](../../pdf-render/tests/test_locale.py) from the repository root with `python -B pdf-render/tests/test_locale.py`. They check the dictionary split, duplicate keys, empty values, placeholders, protected text and review coverage notes.
 
 ## Per-paper accessibility work
 
@@ -38,9 +57,3 @@ The shared templates cover recurring labels such as “Table,” “Decision dia
 | `N4_` | 1990, 1991, 2007, 2008 | Picture choices with mixed Japanese and English labels, train routes and the bakery illustration. |
 
 Preserve the distinctions a sighted reader can see and leave the answer for the learner to work out. Some existing labels are asset identifiers such as `family-1`, or structured data such as `outer` and `inner` around Japanese words. Flag those for a useful description checked against the figure. Record the paper ID and the question, passage or option alongside the proposed wording so it can be matched to the right image. Several papers repeat an image, so check its use in each question.
-
-## Before handing off a translation
-
-Check that the file parses as JSON, has the same keys as `en.json`, and preserves the placeholders in each corresponding value. Check short labels at phone width and read destructive confirmations in context. Flag an ambiguous source string by its key.
-
-For maintainers, the English file in this folder and `gitignored_docs/locale_dev/en.json` are byte-identical copies. Update them together. `en_old.json` is the frozen baseline, and the older review workbook predates the finalized key set.

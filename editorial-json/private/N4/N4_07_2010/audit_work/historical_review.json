@@ -1,0 +1,80 @@
+[
+  {
+    "sequence": 2,
+    "format": "legacy_plaintext",
+    "scope": "listening_excluded",
+    "disposition": "Preservebyte-for-byte;outsidescope."
+  },
+  {
+    "sequence": 8,
+    "format": "legacy_plaintext",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8381,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8382,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8383,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8384,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8385,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8386,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8387,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8388,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8389,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8390,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  },
+  {
+    "sequence": 8391,
+    "format": "structured",
+    "scope": "written_reviewed",
+    "disposition": "SpatialHTMLadaptationissuperseded;grammarrepairkeptwithcorrectedsourceattribution;otherretainedwrittenrepairscheckedagainstprincipal/alternateandcurrentstabletargets."
+  }
+]

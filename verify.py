@@ -30,6 +30,8 @@ def check_size_records(files, website_bytes):
     saved = size['baseline_payload_bytes'] - total
     expected = {
         'files': len(files) + len(records), 'groups': dict(groups), 'payload_bytes': total,
+        'largest_files': [{'path': name, 'bytes': row['bytes']} for name, row in
+                          sorted(files.items(), key=lambda item: -item[1]['bytes'])[:12]],
         'website_bytes': website_bytes, 'payload_bytes_saved': saved,
         'folder_bytes_saved_excluding_git': saved + size['preexisting_ignored_output_bytes_archived'],
         'maintenance_payload_bytes_saved': size['maintenance_baseline_payload_bytes'] - total,
@@ -39,7 +41,59 @@ def check_size_records(files, website_bytes):
         failures.append('Website byte count differs from the package inventory')
     if final.get('website_bytes') != website_bytes:
         failures.append('Stale package-validation.json final_package_verification.website_bytes')
+    if final.get('packaged_files') != len(files):
+        failures.append('Stale package-validation.json final_package_verification.packaged_files')
     return failures
+
+
+def check_workbook_downloads(files):
+    """Check the GitHub destinations that the local HTML link walk cannot follow."""
+    from release_contract import registered_workbooks
+    from source_links import MIRROR_WORKBOOKS
+    if not MIRROR_WORKBOOKS:
+        return []
+    folder = ROOT/'additional-assets/OfficialDownloads'
+    failures, expected = [], set()
+    for book in registered_workbooks().values():
+        level = book['level']
+        directory = folder/str(book['publication_year'])/level
+        expected.update(directory/(level+suffix+'.pdf') for suffix in ('V', 'G', 'R', 'sheet', 'answer'))
+        for source in book['publication_sources']:
+            target = directory/Path(source['path']).name
+            name = target.relative_to(ROOT).as_posix()
+            if files.get(name, {}).get('sha256') != source['sha256']:
+                failures.append('Mirror differs from the publication registry: '+name)
+    inventory = {ROOT/name for name in files if name.startswith('additional-assets/OfficialDownloads/')
+                 and name.lower().endswith('.pdf')}
+    if len(expected) != 50 or inventory != expected or set(folder.rglob('*.pdf')) != expected:
+        failures.append('Expected five original written workbook PDFs per edition and level')
+    return failures
+
+def check_reader_metadata(installed):
+    """Catch stale reader bindings even when the file inventory has been refreshed."""
+    from collection import ENTRIES, RETAINED
+    from practice_pages import timer_metadata
+    from public_paths import html_path, site_pdf
+    from question_data import PAGE_DATA
+    failures = []
+    for unit in RETAINED:
+        try:
+            match = PAGE_DATA.search((SITE/html_path(unit)).read_text('utf-8'))
+            if not match:
+                raise ValueError('missing page data')
+            paper = json.loads(match[2])['paper']
+            if paper['unit'] != unit or paper['timer'] != timer_metadata(paper):
+                failures.append('Incorrect reader identity or timer: '+unit)
+            for mode, field in [('regular', 'release_sha256'), ('norubi', 'norubi_pdf_sha256')]:
+                name = 'astraJLPT/'+site_pdf(unit, mode)
+                if paper[field] != installed[name]['sha256']:
+                    failures.append('Stale reader PDF hash: '+name)
+            if ENTRIES[unit]['release_sha256'] != paper['release_sha256']:
+                failures.append('Stale collection PDF hash: '+unit)
+        except (OSError, KeyError, ValueError, TypeError) as error:
+            failures.append(f'Invalid reader metadata for {unit}: {error}')
+    return failures
+
 
 class Links(HTMLParser):
     def __init__(self):super().__init__(convert_charrefs=True);self.targets=[]
@@ -55,12 +109,14 @@ def main():
     except (OSError, KeyError, ValueError, TypeError) as error:
         ranking_failures = [f'Invalid practice rankings: {error}']
     failures = ranking_failures + export_failures
+    failures.extend(check_workbook_downloads(manifest['files']))
     if (SITE/'papers-norubi').exists():failures.append('Retired papers-norubi HTML directory is present')
     for name,record in manifest['files'].items():
         target=ROOT/name
         if not target.is_file() or target.stat().st_size!=record['bytes'] or digest(target)!=record['sha256']:
             failures.append('Changed/missing package file: '+name)
     installed=json.loads((ROOT/'pdf-render/contracts/installed-pdfs.json').read_text('utf-8'))
+    failures.extend(check_reader_metadata(installed))
     from public_paths import site_pdf
     from release_contract import contract
     expected={'astraJLPT/'+site_pdf(unit,mode) for unit in contract()['owners']

@@ -1,0 +1,184 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年7月\\2010年7月日语一级听力原文及答案.doc",
+    "sha256": "6ced97ffe25e6350e96d3a9041253398adb006fcfe7165b0eb6a892f4fcc6e4b",
+    "initial_tier": "unranked",
+    "review": "Listening DOC excluded."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年7月\\2010年7月日语能力考试1级真题及答案.doc",
+    "sha256": "01ccc0c061f1627eb1516cb9cd68e1a683fc26598809fc5c4ca32fac4f5f6d1d",
+    "initial_tier": "unranked",
+    "review": "Native Word question/key DOC: full written derived render2–22, written answer28 and29 upper inspected. Q58 is absent from question body; key11 malformed42. Twelve actual native ruby occurrences (24 field components) individually mapped. EQ rendering semicolons are artifacts, not source content. Listening and blank separators excluded; derived pagination is not intrinsic."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2010年\\2010年7月\\2010年7月解析.pdf",
+    "sha256": "ccc272c16fdac64d28507f6531fdd0c59eefaae04a49af2b1d36825a5688a0ff",
+    "initial_tier": "unranked",
+    "review": "Raster commentary24pages: page1 fully inspected; existing OCR map characterizes written1–18 versus listening19–24. No claim of full commentary visual review; focused complete commentary21 supplies material comparisons."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\2016.12\\N1能力考试计算方法.xlsx",
+    "sha256": "509844a08048d2cb05c14dd4645d8a885a027af4caa2cc5f4f4b0fcf640e092b",
+    "initial_tier": "unranked",
+    "review": "Scoring spreadsheet excluded from literal written question reconstruction; three aliases preserved."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\JLPT N1-N5, Past papers\\N1\\N1答题卡.pdf",
+    "sha256": "99d0ff9ea60c01b3c211c680c0c527a1604e0c91a52ece360e2873186b8dcef9",
+    "initial_tier": "unranked",
+    "review": "Blank answer card excluded; three aliases preserved."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\munjaJLPT\\N1\\2010-07_N1\\2010-07_N1.json",
+    "sha256": "5a44bb7d5754228e1a49e43380aec0f0dc049e5a599c9deb80549f939d52aa7c",
+    "initial_tier": "unranked",
+    "review": "Full71-question/284-choice structured Munja text and keys compared. Consequential variants checked in direct question/commentary/notice evidence. A secondary transcription, not independently authenticated."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\2010.7~2016.7 N1 bản nhẹ.pdf",
+    "sha256": "3824415b8dc535065eca4971116c9f23357edb61327023eeaa4a7aa1163f4f48",
+    "initial_tier": 3,
+    "review": "368-page school compilation: title1 and current July2010page14 fully inspected. OCR boundary mapping limits current cover5/written6–24 excludingseparator16,listening25–28; December starts29. No unrelated question body or full-bundle visual-review claim. Word-like source family."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\N1 7-2010\\Đáp án+Script N1 7-2010.pdf",
+    "sha256": "1293b4d3b9243120f888b91b1c53d4a3ec158bbdbb8d3512b2ae9e8f576a2575",
+    "initial_tier": "unranked",
+    "review": "13-page Yuuki answers/script: full written key1 inspected. Q48=4 contradicts the letter and principal/Word/commentary21key3. Commentary2–7 not claimed fully read; listening8–13 excluded."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\N1 7-2010\\Đề N1 7-2010.pdf",
+    "sha256": "2237ced276995fc6fd7f3e91df859b9cbe3bcecbb48877cd8da19adb9c50c68b",
+    "initial_tier": 1,
+    "review": "15-page overlaid question edition: cover1 and complete written2–12 fully visually read. Listening13–14 and advertising15 excluded. Preserves all71questions and locally relevant example,with wrong solved labels. Material vocabulary,STAR,orthographic and heading variants compared."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\Yuuki Bui\\Đề thi N1 các năm Yuuki Bùi\\Tổng hợp Script Nghe N1 từ T7-2010 đến T7-2017 N1原文10年7月～17年7月.pdf",
+    "sha256": "3fc6bbc47d770923ec2f805d022b59920e1677256fa83c24e9080092380ce57b",
+    "initial_tier": "unranked",
+    "review": "Listening bundle excluded."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\listening\\N1_07_2010_listening_DEAD.html",
+    "sha256": "b86118c1f822e83785c46d1fc72da5090fe6b2e9407657a6316f2a933a443396",
+    "initial_tier": "unranked",
+    "review": "Archived listening HTML excluded."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\reading\\N1_07_2010_reading.html",
+    "sha256": "5f5ee7f627fae00f18612701c3aec5721458de16c2b8a7a3dc390460f88a9c1b",
+    "initial_tier": "unranked",
+    "review": "Immutable archived reading HTML identifies imported lineage; existing candidate/history evidence used. Not an independent original or selected principal, no full fresh rendered HTML review claimed."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N1\\vocab\\N1_07_2010_vocab.html",
+    "sha256": "d401af87cdef9135bad0920e2c4c8f3ad16723390d58622c8ed5261760a2791d",
+    "initial_tier": "unranked",
+    "review": "Immutable archived vocabulary HTML identifies imported lineage; existing candidate/history evidence used. Not an independent original or selected principal, no working site used."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.07\\2010年07月N1真题.pdf",
+    "sha256": "83b189db42379bdda0b2cc0671f4d3c43be5925b6823faca7ba547a19d98083f",
+    "initial_tier": 2,
+    "review": "Selected compact16-page file: all written2–13 and upper written key16 fully visually read; cover1 inspected. Listening14–15/lower key16 excluded.71questions but no STAR example and selective ruby lost. Cover claims31pages. Exact enlarged target,punctuation,Q57 and spelling crops supersede mistaken prior comparisons."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N1 听力译文.pdf",
+    "sha256": "b1925f23c59f56b197871d018fc408fee050f80ac53fb6eb217192caeac089e4",
+    "initial_tier": "unranked",
+    "review": "Listening translation excluded; alias preserved."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N1 阅读译文.pdf",
+    "sha256": "c5f80e755872b8d33fec98722078faec717ec464bef9dc1f162ba2379ac3c7d9",
+    "initial_tier": "unranked",
+    "review": "Reading translation10rasterpages characterized by indexed metadata/OCR only; no visual review claimed. It cannot supply missing exact Japanese wording."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N1答案解析.pdf",
+    "sha256": "1f61ba2034991a28d6d750e94bd009eb4c48590577e697810f66ca00b467e590",
+    "initial_tier": "unranked",
+    "review": "Native12-page written analysis: relevant parts1–3,5–8 and Q48–71 commentary inspected; not claimed fully read. Related expanded-commentary family is secondary."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT历年真题\\N1真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年7月N1听力原文.pdf",
+    "sha256": "8280bde93316852a1cf0f1a5307f6fec61247a49b3fa13f7a39a5a75bdadc3ec",
+    "initial_tier": "unranked",
+    "review": "Listening PDF excluded."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【1】2010年07月N1 真题.pdf",
+    "sha256": "5ca8c8c43706a187523ec9f83525a5d8f3f3c024b6c736b029024b3fb34e72d4",
+    "initial_tier": 2,
+    "review": "Compact overlay sibling16pages characterized through OCR/page mapping,matching compact layout. Render creation alone does not count as visual review; no independent witness weight."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【1】2010年07月N1答案解析+听力原文.pdf",
+    "sha256": "79e86a47c2986408bd0068c1e8a04c55c01d8917fb0547b9d181ea9e67577b5f",
+    "initial_tier": "unranked",
+    "review": "15-page answer/script: fullpage1 inspected and existing OCR mapped written1–8,listening9–15. Q19commentary locator recorded for navigation,not quoted as new full-page visual testimony."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【2】2010年07月N1 真题.pdf",
+    "sha256": "ad194e03a1f69369860800e73022f2614b8f61daa4ffba848b59ce6e95a77421",
+    "initial_tier": 2,
+    "review": "Expanded18-page question edition: physical4 and14 fully inspected for grammar ruby and right-page instruction; other render creation not counted as visual review. Written2–15,key18; listening16–17 excluded. Same retyped text family, no independent provenance."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【2】2010年07月N1答案解析+听力原文.pdf",
+    "sha256": "58b52210686ffe8b399a49e82f3260730a3ba92bc4f15b5fd4aab6e19a9a6a4e",
+    "initial_tier": "unranked",
+    "review": "12-page answer/script: all written commentary1–6 fully visually read; listening7–12 excluded. All71correct keys agree with current; explicitly witnesses不満 and longer Q39continuation. Shared teaching lineage remains fallible."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【3】2010年07月N1 真题.pdf",
+    "sha256": "c850523a1bd99f25fecc71ecf132dacfb11305c54a506ef44b9912d6c008eebb",
+    "initial_tier": 2,
+    "review": "Expanded25-page native question edition: cover1,physical2 and19 fully inspected; key25 upper crop through65 inspected. Written2–20,listening21–24. No claim that prepared renders or native search alone equal full visual review. Cover explicitly says not final perfected version."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N1真题\\2010年-2020年\\2010年7月\\【3】2010年07月N1答案解析+听力原文+译文.pdf",
+    "sha256": "ec9c800f85536a6b0701bbaa65713c6648ea6867d9dc57d531de78a77ead8d44",
+    "initial_tier": "unranked",
+    "review": "35-page expanded analysis/translation: native scope/part navigation and focused text consulted,not full visual review. Related source16 commentary, not an independent vote; listening excluded."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N1历年真题\\2010年\\2010年7月\\n1-2010.7真题+答案+听力原文.pdf",
+    "sha256": "b4e77fe94b709fb39ef7d2e8b9184a9b9ac79b4d616d926b5c3e3ba9916828b6",
+    "initial_tier": 3,
+    "review": "26-page unoverlaid packet: existing OCR map characterizes written1–11,listen12–13,key14,analysis15–20,listen21–26. Same sequence as source8 offset-1; prepared page renders not claimed inspected."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\munjaJLPT\\N1\\2010-07_N1\\images\\2010-07_N1_s13-q01-img01.jpg",
+    "sha256": "b10958681f520e52eb0c83db24e1f0f04138df8ef42da38ffc61f1be86ae49fb",
+    "initial_tier": "unranked",
+    "review": "Entire separate Munja contest notice JPEG visually read. Host清森,title,dates,awards and contact/eligibility data checked. It does not name the hot spring or park in wrong options, so cannot settle those arbitrary names."
+  }
+]

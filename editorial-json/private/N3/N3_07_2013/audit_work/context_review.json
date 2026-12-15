@@ -1,0 +1,72 @@
+[
+  {
+    "id": "reading-b010",
+    "source_coverage": "Compact4p5;principal17p5 andexpanded8p5 absence",
+    "review": "Recover complete worked example with options1テレビ2見ている3を4人,two instructions,solution table and filled②. Correct swapped solution labels to1-3-2-4 provisionally; no scored numbering changes.",
+    "public_cases": [
+      "N3_07_2013-reading-b010-item"
+    ]
+  },
+  {
+    "id": "reading-b001",
+    "source_coverage": "Principal17p6;compact4pp5–6;expanded8p6;aligned structured cloze",
+    "review": "Intro,title,space-separated author,four principal paragraphs and blanks19–23 reviewed. Repairしばらく andに納; preserve2years,3–4visits weekly,Japanese flavors and intended benefit to family. Current comma before22 has a public rival.",
+    "public_cases": [
+      "N3_07_2013-reading-b001-content"
+    ]
+  },
+  {
+    "id": "reading-b002",
+    "source_coverage": "Principal17pp6–7;compact4p6;expanded8p6;structured email",
+    "review": "Recover email frame,introduction outside,salutation,three body paragraphs,closing andsender石田. Bothこの案 references retained. Structured identity combines2013July/2020December,label4 and omits intro: it is not an independent2013 pagination witness.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b003",
+    "source_coverage": "Principal17p7;compact4p6;expanded8p7",
+    "review": "Complete cake passage and title/label. Prior negativeなくて and comma/そうだ repairs remain supported; no layout or quantity lost.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b004",
+    "source_coverage": "Principal17p7;compact4p6;expanded8p7;commentary11p7",
+    "review": "Native frame,two-column seven-row memo,dateAugust4Sunday2pm,flower deadline1day and10am collection,11am handouts,1pm camera,1day computer confirmation,transport and6pm10person meal all reviewed. Preserve町村さん; remove four unsupported row stops; disclose principal1時/点/公園/三 defects.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b005",
+    "source_coverage": "Principal17p8;compact4p7;expanded8p7",
+    "review": "River passage and conclusion complete. Principalとても and一本 support current wording against compactどでも/missing一; shared river contrasted with different municipal walkway colors.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b006",
+    "source_coverage": "Principal17p8;compact4p7;expanded8p8",
+    "review": "Marriage passage,five meaningful paragraphs,two references,quoted upbringing instructions and20years preserved. Include circled markers in underlines provisionally; compact rival disclosed. Equivalent paragraph regrouping adds no departure.",
+    "public_cases": [
+      "N3_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "id": "reading-b007",
+    "source_coverage": "Principal17p9;compact4p8;expanded8p8",
+    "review": "Five paragraphs on morning reading. All teachers/students10minutes,before classes,book choice/no writing,no consultation and observed concentration gains remain. No automatic removal of paragraph boundaries from whitespace leads.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b008",
+    "source_coverage": "Principal17pp9–10;compact4p8;expanded8p9",
+    "review": "Five odor paragraphs,two reference underlines,3割 sales increase,artificial flowers and strawberry experiment complete. Include markers provisionally; inherited囲まれて corrects principal固まれて with compact/expanded support.",
+    "public_cases": [
+      "N3_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "id": "reading-b009",
+    "source_coverage": "Principal17p11;compact4p9;expanded8p10;full image29;commentary11p9/21p13top",
+    "review": "Entire notice recovered as native frame,boxed applicant labels,two-row office-hours table and right-aligned issuer/contact. Preserve annual9000/student5000,access6–24,new15th/renew10th deadlines,weekday9–17,daily7–21,all six cautions,phone021-543-9875/fax9876. Public rivalweekday21 and applicantほう; inheritedcarry持 andcity丸岩 repairs disclosed.",
+    "public_cases": [
+      "N3_07_2013-reading-b009-content-html"
+    ]
+  }
+]

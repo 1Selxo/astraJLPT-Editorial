@@ -1,0 +1,1062 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "printed_number": 1,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "利益=りえき",
+    "official2012_parallel_question": 1,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "printed_number": 2,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "逃れる=のがれる",
+    "official2012_parallel_question": 2,
+    "edit_ids": [
+      "N1_07_2011-AUD-005"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q003",
+    "printed_number": 3,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "考慮=こうりょ",
+    "official2012_parallel_question": 3,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "printed_number": 4,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "遮る=さえぎる",
+    "official2012_parallel_question": 4,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "printed_number": 5,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "根拠=こんきょ",
+    "official2012_parallel_question": 5,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "printed_number": 6,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "肝心=かんじん",
+    "official2012_parallel_question": 6,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "printed_number": 7,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Dust covering a doll: まみれ",
+    "official2012_parallel_question": 7,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "printed_number": 8,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Conversation liveliness: 弾む",
+    "official2012_parallel_question": 8,
+    "edit_ids": [
+      "N1_07_2011-AUD-006"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q009",
+    "printed_number": 9,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Regional actual conditions: 実情",
+    "official2012_parallel_question": 9,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "printed_number": 10,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Exceptional talent: 逸材",
+    "official2012_parallel_question": 10,
+    "edit_ids": [
+      "N1_07_2011-AUD-007",
+      "N1_07_2011-AUD-008",
+      "N1_07_2011-AUD-009",
+      "N1_07_2011-AUD-010"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-003",
+      "N1_07_2011-PD-004",
+      "N1_07_2011-PD-005",
+      "N1_07_2011-PD-006"
+    ]
+  },
+  {
+    "item_id": "vocab-q011",
+    "printed_number": 11,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Documents can have 不備",
+    "official2012_parallel_question": 11,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "printed_number": 12,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Paintings undergo 修復",
+    "official2012_parallel_question": 12,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "printed_number": 13,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Expertise is a 強み",
+    "official2012_parallel_question": 13,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "printed_number": 14,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "画期的 means unprecedented novelty",
+    "official2012_parallel_question": 14,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "printed_number": 15,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "もくろむ means plan",
+    "official2012_parallel_question": 15,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "printed_number": 16,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "手がかり means hint",
+    "official2012_parallel_question": 16,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "printed_number": 17,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "にわかには means immediately",
+    "official2012_parallel_question": 17,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "printed_number": 18,
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "重宝する means useful",
+    "official2012_parallel_question": 18,
+    "edit_ids": [
+      "N1_07_2011-AUD-011"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-007"
+    ]
+  },
+  {
+    "item_id": "vocab-q019",
+    "printed_number": 19,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "シビア means strict",
+    "official2012_parallel_question": 19,
+    "edit_ids": [
+      "N1_07_2011-AUD-012"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-008"
+    ]
+  },
+  {
+    "item_id": "vocab-q020",
+    "printed_number": 20,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Collaboration between school and local community is valid 連携; retain other incorrect uses",
+    "official2012_parallel_question": 20,
+    "edit_ids": [],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-029"
+    ]
+  },
+  {
+    "item_id": "vocab-q021",
+    "printed_number": 21,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "不服を唱える is valid; retain the other intentional misuses",
+    "official2012_parallel_question": 21,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "printed_number": 22,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "A dream かなう; preserve erroneous usages in other choices",
+    "official2012_parallel_question": 22,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "printed_number": 23,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "目覚ましい成長 is valid; noisy, red and refreshed distractors remain wrong",
+    "official2012_parallel_question": 23,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "printed_number": 24,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "靴ひもがほどけない is valid; loose screws/buttons/melting ice are deliberate misuse; target in3 ends atて",
+    "official2012_parallel_question": 24,
+    "edit_ids": [
+      "N1_07_2011-AUD-001"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "printed_number": 25,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Overseas posting is 赴任; short visits, training and taking a position are distractors",
+    "official2012_parallel_question": 25,
+    "edit_ids": [
+      "N1_07_2011-AUD-013",
+      "N1_07_2011-AUD-014"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-009",
+      "N1_07_2011-PD-010"
+    ]
+  },
+  {
+    "item_id": "vocab-q026",
+    "printed_number": 26,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Free lecture attendance: とあって",
+    "official2012_parallel_question": 26,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "printed_number": 27,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Repeated hearing: につけ",
+    "official2012_parallel_question": 27,
+    "edit_ids": [
+      "N1_07_2011-AUD-015"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-011"
+    ]
+  },
+  {
+    "item_id": "vocab-q028",
+    "printed_number": 28,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Items enumerated for uses: と",
+    "official2012_parallel_question": 28,
+    "edit_ids": [
+      "N1_07_2011-AUD-016"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-012"
+    ]
+  },
+  {
+    "item_id": "vocab-q029",
+    "printed_number": 29,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Coerced questions followed by bad outcome: させられたあげく",
+    "official2012_parallel_question": 29,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "printed_number": 30,
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Unexpected opposite motion: ではないか",
+    "official2012_parallel_question": 30,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "printed_number": 31,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Humble serving plus responsibility: お出しする以上",
+    "official2012_parallel_question": 31,
+    "edit_ids": [
+      "N1_07_2011-AUD-002"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "printed_number": 32,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Only part of the world, realizing: でしかないことに",
+    "official2012_parallel_question": 32,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "printed_number": 33,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "It was so easy that former effort seemed absurd: 思えるくらい",
+    "official2012_parallel_question": 33,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "printed_number": 34,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Polite delay request: 待っていただくわけにはいきませんか",
+    "official2012_parallel_question": 34,
+    "edit_ids": [
+      "N1_07_2011-AUD-017"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-013"
+    ]
+  },
+  {
+    "item_id": "vocab-q035",
+    "printed_number": 35,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Qualified denial of original intention: つもりだったかっていうと",
+    "official2012_parallel_question": 35,
+    "edit_ids": [
+      "N1_07_2011-AUD-018"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-014"
+    ]
+  },
+  {
+    "item_id": "vocab-q036",
+    "printed_number": 36,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Sequence2-4-1-3; prevent getting lost",
+    "official2012_parallel_question": 36,
+    "edit_ids": [
+      "N1_07_2011-AUD-022"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "printed_number": 37,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Sequence4-2-1-3; sacrificing family for hobby is problematic",
+    "official2012_parallel_question": 37,
+    "edit_ids": [
+      "N1_07_2011-AUD-023"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q038",
+    "printed_number": 38,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Sequence3-2-4-1; own responsibility even without personal fault",
+    "official2012_parallel_question": 38,
+    "edit_ids": [
+      "N1_07_2011-AUD-024"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q039",
+    "printed_number": 39,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Sequence3-4-2-1; now prestigious but originally small",
+    "official2012_parallel_question": 39,
+    "edit_ids": [
+      "N1_07_2011-AUD-025"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-018"
+    ]
+  },
+  {
+    "item_id": "vocab-q040",
+    "printed_number": 40,
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Sequence4-1-3-2; apparent struggle followed by reversal",
+    "official2012_parallel_question": 40,
+    "edit_ids": [
+      "N1_07_2011-AUD-026"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-019"
+    ]
+  },
+  {
+    "item_id": "vocab-q041",
+    "printed_number": 41,
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Advertisements appearing are acceptable: 入るのはいい",
+    "official2012_parallel_question": 41,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q042",
+    "printed_number": 42,
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Stop the manipulative interruption: やめてほしいのだ",
+    "official2012_parallel_question": 42,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q043",
+    "printed_number": 43,
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Concede guaranteed attention: たしかに / ことは間違いない",
+    "official2012_parallel_question": 43,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "printed_number": 44,
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Forced viewing: 見させてしまう",
+    "official2012_parallel_question": 44,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q045",
+    "printed_number": 45,
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Writer and other viewers: ぼく / みんな",
+    "official2012_parallel_question": 45,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "printed_number": 46,
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Noticing everyday tableware increases interest in pottery",
+    "official2012_parallel_question": 46,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "printed_number": 47,
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Weak people use apologies to protect themselves",
+    "official2012_parallel_question": 47,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "printed_number": 48,
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "September covers all tyres, including previously unchanged ordinary-vehicle tyres",
+    "official2012_parallel_question": null,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "printed_number": 49,
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Broader society challenges children and builds resilience",
+    "official2012_parallel_question": 48,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "printed_number": 50,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Five-sided beauty was a scientific viewpoint",
+    "official2012_parallel_question": 49,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "printed_number": 51,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Idealization treats all flowers as regular pentagons",
+    "official2012_parallel_question": 50,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "printed_number": 52,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Abstraction and idealization can explain the shape-determining mechanism",
+    "official2012_parallel_question": 51,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "printed_number": 53,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Asset value matters on resale",
+    "official2012_parallel_question": 52,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q009",
+    "printed_number": 54,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Old-age dwelling should fit own life and range of activity",
+    "official2012_parallel_question": 53,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q010",
+    "printed_number": 55,
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Choose by personal lifestyle instead of general asset-value norm",
+    "official2012_parallel_question": 54,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "printed_number": 56,
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Time/environment constrain recognition; not merely modern people",
+    "official2012_parallel_question": 55,
+    "edit_ids": [
+      "N1_07_2011-AUD-019"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-015"
+    ]
+  },
+  {
+    "item_id": "reading-q012",
+    "printed_number": 57,
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Recognition cannot keep up with changing information",
+    "official2012_parallel_question": 56,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "printed_number": 58,
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Increase flexibility and know own limits",
+    "official2012_parallel_question": 57,
+    "edit_ids": [
+      "N1_07_2011-AUD-020"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-016"
+    ]
+  },
+  {
+    "item_id": "reading-q014",
+    "printed_number": 59,
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Words tempt the thinker to assume global knowledge",
+    "official2012_parallel_question": 58,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q015",
+    "printed_number": 60,
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Understand and perform what one can do",
+    "official2012_parallel_question": 59,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "printed_number": 61,
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Cultivation of inner temperament produces spiritual crops",
+    "official2012_parallel_question": 60,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "printed_number": 62,
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "教養 is thoughts developed in individual temperament:2, not stock knowledge4",
+    "official2012_parallel_question": 61,
+    "edit_ids": [
+      "N1_07_2011-AUD-021"
+    ],
+    "principal_difference_ids": [
+      "N1_07_2011-PD-017"
+    ]
+  },
+  {
+    "item_id": "reading-q018",
+    "printed_number": 63,
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "A warns of serious effect; B proposes further inquiry",
+    "official2012_parallel_question": 62,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "printed_number": 64,
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "A describes developmental harm; B social causes of viewing",
+    "official2012_parallel_question": 63,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q020",
+    "printed_number": 65,
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "作法 embodies thought without concrete artwork form",
+    "official2012_parallel_question": 64,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "printed_number": 66,
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Villagers have thoughts on nature, agriculture and village life",
+    "official2012_parallel_question": 65,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "printed_number": 67,
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 4,
+    "decision": "Food contains other lives deserving gratitude",
+    "official2012_parallel_question": 66,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q023",
+    "printed_number": 68,
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 1,
+    "decision": "Thought may have no written or artistic form",
+    "official2012_parallel_question": 67,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "printed_number": 69,
+    "principal_pages": [
+      12
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 2,
+    "decision": "Within weekday15–21, soba900 beats convenience800; Chinese ends14 and pub requires23",
+    "official2012_parallel_question": null,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q025",
+    "printed_number": 70,
+    "principal_pages": [
+      12
+    ],
+    "all_four_options_reviewed": true,
+    "stem_and_formatting_reviewed": true,
+    "key": 3,
+    "decision": "Only jobs7,8,9 allow one/two days; job10 requires long term",
+    "official2012_parallel_question": null,
+    "edit_ids": [],
+    "principal_difference_ids": []
+  }
+]

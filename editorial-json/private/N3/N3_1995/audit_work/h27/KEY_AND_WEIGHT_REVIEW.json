@@ -1,0 +1,756 @@
+{
+  "at": "2026-10-27T15:31:08.266041+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 1,
+      "reason": "Standard reading of 海 is うみ.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 4,
+      "reason": "Standard reading of 強い is つよい.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 3,
+      "reason": "Standard reading of 風 is かぜ.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 1,
+      "reason": "Standard reading of 米 is こめ.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 2,
+      "reason": "Standard reading of 野菜 is やさい.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 3,
+      "reason": "Standard reading of 部屋 is へや.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 4,
+      "reason": "Standard reading of 便利な is べんりな.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 2,
+      "reason": "Standard reading of 地図 is ちず.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 4,
+      "reason": "Standard reading of 今年 is ことし.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "reason": "Standard reading of 秋 is あき.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 2,
+      "reason": "Standard reading of 研究 is けんきゅう.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 1,
+      "reason": "Standard reading of 銀行 is ぎんこう.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 3,
+      "reason": "Standard reading of 以上 is いじょう.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 4,
+      "reason": "Standard reading of 借りて is かりて.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 3,
+      "reason": "Standard reading of 早く is はやく.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "Standard reading of 開けて is あけて.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 4,
+      "reason": "Standard reading of 鳥 is とり.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 4,
+      "reason": "Standard reading of 大使 is たいし.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 3,
+      "reason": "Standard reading of 自転車 is じてんしゃ.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 2,
+      "reason": "Standard reading of 何度も is なんども.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 4,
+      "reason": "Correct original orthography for とおり; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 3,
+      "reason": "Correct original orthography for あるいて; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 1,
+      "reason": "Correct original orthography for びょういん; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 4,
+      "reason": "Correct original orthography for あね; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 2,
+      "reason": "Correct original orthography for あかい; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 1,
+      "reason": "Correct original orthography for かして; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 4,
+      "reason": "Correct original orthography for とけい; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 3,
+      "reason": "Correct original orthography for つくって; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 2,
+      "reason": "Correct original orthography for はたらいて; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 2,
+      "reason": "Correct original orthography for でれば; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 1,
+      "reason": "Correct original orthography for じゅうぶん; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 3,
+      "reason": "Correct original orthography for まにあう; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 3,
+      "reason": "Correct original orthography for おきて; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 4,
+      "reason": "Correct original orthography for のんで; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 1,
+      "reason": "Correct original orthography for べんきょう; preserve the original four forms and choose the standard word in context.",
+      "raw_points": 1,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 3,
+      "reason": "ぜひ expresses strong desire to see the recommended film.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 2,
+      "reason": "のりかえて transfers to the bus.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 1,
+      "reason": "おれい is what one says after receiving directions.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "reason": "すっかり expresses consuming all the food.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "reason": "よしゅう prepares tomorrow’s characters.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q041",
+      "key": 4,
+      "reason": "ぐあいがわるい describes illness.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q042",
+      "key": 4,
+      "reason": "いのっています wishes for recovery.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q043",
+      "key": 4,
+      "reason": "ねだんがやすい describes the lowest price.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q044",
+      "key": 2,
+      "reason": "エレベーター takes one to the fifth floor.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q045",
+      "key": 3,
+      "reason": "けっこうです politely declines more food.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q046",
+      "key": 4,
+      "reason": "An exhibition is visited to see pictures.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q047",
+      "key": 1,
+      "reason": "Receiving a call from a friend means the friend called the speaker.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q048",
+      "key": 3,
+      "reason": "A hobby asks which activities the person enjoys.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q049",
+      "key": 3,
+      "reason": "ひつよう asks what is required.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q050",
+      "key": 1,
+      "reason": "Buying and selling across countries isぼうえき.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q051",
+      "key": 2,
+      "reason": "すんだら places the talk after the meal.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q052",
+      "key": 2,
+      "reason": "しょうらい means what one will do from now on.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q053",
+      "key": 4,
+      "reason": "The teacher’s positive evaluation is praise.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q054",
+      "key": 3,
+      "reason": "Food department purchases are meat and fruit.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "vocab-q055",
+      "key": 1,
+      "reason": "Sunset means night will come soon.",
+      "raw_points": 2,
+      "source_key_page": 205
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 4,
+      "reason": "ばかり expresses doing only/watching too much television.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 1,
+      "reason": "Affirmative request limits memorization to only1and2 withだけ.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 3,
+      "reason": "ので gives the reason for leaving immediately.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 2,
+      "reason": "し adds recurrent malfunction to poor sound as reasons.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 4,
+      "reason": "Quoted written wording takesと.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 2,
+      "reason": "ほうがいい is the advice construction.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 1,
+      "reason": "のに attaches toいる and marks unexpected swimming despite a cold.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 1,
+      "reason": "The passive scolding agent母 takesに.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 4,
+      "reason": "で marks the earthquake as the cause.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 3,
+      "reason": "なっても means even on becoming ill, they did not miss work.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 4,
+      "reason": "ほど with negative expresses not as expensive.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 2,
+      "reason": "The time needed for construction usesのに.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 3,
+      "reason": "から identifies transformed raw material.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 2,
+      "reason": "でも means even in winter.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 4,
+      "reason": "より supplies the comparison with yesterday morning.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 2,
+      "reason": "The verb stemわかり precedesにくい.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 2,
+      "reason": "Appearanceそう attaches to adjective stemむずかし.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 3,
+      "reason": "Passiveされて connects the family opposition to the difficulty.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 4,
+      "reason": "書かなくてもいい gives permission not to write.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 2,
+      "reason": "ような modifies the noun話.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 3,
+      "reason": "しておく is preparation in advance.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 4,
+      "reason": "Verb stem食べ combines withはじめる.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 1,
+      "reason": "Reported information about a noun takesだそうです.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 3,
+      "reason": "Volitional出ようとした means was about to leave.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 2,
+      "reason": "Completed-stateはいたまま describes wearing shoes into the room.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 1,
+      "reason": "Dictionary読む modifies habitualとき.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 2,
+      "reason": "終わったら supplies the condition when the work is finished.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 2,
+      "reason": "Dictionaryあつまる precedesことになっている.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 3,
+      "reason": "できるようになった expresses acquired ability.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 3,
+      "reason": "Mother made the speaker greet: causativeさせました.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 2,
+      "reason": "どう asks how to read the character.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 3,
+      "reason": "つもり expresses an intention to become a doctor.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 3,
+      "reason": "こと nominalizes the fact not known.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 4,
+      "reason": "Honorificお飲みになる refers to the teacher.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 1,
+      "reason": "Perceived action before見える is nominalized withの.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 2,
+      "reason": "どんなに…ても means however much one searches.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 4,
+      "reason": "はず expresses expected attendance based on contact.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 3,
+      "reason": "その refers back to next week just mentioned.",
+      "raw_points": 2,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 3,
+      "reason": "ございます politely states existence of the inanimate bag.",
+      "raw_points": 3,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 4,
+      "reason": "Third-person current desire takesたがっています.",
+      "raw_points": 3,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 2,
+      "reason": "それほどでもありません is the conventional modest response.",
+      "raw_points": 3,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 3,
+      "reason": "ともだちに…てもらう receives a friend’s help.",
+      "raw_points": 3,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 3,
+      "reason": "Others report illness; the sighting likely involved his brother.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 2,
+      "reason": "They went after sunset yesterday and drank alcohol.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 1,
+      "reason": "Early mornings are quiet, so it is not noisy all day.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 4,
+      "reason": "Working hard brings weight loss, making old trousers fit and new ones unnecessary.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 1,
+      "reason": "Past narrative delivery occurs the next day:つぎの.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 4,
+      "reason": "The swapped item sent to Hayashi was the speaker’s television.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q049",
+      "key": 1,
+      "reason": "The television must arrive at the speaker’s home.",
+      "raw_points": 4,
+      "source_key_page": 206
+    },
+    {
+      "item_id": "reading-q050",
+      "key": 2,
+      "reason": "The store responsible for the mistaken delivery apologizes.",
+      "raw_points": 4,
+      "source_key_page": 206
+    }
+  ],
+  "totals": {
+    "vocab": 75,
+    "reading": 120
+  },
+  "conversions": {
+    "vocab": "raw/75*100",
+    "reading": "raw/120*200"
+  },
+  "rounding": "Round the first decimal digit to the nearest whole point.",
+  "source_key_pages": [
+    205,
+    206
+  ],
+  "authority": "Fallible collection key evidence outside UARS; written cells only.",
+  "independently_reasoned": true,
+  "correction": "Eight initially transcribed ProblemIII weights changed3→2 using source206; initial ledger retained."
+}

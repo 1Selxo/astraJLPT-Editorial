@@ -1,0 +1,475 @@
+{
+  "unit": "N2_12_2026",
+  "date": "2026-12-12",
+  "scope": "Written questions only",
+  "method": "A new reviewer with no prior conversation received only section headings and ungraded item IDs, types, text, stems and choices. The reviewer was instructed to work offline from those inputs alone. Examples, answer tokens, key fields, solved orders, provenance and audit notes were withheld. Printed STAR slots remained visible. Responses were compared after submission.",
+  "input_projection": "Sections in published order. Retain heading and items. Exclude examples. For each item retain existing id, type, content, stem and options fields.",
+  "input_canonical_sha256": "e606f001b17b81917a5c5f7af90830cb96a80b30915628ed0f8083359c906c55",
+  "questions": 71,
+  "matches": 71,
+  "star_orders_checked": 5,
+  "star_orders_matching": 5,
+  "reviewer_disagreements": [],
+  "medium_confidence": [
+    "reading-q069"
+  ],
+  "key_changes": [],
+  "results": [
+    {
+      "item_id": "vocab-q001",
+      "choice": 3,
+      "reason": "端 is read はし for the edge where the object can stay out of the way. すみ would normally be 隅.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q002",
+      "choice": 4,
+      "reason": "供給 is きょうきゅう, with 供 read きょう and 給 read きゅう.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q003",
+      "choice": 1,
+      "reason": "弱点 combines 弱（じゃく） and 点（てん）. けってん would be 欠点.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q004",
+      "choice": 4,
+      "reason": "幼稚 is ようち, describing the reaction as childish. ようじ would be 幼児.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q005",
+      "choice": 2,
+      "reason": "詰める is つめる, giving the request form つめてください.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q006",
+      "choice": 1,
+      "reason": "景気 is the economic climate that the speaker hopes will improve next year.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q007",
+      "choice": 4,
+      "reason": "刺さる describes something sharp lodged in the bicycle tire. Its て-form is 刺さって.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q008",
+      "choice": 2,
+      "reason": "駐輪場 is ちゅうりんじょう, a bicycle parking area. 駐車場 is ちゅうしゃじょう.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q009",
+      "choice": 3,
+      "reason": "荒っぽい is the usual spelling for someone rough in manner.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q010",
+      "choice": 1,
+      "reason": "削除（さくじょ）means deleting data. 消去 is read しょうきょ.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q011",
+      "choice": 4,
+      "reason": "食べごたえがある means a dish is substantial or satisfying to eat.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q012",
+      "choice": 3,
+      "reason": "管理下で means under supervision, here that of a physician.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q013",
+      "choice": 1,
+      "reason": "副委員長 is the deputy chair who assists the chair.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q014",
+      "choice": 1,
+      "reason": "豪華な料理 describes the lavish spread of dishes one rarely gets to eat.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q015",
+      "choice": 1,
+      "reason": "私の勘違いだった admits that the speaker was mistaken about the meeting.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q016",
+      "choice": 2,
+      "reason": "Heavy trucks and strong wind cause the house to shake, hence 振動する.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q017",
+      "choice": 3,
+      "reason": "仕事上のパートナー describes the two people collaborating as professional partners.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q018",
+      "choice": 4,
+      "reason": "予想が外れる means a prediction proves wrong. The meeting ran long despite expectations.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q019",
+      "choice": 3,
+      "reason": "一人で食事をすることに抵抗を感じる expresses reluctance, contrasting with 私は平気だ.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q020",
+      "choice": 2,
+      "reason": "ぶるぶる describes shivering from intense cold, as in ぶるぶる震える.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q021",
+      "choice": 1,
+      "reason": "取りかかる means to get started on something, equivalent here to 始める.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q022",
+      "choice": 4,
+      "reason": "意欲 is eagerness or motivation to act, captured by やる気.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q023",
+      "choice": 1,
+      "reason": "会釈 is a slight bow of acknowledgment, a form of おじぎ.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q024",
+      "choice": 2,
+      "reason": "淡い青 means a pale or lightly colored blue. うすい expresses that low intensity.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q025",
+      "choice": 3,
+      "reason": "稽古 is repeated practice to develop a skill, hence 練習.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q026",
+      "choice": 3,
+      "reason": "生産の過程 refers to the process of growing the vegetables. A travel itinerary would be 日程 and application procedures 手続き.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q027",
+      "choice": 1,
+      "reason": "めったに～ない describes a rare occurrence, here snowfall. The other sentences describe amounts or conditions on one occasion.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q028",
+      "choice": 2,
+      "reason": "面積 measures the two-dimensional area of a triangle. The route to school would require 距離.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q029",
+      "choice": 3,
+      "reason": "ほどく means to undo a knot or tie, fitting shoelaces that are then retied.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q030",
+      "choice": 4,
+      "reason": "歩道を整備する means improving or maintaining the sidewalk so it is easy to walk on. Physical condition takes 整える.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q031",
+      "choice": 1,
+      "reason": "気にするあまり introduces the consequence of worrying excessively about others’ views.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q032",
+      "choice": 3,
+      "reason": "働きつつ links concurrent activities, working as a surgeon and writing novels.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q033",
+      "choice": 2,
+      "reason": "そうすると introduces the consequence of leaving at 3:30, namely losing time to buy souvenirs.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q034",
+      "choice": 3,
+      "reason": "乾ききる前に means before drying completely, explaining how moisture could have led to mold.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q035",
+      "choice": 4,
+      "reason": "仕事を通じて marks work as the means through which the couple met.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q036",
+      "choice": 1,
+      "reason": "せっかくだから suggests taking advantage of the chance to buy especially fresh corn.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q037",
+      "choice": 2,
+      "reason": "ということだ explains how to interpret 行けたら行く as a lack of intention to attend.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q038",
+      "choice": 1,
+      "reason": "しときなさいよ contracts しておきなさいよ, the mother’s instruction to clean in advance of the visit.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q039",
+      "choice": 4,
+      "reason": "広いとよかったな expresses the retrospective wish that the room had been larger.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q040",
+      "choice": 3,
+      "reason": "行かなきゃいけなくなっちゃって gives the new obligation as the apologetic reason for rescheduling. のに would introduce a frustrated contrast.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q041",
+      "choice": 2,
+      "reason": "The potential stem 走れ with っこない emphatically denies any chance of managing the race.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q042",
+      "choice": 4,
+      "reason": "担当させてやってほしい asks the manager to give a junior colleague the chance to take charge.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q043",
+      "choice": 4,
+      "reason": "息子が小さかったころはよく家族で出かけたものだが、今では contrasts a former habit with the present.",
+      "confidence": "high",
+      "order": [
+        3,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "item_id": "vocab-q044",
+      "choice": 3,
+      "reason": "指導するにあたり最も大切にしていることは introduces the principle, then 一人一人の個性に合わせた modifies 指導.",
+      "confidence": "high",
+      "order": [
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q045",
+      "choice": 4,
+      "reason": "誰にでもわかるように説明することも names the task. 我々専門家の重要な役割の一つ identifies it as a professional responsibility.",
+      "confidence": "high",
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "item_id": "vocab-q046",
+      "choice": 3,
+      "reason": "いくら企画やアイデアが優れていても sets up the concession. その良さが相手に伝わらなければ gives the condition for 意味がない.",
+      "confidence": "high",
+      "order": [
+        4,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q047",
+      "choice": 1,
+      "reason": "生活する場所というより大学の研究室のような感じがする部屋 compares the book-filled room to a university research office.",
+      "confidence": "high",
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q048",
+      "choice": 2,
+      "reason": "そこで introduces the response to complaints about loud bells that could not easily be turned down.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q049",
+      "choice": 4,
+      "reason": "ベルよりも compares music with bells in how easily listeners can anticipate the end of the signal.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q050",
+      "choice": 1,
+      "reason": "曲なども使われており describes songs currently in use and links this fact to the enjoyment they give travelers.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q051",
+      "choice": 3,
+      "reason": "なったといっていいだろう draws a measured conclusion from the preceding benefits already observed.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q052",
+      "choice": 4,
+      "reason": "The sender attaches three new designs and requests advance discussion and comments on each. No final selection is requested.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q053",
+      "choice": 2,
+      "reason": "Deciding that something breaks with precedent requires knowing all previous patterns, which takes time and effort.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q054",
+      "choice": 1,
+      "reason": "WZ77 has sold out, so the store cannot accept the order. The November redesign is offered only for possible future consideration.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q055",
+      "choice": 3,
+      "reason": "Noticing a previously overlooked flower brings joy because one senses the change in oneself that awareness creates.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q056",
+      "choice": 3,
+      "reason": "Urban heat keeps the land warm even at night, allowing a sea breeze to bring the scent of the shore inland.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q057",
+      "choice": 3,
+      "reason": "The author says 確認 has become especially common. Many readers seek books that validate their existing views.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q058",
+      "choice": 2,
+      "reason": "The writer chooses 前者, meaning 未知, seeking interesting things personally unfamiliar to him.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q059",
+      "choice": 2,
+      "reason": "Thorough research gave him the illusion of already understanding the artist and dulled his curiosity. The account never says he predicted every answer.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q060",
+      "choice": 4,
+      "reason": "He now imagines the person’s circumstances and how he might think in their place. Predicting specific interview responses goes beyond this.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q061",
+      "choice": 4,
+      "reason": "The fox carries the egg, digs with its forepaws while holding it, then covers it with soil using its snout.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q062",
+      "choice": 3,
+      "reason": "Dispersal leaves other food available when one cache is stolen. The author makes no claim that a large cache is easier to find.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q063",
+      "choice": 1,
+      "reason": "Many instructors lack confidence in reprimanding and believe acknowledgment and praise alone can motivate.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q064",
+      "choice": 4,
+      "reason": "After a public reprimand the instructor should explain its reason and timing and indicate a direction, leaving specific actions for the learner to consider.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q065",
+      "choice": 1,
+      "reason": "A’s subordinate fears appearing incapable. B’s hopes to win approval by acting independently. Both care how the boss evaluates them.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q066",
+      "choice": 4,
+      "reason": "A proposes rules for situations requiring consultation, including unfamiliar tasks as well as a time threshold. B recommends explaining why consultation matters.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q067",
+      "choice": 3,
+      "reason": "Students are intrigued when informal talk lets them glimpse the person behind the teacher’s professional role.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q068",
+      "choice": 2,
+      "reason": "One greeting while the student was feeling low brought encouragement by showing someone cared, even without knowing the circumstances.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q069",
+      "choice": 4,
+      "reason": "The author says some educational effects may surface decades later, implying patience in judging results. Choice 1 imposes a ranking between measurable and intangible outcomes that the passage never makes.",
+      "confidence": "medium"
+    },
+    {
+      "item_id": "reading-q070",
+      "choice": 4,
+      "reason": "Hazel lives in Takagawa and her 5:30 fits the adult seven-minute limit. José is in primary school, Jean lacks a city connection and Naomi exceeds the youth five-minute limit.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q071",
+      "choice": 3,
+      "reason": "Even a palm-sized prop must be declared on the application. Large props are forbidden, commercial manuscript paper is allowed and publicity is opt-out.",
+      "confidence": "high"
+    }
+  ]
+}

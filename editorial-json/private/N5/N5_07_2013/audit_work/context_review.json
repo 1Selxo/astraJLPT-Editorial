@@ -1,0 +1,40 @@
+[
+  {
+    "id": "vocab-b057",
+    "source_coverage": "0p7;4p6;2p6;3p7;structured1",
+    "review": "Both complete compositions, five paragraph bodies, titles 私の日曜日, authors キム スミン/ソムチャイ, introduction and labels1/2 reviewed. Recover frames and title/author alignment. All five blanks22–26 and comma after23 preserved. Inherited middle-name サワディカ repair differs from literal サワデイカ.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b001",
+    "source_coverage": "0p8;4pp6–7;structured1",
+    "review": "Label1 and external email introduction, ヨウさん, three body paragraphs, senderリン and frame. Tomorrow purchase at snack shop by supermarket is distinct from the day-after-tomorrow park visit.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b003",
+    "source_coverage": "0p8;4p7;structured1",
+    "review": "Label2/external introduction, centered party addressee, three body paragraphs, frame and recovered senderアリ. Party Aug24Saturday; practice Aug21Wednesday4–6; menroom1/womenroom3 then jointroom3from5.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b005",
+    "source_coverage": "0pp8–9;4p7;structured1",
+    "review": "Label3 and both full paragraphs. Next-week school, textbook bought yesterday, dictionary received from brother, notebooks/pencils to be bought this afternoon.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b007",
+    "source_coverage": "0p9;4p7;structured1;enlarged0targets/hearing",
+    "review": "All three cake paragraphs and two exact references, cafe and home contrast, quoted dialogue and laughter preserved. Principal①marker outside/②fullquote target retained over compact marker-inclusive/shorter variant. Inherited 聞きながら repair is sound, but enlarged principal literally says 聞きなから; historic claim corrected in audit, original log preserved.",
+    "public_cases": [
+      "N5_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "id": "reading-b010",
+    "source_coverage": "0p10;4p8;image17",
+    "review": "Complete native outer-framed four-row travel brochure. XYZ旅行/phone/title; circled1–4; each activity, town, transport, date/weekdays and price checked. No image-only information remains.",
+    "public_cases": []
+  }
+]

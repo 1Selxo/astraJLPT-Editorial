@@ -58,6 +58,35 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_blind_review(doc, review):
+    """Compare a sealed question-only review with the current scored items."""
+    unit = doc["unit"]
+    allowed = ("id", "type", "content", "stem", "options")
+    projected = [
+        {"heading": section["heading"], "items": [
+            {k: item[k] for k in allowed if k in item}
+            for item in section["items"] if item.get("type") != "example"
+        ]}
+        for section in doc["sections"]
+    ]
+    digest = hashlib.sha256(canonical(projected).encode("utf-8")).hexdigest()
+    check(review["unit"] == unit and digest == review["input_canonical_sha256"],
+          f"{unit} stale blind review input")
+    questions = {k: q for k, q in index(doc["sections"]).items() if "stem" in q}
+    results = {r["item_id"]: r for r in review["results"]}
+    check(len(results) == len(review["results"]) == review["questions"] and results.keys() == questions.keys(),
+          f"{unit} blind review coverage")
+    for k, result in results.items():
+        check(result["choice"] in (1, 2, 3, 4) and result["reason"].strip(), f"{unit} blind answer {k}")
+    conflicts = [k for k, q in questions.items() if q["key"] != results[k]["choice"]]
+    check(conflicts == review["reviewer_disagreements"] and len(results) - len(conflicts) == review["matches"],
+          f"{unit} blind answer comparison")
+    stars = [k for k, q in questions.items() if "star" in q]
+    matches = sum(results[k]["order"] == questions[k]["star"]["order"] for k in stars)
+    check(len(stars) == review["star_orders_checked"] and matches == review["star_orders_matching"],
+          f"{unit} blind STAR comparison")
+
+
 def verify(unit, source_root):
     check(re.fullmatch(r"N[1-5]_(?:07|12)_\d{4}", unit), f"Invalid unit {unit}")
     public = EDITORIAL / unit[:2] / unit
@@ -68,7 +97,10 @@ def verify(unit, source_root):
     ledger = records(private / f"fixlog_{unit}.jsonl")
     cases = records(public / f"unresolved_cases_{unit}.jsonl")
     differences = records(public / f"principal_differences_{unit}.jsonl")
-    inventory = read(private / f"index_{unit}.json")["sources"]
+    source_index = read(private / f"index_{unit}.json")
+    inventory = source_index["sources"]
+    if source_index.get("blind_key_review"):
+        verify_blind_review(doc, read(private / source_index["blind_key_review"]))
     witness = doc["provenance"]["source_witness"]
     principal_hash = witness["source_sha256"]
     check(principal_hash == baseline["principal"]["sha256"], f"{unit} baseline source")
@@ -77,12 +109,21 @@ def verify(unit, source_root):
     previous = index(replay)
     current = index(doc["sections"])
     layout_rows = [r for r in ledger if r.get("target_area") == "layout"]
-    if layout_rows:
-        layout_path = private / "audit_work" / f"layout_before_witness_{unit}.json"
-        layout_before = read(layout_path)
-        check(layout_before["unit"] == unit, f"{unit} layout baseline identity")
-        layout_replay = layout_before["targets"]
-        layout_sha = sha(layout_path)
+    # Each group of layout targets is bound to its own pre-edit snapshot.
+    layout_replay, layout_hashes, snapshots = {}, {}, {}
+    for name in sorted({r.get("layout_baseline", "witness") for r in layout_rows}):
+        check(name in ("witness", "supplement"), f"{unit} unknown layout baseline")
+        path = private / "audit_work" / f"layout_before_{name}_{unit}.json"
+        snapshot = read(path)
+        check(snapshot["unit"] == unit, f"{unit} layout baseline identity")
+        check(not layout_replay.keys() & snapshot["targets"].keys(), f"{unit} repeated layout targets")
+        digest = sha(path)
+        snapshots[digest] = snapshot
+        layout_replay.update(snapshot["targets"])
+        layout_hashes.update(dict.fromkeys(snapshot["targets"], digest))
+    # The December frame entries precede the first override snapshot.
+    frame = "/render_overrides/content_frames/vocab-b001"
+    override_values = {}
     case_ids = {case["case_id"] for case in cases}
     check(len(case_ids) == len(cases), f"{unit} duplicate case IDs")
     seen = set()
@@ -91,16 +132,40 @@ def verify(unit, source_root):
         check(edit_id not in seen and row["unit"] == unit, f"{unit} invalid edit ID {edit_id}")
         seen.add(edit_id)
         k, ptr = row["item_id"], row["field"]
-        layout_edit = row.get("target_area") == "layout"
+        area = row.get("target_area")
+        layout_edit = area == "layout"
         if layout_edit:
-            check(row["layout_baseline_sha256"] == layout_sha, f"{edit_id} layout baseline")
-        target = layout_replay[k] if layout_edit else previous[k]
-        check(canonical(field(target, ptr)) == canonical(row["before"]), f"{edit_id} prior typed value {k}{ptr}")
-        parent, key = field_parent(target, ptr)
-        if layout_edit and row["after"] is None:
-            del parent[key]
+            check(row["layout_baseline_sha256"] == layout_hashes[k], f"{edit_id} layout baseline")
+            target = layout_replay[k]
+        elif area == "render_overrides":
+            check(ptr.startswith("/render_overrides/") and k in parts(ptr), f"{edit_id} override target")
+            digest = row.get("layout_baseline_sha256")
+            if digest:
+                check(digest in snapshots, f"{edit_id} unknown override baseline")
+                baseline_value = field(snapshots[digest], ptr)
+            else:
+                check(ptr == frame, f"{edit_id} missing override baseline")
+                baseline_value = "none"
+            before = override_values.get(ptr, baseline_value)
+            check(canonical(before) == canonical(row["before"]), f"{edit_id} prior override {ptr}")
+            override_values[ptr] = row["after"]
+            target = None
+        elif ptr == "" and row["before"] is None:
+            section = previous[row["section_id"]]
+            check(k not in previous and row["after"]["id"] == k, f"{edit_id} item creation")
+            ids = [item["id"] for item in section["items"]]
+            previous[k] = deepcopy(row["after"])
+            section["items"].insert(ids.index(row["insert_before"]), previous[k])
+            target = None
         else:
-            parent[key] = deepcopy(row["after"])
+            target = previous[k]
+        if target is not None:
+            check(canonical(field(target, ptr)) == canonical(row["before"]), f"{edit_id} prior typed value {k}{ptr}")
+            parent, key = field_parent(target, ptr)
+            if layout_edit and row["after"] is None:
+                del parent[key]
+            else:
+                parent[key] = deepcopy(row["after"])
         check(row["evidence"] and row["reason"] and row["confidence"] and row["authorization"], edit_id)
         if row.get("baseline_sha256"):
             check(row["baseline_sha256"] == sha(baseline_path), f"{edit_id} baseline binding")
@@ -110,6 +175,8 @@ def verify(unit, source_root):
         check(references <= case_ids, f"{edit_id} unknown case")
         if row["confidence"] == "medium":
             check(references, f"{edit_id} missing medium-confidence case")
+    for ptr, value in override_values.items():
+        check(canonical(value) == canonical(field(doc, ptr)), f"{unit} override replay {ptr}")
     if layout_rows:
         layout_current = {**doc["layout"]["items"], **doc["layout"]["sections"]}
         for k, projected in layout_replay.items():

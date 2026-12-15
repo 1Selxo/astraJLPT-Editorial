@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,json,re,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'pdf-render/web-tools'))
-from practice_pages import Content,PAGE_DATA,minutes,timer_metadata,reader,catalog,catalog_timer_example,dialogs
+from practice_pages import Content,PAGE_DATA,minutes,timer_metadata,sample_estimate,reader,catalog,catalog_timer_example,dialogs
 from question_data import read_page_data,asset_path,embedded_export
 from web_assets import inline_resources,theme_data
 from bs4 import BeautifulSoup
@@ -84,7 +84,8 @@ class PracticePages(unittest.TestCase):
             level=soup.select_one('h1').get_text().removeprefix('Old ')
             for link in soup.select('.paper-card h2 a'):
                 unit=Path(link['href']).stem
-                label=link.get_text().replace('↗','').strip().removeprefix(level+' · ')
+                # Catalog labels use nonbreaking spaces to keep the volume together.
+                label=link.get_text().replace('\xa0',' ').replace('↗','').strip().removeprefix(level+' · ')
                 titles[unit]=level+' '+label
         self.assertEqual(set(titles), set(RELEASE_OWNERS))
         for unit,title in titles.items():
@@ -176,10 +177,32 @@ class PracticePages(unittest.TestCase):
         self.assertEqual(count.questions,{'q1':'reading'})
     def test_sample_uses_text_ratios_for_each_timed_booklet(self):
         paper={'unit':'N3_sample_2009','level':'N3','generation':'modern-2010','content_kind':'sample','year':2009,'month':None}
-        reference={str(n):{'paper':{**paper,'unit':str(n),'content_kind':'calendar','year':2010+n,'partial':False},'chars':{'vocab':100,'grammar':100,'reading':200}} for n in range(3)}
-        result=timer_metadata(paper,{'vocab':50,'grammar':50,'reading':100},reference)
-        self.assertEqual(result['seconds'],50*60)
-        self.assertEqual(result['ratios'],[.5,.5])
+        reference={str(n):{'vocab':100,'grammar':100,'reading':200} for n in range(3)}
+        result=sample_estimate(minutes(paper),{'vocab':50,'grammar':50,'reading':100},reference)
+        self.assertEqual(result,(50,[.5,.5]))
+    def test_approved_sample_timers_reproduce_all_published_metadata(self):
+        for n,approved in enumerate([63,56,48,44,30],1):
+            unit=f'N{n}_sample_2009'
+            with self.subTest(unit=unit):
+                page=ROOT/'astraJLPT/papers'/(unit+'.html')
+                paper=read_page_data(page.read_text('utf8'))['paper']
+                published=paper.pop('timer')
+                self.assertEqual(published['seconds'],approved*60)
+                self.assertEqual(timer_metadata(paper),published)
+    def test_unapproved_sample_cannot_silently_take_a_new_estimate(self):
+        paper={'unit':'N3_sample_2030','level':'N3','generation':'modern-2010','content_kind':'sample','year':2030}
+        with self.assertRaisesRegex(ValueError,'Missing approved sample timer'):
+            timer_metadata(paper)
+    def test_sample_timer_rejects_an_inconsistent_approval(self):
+        from unittest.mock import patch
+        import practice_pages
+        unit='N1_sample_2009'
+        snapshot=json.loads(practice_pages.SAMPLE_TIMERS.read_bytes())
+        snapshot['samples'][unit]['minutes']+=1
+        with patch.object(practice_pages,'SAMPLE_TIMERS') as source:
+            source.read_bytes.return_value=json.dumps(snapshot).encode()
+            with self.assertRaisesRegex(ValueError,'disagrees'):
+                timer_metadata({'unit':unit,'content_kind':'sample'})
     def test_all_readers_share_answer_bindings_and_link_both_pdfs(self):
         from public_paths import html_path,site_pdf
         owners=RELEASE_OWNERS
@@ -199,6 +222,7 @@ class PracticePages(unittest.TestCase):
             self.assertEqual({q['id']:q['key'] for s in payload['sections'] for g in s['groups'] for q in g['questions']},
                              {q['id']:q['key'] for q in data['questions']},page.name)
             self.assertGreater(paper['timer']['seconds'],0)
+            self.assertEqual(paper['timer'],timer_metadata(paper),unit)
             self.assertTrue(all(q['domain'] in {'vocab','grammar','reading'} for q in data['questions']))
             tokens=[{k:v for k,v in q.items() if k!='domain'} for q in data['questions']]
             digest=hashlib.sha256(json.dumps(tokens,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()

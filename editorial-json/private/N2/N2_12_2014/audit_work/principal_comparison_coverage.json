@@ -1,0 +1,25 @@
+{
+  "unit": "N2_12_2014",
+  "principal_source_index": 8,
+  "principal_sha256": "29483b0df93635a75bc97d15ad8ac1093516bcedfa99c87dc25516b03783b8f3",
+  "full_visual_pages": "2-14",
+  "additional_visual_scope": "Cover1, written answer grid18 and listening transition15.",
+  "comparison": "All75stems,300choices,14headings,13contexts,worked example and meaningful formatting compared with the frozen and staged reconstruction. Q23/27/30 target endpoints, paired いま and dream/farming references, all glossary anchors, notice table/process/details and every STAR assembly were adjudicated. Full alternate source4written2-11 was compared.",
+  "meaningful_current_departures": "Four public rows: recovered absent example method2/answer-sheet demonstration, A/B heading frame, information-search spatial heading, and notice wording/insurance-character differences. Repairs matching the principal are not false departures.",
+  "refuted_leads": [
+    "Q30allfour 妥当 targets exclude な/だ in both enlarged copies; no endpoint conflict.",
+    "Airline lead is exactly ようだ。ある調査で、 in baseline and principal; no edit/departure.",
+    "Principal restaurant heading has ＞ and no opening＜, matching current text.",
+    "Principal has kana 生きていくうえで, contradicting the old kanji-print claim.",
+    "Source4 refrigerator heading is unrelated; its example labels2/3 are swapped despite the correct marked answer2.",
+    "Source17 native extraction is garbled and not literal source testimony.",
+    "The shared calendar contradiction is retained without assuming the notice year2014."
+  ],
+  "exclusions": [
+    "Listening content",
+    "Decorative frames, watermarks, cover furniture and equivalent width/linework",
+    "Harmless line wrapping, equivalent blank widths and numbered-label styling",
+    "Editorial solution labels and immutable import metadata"
+  ],
+  "remaining_coverage_gap": null
+}

@@ -1,0 +1,1584 @@
+[
+  {
+    "history_row": 1,
+    "source_sequence": 369,
+    "source_line": 415,
+    "format": "legacy_plaintext",
+    "related_candidates": [],
+    "audit_disposition": "retained_legacy_repair",
+    "rationale": "Retain木 against oldホ in水が木に吸い取られる. The complete water-as-object reading is directly supplied by alternate6; compact instead has木が,with a separate substantive departure.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 2,
+    "source_sequence": 8184,
+    "source_line": 9751,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-001"
+    ],
+    "audit_disposition": "retained_with_departure",
+    "rationale": "Retain complete native Word/alternate passage ranges; compact actually uses a shorter generic instruction. Prior blanket exact-print claim is not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 3,
+    "source_sequence": 8185,
+    "source_line": 9752,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-002"
+    ],
+    "audit_disposition": "retained_with_departure",
+    "rationale": "Retain complete native Word/alternate passage ranges; compact actually uses a shorter generic instruction. Prior blanket exact-print claim is not authority.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 4,
+    "source_sequence": 8186,
+    "source_line": 9753,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-003"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 5,
+    "source_sequence": 8187,
+    "source_line": 9754,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-004"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 6,
+    "source_sequence": 8188,
+    "source_line": 9755,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-005"
+    ],
+    "audit_disposition": "retained_with_uncertainty",
+    "rationale": "Keep compact neutral notice heading; Word右 and alternate/expanded下 remain public. Website position cannot settle historical direction.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 7,
+    "source_sequence": 8189,
+    "source_line": 9756,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-006"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 8,
+    "source_sequence": 8190,
+    "source_line": 9757,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-007"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 9,
+    "source_sequence": 8191,
+    "source_line": 9758,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-008"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 10,
+    "source_sequence": 8192,
+    "source_line": 9759,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-009"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 11,
+    "source_sequence": 8193,
+    "source_line": 9760,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-010"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 12,
+    "source_sequence": 8194,
+    "source_line": 9761,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-011"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 13,
+    "source_sequence": 8195,
+    "source_line": 9762,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-012"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 14,
+    "source_sequence": 8196,
+    "source_line": 9763,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-013"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 15,
+    "source_sequence": 8197,
+    "source_line": 9764,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-014"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 16,
+    "source_sequence": 8198,
+    "source_line": 9765,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-015"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 17,
+    "source_sequence": 8199,
+    "source_line": 9766,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-016"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 18,
+    "source_sequence": 8200,
+    "source_line": 9767,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-017"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 19,
+    "source_sequence": 8201,
+    "source_line": 9768,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-018"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 20,
+    "source_sequence": 8202,
+    "source_line": 9769,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-019"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 21,
+    "source_sequence": 8203,
+    "source_line": 9770,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-020"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 22,
+    "source_sequence": 8204,
+    "source_line": 9771,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-021"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 23,
+    "source_sequence": 8205,
+    "source_line": 9772,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-022"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Move notes1–3 back BEFORE their targets,as directly printed in compact/Word. Earlier post-target formatting was unsupported.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 24,
+    "source_sequence": 8206,
+    "source_line": 9773,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-023"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 25,
+    "source_sequence": 8207,
+    "source_line": 9774,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-024"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Move notes1–3 back BEFORE their targets,as directly printed in compact/Word. Earlier post-target formatting was unsupported.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 26,
+    "source_sequence": 8208,
+    "source_line": 9775,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-025"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 27,
+    "source_sequence": 8209,
+    "source_line": 9776,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-026"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Move notes1–3 back BEFORE their targets,as directly printed in compact/Word. Earlier post-target formatting was unsupported.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 28,
+    "source_sequence": 8210,
+    "source_line": 9777,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-027"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 29,
+    "source_sequence": 8211,
+    "source_line": 9778,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-028"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Undoメモしてしまい to witnessed negativeメモしまい. Validサ変negative intention,complete selective-note argument and Q70=1 discriminate against the old insertion.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 30,
+    "source_sequence": 8212,
+    "source_line": 9779,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-029"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 31,
+    "source_sequence": 8213,
+    "source_line": 9780,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-030"
+    ],
+    "audit_disposition": "reversed_in_part",
+    "rationale": "Restore valid idiomおるす in body and note7. Preserve corrected note4/5/6 order and definitions; dictionary and all full contexts support this precise revision.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 32,
+    "source_sequence": 8214,
+    "source_line": 9781,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-031"
+    ],
+    "audit_disposition": "reversed_in_part",
+    "rationale": "Restore valid idiomおるす in body and note7. Preserve corrected note4/5/6 order and definitions; dictionary and all full contexts support this precise revision.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 33,
+    "source_sequence": 8215,
+    "source_line": 9782,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-032"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 34,
+    "source_sequence": 8216,
+    "source_line": 9783,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-033"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 35,
+    "source_sequence": 8217,
+    "source_line": 9784,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-034"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 36,
+    "source_sequence": 8218,
+    "source_line": 9785,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-035"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 37,
+    "source_sequence": 8219,
+    "source_line": 9786,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-036"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 38,
+    "source_sequence": 8220,
+    "source_line": 9787,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-037"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 39,
+    "source_sequence": 8221,
+    "source_line": 9788,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-038"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 40,
+    "source_sequence": 8222,
+    "source_line": 9789,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-039"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 41,
+    "source_sequence": 8223,
+    "source_line": 9790,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-040"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Correct author/work to外山滋比古『思考の整理学』 after publisher identity and school-compilation author check; the prior retainedbibliography was miscopied.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 42,
+    "source_sequence": 8224,
+    "source_line": 9791,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-041"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 43,
+    "source_sequence": 8225,
+    "source_line": 9792,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-042"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 44,
+    "source_sequence": 8226,
+    "source_line": 9793,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-043"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 45,
+    "source_sequence": 8227,
+    "source_line": 9794,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-044"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 46,
+    "source_sequence": 8228,
+    "source_line": 9795,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-045"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 47,
+    "source_sequence": 8229,
+    "source_line": 9796,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-046"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 48,
+    "source_sequence": 8230,
+    "source_line": 9797,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-047"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 49,
+    "source_sequence": 8231,
+    "source_line": 9798,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-048"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 50,
+    "source_sequence": 8232,
+    "source_line": 9799,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-049"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 51,
+    "source_sequence": 8233,
+    "source_line": 9800,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-050"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 52,
+    "source_sequence": 8234,
+    "source_line": 9801,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-051"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 53,
+    "source_sequence": 8235,
+    "source_line": 9802,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-052"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 54,
+    "source_sequence": 8236,
+    "source_line": 9803,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-053"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 55,
+    "source_sequence": 8237,
+    "source_line": 9804,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-054"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 56,
+    "source_sequence": 8238,
+    "source_line": 9805,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-055"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 57,
+    "source_sequence": 8239,
+    "source_line": 9806,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-056"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 58,
+    "source_sequence": 8240,
+    "source_line": 9807,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-057"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 59,
+    "source_sequence": 8241,
+    "source_line": 9808,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-058"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 60,
+    "source_sequence": 8242,
+    "source_line": 9809,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-059"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 61,
+    "source_sequence": 8243,
+    "source_line": 9810,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-060"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 62,
+    "source_sequence": 8244,
+    "source_line": 9811,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-061"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 63,
+    "source_sequence": 8245,
+    "source_line": 9812,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-062"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 64,
+    "source_sequence": 8246,
+    "source_line": 9813,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-063"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 65,
+    "source_sequence": 8247,
+    "source_line": 9814,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-064"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 66,
+    "source_sequence": 8248,
+    "source_line": 9815,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-065"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 67,
+    "source_sequence": 8249,
+    "source_line": 9816,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-066"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 68,
+    "source_sequence": 8250,
+    "source_line": 9817,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-067"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 69,
+    "source_sequence": 8251,
+    "source_line": 9818,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-068"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 70,
+    "source_sequence": 8252,
+    "source_line": 9819,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-069"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 71,
+    "source_sequence": 8253,
+    "source_line": 9820,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-070"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 72,
+    "source_sequence": 8254,
+    "source_line": 9821,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-071"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 73,
+    "source_sequence": 8255,
+    "source_line": 9822,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-072"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 74,
+    "source_sequence": 8256,
+    "source_line": 9823,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-073"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 75,
+    "source_sequence": 8257,
+    "source_line": 9824,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-074"
+    ],
+    "audit_disposition": "retained_with_corrected_testimony",
+    "rationale": "Retain重ねることで. Compact actually prints重ねてことで; repair is an attributive-verb inference,not literal agreement.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 76,
+    "source_sequence": 8258,
+    "source_line": 9825,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-075"
+    ],
+    "audit_disposition": "retained_with_departure",
+    "rationale": "Keep noun話 withoutし,as witnessed in Word/alternate; compact has話し. No change to the deliberately wrong proposition.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 77,
+    "source_sequence": 8259,
+    "source_line": 9826,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-076"
+    ],
+    "audit_disposition": "retained",
+    "rationale": "Current Q65 choice order agrees with all full question layouts and key4. Do not restore the earlier swapped options.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 78,
+    "source_sequence": 8260,
+    "source_line": 9827,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-077"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 79,
+    "source_sequence": 8261,
+    "source_line": 9828,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-078"
+    ],
+    "audit_disposition": "retained_with_corrected_testimony",
+    "rationale": "Retain noticeに/いずれか repairs; compact actually omitsに and printsいずらか. Whole separate notice image corroborates the corrected forms.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 80,
+    "source_sequence": 8262,
+    "source_line": 9829,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-079"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 81,
+    "source_sequence": 8263,
+    "source_line": 9830,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-080"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 82,
+    "source_sequence": 8264,
+    "source_line": 9831,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-081"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 83,
+    "source_sequence": 8265,
+    "source_line": 9832,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-082"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 84,
+    "source_sequence": 8266,
+    "source_line": 9833,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-083"
+    ],
+    "audit_disposition": "retained_with_corrected_testimony",
+    "rationale": "Retain noticeに/いずれか repairs; compact actually omitsに and printsいずらか. Whole separate notice image corroborates the corrected forms.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 85,
+    "source_sequence": 8267,
+    "source_line": 9834,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-084"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 86,
+    "source_sequence": 8268,
+    "source_line": 9835,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-085"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 87,
+    "source_sequence": 8269,
+    "source_line": 9836,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-086"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 88,
+    "source_sequence": 8270,
+    "source_line": 9837,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-087"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 89,
+    "source_sequence": 8271,
+    "source_line": 9838,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-088"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 90,
+    "source_sequence": 8272,
+    "source_line": 9839,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-R-089"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 91,
+    "source_sequence": 8273,
+    "source_line": 9843,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-001"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 92,
+    "source_sequence": 8274,
+    "source_line": 9844,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-002"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 93,
+    "source_sequence": 8275,
+    "source_line": 9845,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-003"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 94,
+    "source_sequence": 8276,
+    "source_line": 9846,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-004"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 95,
+    "source_sequence": 8277,
+    "source_line": 9847,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-005"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 96,
+    "source_sequence": 8278,
+    "source_line": 9848,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-006"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 97,
+    "source_sequence": 8279,
+    "source_line": 9849,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-007"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 98,
+    "source_sequence": 8280,
+    "source_line": 9850,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-008"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 99,
+    "source_sequence": 8281,
+    "source_line": 9851,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-009"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 100,
+    "source_sequence": 8282,
+    "source_line": 9852,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-010"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 101,
+    "source_sequence": 8283,
+    "source_line": 9853,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-011"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 102,
+    "source_sequence": 8284,
+    "source_line": 9854,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-012"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 103,
+    "source_sequence": 8285,
+    "source_line": 9855,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-013"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 104,
+    "source_sequence": 8286,
+    "source_line": 9856,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-014"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 105,
+    "source_sequence": 8287,
+    "source_line": 9857,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-015"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 106,
+    "source_sequence": 8288,
+    "source_line": 9858,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-016"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 107,
+    "source_sequence": 8289,
+    "source_line": 9859,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-017"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 108,
+    "source_sequence": 8290,
+    "source_line": 9860,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-018"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 109,
+    "source_sequence": 8291,
+    "source_line": 9861,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-019"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 110,
+    "source_sequence": 8292,
+    "source_line": 9862,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-020"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 111,
+    "source_sequence": 8293,
+    "source_line": 9863,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-021"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 112,
+    "source_sequence": 8294,
+    "source_line": 9864,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-022"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 113,
+    "source_sequence": 8295,
+    "source_line": 9865,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-023"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 114,
+    "source_sequence": 8296,
+    "source_line": 9866,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-024"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 115,
+    "source_sequence": 8297,
+    "source_line": 9867,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-025"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 116,
+    "source_sequence": 8298,
+    "source_line": 9868,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-026"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 117,
+    "source_sequence": 8299,
+    "source_line": 9869,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-027"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 118,
+    "source_sequence": 8300,
+    "source_line": 9870,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-028"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 119,
+    "source_sequence": 8301,
+    "source_line": 9871,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-029"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 120,
+    "source_sequence": 8302,
+    "source_line": 9872,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-030"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 121,
+    "source_sequence": 8303,
+    "source_line": 9873,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-031"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 122,
+    "source_sequence": 8304,
+    "source_line": 9874,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-032"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 123,
+    "source_sequence": 8305,
+    "source_line": 9875,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-033"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 124,
+    "source_sequence": 8306,
+    "source_line": 9876,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-034"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 125,
+    "source_sequence": 8307,
+    "source_line": 9877,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-035"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 126,
+    "source_sequence": 8308,
+    "source_line": 9878,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-036"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 127,
+    "source_sequence": 8309,
+    "source_line": 9879,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-037"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 128,
+    "source_sequence": 8310,
+    "source_line": 9880,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-038"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 129,
+    "source_sequence": 8311,
+    "source_line": 9881,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-039"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 130,
+    "source_sequence": 8312,
+    "source_line": 9882,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-040"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 131,
+    "source_sequence": 8313,
+    "source_line": 9883,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-041"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  },
+  {
+    "history_row": 132,
+    "source_sequence": 8314,
+    "source_line": 9884,
+    "format": "structured",
+    "related_candidates": [
+      "2010-07-N2-V-042"
+    ],
+    "audit_disposition": "retained_or_refined",
+    "rationale": "Full current context review supports the underlying base correction or equivalent JSON representation. Source formatting is independently restored in exact new edits; prior blanket literal/high-confidence claims are not inherited.",
+    "history_preserved": true
+  }
+]

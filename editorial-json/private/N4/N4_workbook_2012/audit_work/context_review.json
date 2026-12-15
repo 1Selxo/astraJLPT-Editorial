@@ -1,0 +1,128 @@
+[
+  {
+    "item_id": "vocab-b060",
+    "type": "example",
+    "principal_physical_pages": [
+      2
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b061",
+    "type": "example",
+    "principal_physical_pages": [
+      4
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b062",
+    "type": "example",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b063",
+    "type": "example",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b064",
+    "type": "example",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b065",
+    "type": "example",
+    "principal_physical_pages": [
+      12
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b066",
+    "type": "example",
+    "principal_physical_pages": [
+      15
+    ],
+    "review": "Complete publisher worked example with four choices, marked answer demonstration and printed ruby; STAR additionally retains3-2-4-1assembly and both instructions.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "vocab-b055",
+    "type": "passage",
+    "principal_physical_pages": [
+      17
+    ],
+    "review": "Compositionポチ; author林明withリン/メイ; introduction, frame, two paragraphs, five boxed gaps and selective ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b001",
+    "type": "passage",
+    "principal_physical_pages": [
+      19
+    ],
+    "review": "Book memo, signature石川, two paragraphs,2冊and3冊andreading aids.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b003",
+    "type": "passage",
+    "principal_physical_pages": [
+      20
+    ],
+    "review": "Park notice; three◆groups and two nested prohibitions, complete frame/ruby.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b005",
+    "type": "passage",
+    "principal_physical_pages": [
+      21
+    ],
+    "review": "Mail from山田,30to31reschedule, signature and boundary lines.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b007",
+    "type": "passage",
+    "principal_physical_pages": [
+      22
+    ],
+    "review": "Library work paragraph; original selective ruby, no inferred name readings.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b009",
+    "type": "passage",
+    "principal_physical_pages": [
+      23
+    ],
+    "review": "Hotel passage; three paragraphs,1週間,quotedfinalstop,①ホテルand②こんな生活with references beneath/outside targets.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  },
+  {
+    "item_id": "reading-b014",
+    "type": "notice",
+    "principal_physical_pages": [
+      26
+    ],
+    "review": "Five-row sports notice; rowspans3/2, rental footnote200yen, both deadlines, venues, full contact and reading aids.",
+    "result": "Complete matching source content; layout representation preserves meaning."
+  }
+]

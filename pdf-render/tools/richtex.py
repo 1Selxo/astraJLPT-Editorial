@@ -760,7 +760,18 @@ class RichTeX:
    self.features.append({'kind':'underline','text':Projection({'html':str(n)}).text})
    return r'\StarSlot{}'
   if tag=='u' or 'text-decoration' in style and 'underline' in style:
-   self.features.append({'kind':'underline','text':Projection({'html':str(n)}).text});body=r'\Slot{}'if context=='heading'and not Projection({'html':str(n)}).text.strip()else (r'\HistoricalVerticalUnderline{' if getattr(self,'source_target_markers',False) and getattr(self,'active_vertical_body',False) else r'\underLine{')+body+'}'
+   plain=Projection({'html':str(n)}).text
+   self.features.append({'kind':'underline','text':plain})
+   if context=='heading' and not plain.strip():
+    body=r'\Slot{}'
+   elif getattr(self,'active_vertical_body',False):
+    # In tategaki the baseline runs through the glyph centres. Use the
+    # same right-side clearance as the historical vertical reference rule.
+    command=(r'\HistoricalVerticalUnderline' if getattr(self,'source_target_markers',False)
+             else r'\underLine[top=.58em,height=\UnderlineThickness]')
+    body=command+'{'+body+'}'
+   else:
+    body=r'\underLine{'+body+'}'
    if getattr(self,'source_target_markers',False) and context!='heading' and re.fullmatch(r'[ \u3000\t]+',Projection({'html':str(n)}).text) and not n.find():
     # A whitespace-only underlined answer field is one native blank. Keep
     # its authored width, but never divide that blank over two text lines.

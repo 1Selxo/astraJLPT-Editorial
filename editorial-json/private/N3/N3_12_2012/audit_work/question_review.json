@@ -1,0 +1,1581 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "短すぎて is みじかすぎて, too short for convenient use; the other adjective readings are deliberate distractors.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "他人 is たにん; preserve the four distinct readings.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "示した is しめした, displayed the population change on a graph.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "外科 is げか, the surgical medical specialty.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "笑顔 is えがお, the pleasant smile described in the sentence.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "以降 is いこう; the request is to telephone again after five.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "横断 is おうだん; the safety instruction concerns crossing a road.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "合図 is あいず, the signal to begin.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "きたく is 帰宅; 着/帰 and 家/宅 alternatives remain intentional distractors.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "そだてる is 育てる; preserve malformed alternatives rather than repairing tested kanji.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "きろく is 記録; retain 紀/記 and 緑/録 distinctions across choices.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "は is 歯, the painful tooth; other body-part kanji are wrong readings.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "むすぶ is 結ぶ for tying a ribbon; the other kanji forms are tested distractors.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ふくしゅう is 復習, reviewing what was studied; keep 複習/練習/錬習 alternatives.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "想像してみる means imagining one’s activity thirty years in the future.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "皮をむいて means peeling the apple before eating; folding, separating and tearing do not fit.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "花がかれてしまった follows forgotten watering; flowers wilt rather than burn, break or melt here.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "期待した以上に means the film exceeded expectations.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "がっかりした describes disappointment when an anticipated concert is cancelled.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "ヒント is a clue for an unknown quiz answer; sign, rule and sample are different functions.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "なつかしくなった expresses nostalgia prompted by a childhood photograph.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "商品の代金 is the payment due for goods; 現金/値段/価値 do not fit this payment object.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "しつこく頼まれて describes repeated persistent requests despite refusals.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "自動的につく describes a light activated by a passing person without pressing its switch.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "片方しか見つからない means only one glove from the pair is found.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "あきらめなかった corresponds to やめようとしなかった, persevering after failures.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "年中 in the supermarket sentence means いつも, continuously throughout the year.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "うばわれて corresponds to 取られて, the opponent taking the ball.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "そっと asks for entering quietly because the meeting has started, 静かに.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "まぶしく corresponds to 明るすぎて; the printed target underline ends before the following て.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-001"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "募集 appropriately describes recruiting speech-contest participants. Coin collecting, garbage collection and gathering existing students need other verbs. Restore all four printed stops.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-003",
+      "N3_12_2012-AUD-004",
+      "N3_12_2012-AUD-005",
+      "N3_12_2012-AUD-006"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "空 appropriately describes a bottle emptied after drinking; restore the printed headword underline and all stops without normalizing the inappropriate uses.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-002",
+      "N3_12_2012-AUD-007",
+      "N3_12_2012-AUD-008",
+      "N3_12_2012-AUD-009",
+      "N3_12_2012-AUD-010"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "活動 describes the organization’s cultural classes and related activities; household help, elevator operation and truck traffic are intentional incorrect uses.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-011",
+      "N3_12_2012-AUD-012",
+      "N3_12_2012-AUD-013",
+      "N3_12_2012-AUD-014"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "行き先 describes the destination one tells a colleague before leaving work; preserve the misuses for an email address, direction and downstream river point.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      3,
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-015",
+      "N3_12_2012-AUD-016",
+      "N3_12_2012-AUD-017",
+      "N3_12_2012-AUD-018"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "vocab-q035",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "経由 describes the bus going to the station via city hall; preserve the wrong alternatives for a shortcut, employment history and interval.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-019",
+      "N3_12_2012-AUD-020",
+      "N3_12_2012-AUD-021",
+      "N3_12_2012-AUD-022"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "を中心に is the fixed construction for the research being conducted around Professor Kitagawa.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "たしかに acknowledges a short temper before the contrasting statement that the person is not bad.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "まだ寝ている expresses the father’s likely continuing state after working late last night.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "どうしたらいいのか embeds the question about how to reconcile with a friend.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "長生きしてほしい expresses the speaker’s wish for the grandfather, not the grandfather’s own desire. Restore 祖父 in the opening sentence.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-023"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "体に気をつけてとだけ limits the requested message to the father; しか would require a negative predicate.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "貸していただいた humbly describes the student receiving the teacher’s loan. Restore 申し訳; do not reverse the giver/receiver roles.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-024"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The teacher is the respected actor, so ご覧になる is intended. Restore humble お読みする as distractor4. The bare blank/comma cannot connect the attested dictionary forms; a provisional と insertion, with explicit alternatives, makes the current sentence grammatical while preserving key3.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-031",
+      "N3_12_2012-AUD-032"
+    ],
+    "case_ids": [
+      "N3_12_2012-reading-q008-stem"
+    ]
+  },
+  {
+    "item_id": "reading-q009",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "教えたばかりなのに marks forgetting despite having just been told; the concessive ending supplies the complaint.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q010",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "ファンのためにも means wanting to win also for the supporting fans. Preserve the witnessed absence of a final full stop after 語った.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q011",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "渡しておいてもらえませんか requests someone else to pass along the document; restore the printed stop before お願いします.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-025"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "私にも食べられるかもしれない expresses possible ability to eat the sweet tomato jam despite disliking sour tomatoes; join トマト.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-026"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "してこないはず is the speaker’s inference that an expensive ring would not be worn to work. Restore the missing closing dialogue quote; intention forms refer to the wrong stance.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      4,
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-027"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q014",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR order1-3-2-4: 忙しくなりそうですし今日中にやってしまいましょう. Third slot2; repair the B quotation in both stem and existing explanation.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-028",
+      "N3_12_2012-AUD-030"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q015",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR order2-4-3-1: 「おかえり。」と言われるとこんなかわいい娘がいる私は本当に幸せ. Third slot3. Retain the witnessed quoted full stop with a public punctuation alternative.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": [
+      "N3_12_2012-reading-q015-options-1"
+    ]
+  },
+  {
+    "item_id": "reading-q016",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR order4-2-3-1: 桜がきれいなことで有名ですが桜だけでなく秋の景色も. Third slot3.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q017",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR order3-4-1-2: 何もしないでいるよりチャレンジして失敗するほうがいい. Third slot1; optional explanation remains separate editorial material.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q018",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "STAR order2-1-4-3: その割引券一枚で三人まで二割引になる. Third slot4; restore speaker A and 来週.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-029"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "それ refers back to the automatically opening lid and warm seat, before a further surprising automatic action.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q020",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "思いました records the writer’s past question at the initial encounter; current/habitual and immediate-completion forms do not fit this narrative contrast.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "座れるのだそうです reports the grandmother’s explanation that a warm seat lets her sit comfortably.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "しかし contrasts the younger writer’s ease with the difficulty elderly users may face.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q023",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "こういうトイレが作られた uses が to mark the subject of the passive creation clause.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The recipient must confirm the meeting schedule and report arrival of the component samples, option2. Hujiang’s printed 正解3 conflicts with its own prose describing option2; the three printed keys and native Word/structured keys support2.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-033",
+      "N3_12_2012-AUD-034",
+      "N3_12_2012-AUD-035",
+      "N3_12_2012-AUD-036"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q025",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "The park has a large lawn and attracts many visitors on holidays. There are two ponds in total, not two of each size; it is in the city, not the outskirts.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-037",
+      "N3_12_2012-AUD-038",
+      "N3_12_2012-AUD-039",
+      "N3_12_2012-AUD-040"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q026",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "The train examples show that a single expression can contain different meanings, option2. Hujiang’s prose misnumbers this as option1 while paraphrasing option2; its printed key2 and the independent key sheets agree.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-041",
+      "N3_12_2012-AUD-042",
+      "N3_12_2012-AUD-043",
+      "N3_12_2012-AUD-044"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q027",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The new express journey is five minutes shorter. First departure becomes5:30, the ten-minute express interval only applies on weekday mornings7–9, and the change starts January5 rather than the December1 notice date.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-045",
+      "N3_12_2012-AUD-046",
+      "N3_12_2012-AUD-047",
+      "N3_12_2012-AUD-048"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q028",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "The novice skier returns to the hotel because of fatigue and a wish to rest; the guided walk is learned about only afterward.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q029",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "Wear ski clothes and gloves but waterproof non-ski boots suitable for walking, option2. Option3 intentionally lacks the comma after 入らない, as verified in the enlarged principal; no phantom comma is inserted.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q030",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "Although little skiing was done, the snowy mountain walk was enjoyable. Animal tracks and stories do not imply seeing the animals themselves or improved skiing.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q031",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The sale price makes the person want to buy without carefully considering need, option3.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q032",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The advice checks need, whether a similar object is already owned, and available storage; price is not the final criterion.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-049",
+      "N3_12_2012-AUD-050",
+      "N3_12_2012-AUD-051",
+      "N3_12_2012-AUD-052"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q033",
+    "key": 4,
+    "decision": "preserve_key",
+    "answer_reasoning": "The concluding warning addresses people troubled by clutter before the next sales, not an invitation to buy more.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q034",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "Stacking multiple shelves grows more vegetables in the same floor area, option1.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q035",
+    "key": 1,
+    "decision": "preserve_key",
+    "answer_reasoning": "Controlling the air-conditioned temperature to suit growth is an example of creating the environment.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-053",
+      "N3_12_2012-AUD-054",
+      "N3_12_2012-AUD-055",
+      "N3_12_2012-AUD-056"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q036",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "The vegetables are safe to eat without agricultural chemicals, but construction and long electricity use make production expensive.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-057",
+      "N3_12_2012-AUD-058",
+      "N3_12_2012-AUD-059",
+      "N3_12_2012-AUD-060"
+    ],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q037",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "Despite problems, factory production should increase in the future in land-limited Japan. Retain the witnessed 行われる wrong option with its uncertain smoother alternative; it falsely claims the problems have already been solved.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-061",
+      "N3_12_2012-AUD-062",
+      "N3_12_2012-AUD-063",
+      "N3_12_2012-AUD-064"
+    ],
+    "case_ids": [
+      "N3_12_2012-reading-q037-options-3"
+    ]
+  },
+  {
+    "item_id": "reading-q038",
+    "key": 2,
+    "decision": "preserve_key",
+    "answer_reasoning": "Used cooking utensils are ineligible even when used only a little, so the pot is answer2. The entire negative condition 売れる可能性がない is underlined in the principal and remains so. Hujiang’s introductory Chinese question mistranslates the negative, but its key and reason correctly exclude the used pot.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [],
+    "case_ids": []
+  },
+  {
+    "item_id": "reading-q039",
+    "key": 3,
+    "decision": "preserve_key",
+    "answer_reasoning": "Postal delivery requires contacting the shop by telephone beforehand. Home collection is available, unsold items may be left subject to fees, and advance-day booking concerns collection rather than every store visit.",
+    "all_four_options_reviewed": true,
+    "stem_and_meaningful_formatting_reviewed": true,
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      "Source1 physical1",
+      "Source8 physical13",
+      "Source17 physical14",
+      "Source22 native Word written table",
+      "Source2 structured written answer"
+    ],
+    "edit_ids": [
+      "N3_12_2012-AUD-065",
+      "N3_12_2012-AUD-066",
+      "N3_12_2012-AUD-067",
+      "N3_12_2012-AUD-068"
+    ],
+    "case_ids": []
+  }
+]

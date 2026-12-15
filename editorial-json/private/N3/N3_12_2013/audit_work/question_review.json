@@ -1,0 +1,530 @@
+[
+  {
+    "id": "vocab-q001",
+    "key": 1,
+    "correct_option": "はえた",
+    "full_item_review": "生えた is はえた, growing grass, not plantedうえた",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q002",
+    "key": 4,
+    "correct_option": "かくち",
+    "full_item_review": "各地 is かくち, locations, not each person各自",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q003",
+    "key": 2,
+    "correct_option": "ちょきん",
+    "full_item_review": "貯金 is ちょきん; amount of savings is a coherent question",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q004",
+    "key": 1,
+    "correct_option": "るす",
+    "full_item_review": "留守 is るす, absence from home",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q005",
+    "key": 3,
+    "correct_option": "あさい",
+    "full_item_review": "浅い is あさい; depth contrasts with深い, not temperature or thinness",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q006",
+    "key": 4,
+    "correct_option": "ぶんしょう",
+    "full_item_review": "文章 is ぶんしょう; preserve plausible phonetic distractors",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q007",
+    "key": 1,
+    "correct_option": "かいさつ",
+    "full_item_review": "改札 is かいさつ, station ticket gate",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q008",
+    "key": 3,
+    "correct_option": "わらって",
+    "full_item_review": "笑って is わらって, laughter",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q009",
+    "key": 2,
+    "correct_option": "倍",
+    "full_item_review": "倍 is multiplicativeばい, not cultivation/increase/monk",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q010",
+    "key": 3,
+    "correct_option": "停電",
+    "full_item_review": "停電 is power outage; retain intentionally wrong 止電 beside 落電/閉電",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q011",
+    "key": 4,
+    "correct_option": "包んで",
+    "full_item_review": "つつんで corresponds to 包んで",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q012",
+    "key": 1,
+    "correct_option": "独身",
+    "full_item_review": "どくしん corresponds to 独身",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q013",
+    "key": 4,
+    "correct_option": "貸して",
+    "full_item_review": "かして corresponds to 貸して; 貨して remains a distinct wrong-character option",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q014",
+    "key": 1,
+    "correct_option": "逃げる",
+    "full_item_review": "にげる corresponds to 逃げる; other first kanji are distractors",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q015",
+    "key": 2,
+    "correct_option": "調子",
+    "full_item_review": "Throat condition is 調子; 気分/事情/都合 do not fit",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q016",
+    "key": 3,
+    "correct_option": "緩い",
+    "full_item_review": "Smaller size is needed because trousers are 緩い; preserve kana rival publicly",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q017",
+    "key": 4,
+    "correct_option": "たちました",
+    "full_item_review": "Three years have elapsed: たちました; 移る/通る change meaning",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q018",
+    "key": 1,
+    "correct_option": "突然",
+    "full_item_review": "Sudden rain requires 突然; 急ぐ is an intentionally incompatible verb",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q019",
+    "key": 2,
+    "correct_option": "物価",
+    "full_item_review": "High prices are 物価; economic condition/cost categories differ",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q020",
+    "key": 4,
+    "correct_option": "追いつきました",
+    "full_item_review": "Reach the brother who left first: 追いつきました",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q021",
+    "key": 3,
+    "correct_option": "おぼれそう",
+    "full_item_review": "Weak swimmer nearly drowned: おぼれそう; do not rewrite distractors",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q022",
+    "key": 2,
+    "correct_option": "材料",
+    "full_item_review": "Cake ingredients are 材料; all four choices remain 資源,材料,部品,原因",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q023",
+    "key": 1,
+    "correct_option": "別々に",
+    "full_item_review": "Separate arrival contrasts with always coming together: 別々に",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q024",
+    "key": 1,
+    "correct_option": "引き受けて",
+    "full_item_review": "Accept requested work: 引き受けて",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q025",
+    "key": 3,
+    "correct_option": "自慢して",
+    "full_item_review": "Boast about pet: 自慢して",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q026",
+    "key": 2,
+    "correct_option": "台所",
+    "full_item_review": "キッチン is 台所",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q027",
+    "key": 2,
+    "correct_option": "場所",
+    "full_item_review": "位置 is 場所",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q028",
+    "key": 1,
+    "correct_option": "全部売れた",
+    "full_item_review": "売り切れた means 全部売れた; negative rival distractor unchanged",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q029",
+    "key": 4,
+    "correct_option": "理由",
+    "full_item_review": "わけ is 理由",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q030",
+    "key": 3,
+    "correct_option": "集める",
+    "full_item_review": "回収 corresponds to 集める; repaired missing underline has bounded endpoint uncertainty",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q031",
+    "key": 3,
+    "correct_option": {
+      "html": "今日は、夕方病院に行かなければいけないので、会社を<u>早退</u>した。"
+    },
+    "full_item_review": "早退 is early departure from company/school; correct company departure for hospital. Cinema退場, athlete退場, hospital退院 alternatives misuse headword",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q032",
+    "key": 2,
+    "correct_option": {
+      "html": "科学技術が<u>進歩</u>して、人々の生活は便利になりました。"
+    },
+    "full_item_review": "進歩 fits scientific technology; plants育つ, body向上, grades上達/向上 do not use it naturally",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q033",
+    "key": 4,
+    "correct_option": {
+      "html": "授業を欠席した人がいたので、資料が何人分か<u>余っている</u>。"
+    },
+    "full_item_review": "余る fits leftover copies; remaining time, fever and trash call for残る",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q034",
+    "key": 3,
+    "correct_option": {
+      "html": "広告の<u>効果</u>があったようで、今月はお客さんが多かった。"
+    },
+    "full_item_review": "効果 fits advertising result; assistanceおかげ, agingせい, fatigue疲れが出る alternatives misuse it",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "vocab-q035",
+    "key": 1,
+    "correct_option": {
+      "html": "机の上にジュースを<u>こぼして</u>、ノートを汚してしまいました。"
+    },
+    "full_item_review": "こぼす fits spilled juice; sweat is流す/たらす, phone/papers落とす. Preserve all wrong uses and repair only exact underline endpoints",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q001",
+    "key": 4,
+    "correct_option": "を",
+    "full_item_review": "Holiday is the time spent overseas: お正月休みを過ごす",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q002",
+    "key": 2,
+    "correct_option": "必ず",
+    "full_item_review": "Positive instruction with必ず; 決して would require negative instruction",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q003",
+    "key": 2,
+    "correct_option": "あの",
+    "full_item_review": "Both speakers know the reprimand; あの attributive is correct, そう/ああ cannot directly modify言い方",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q004",
+    "key": 3,
+    "correct_option": "にとって",
+    "full_item_review": "For a daily driver: 私にとって; evaluation of impact",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q005",
+    "key": 1,
+    "correct_option": "したら",
+    "full_item_review": "What kind of practice would make one improve: したら",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q006",
+    "key": 3,
+    "correct_option": "行かせて",
+    "full_item_review": "Permission causative行かせてあげる; sending daughter to study abroad",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q007",
+    "key": 4,
+    "correct_option": "出さないといけない",
+    "full_item_review": "Report must be submitted today: 出さないといけない. Keep deliberately ill-formed distractor出さないかもしれないだ",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q008",
+    "key": 1,
+    "correct_option": "伺いたい",
+    "full_item_review": "Humble inquiry伺いたい; other choices do not mean asking the employer appropriately",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q009",
+    "key": 4,
+    "correct_option": "どこからでも",
+    "full_item_review": "Visible from anywhere: どこからでも",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q010",
+    "key": 2,
+    "correct_option": "見えにくくて",
+    "full_item_review": "Small characters are difficult to see: 見えにくくて",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q011",
+    "key": 2,
+    "correct_option": "ならないうちに",
+    "full_item_review": "Go back before darkness: ならないうちに",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q012",
+    "key": 3,
+    "correct_option": "運ばれてきます",
+    "full_item_review": "Vegetables are brought toward this market: 運ばれてきます",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q013",
+    "key": 1,
+    "correct_option": "やりすぎるのもよくない",
+    "full_item_review": "Overwatering is also bad: やりすぎるのもよくない",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q014",
+    "key": 1,
+    "correct_option": "顔を",
+    "full_item_review": "2-3-1-4: 息子が何か言いたそうな顔をしているのを見て; third fragment1",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q015",
+    "key": 1,
+    "correct_option": "最も",
+    "full_item_review": "4-2-1-3: この時期が最も美しい; third fragment1",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q016",
+    "key": 2,
+    "correct_option": "思って",
+    "full_item_review": "1-3-2-4: 病院に行ってみると思っていたよりも元気; third fragment2",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q017",
+    "key": 4,
+    "correct_option": "毎年チャレンジしていたら",
+    "full_item_review": "3-1-4-2: うまく育たなかったがあきらめないで毎年チャレンジしていたらようやく; third fragment4",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q018",
+    "key": 3,
+    "correct_option": "今でも",
+    "full_item_review": "4-1-3-2: 体が大きくなって着られなくなった今でも大切に持っている; third fragment3",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q019",
+    "key": 3,
+    "correct_option": "お世話になりました",
+    "full_item_review": "Thanks for teacher help before arrival: お世話になりました",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q020",
+    "key": 2,
+    "correct_option": "こんなに",
+    "full_item_review": "Degree of surprising study difficulty: こんなに大変だとは",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q021",
+    "key": 1,
+    "correct_option": "でも",
+    "full_item_review": "Contrast limited daily school routine with desire to explore: でも",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q022",
+    "key": 3,
+    "correct_option": "出かけるようにするつもりです",
+    "full_item_review": "Personal intention: 出かけるようにするつもりです; third-person desire/hearsay/desire for another do not fit",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q023",
+    "key": 4,
+    "correct_option": "教えてくださいませんか",
+    "full_item_review": "Respectful request for teacher advice: 教えてくださいませんか",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q024",
+    "key": 3,
+    "correct_option": "車で行く場合は、今週の金曜日までに田中さんに連絡する",
+    "full_item_review": "Car travelers must email Tanaka by Friday before Saturday; subway group meets11:45, not12:00, and restaurant is not the contact",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q025",
+    "key": 1,
+    "correct_option": "すしをはやく作るだけでは、優勝することができない",
+    "full_item_review": "Contest assesses speed AND appearance; five-year winner refutes10-year eligibility, travel/observation is not employment, never visiting Japan is personal not eligibility",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q026",
+    "key": 4,
+    "correct_option": "整理期間中、本は図書館ポストに入れ、CDは整理期間が終わってから窓口に返す",
+    "full_item_review": "Closure books go into book-return post; CDs cannot and must return at counter fromDec13. Key4",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q027",
+    "key": 2,
+    "correct_option": "そのとき最も印象的だったものをそのまま描いたのだろう",
+    "full_item_review": "Child painted strongest impression of blue sky/clouds; no evidence of dislike, incapacity or lack of paper",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q028",
+    "key": 2,
+    "correct_option": "においがあまりなくて、苦さもほとんどなかったから",
+    "full_item_review": "Little smell and little bitterness; not total absence of smell or remaining bitterness",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q029",
+    "key": 3,
+    "correct_option": "外国産の辛いとうがらしの中から、偶然辛くないものが見つかったこと",
+    "full_item_review": "Accidental discovery of non-spicy foreign hot peppers starts research; not intentional new type manufacture or non-spicy bell pepper discovery",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q030",
+    "key": 1,
+    "correct_option": "子どもも好きになれるピーマン",
+    "full_item_review": "Whole article introduces child-friendly bell peppers; not methods of feeding or abstract research difficulty",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q031",
+    "key": 3,
+    "correct_option": "腕を骨折したから",
+    "full_item_review": "Fracture preceded lost vitality; appetite/weight are effects and fracture healed in3weeks",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q032",
+    "key": 2,
+    "correct_option": "若い人たちがいるところで運動したり、仲間と頑張ったりできたから",
+    "full_item_review": "Hospital and club both individualize exercise; younger people and peer encouragement distinguish club",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q033",
+    "key": 4,
+    "correct_option": "生きる力を引き出してくれる",
+    "full_item_review": "Club brings out vitality; inference from social setting and revived mother",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q034",
+    "key": 3,
+    "correct_option": "新幹線が時間ぴったりに走っていること",
+    "full_item_review": "Punctual long-distance shinkansen is impressive, not other trains or speed alone",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q035",
+    "key": 1,
+    "correct_option": "到着、出発時間、駅を通り過ぎる時間が非常に細かく決められていること",
+    "full_item_review": "Author is surprised that all arrival/departure/pass-through times are fixed in15-second units",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q036",
+    "key": 1,
+    "correct_option": "距離と時間から、頭の中でちょうどよい速度を計算する訓練",
+    "full_item_review": "Driver must mentally calculate suitable speed from time/distance; not simply obey computer calculation",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q037",
+    "key": 3,
+    "correct_option": "厳しい訓練を受けた運転士が速度計算をしているから、新幹線は時刻表の通りに走れるのだ",
+    "full_item_review": "Strict driver training and constant speed calculation explain punctuality",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q038",
+    "key": 4,
+    "correct_option": "4000円の20%を払う",
+    "full_item_review": "Dec14,2013 is Saturday; courseB4000, previous-day cancellation20%, one person800. Choice4 expression4000円の20%",
+    "decision": "All four options and required context reviewed; key retained."
+  },
+  {
+    "id": "reading-q039",
+    "key": 2,
+    "correct_option": "②",
+    "full_item_review": "Dec16,2013 is Monday; Japanese meal within10min: さくら屋, 5min, Wednesdayclosed. Sushi closedMonday,ふじ15min,泉French. Choice2",
+    "decision": "All four options and required context reviewed; key retained."
+  }
+]

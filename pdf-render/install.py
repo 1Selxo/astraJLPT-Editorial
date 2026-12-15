@@ -10,7 +10,7 @@ ROOT = BASE.parent
 sys.path[:0] = [str(ROOT), str(BASE / "tools")]
 from generated_files import write_changed_files
 from public_paths import renderer_pdf, site_pdf
-from release_contract import checked_owner
+from release_contract import checked_owner, contract
 from unit_identity import canonical_unit
 
 
@@ -40,10 +40,12 @@ def prepare(units):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--unit", required=True, action="append")
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--unit", action="append")
+    group.add_argument("--all", action="store_true", help="Check both renditions of every accepted unit")
     parser.add_argument("--write", action="store_true", help="Install verified build outputs if missing or stale")
     args = parser.parse_args()
-    updates = prepare(args.unit)
+    updates = prepare(contract()["owners"] if args.all else args.unit)
     if args.write:
         write_changed_files(updates)
     print(f"{len(updates)} {'updated' if args.write else 'stale'} installed PDFs")

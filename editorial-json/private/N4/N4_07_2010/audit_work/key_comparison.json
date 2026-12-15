@@ -1,0 +1,157 @@
+{
+  "keys": [
+    2,
+    3,
+    4,
+    2,
+    4,
+    3,
+    4,
+    1,
+    1,
+    3,
+    1,
+    2,
+    4,
+    3,
+    2,
+    1,
+    4,
+    2,
+    3,
+    2,
+    1,
+    3,
+    3,
+    4,
+    1,
+    4,
+    1,
+    1,
+    3,
+    2,
+    4,
+    3,
+    2,
+    1,
+    2,
+    1,
+    2,
+    3,
+    3,
+    1,
+    2,
+    2,
+    3,
+    1,
+    4,
+    3,
+    4,
+    1,
+    3,
+    4,
+    4,
+    1,
+    2,
+    3,
+    4,
+    2,
+    4,
+    1,
+    3,
+    2,
+    3,
+    4,
+    1,
+    1,
+    3,
+    2,
+    4,
+    2,
+    3,
+    4
+  ],
+  "key_changes": [],
+  "star_sequences": {
+    "51": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "52": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "53": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "54": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "55": [
+      2,
+      3,
+      4,
+      1
+    ]
+  },
+  "star_positions": {
+    "51": 3,
+    "52": 3,
+    "53": 3,
+    "54": 3,
+    "55": 3
+  },
+  "principal_key": "All current70keys match principal except reading30(current3,principal4). Separate July-edition vocabulary30key1 is erroneous against option2 and principal2.",
+  "provisional_keys": [
+    "reading-q005"
+  ],
+  "base_stem_changes": {
+    "vocab-q011": [
+      [
+        "7時",
+        "7時に"
+      ]
+    ],
+    "vocab-q046": [
+      [
+        "お願いします...(",
+        "お願いします......。("
+      ]
+    ],
+    "vocab-q048": [
+      [
+        "買い物に行ってカレー",
+        "買い物に行って、カレー"
+      ]
+    ],
+    "vocab-q053": [
+      [
+        "「",
+        "A「"
+      ]
+    ]
+  },
+  "explanation_changes": [
+    "vocab-q001",
+    "vocab-q005",
+    "vocab-q028",
+    "vocab-q031",
+    "vocab-q039",
+    "vocab-q042",
+    "vocab-q048",
+    "vocab-q058",
+    "vocab-q060",
+    "reading-q010"
+  ],
+  "ruby_occurrences": 0
+}

@@ -35,17 +35,29 @@ def question_ranges(numbers):
     return ", ".join(f"Q{first}" if first == last else f"Q{first}–{last}" for first, last in ranges)
 
 
-def warning_paragraph(message, explanation=""):
+def warning_paragraph(message, explanation="", *, developer=False):
     suffix = f" {explanation}" if explanation else ""
-    return f'<p class="catalog-warning"><strong>WARNING: {message}.</strong>{suffix}</p>'
+    classes = "catalog-warning developer-only" if developer else "catalog-warning"
+    return f'<p class="{classes}"><strong>WARNING: {message}.</strong>{suffix}</p>'
 
 
-def question_summary(unit, count, description, root=ROOT):
-    official = ""
-    if source_omissions := OFFICIAL_OMISSIONS.get(unit):
+def official_warning(unit):
+    if omissions := OFFICIAL_OMISSIONS.get(unit):
+        return warning_paragraph(f"Official Download does not have {omissions}", developer=True)
+    return ""
+
+
+def question_summary(unit, count, description, root=ROOT, *, sample=False, partial=False):
+    labels = '<span class="source-name">Official sample</span>' if sample else ''
+    if partial:
+        labels += '<span class="badge">Partial paper</span>'
+    if unit in OFFICIAL_OMISSIONS:
         description += "."
-        official = warning_paragraph(f"Official Download does not have {source_omissions}")
-    ordinary = f"<p>{count} questions · {description}</p>{official}"
+
+    def metadata(quantity):
+        return f'<p class="metadata">{labels}<span class="scope">{quantity} · {description}</span></p>'
+
+    ordinary = metadata(f"{count} questions")
     totals = ORIGINAL_PART_TOTALS.get(unit)
     if totals is None:
         return ordinary
@@ -72,7 +84,7 @@ def question_summary(unit, count, description, root=ROOT):
     if not gaps:
         return ordinary
 
-    heading = f"<p>{count} of {expected} questions available · {description}</p>{official}"
+    heading = metadata(f"{count} of {expected} questions available")
     if len(gaps) == 1:
         label, numbers = next(iter(gaps.items()))
         noun = "question" if omitted == 1 else "questions"

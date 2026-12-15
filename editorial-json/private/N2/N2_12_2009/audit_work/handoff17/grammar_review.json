@@ -1,0 +1,576 @@
+{
+  "headings": [
+    "問題Ⅳ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅴ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅵ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。"
+  ],
+  "questions": [
+    {
+      "id": "reading-q025",
+      "number": 25,
+      "stem": "皆様の＿＿＿＿無事に開会式を迎えることができました。",
+      "options": [
+        "せいで",
+        "わけで",
+        "おかげで",
+        "きっかけで"
+      ],
+      "key": 3,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "The successful opening is gratefully attributed to others: 皆様のおかげで. せいで is adverse causation; the remaining phrases do not form this construction."
+    },
+    {
+      "id": "reading-q026",
+      "number": 26,
+      "stem": "昨日私が調べた＿＿＿＿、工場の機械に問題はなかった。",
+      "options": [
+        "限りでは",
+        "次第では",
+        "上では",
+        "ようでは"
+      ],
+      "key": 1,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "調べた限りでは restricts the claim to the scope of the investigation. 次第 depends on a condition, not this completed investigation."
+    },
+    {
+      "id": "reading-q027",
+      "number": 27,
+      "stem": "テーブルの上に＿＿＿＿ケーキが置いてある。",
+      "options": [
+        "食べぬいた",
+        "食べかけた",
+        "食べきった",
+        "食べ始めの"
+      ],
+      "key": 2,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "食べかけた can modify a cake which someone started eating and left unfinished. The principal explanation also prints 食べかけた. 食べかけの in the retype is a valid alternate but does not establish a defect in the principal."
+    },
+    {
+      "id": "reading-q028",
+      "number": 28,
+      "stem": "彼は何でもよく知っている＿＿＿＿、友達に「博士」と呼ばれている。",
+      "options": [
+        "ことに",
+        "ことから",
+        "ことなく",
+        "ことだから"
+      ],
+      "key": 2,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "知っていることから supplies the factual reason for the nickname. ことだから expects a characterized person or comparable nominal antecedent."
+    },
+    {
+      "id": "reading-q029",
+      "number": 29,
+      "stem": "最初は怖くてプールに入ること＿＿＿＿出来なかったが、今では50メートル泳げるようになった。",
+      "options": [
+        "ばかり",
+        "だけ",
+        "こそ",
+        "さえ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "The contrast is between being unable even to enter and now swimming fifty metres: ことさえ出来なかった."
+    },
+    {
+      "id": "reading-q030",
+      "number": 30,
+      "stem": "日本＿＿＿＿、私は桜を連想します。",
+      "options": [
+        "にとって",
+        "にしては",
+        "といえば",
+        "とみえて"
+      ],
+      "key": 3,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "日本といえば introduces what the country brings to mind."
+    },
+    {
+      "id": "reading-q031",
+      "number": 31,
+      "stem": "これから私が＿＿＿＿パソコンを操作してください。",
+      "options": [
+        "言うとおりに",
+        "言いつつも",
+        "言って以来",
+        "言うなら"
+      ],
+      "key": 1,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "The instruction requests operation exactly as the speaker directs: 言うとおりに."
+    },
+    {
+      "id": "reading-q032",
+      "number": 32,
+      "stem": "一年間の休暇が取れた＿＿＿＿、どんなことがしたいですか。",
+      "options": [
+        "とともに",
+        "としても",
+        "としたら",
+        "というより"
+      ],
+      "key": 3,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "A hypothetical year of leave calls for としたら. としても is concessive and does not motivate this open preference question."
+    },
+    {
+      "id": "reading-q033",
+      "number": 33,
+      "stem": "図書館のご利用＿＿＿＿は、以下の点にご注意ください。",
+      "options": [
+        "にそって",
+        "に際して",
+        "に基づいて",
+        "にしたがって"
+      ],
+      "key": 2,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "ご利用に際しては means on using the library, introducing usage precautions."
+    },
+    {
+      "id": "reading-q034",
+      "number": 34,
+      "stem": "出席＿＿＿＿欠席＿＿＿＿、招待状の返事は早く出したほうがいい。",
+      "options": [
+        "しては／しては",
+        "したり／したり",
+        "するやら／するやら",
+        "するにしろ／するにしろ"
+      ],
+      "key": 4,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "The reply is requested regardless of attendance: 出席するにしろ欠席するにしろ. The other paired forms do not express either alternative equally."
+    },
+    {
+      "id": "reading-q035",
+      "number": 35,
+      "stem": "その島は、森林の減少＿＿＿＿、鳥や動物の数が減ってきている。",
+      "options": [
+        "にともなって",
+        "をたよりに",
+        "をめぐり",
+        "に対し"
+      ],
+      "key": 1,
+      "physical_pages": [
+        25
+      ],
+      "independent_key_reason": "The animal decline accompanies forest loss: 減少にともなって."
+    },
+    {
+      "id": "reading-q036",
+      "number": 36,
+      "stem": "しばらく連絡がない＿＿＿＿、そんなに心配することがないよ。",
+      "options": [
+        "と思うと",
+        "からには",
+        "とならんで",
+        "からといって"
+      ],
+      "key": 4,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The advice rejects excessive concern solely because contact stopped: ないからといって. The source tail ことがない is awkward but can denote no occasion/reason to worry; no preferred は is silently supplied."
+    },
+    {
+      "id": "reading-q037",
+      "number": 37,
+      "stem": "妹は、体操の選手＿＿＿＿体がやわらかい。",
+      "options": [
+        "ぎみに",
+        "がちに",
+        "みたいに",
+        "ばかりに"
+      ],
+      "key": 3,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The sister is flexible like a gymnast: 選手みたいに. The other suffixes do not form this comparison."
+    },
+    {
+      "id": "reading-q038",
+      "number": 38,
+      "stem": "ひざに痛みがある＿＿＿＿、まだ運動をしないでください。",
+      "options": [
+        "うえに",
+        "からは",
+        "うちは",
+        "ところを"
+      ],
+      "key": 3,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The restriction lasts while pain remains: あるうちは. The alternatives do not mark this duration."
+    },
+    {
+      "id": "reading-q039",
+      "number": 39,
+      "stem": "新しい携帯電話は、写真がとれるだけじゃなくて、テレビ＿＿＿＿見られるんだよ。",
+      "options": [
+        "にまで",
+        "だって",
+        "よりか",
+        "のくせに"
+      ],
+      "key": 2,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "テレビだって means even television, extending the phone capabilities. にまで supplies an unsuitable particle for 見られる."
+    },
+    {
+      "id": "reading-q040",
+      "number": 40,
+      "stem": "この人形は、「こんにちは」「さようなら」＿＿＿＿簡単な言葉を話します。",
+      "options": [
+        "ほどの",
+        "ばかりの",
+        "にのぼる",
+        "といった"
+      ],
+      "key": 4,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The quoted greetings are examples: といった簡単な言葉."
+    },
+    {
+      "id": "reading-q041",
+      "number": 41,
+      "stem": "アルバイト料は、昼は一時間＿＿＿＿800円ですが、深夜は1000円です。",
+      "options": [
+        "につけ",
+        "につき",
+        "にとり",
+        "により"
+      ],
+      "key": 2,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "An hourly rate uses 一時間につき. The printed fourth option label repeats 3; ordered choices remain four and the keyed second position is unaffected.",
+      "source_option_labels": [
+        "1",
+        "2",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "reading-q042",
+      "number": 42,
+      "stem": "パスポートを申請する＿＿＿＿いろいろな書類や写真を用意する必要がある。",
+      "options": [
+        "のに",
+        "のため",
+        "だから",
+        "だったら"
+      ],
+      "key": 1,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "申請するのに introduces the purpose/occasion for which documents are required. のため would require ために after the verb, not verb + のため."
+    },
+    {
+      "id": "reading-q043",
+      "number": 43,
+      "stem": "あの経営者は、不良品と＿＿＿＿ながら製品を販売している。",
+      "options": [
+        "知っている",
+        "知らない",
+        "知ろう",
+        "知り"
+      ],
+      "key": 4,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "Concessive ながら attaches to the continuative stem 知り: knowingly selling defective products. Volitional 知ろう cannot attach this way. The principal key 4 and its explanation are coherent; retype key 3 is rejected."
+    },
+    {
+      "id": "reading-q044",
+      "number": 44,
+      "stem": "この問題について＿＿＿＿考えるほど、頭の中が混乱してきた。",
+      "options": [
+        "考えれば",
+        "考えて",
+        "考えた",
+        "考え"
+      ],
+      "key": 1,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The proportional construction is 考えれば考えるほど, the more one thinks."
+    },
+    {
+      "id": "reading-q045",
+      "number": 45,
+      "stem": "このマンガは若い人の間ですごくはやっているので、高校生が＿＿＿＿よ。",
+      "options": [
+        "知っているわけにはいかない",
+        "知っているわけではない",
+        "知らないわけがない",
+        "知らないわけだ"
+      ],
+      "key": 3,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "Popularity supports the emphatic impossibility of a student not knowing it: 知らないわけがない."
+    },
+    {
+      "id": "reading-q046",
+      "number": 46,
+      "stem": "賞をもらったのは弟だというのに、彼女の喜ぶ様子は自分が賞をもらった＿＿＿＿。",
+      "options": [
+        "のも当然だ",
+        "かのようだ",
+        "というものだ",
+        "にちがいない"
+      ],
+      "key": 2,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "She behaves as though she received the prize: もらったかのようだ, despite the brother being the actual recipient."
+    },
+    {
+      "id": "reading-q047",
+      "number": 47,
+      "stem": "書類のミスがあまり多かったので、担当者に文句を＿＿＿＿。",
+      "options": [
+        "言わないのも無理はなかった",
+        "言わずには入られなかった",
+        "言わないに違いなかった",
+        "言わずにすんだ"
+      ],
+      "key": 2,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The intended expression is unable to refrain from complaining, 言わずにはいられなかった. The principal literally prints 入られなかった, which must be separately resolved rather than hidden in transcription."
+    },
+    {
+      "id": "reading-q048",
+      "number": 48,
+      "stem": "こんな難しい曲はひけませんよ。ギターは20年前に習った＿＿＿＿。",
+      "options": [
+        "きりですから",
+        "ほどですから",
+        "までですから",
+        "ばかりですから"
+      ],
+      "key": 1,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The twenty-year interruption is expressed by 習ったきり, with nothing since; ばかり would imply recency."
+    },
+    {
+      "id": "reading-q049",
+      "number": 49,
+      "stem": "海外旅行には行きたいけれど、お金がないから、諦める＿＿＿＿。",
+      "options": [
+        "かぎりだ",
+        "ことはない",
+        "おそれがある",
+        "よりしかたがない"
+      ],
+      "key": 4,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The lack of funds leaves no choice: 諦めるよりしかたがない."
+    },
+    {
+      "id": "reading-q050",
+      "number": 50,
+      "stem": "このイベントが成功したのは、周囲の支援とメンバー全員の努力の結果＿＿＿＿。",
+      "options": [
+        "になくてはならない",
+        "にほかならない",
+        "にあたらない",
+        "にすぎない"
+      ],
+      "key": 2,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The sentence positively identifies the cause as precisely the support and effort: 結果にほかならない."
+    },
+    {
+      "id": "reading-q051",
+      "number": 51,
+      "stem": "自分がこんなに早く結婚するとは＿＿＿＿。",
+      "options": [
+        "思ってもいなかった",
+        "思ってはいられない",
+        "思ってばかりいる",
+        "思ってよかった"
+      ],
+      "key": 1,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "The unexpected marriage is expressed by とは思ってもいなかった."
+    },
+    {
+      "id": "reading-q052",
+      "number": 52,
+      "stem": "上手になりたければ、毎日短い時間でもいいから練習を続ける＿＿＿＿。",
+      "options": [
+        "ものか",
+        "ものがある",
+        "ことだ",
+        "ことになっている"
+      ],
+      "key": 3,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "Advice about how to improve uses dictionary form + ことだ. ことになっている describes an established arrangement."
+    },
+    {
+      "id": "reading-q053",
+      "number": 53,
+      "stem": "こちらは山本先生の奥様で＿＿＿＿。",
+      "options": [
+        "います",
+        "おります",
+        "いられます",
+        "いらっしゃいます"
+      ],
+      "key": 4,
+      "physical_pages": [
+        26
+      ],
+      "independent_key_reason": "Respectful identification uses でいらっしゃいます; おります would humbly refer to the speaker’s own side."
+    },
+    {
+      "id": "reading-q054",
+      "number": 54,
+      "stem": "パーティーはあまり好きではないが、今回は＿＿＿＿ねばならない。",
+      "options": [
+        "行か",
+        "行き",
+        "行く",
+        "行け"
+      ],
+      "key": 1,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "Classical negative obligation attaches ねば to the irrealis form 行か."
+    },
+    {
+      "id": "reading-q055",
+      "number": 55,
+      "stem": "勝負は勝てばよい＿＿＿＿。どんな勝ち方をしたのかが重要である。",
+      "options": [
+        "のであろう",
+        "のではないか",
+        "ということだ",
+        "というものではない"
+      ],
+      "key": 4,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "The following emphasis on how one wins rejects winning as sufficient: よいというものではない."
+    },
+    {
+      "id": "reading-q056",
+      "number": 56,
+      "stem": "A「あの映画、すごく人気があって込んでいるみたいだから、早く行こうよ。」\nB「そう言っても、＿＿＿＿。",
+      "options": [
+        "映画館には早く行ったほうがいいよ。",
+        "あの映画はとても評判がいいらしいよ。",
+        "まだ仕事があるから、すぐには行けないよ。",
+        "用事が済んだから、映画を見る時間ならあるよ。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "The response resists the invitation because work remains. Source そう言っても is preserved; the missing closing quotation mark requires an explicit punctuation repair."
+    },
+    {
+      "id": "reading-q057",
+      "number": 57,
+      "stem": "ちゃんと前を見て運転してよ。今、隣の車に＿＿＿＿よ。本当に危なかったんだから。",
+      "options": [
+        "ぶつかるところだった",
+        "ぶつかったところだった",
+        "ぶつかってしまった",
+        "ぶつかろうとした"
+      ],
+      "key": 1,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "The near accident that did not occur uses dictionary form + ところだった. The past-form option describes an actual recent collision and is a deliberate contrast."
+    },
+    {
+      "id": "reading-q058",
+      "number": 58,
+      "stem": "彼女は若いけれどもとても優秀です。次の仕事はわが社にとって重要ですので、＿＿＿＿。",
+      "options": [
+        "彼女に任せるはずがないでしょう",
+        "彼女に任せても仕方ありません",
+        "彼女に任せてやってください",
+        "彼女に任せようがありません"
+      ],
+      "key": 3,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "Her ability supports asking that she be entrusted with the important work. The other options deny the wisdom or possibility of entrusting her."
+    },
+    {
+      "id": "reading-q059",
+      "number": 59,
+      "stem": "今年の夏休みは旅行どころではなかった。というのは、＿＿＿＿からだ。",
+      "options": [
+        "みんなが家でのんびりしていた",
+        "父が病気で入院してしまった",
+        "夏休みに旅行に行けなかった",
+        "私が海で泳ぎたくなかった"
+      ],
+      "key": 2,
+      "physical_pages": [
+        27
+      ],
+      "independent_key_reason": "The father’s hospitalization supplies a serious reason why travel was out of the question; option 3 merely repeats the conclusion."
+    }
+  ],
+  "source_note": "Literal compilation transcription from physical 25–27; all answer positions independently reasoned, with explanations 38–41 checked. Defects and variants remain explicit."
+}

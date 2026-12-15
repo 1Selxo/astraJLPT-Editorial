@@ -1628,14 +1628,14 @@
       "source_id": "src/2026_12/xianyu download/2026年12月N1/2026年12月日语N1真题.pdf",
       "sha256": "67b2503015e32ed3a92406f5134e223d4a1a969720eaba3d18760725521eb0b7",
       "bytes": 1656572,
-      "packaged_path": "astraJLPT/assets/principals/N1_12_2026.pdf",
+      "packaged_path": "additional-assets/principals/N1_12_2026.pdf",
       "role": "available_source"
     },
     {
       "source_id": "src/2026_12/xianyu download/2026年12月/2026年12月日语N2真题.pdf",
       "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
       "bytes": 19634563,
-      "packaged_path": "astraJLPT/assets/principals/N2_12_2026.pdf",
+      "packaged_path": "additional-assets/principals/N2_12_2026.pdf",
       "role": "available_source"
     }
   ]

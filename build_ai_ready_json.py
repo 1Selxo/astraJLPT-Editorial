@@ -13,6 +13,8 @@ from ruby_core import PROJECTION_VERSION, Projection, iter_fields, json_hash
 sys.path.insert(0, str(ROOT / "pdf-render" / "web-tools"))
 from llm_figures import embed_corrected_figures
 from question_data import validate_answer_keys
+sys.path.insert(0, str(ROOT / "pdf-render" / "tools"))
+from release_contract import read_snapshot
 
 LEVELS = ("N1", "N2", "N3", "N4", "N5")
 OLD_LEVELS = {"1級": "N1", "2級": "N2", "3級": "N4", "4級": "N5"}
@@ -117,9 +119,10 @@ def guide(level):
     return {
         "scope": f"{level} written vocabulary, grammar and reading. {scope} "
                  "Use exam.generation and exam.historical_level to distinguish eras.",
-        "identity": "provenance.publication_identity identifies the sitting or publication. A practice_set contains "
-                    "the named workbook's scored questions plus additional material. For sittings, "
-                    "provenance.collection_class is base (some project-approved scan coverage) or restored.",
+        "identity": "provenance.collection_class is base (some project-approved scan coverage), restored, "
+                    "workbook or sample. provenance.publication_identity identifies the sitting or publication. "
+                    "A practice_set is classified as workbook and contains every scored written question from "
+                    "the workbook named in contains_publication plus extra questions outside that publication.",
         "uncertainty_index": "evidence_base groups papers for practice. The bases are 0 for an authenticated "
                              "edition, 100 for predominantly issuer-corroborated material, 500 for a user-approved "
                              "reference scan within its approved pages, and 1000 for Restored papers. "
@@ -167,7 +170,7 @@ def level_for(exam):
     raise ValueError(f"Unknown exam generation/level: {exam['generation']} / {level}")
 
 
-def make_unit(source, assessment, publication):
+def make_unit(source, assessment, publication, public):
     unit = {
         "schema_version": source["schema_version"],
         "unit": source["unit"],
@@ -180,6 +183,7 @@ def make_unit(source, assessment, publication):
     unit.update(select(source, UNIT_FIELDS))
     provenance = select(source["provenance"], PROVENANCE)
     identity = provenance.setdefault("publication_identity", {})
+    provenance["collection_class"] = public["class"]
     if publication and publication.get("relationship") == "contained_set":
         identity.setdefault("kind", "practice_set")
         identity["contains_publication"] = select(
@@ -190,9 +194,14 @@ def make_unit(source, assessment, publication):
         # Some editorials record their sitting only in the witness or the published index.
         sitting = provenance.get("source_witness", {}).get("sitting")
         identity.setdefault("sitting", sitting or select(assessment, keep("year month")))
-        provenance["collection_class"] = "base" if assessment["evidence_base"] == 500 else "restored"
     else:
         identity.setdefault("sitting", None)
+    if public["class"] == "workbook":
+        accepted = public["publication"]
+        if (kind != accepted["kind"] or not publication
+                or identity.get("contains_publication") != accepted.get("contains_publication")
+                or identity.get("sitting") is not None or identity.get("year") != accepted["year"]):
+            raise ValueError("Workbook identity differs from the accepted release")
     unit["provenance"] = provenance
     return unit
 
@@ -265,6 +274,7 @@ def build_exports(inputs):
             raise ValueError(f"Duplicate or misnamed editorial: {path}")
         editorials[unit_id] = path
     publications = {p["content_unit"]: p for p in read_json(inputs / "publication_registry.json")["entries"]}
+    owners = read_snapshot()["owners"]
     index = read_json(inputs / "uncertainty_index.json")
     if index["method_version"] != 3:
         raise ValueError("The embedded uncertainty guide requires index method 3")
@@ -280,7 +290,7 @@ def build_exports(inputs):
                 raise ValueError("Mismatched unit ID or unsupported editorial schema")
             validate_answer_keys(unit_id, source)
             level = level_for(source["exam"])
-            unit = make_unit(source, assessment, publications.get(unit_id))
+            unit = make_unit(source, assessment, publications.get(unit_id), owners[unit_id]["public_output"])
             binding = source["provenance"]["ruby_overlay"]
             if binding["path"] != f"ruby_{unit_id}.json":
                 raise ValueError(f"Unexpected sidecar path: {binding['path']}")

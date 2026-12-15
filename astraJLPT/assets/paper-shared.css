@@ -1237,7 +1237,7 @@
 .ps-yb:not(#astra-inline-a#astra-inline-b){flex:0 0 calc(var(--nominal-em) * 6);margin:0;text-indent:0;}
 .ps-yc:not(#astra-inline-a#astra-inline-b){flex:0 0 calc(var(--nominal-em) * 7);margin:0;text-indent:0;}
 .ps-yd:not(#astra-inline-a#astra-inline-b){flex:0 0 calc(var(--nominal-em) * 9);margin:0;text-indent:0;}
-.ps-ye:not(#astra-inline-a#astra-inline-b){float:right;width:calc(var(--nominal-em) * 16.2);height:calc(var(--nominal-em) * 11);shape-outside:inset(0) content-box;margin-top:calc(var(--nominal-em) * 37);}
+.ps-ye:not(#astra-inline-a#astra-inline-b){float:right;width:calc(var(--nominal-em) * 16.2);height:calc(var(--nominal-em) * 11);shape-outside:inset(0) content-box;}
 .ps-yf:not(#astra-inline-a#astra-inline-b){font-family:AdministrativeNumerals;font-size:calc(var(--nominal-em) * 1);display:inline-block;width:0.48094000000000003em;text-indent:0;line-height:0;vertical-align:baseline;}
 .ps-yg:not(#astra-inline-a#astra-inline-b){font-family:AdministrativeNumerals;font-size:calc(var(--nominal-em) * 1);display:inline-block;width:0.48094000000000003em;text-indent:0;line-height:1;vertical-align:baseline;}
 .ps-yh:not(#astra-inline-a#astra-inline-b){font-family:AdministrativeNumerals;font-size:calc(var(--nominal-em) * 1);display:inline-block;width:0.9618800000000001em;text-indent:0;line-height:0;vertical-align:baseline;}

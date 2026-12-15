@@ -1,0 +1,434 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "original_number": 1,
+    "key": 2,
+    "review": "倒す is たおす."
+  },
+  {
+    "item_id": "vocab-q002",
+    "original_number": 2,
+    "key": 3,
+    "review": "損害 is そんがい."
+  },
+  {
+    "item_id": "vocab-q003",
+    "original_number": 3,
+    "key": 4,
+    "review": "険しい is けわしい."
+  },
+  {
+    "item_id": "vocab-q004",
+    "original_number": 4,
+    "key": 3,
+    "review": "比較的 is ひかくてき."
+  },
+  {
+    "item_id": "vocab-q005",
+    "original_number": 5,
+    "key": 1,
+    "review": "下降 is かこう."
+  },
+  {
+    "item_id": "vocab-q006",
+    "original_number": 6,
+    "key": 1,
+    "review": "鮮やか is the colour adjective."
+  },
+  {
+    "item_id": "vocab-q007",
+    "original_number": 7,
+    "key": 3,
+    "review": "Homecoming is 帰省."
+  },
+  {
+    "item_id": "vocab-q008",
+    "original_number": 8,
+    "key": 4,
+    "review": "ちぢめる is 縮める."
+  },
+  {
+    "item_id": "vocab-q009",
+    "original_number": 9,
+    "key": 2,
+    "review": "Putting into practice is 実践."
+  },
+  {
+    "item_id": "vocab-q010",
+    "original_number": 10,
+    "key": 1,
+    "review": "Unusual character/style is 異色."
+  },
+  {
+    "item_id": "vocab-q011",
+    "original_number": 11,
+    "key": 3,
+    "review": "再提出: submit again."
+  },
+  {
+    "item_id": "vocab-q012",
+    "original_number": 12,
+    "key": 1,
+    "review": "都会育ち: raised in a city."
+  },
+  {
+    "item_id": "vocab-q013",
+    "original_number": 13,
+    "key": 4,
+    "review": "一仕事: a piece of work completed."
+  },
+  {
+    "item_id": "vocab-q014",
+    "original_number": 14,
+    "key": 2,
+    "review": "見る人の評価が分かれる: divided evaluations."
+  },
+  {
+    "item_id": "vocab-q015",
+    "original_number": 15,
+    "key": 1,
+    "review": "尊重する an opinion."
+  },
+  {
+    "item_id": "vocab-q016",
+    "original_number": 16,
+    "key": 4,
+    "review": "An intended customer segment is a ターゲット."
+  },
+  {
+    "item_id": "vocab-q017",
+    "original_number": 17,
+    "key": 3,
+    "review": "独特の雰囲気: distinctive atmosphere."
+  },
+  {
+    "item_id": "vocab-q018",
+    "original_number": 18,
+    "key": 2,
+    "review": "優勝を争っていた: competing for victory."
+  },
+  {
+    "item_id": "vocab-q019",
+    "original_number": 19,
+    "key": 3,
+    "review": "人の気配: signs of someone’s presence."
+  },
+  {
+    "item_id": "vocab-q020",
+    "original_number": 20,
+    "key": 4,
+    "review": "いいかげんな: disregards even self-imposed rules."
+  },
+  {
+    "item_id": "vocab-q021",
+    "original_number": 21,
+    "key": 1,
+    "review": "ガイドする is 案内する."
+  },
+  {
+    "item_id": "vocab-q022",
+    "original_number": 22,
+    "key": 4,
+    "review": "真剣に is まじめに."
+  },
+  {
+    "item_id": "vocab-q023",
+    "original_number": 23,
+    "key": 1,
+    "review": "まれ: few such singers exist."
+  },
+  {
+    "item_id": "vocab-q024",
+    "original_number": 24,
+    "key": 3,
+    "review": "終日 means 一日中."
+  },
+  {
+    "item_id": "vocab-q025",
+    "original_number": 25,
+    "key": 2,
+    "review": "いじる here means touching hair."
+  },
+  {
+    "item_id": "vocab-q026",
+    "original_number": 26,
+    "key": 2,
+    "review": "明治時代の初期 is the early historical period."
+  },
+  {
+    "item_id": "vocab-q027",
+    "original_number": 27,
+    "key": 4,
+    "review": "打ち明ける reveals a personal secret."
+  },
+  {
+    "item_id": "vocab-q028",
+    "original_number": 28,
+    "key": 3,
+    "review": "A brake defect is 欠陥."
+  },
+  {
+    "item_id": "vocab-q029",
+    "original_number": 29,
+    "key": 2,
+    "review": "An established film director retires: 引退."
+  },
+  {
+    "item_id": "vocab-q030",
+    "original_number": 30,
+    "key": 1,
+    "review": "ぎっしり詰まっている describes packed books."
+  },
+  {
+    "item_id": "vocab-q031",
+    "original_number": 31,
+    "key": 3,
+    "review": "一年ぶり: returning after one year."
+  },
+  {
+    "item_id": "vocab-q032",
+    "original_number": 32,
+    "key": 1,
+    "review": "今年こそ emphasizes this year."
+  },
+  {
+    "item_id": "vocab-q033",
+    "original_number": 33,
+    "key": 4,
+    "review": "ところから gives the origin of the shrimp spelling."
+  },
+  {
+    "item_id": "vocab-q034",
+    "original_number": 34,
+    "key": 2,
+    "review": "あとは identifies the sole remaining task."
+  },
+  {
+    "item_id": "vocab-q035",
+    "original_number": 35,
+    "key": 1,
+    "review": "場合でも concedes the shorter use while the fee remains."
+  },
+  {
+    "item_id": "vocab-q036",
+    "original_number": 36,
+    "key": 4,
+    "review": "簡単なようでいて: seems easy but is difficult."
+  },
+  {
+    "item_id": "vocab-q037",
+    "original_number": 37,
+    "key": 2,
+    "review": "～ないか心配: worry that the flowers might wither."
+  },
+  {
+    "item_id": "vocab-q038",
+    "original_number": 38,
+    "key": 3,
+    "review": "見に行くつもりだった: an abandoned prior plan."
+  },
+  {
+    "item_id": "vocab-q039",
+    "original_number": 39,
+    "key": 2,
+    "review": "判断しかねる: cannot judge yet."
+  },
+  {
+    "item_id": "vocab-q040",
+    "original_number": 40,
+    "key": 3,
+    "review": "今にも走り出しそう: looks about to run."
+  },
+  {
+    "item_id": "vocab-q041",
+    "original_number": 41,
+    "key": 1,
+    "review": "お越しくださいました welcomes the guest respectfully."
+  },
+  {
+    "item_id": "vocab-q042",
+    "original_number": 42,
+    "key": 4,
+    "review": "よければだけど conditions the invitation on willingness."
+  },
+  {
+    "item_id": "vocab-q043",
+    "original_number": 43,
+    "key": 3,
+    "review": "2→3→4→1; second-slot とおりに gives key 3. Third-slot alternative separately investigated."
+  },
+  {
+    "item_id": "vocab-q044",
+    "original_number": 44,
+    "key": 2,
+    "review": "4→3→2→1; third-slot 水で gives key 2."
+  },
+  {
+    "item_id": "vocab-q045",
+    "original_number": 45,
+    "key": 4,
+    "review": "2→1→4→3; third-slot 規模は大きくないが gives key 4."
+  },
+  {
+    "item_id": "vocab-q046",
+    "original_number": 46,
+    "key": 1,
+    "review": "3→2→1→4; third-slot 語れない gives key 1."
+  },
+  {
+    "item_id": "vocab-q047",
+    "original_number": 47,
+    "key": 2,
+    "review": "1→4→2→3; third-slot 喜ばれるどころか gives key 2."
+  },
+  {
+    "item_id": "vocab-q048",
+    "original_number": 48,
+    "key": 3,
+    "review": "ご存知でしょうか asks listeners whether they know it."
+  },
+  {
+    "item_id": "vocab-q049",
+    "original_number": 49,
+    "key": 1,
+    "review": "そこで introduces an alternative responding to practical problems."
+  },
+  {
+    "item_id": "vocab-q050",
+    "original_number": 50,
+    "key": 3,
+    "review": "得られるのだそうです reports the observed therapeutic effects."
+  },
+  {
+    "item_id": "vocab-q051",
+    "original_number": 51,
+    "key": 4,
+    "review": "貢献できるようになりたいです states the speaker’s aspiration."
+  },
+  {
+    "item_id": "reading-q001",
+    "original_number": 52,
+    "key": 2,
+    "review": "Instinctive actions are often unnecessary in modern human society."
+  },
+  {
+    "item_id": "reading-q002",
+    "original_number": 53,
+    "key": 3,
+    "review": "Walls permit suitable psychological distance."
+  },
+  {
+    "item_id": "reading-q003",
+    "original_number": 54,
+    "key": 2,
+    "review": "Check the centrally compiled list and notify corrections by October 22."
+  },
+  {
+    "item_id": "reading-q004",
+    "original_number": 55,
+    "key": 1,
+    "review": "More researchers with diverse approaches improve discovery prospects."
+  },
+  {
+    "item_id": "reading-q005",
+    "original_number": 56,
+    "key": 1,
+    "review": "Being consoled by reading after painful experience develops maturity."
+  },
+  {
+    "item_id": "reading-q006",
+    "original_number": 57,
+    "key": 4,
+    "review": "Other vegetables provide the same nutrient."
+  },
+  {
+    "item_id": "reading-q007",
+    "original_number": 58,
+    "key": 1,
+    "review": "Let young children experience eating various foods."
+  },
+  {
+    "item_id": "reading-q008",
+    "original_number": 59,
+    "key": 3,
+    "review": "Achievement and praise build confidence and initiative."
+  },
+  {
+    "item_id": "reading-q009",
+    "original_number": 60,
+    "key": 3,
+    "review": "そのような状態 refers to feeling no stress."
+  },
+  {
+    "item_id": "reading-q010",
+    "original_number": 61,
+    "key": 2,
+    "review": "Useful stress motivates doing necessary tasks."
+  },
+  {
+    "item_id": "reading-q011",
+    "original_number": 62,
+    "key": 1,
+    "review": "Moderate good stress matters for mind and body."
+  },
+  {
+    "item_id": "reading-q012",
+    "original_number": 63,
+    "key": 3,
+    "review": "The personality of the photographed person appears in the image."
+  },
+  {
+    "item_id": "reading-q013",
+    "original_number": 64,
+    "key": 3,
+    "review": "Selection is the second act, as important as pressing the shutter; option 3."
+  },
+  {
+    "item_id": "reading-q014",
+    "original_number": 65,
+    "key": 4,
+    "review": "A good photographer uses discoveries to improve later shoots."
+  },
+  {
+    "item_id": "reading-q015",
+    "original_number": 66,
+    "key": 2,
+    "review": "Both identify shallow or insufficiently deep sleep."
+  },
+  {
+    "item_id": "reading-q016",
+    "original_number": 67,
+    "key": 4,
+    "review": "A advises pre-bed behaviour; B the sleeping environment/equipment."
+  },
+  {
+    "item_id": "reading-q017",
+    "original_number": 68,
+    "key": 1,
+    "review": "The speaker initially wants patient listening."
+  },
+  {
+    "item_id": "reading-q018",
+    "original_number": 69,
+    "key": 4,
+    "review": "The speaker adapts the explanation to the listener’s understanding."
+  },
+  {
+    "item_id": "reading-q019",
+    "original_number": 70,
+    "key": 1,
+    "review": "Dialogue makes a previously unnoticed viewpoint available."
+  },
+  {
+    "item_id": "reading-q020",
+    "original_number": 71,
+    "key": 4,
+    "review": "At 06:00 counters ① and ③ are open; glass needs 安全便 and its dedicated box. Key 4."
+  },
+  {
+    "item_id": "reading-q021",
+    "original_number": 72,
+    "key": 3,
+    "review": "90 cm suggests size 100 but 13 kg requires size 150. Use larger tier 2400 yen, minus 100 yen for drop-off; one-way excludes return discount. Key 3."
+  }
+]

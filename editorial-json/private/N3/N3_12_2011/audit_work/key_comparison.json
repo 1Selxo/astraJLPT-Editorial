@@ -1,0 +1,128 @@
+{
+  "all_74_keys": [
+    3,
+    2,
+    2,
+    3,
+    4,
+    1,
+    2,
+    4,
+    3,
+    4,
+    4,
+    1,
+    2,
+    3,
+    2,
+    4,
+    2,
+    3,
+    1,
+    2,
+    2,
+    4,
+    1,
+    2,
+    1,
+    4,
+    4,
+    2,
+    3,
+    2,
+    4,
+    2,
+    1,
+    1,
+    4,
+    1,
+    3,
+    2,
+    4,
+    2,
+    2,
+    2,
+    1,
+    3,
+    4,
+    3,
+    3,
+    2,
+    4,
+    4,
+    3,
+    4,
+    1,
+    1,
+    2,
+    4,
+    1,
+    3,
+    3,
+    4,
+    1,
+    1,
+    2,
+    1,
+    4,
+    4,
+    2,
+    4,
+    2,
+    3,
+    4,
+    2,
+    2,
+    2
+  ],
+  "key_changes": [],
+  "full_written_key_sources": [
+    {
+      "source_index": 1,
+      "physical_pages": [
+        1
+      ],
+      "agrees_all": true
+    },
+    {
+      "source_index": 22,
+      "locator": "Full written key",
+      "disagrees": [
+        "reading-q038:3"
+      ]
+    }
+  ],
+  "key38_resolution": "Explicit full guide Jan/Feb outdoor daytime/nighttime200円 discount applies to nonresident Sunday daytime1200円:1000円/hour, option2. Source10page9 and structured2 agree; source3page9 and Word22 key3 omitdiscount. Separate faulty key is not charged to question principal.",
+  "star_sequences": {
+    "14": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "15": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "16": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "17": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "18": [
+      4,
+      2,
+      1,
+      3
+    ]
+  }
+}

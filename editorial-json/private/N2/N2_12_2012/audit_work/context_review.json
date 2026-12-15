@@ -1,0 +1,146 @@
+[
+  {
+    "id": "vocab-b001",
+    "principal_physical_pages": [
+      4,
+      5
+    ],
+    "review": "Full サクラが春に咲く不思議 title and four paragraphs; five blanks50–54; summer formation, dormant winter requirement,900hours near5degrees and12–13degree flowering threshold. Box/parenthesis slot linework is equivalent; no note or citation is printed.",
+    "public_cases": []
+  },
+  {
+    "id": "vocab-b002",
+    "principal_physical_pages": [
+      4
+    ],
+    "review": "Recover the full same-sitting secondary-copy example, both instructions, four options, aligned assembly and answer-sheet bubble2. Correct swapped worked labels2/3 provisionally; no foreign-paper example imported.",
+    "public_cases": [
+      "N2_12_2012-vocab-b002-item"
+    ]
+  },
+  {
+    "id": "reading-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Full critical-reading paragraph, two exact postposed note targets/glosses and 秋田喜代美 citation. Prefer underline ending at 読む; inherited/archived こと endpoint remains an alternative.",
+    "public_cases": [
+      "N2_12_2012-reading-b001-content"
+    ]
+  },
+  {
+    "id": "reading-b002",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Preserve the complete introductory statement identifying the notice as on a city hall website; structured copy omits this introduction.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b003",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Restore date/issuer right, title bold left, frame and complete notice. Prefer デー/今年は from the embedded image; retain source conflict publicly. All3dates,9/11times,20people,city/river,meeting location,weather condition and application methods preserved.",
+    "public_cases": [
+      "N2_12_2012-reading-b003-content"
+    ]
+  },
+  {
+    "id": "reading-b004",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Restore framed memorandum: date, addressee, issuer above title, centered title and both body paragraphs. Prefer image できる with 出来る rival; structured version relocates issuer and is not followed.",
+    "public_cases": [
+      "N2_12_2012-reading-b004-content"
+    ]
+  },
+  {
+    "id": "reading-b005",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Complete color-constancy paragraph, exact underlined reference, postposed 知覚 note, 近江源太郎 citation and glossary.",
+    "public_cases": [
+      "N2_12_2012-reading-b005-content"
+    ]
+  },
+  {
+    "id": "reading-b006",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Complete teaching/learning passage and author/title; retain kana verbs against principal kanji; prefer postposed 至言 note while disclosing preposed and phrase-final alternatives.",
+    "public_cases": [
+      "N2_12_2012-reading-b006-content"
+    ]
+  },
+  {
+    "id": "reading-b007",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "All prose, separately represented 中略, paragraphs, six exact note anchors/glosses and 吉田新一郎 citation. Retain 座って居る variant; preserve printed small-ィ アイディア in the body.",
+    "public_cases": [
+      "N2_12_2012-reading-b007-content"
+    ]
+  },
+  {
+    "id": "reading-b008",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "review": "Three full paragraphs across7–8, both circled reference targets and two notes. No fabricated citation. Distinguish first successful method in1959 from much earlier glass production.",
+    "public_cases": [
+      "N2_12_2012-reading-b008-content"
+    ]
+  },
+  {
+    "id": "reading-b009",
+    "principal_physical_pages": [
+      8
+    ],
+    "review": "Four full paragraphs, two reference underlines, three notes and 野外活動研究会 citation. Retainぽつん/ぷつん/力んで; document principal ? and additional と力ん underline; do not misread なぁ in question66.",
+    "public_cases": [
+      "N2_12_2012-reading-b009-content"
+    ]
+  },
+  {
+    "id": "reading-b010",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Full A passage in its own labeled frame, including chance encounters and willingness to shorten destination stay. Image spelling着く retained.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b011",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Full B passage in its own labeled frame; preserveひと昔/ふだん/あわただしい and recharging for daily life. All prose agrees with structured A/B text.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b012",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "review": "Five paragraphs, two reference underlines, five exact note/gloss pairs and 榎本博明 citation. Enlarged print confirms自嘲 and萎縮; apparent OCR alternatives are not literal principal defects. Note5 attachment remains bounded.",
+    "public_cases": [
+      "N2_12_2012-reading-b012-content"
+    ]
+  },
+  {
+    "id": "reading-b013",
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "review": "Complete native3-column table with6row groups/10condition-action rows;5℃ threshold; three immediate-stop warnings; contact sentence. All cells compared with original image33 and principal10–11; structured image28 is a retype with equivalent5度/すくなく.",
+    "public_cases": []
+  }
+]

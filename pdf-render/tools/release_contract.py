@@ -5,10 +5,40 @@ files. All packaged inputs and the exact current annotations remain hash-bound.
 """
 import copy,hashlib,json
 from functools import lru_cache
+from pathlib import Path
 from package_paths import ROOT,BASE,resource,digest_file
 PATH=BASE/'contracts/accepted-release.json'
+
 @lru_cache(maxsize=1)
-def contract():
+def registered_workbooks():
+ from modern_public_output import PUBLICATIONS
+ from public_paths import RENAMED
+ entries=json.loads(PUBLICATIONS.read_bytes())['entries']
+ books=[p for p in entries if p['content_kind']=='workbook']
+ by_unit={p['content_unit']:p for p in books}
+ if len(books)!=len(by_unit) or set(by_unit)!=set(RENAMED):
+  raise ValueError('Changed workbook publication roster')
+ return by_unit
+
+def validate_workbooks(owners):
+ from modern_public_output import workbook_identity
+ from public_paths import renderer_pdf
+ books=registered_workbooks()
+ if {u for u,row in owners.items() if row['public_output']['class']=='workbook'}!=set(books):
+  raise ValueError('Accepted workbook owners differ from the registry')
+ for unit,book in books.items():
+  row=owners[unit];public=row['public_output']
+  expected=workbook_identity(unit,book)
+  expected.update(unit=unit,complete_path=renderer_pdf(unit,None),
+                  body_path=f'diagnostics/bodies/{unit}.workbook.body-only.pdf',
+                  internal_render_edition=row['selection']['render_edition'])
+  if (any(public.get(key)!=value for key,value in expected.items())
+      or row['selection']['public_filename']!=Path(expected['complete_path']).name
+      or row['question_count']!=book['scored_questions']):
+   raise ValueError('Changed accepted workbook identity: '+unit)
+
+def read_snapshot():
+ """Read the sealed roster for metadata consumers without loading rendering resources."""
  value=json.loads(PATH.read_text('utf-8'))
  expected=(PATH.with_suffix('.sha256')).read_text('ascii').strip()
  if digest_file(PATH)!=expected:raise ValueError('Changed accepted release contract')
@@ -19,6 +49,12 @@ def contract():
  if (len(previous)!=201 or len(admitted)!=sum(map(len,additions.values()))
      or len(set(admitted))!=len(admitted) or previous|set(admitted)!=set(value['owners'])):
   raise ValueError('Changed owner roster or release membership')
+ validate_workbooks(value['owners'])
+ return value
+
+@lru_cache(maxsize=1)
+def contract():
+ value=read_snapshot()
  for name,digest in value.get('runtime_inputs',{}).items():
   target=ROOT/name
   if not target.is_file() or digest_file(target)!=digest:raise ValueError('Changed accepted renderer input: '+name)

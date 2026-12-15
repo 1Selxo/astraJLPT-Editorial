@@ -18,7 +18,7 @@ import build as web
 from catalog_html import cards
 from font_profiles import installed_profile
 from package_sources import rewrite_review
-from practice_pages import Content,reader,timer_metadata
+from practice_pages import reader,timer_metadata
 from practice_rankings import PUBLIC_FIELDS,level_page
 from public_paths import html_path,site_pdf
 from question_data import asset_path,export_asset,reader_page_data
@@ -26,6 +26,7 @@ from release_contract import owner
 from renditions import select
 from review_refresh import prepare as prepare_review,reader as reader_notes
 from shared_styles import reuse_site_styles
+from unit_identity import legacy_unit
 
 
 def paper_metadata(model,assessment,counts):
@@ -33,6 +34,7 @@ def paper_metadata(model,assessment,counts):
     section_rows=[{'id':s['id'],'task':model['tasks'][s['id']],
                    'questions':sum('stem' in q for q in s['items'])} for s in model['document']['sections']]
     return {'unit':unit,**web.date_info(unit),'edition':model['edition'],'public_class':model['public_output']['class'],
+            **({'storage_unit':legacy_unit(unit)} if legacy_unit(unit)!=unit else {}),
             'public_identity':model['public_output'],'source_witness':model['input'],
             'release_sha256':web.sha(web.SITE/site_pdf(unit)),
             'norubi_pdf_sha256':web.sha(web.SITE/site_pdf(unit,'norubi')),
@@ -63,7 +65,7 @@ def paper_shell(model,markup,nav,questions,paper,themes,font,review,outputs):
                    web.paper_navigation(unit,date),font_stylesheet=font)
     soup=rebuild.parse_html(page)
     reader_notes(soup,unit,review,web.safe_json)
-    timing=timer_metadata(paper,Content(markup).chars,{})
+    timing=timer_metadata(paper)
     scoring=json.loads((web.WEB/'web-src/historical-scoring.json').read_bytes())
     version,script=export_asset(unit,questions)
     outputs[asset_path(unit)]=script.encode()

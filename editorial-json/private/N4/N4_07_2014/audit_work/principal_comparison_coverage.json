@@ -1,0 +1,25 @@
+{
+  "unit": "N4_07_2014",
+  "principal_source_index": 0,
+  "principal_sha256": "9368a7d21e045c0c5f989b753e281db940f06e1d9930e968e77260b58dd2e150",
+  "full_visual_pages": "3-11",
+  "printed_pages": "1-9",
+  "additional_inspection": "Cover1,timing2,key15,writtensolutions19-20; all24pages contacts.",
+  "comparison": "70stems/280choices/11instructions/6contexts/fiveSTARsolutions fullyread. Alternate8written3-9/key13fullyread. Sources2/6/10allpagecontacts establish apparentlysharedquestionlayout; source9contacts characterize writtenanalysis1-14andlisteningrest. Source1all70questions/allkeys/allwrittencontexts, archives35+34questions andallheadings/contexts aligned. Menuimage19 fullyread. Magnifiedactualprincipal checksQ6target,Q26/27full-sentencetargets,Q33/34/35inflectionendpoints,dateunderline andbodyreferences.",
+  "current_departures": 4,
+  "excluded_differences": [
+    "Decorativetitles,borders andbranding; restored functional message boundaries not transcribed as content",
+    "Equivalentwidth,linework,spacing andharmlesslinewraps",
+    "Editorialexplanations,stableIDs,archiveweights andimmutableimportmetadata"
+  ],
+  "refuted_leads": [
+    "Addedcommas betweenABCD were a false historicalprintclaim: allactualcopies andarchive haveABCD.",
+    "PrincipalQ6 really lacks underline; target retained from alternate andtaskchoices.",
+    "Body②target stops beforeperiod and excludescircle; nofalse principalperioddeparture.",
+    "Source8northend14:14 contradicts its own15:15 overlap warning; principal15:15retained.",
+    "Archive lacksQ25; count34 is not currentmissingcontent.",
+    "Printedshortheadingfourtexts iswrong; actualthree-textcontentandcurrentrange3retained."
+  ],
+  "remaining_output_gap": "Sevenoriginalworkedexamplesunrecovered; partial practice paper; no missing scored question.",
+  "web_scope": "Focused same-sitting example search only. Searchable22-pageScribdretypealsoomits examples; detached ruby text does not establish originalgeometry or historicalauthority. Voicingpreviewdiscrepancy retainedpublic. Otherdirectdownloadpageaccessfailed."
+}

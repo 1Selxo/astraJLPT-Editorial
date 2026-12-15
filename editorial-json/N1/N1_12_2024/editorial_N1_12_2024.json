@@ -1458,7 +1458,7 @@
       }
     },
     "content_frames": {
-      "vocab-b001": "none"
+      "vocab-b001": "box"
     },
     "inline_cloze_boxes": {
       "vocab-s07": {

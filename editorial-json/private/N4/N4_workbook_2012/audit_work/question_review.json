@@ -1,0 +1,1648 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "printed_label": "1",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 1,
+    "key_basis": "石 isいし",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "printed_label": "2",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 1,
+    "key_basis": "経験 isけいけん",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "printed_label": "3",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 4,
+    "key_basis": "店員 isてんいん",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "printed_label": "4",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 2,
+    "key_basis": "食堂 isしょくどう",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-012"
+    ]
+  },
+  {
+    "item_id": "vocab-q005",
+    "printed_label": "5",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 2,
+    "key_basis": "港 isみなと",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "printed_label": "6",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 3,
+    "key_basis": "小説 isしょうせつ",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "printed_label": "7",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 1,
+    "key_basis": "日記 isにっき",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-126"
+    ]
+  },
+  {
+    "item_id": "vocab-q008",
+    "printed_label": "8",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 2,
+    "key_basis": "夕方 isゆうがた",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-013"
+    ]
+  },
+  {
+    "item_id": "vocab-q009",
+    "printed_label": "9",
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 4,
+    "key_basis": "秋 isあき",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "printed_label": "10",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "青い isあおい",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "printed_label": "11",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "Only fourth exact printed glyph is場所",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-021",
+      "N4_07_2012-AUD-022",
+      "N4_07_2012-AUD-023",
+      "N4_07_2012-AUD-024"
+    ]
+  },
+  {
+    "item_id": "vocab-q012",
+    "printed_label": "12",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "Third exact printed glyph is歩いて; fourth alters the strokes",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-025",
+      "N4_07_2012-AUD-026",
+      "N4_07_2012-AUD-027",
+      "N4_07_2012-AUD-028",
+      "N4_07_2012-AUD-037",
+      "N4_07_2012-AUD-127"
+    ]
+  },
+  {
+    "item_id": "vocab-q013",
+    "printed_label": "13",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "Only fourth exact printed glyph is便利",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-029",
+      "N4_07_2012-AUD-030",
+      "N4_07_2012-AUD-031",
+      "N4_07_2012-AUD-032"
+    ]
+  },
+  {
+    "item_id": "vocab-q014",
+    "printed_label": "14",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "Fourth exact printed glyph is眠かった",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-014",
+      "N4_07_2012-AUD-033",
+      "N4_07_2012-AUD-034",
+      "N4_07_2012-AUD-035",
+      "N4_07_2012-AUD-036"
+    ]
+  },
+  {
+    "item_id": "vocab-q015",
+    "printed_label": "15",
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "雪 isゆき",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "printed_label": "16",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 4,
+    "key_basis": "Laundry has not dried:かわいて",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "printed_label": "17",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 3,
+    "key_basis": "Diligent studying:ねっしんに",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "printed_label": "18",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 2,
+    "key_basis": "An interest in manga:きょうみ",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "printed_label": "19",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 2,
+    "key_basis": "Tennis rules:ルール",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "printed_label": "20",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 4,
+    "key_basis": "Travel luggage preparation:ようい",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q021",
+    "printed_label": "21",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 3,
+    "key_basis": "Consult brother:そうだん",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "printed_label": "22",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 1,
+    "key_basis": "Carry luggage there:はこんで",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "printed_label": "23",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 2,
+    "key_basis": "Incorrect machine use is dangerous:きけん",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "printed_label": "24",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "key": 3,
+    "key_basis": "Do not park:とめないで",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "printed_label": "25",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 3,
+    "key_basis": "Departure means bus set out:でました",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-015"
+    ]
+  },
+  {
+    "item_id": "vocab-q026",
+    "printed_label": "26",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 2,
+    "key_basis": "Write more neatly:きれいに",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-016"
+    ]
+  },
+  {
+    "item_id": "vocab-q027",
+    "printed_label": "27",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 1,
+    "key_basis": "Good at drawing:じょうず",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-017"
+    ]
+  },
+  {
+    "item_id": "vocab-q028",
+    "printed_label": "28",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 3,
+    "key_basis": "Oversleep means wake late",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-018"
+    ]
+  },
+  {
+    "item_id": "vocab-q029",
+    "printed_label": "29",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 2,
+    "key_basis": "Praise meansとてもよかった",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-019"
+    ]
+  },
+  {
+    "item_id": "vocab-q030",
+    "printed_label": "30",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 4,
+    "key_basis": "Someone absent from home:るす",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "printed_label": "31",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 3,
+    "key_basis": "A kind doctor:しんせつ",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-128"
+    ]
+  },
+  {
+    "item_id": "vocab-q032",
+    "printed_label": "32",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 4,
+    "key_basis": "Bitter medicine:にがい",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-129"
+    ]
+  },
+  {
+    "item_id": "vocab-q033",
+    "printed_label": "33",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 1,
+    "key_basis": "Break a dropped plate:わって",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-020"
+    ]
+  },
+  {
+    "item_id": "vocab-q034",
+    "printed_label": "34",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 2,
+    "key_basis": "Be late for class:ちこく",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": []
+  },
+  {
+    "item_id": "vocab-q035",
+    "printed_label": "1",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 3,
+    "key_basis": "Additive English too:も",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-038"
+    ]
+  },
+  {
+    "item_id": "vocab-q036",
+    "printed_label": "2",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 4,
+    "key_basis": "Rice as material:で",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-039"
+    ]
+  },
+  {
+    "item_id": "vocab-q037",
+    "printed_label": "3",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 1,
+    "key_basis": "Similarity target is母親に;より introduces the comparator",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-040",
+      "N4_07_2012-AUD-130"
+    ]
+  },
+  {
+    "item_id": "vocab-q038",
+    "printed_label": "4",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 2,
+    "key_basis": "Only mealtime quiet:だけ",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-041"
+    ]
+  },
+  {
+    "item_id": "vocab-q039",
+    "printed_label": "5",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 4,
+    "key_basis": "Contrast donor田中さんからは",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-042",
+      "N4_07_2012-AUD-058"
+    ]
+  },
+  {
+    "item_id": "vocab-q040",
+    "printed_label": "6",
+    "principal_physical_pages": [
+      12
+    ],
+    "key": 2,
+    "key_basis": "Completion by11:30:までには",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-043"
+    ]
+  },
+  {
+    "item_id": "vocab-q041",
+    "printed_label": "7",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 3,
+    "key_basis": "Ask meaning/type:どういう",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-044"
+    ]
+  },
+  {
+    "item_id": "vocab-q042",
+    "printed_label": "8",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 1,
+    "key_basis": "Finally finished after a week:やっと",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-045"
+    ]
+  },
+  {
+    "item_id": "vocab-q043",
+    "printed_label": "9",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 2,
+    "key_basis": "Invitation declined despite desire:行きたいけれど",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-046"
+    ]
+  },
+  {
+    "item_id": "vocab-q044",
+    "printed_label": "10",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 4,
+    "key_basis": "After homework completion:した",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-047"
+    ]
+  },
+  {
+    "item_id": "vocab-q045",
+    "printed_label": "11",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 1,
+    "key_basis": "Adjective stem beforeすぎる:大き",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-048"
+    ]
+  },
+  {
+    "item_id": "vocab-q046",
+    "printed_label": "12",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 1,
+    "key_basis": "Promise to cherish:大切にします",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-049"
+    ]
+  },
+  {
+    "item_id": "vocab-q047",
+    "printed_label": "13",
+    "principal_physical_pages": [
+      13
+    ],
+    "key": 3,
+    "key_basis": "Thank the helper:手伝ってくれて",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-050",
+      "N4_07_2012-AUD-060",
+      "N4_07_2012-AUD-061",
+      "N4_07_2012-AUD-062",
+      "N4_07_2012-AUD-063"
+    ]
+  },
+  {
+    "item_id": "vocab-q048",
+    "printed_label": "14",
+    "principal_physical_pages": [
+      14
+    ],
+    "key": 4,
+    "key_basis": "Receive lending favor:貸してもらいました",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-051"
+    ]
+  },
+  {
+    "item_id": "vocab-q049",
+    "printed_label": "15",
+    "principal_physical_pages": [
+      14
+    ],
+    "key": 2,
+    "key_basis": "Bought books left unread:買ったまま",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-052"
+    ]
+  },
+  {
+    "item_id": "vocab-q050",
+    "printed_label": "16",
+    "principal_physical_pages": [
+      15
+    ],
+    "key": 3,
+    "key_basis": "Order1-4-3-2; third slot3",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-053",
+      "N4_07_2012-AUD-064",
+      "N4_07_2012-AUD-065"
+    ]
+  },
+  {
+    "item_id": "vocab-q051",
+    "printed_label": "17",
+    "principal_physical_pages": [
+      15
+    ],
+    "key": 2,
+    "key_basis": "Order4-3-2-1; third slot2, just finished eating",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-054",
+      "N4_07_2012-AUD-131"
+    ]
+  },
+  {
+    "item_id": "vocab-q052",
+    "printed_label": "18",
+    "principal_physical_pages": [
+      16
+    ],
+    "key": 4,
+    "key_basis": "Order3-1-4-2; third slot4",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-055"
+    ]
+  },
+  {
+    "item_id": "vocab-q053",
+    "printed_label": "19",
+    "principal_physical_pages": [
+      16
+    ],
+    "key": 3,
+    "key_basis": "Order4-1-3-2; third slot3",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-056",
+      "N4_07_2012-AUD-066",
+      "N4_07_2012-AUD-067"
+    ]
+  },
+  {
+    "item_id": "vocab-q054",
+    "printed_label": "20",
+    "principal_physical_pages": [
+      16
+    ],
+    "key": 3,
+    "key_basis": "Order1-4-3-2; third slot3",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-057",
+      "N4_07_2012-AUD-068",
+      "N4_07_2012-AUD-069"
+    ]
+  },
+  {
+    "item_id": "vocab-q055",
+    "printed_label": "21",
+    "principal_physical_pages": [
+      17,
+      18
+    ],
+    "key": 2,
+    "key_basis": "Present ongoing keeping ofポチ:かっています",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-132"
+    ]
+  },
+  {
+    "item_id": "vocab-q056",
+    "printed_label": "22",
+    "principal_physical_pages": [
+      17,
+      18
+    ],
+    "key": 3,
+    "key_basis": "Dog regrettably broke phone:こわしてしまった",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-133",
+      "N4_07_2012-AUD-134"
+    ]
+  },
+  {
+    "item_id": "vocab-q057",
+    "printed_label": "23",
+    "principal_physical_pages": [
+      17,
+      18
+    ],
+    "key": 2,
+    "key_basis": "No longer lonely after getting dog",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-135"
+    ]
+  },
+  {
+    "item_id": "vocab-q058",
+    "printed_label": "24",
+    "principal_physical_pages": [
+      17,
+      18
+    ],
+    "key": 1,
+    "key_basis": "Additional affectionate behavior:それに",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-136"
+    ]
+  },
+  {
+    "item_id": "vocab-q059",
+    "printed_label": "25",
+    "principal_physical_pages": [
+      17,
+      18
+    ],
+    "key": 4,
+    "key_basis": "Topicポチは大切な家族の一員",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-059",
+      "N4_07_2012-AUD-137"
+    ]
+  },
+  {
+    "item_id": "reading-q001",
+    "printed_label": "26",
+    "principal_physical_pages": [
+      19
+    ],
+    "key": 4,
+    "key_basis": "Lend the other three books next week, not return",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-085",
+      "N4_07_2012-AUD-086",
+      "N4_07_2012-AUD-087",
+      "N4_07_2012-AUD-088",
+      "N4_07_2012-AUD-089"
+    ]
+  },
+  {
+    "item_id": "reading-q002",
+    "printed_label": "27",
+    "principal_physical_pages": [
+      20
+    ],
+    "key": 3,
+    "key_basis": "Ball games are prohibited, so soccer practice is forbidden",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-090",
+      "N4_07_2012-AUD-091",
+      "N4_07_2012-AUD-092",
+      "N4_07_2012-AUD-093",
+      "N4_07_2012-AUD-094"
+    ]
+  },
+  {
+    "item_id": "reading-q003",
+    "printed_label": "28",
+    "principal_physical_pages": [
+      21
+    ],
+    "key": 2,
+    "key_basis": "Today is29; proposed31 isあさって",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-095",
+      "N4_07_2012-AUD-096",
+      "N4_07_2012-AUD-097",
+      "N4_07_2012-AUD-098",
+      "N4_07_2012-AUD-099"
+    ]
+  },
+  {
+    "item_id": "reading-q004",
+    "printed_label": "29",
+    "principal_physical_pages": [
+      22
+    ],
+    "key": 3,
+    "key_basis": "Writing a review is stated, searching newspaper reviews is not",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-100",
+      "N4_07_2012-AUD-101",
+      "N4_07_2012-AUD-102",
+      "N4_07_2012-AUD-103",
+      "N4_07_2012-AUD-104"
+    ]
+  },
+  {
+    "item_id": "reading-q005",
+    "printed_label": "30",
+    "principal_physical_pages": [
+      23
+    ],
+    "key": 2,
+    "key_basis": "Old hotel with clean interior",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-105"
+    ]
+  },
+  {
+    "item_id": "reading-q006",
+    "printed_label": "31",
+    "principal_physical_pages": [
+      23,
+      24
+    ],
+    "key": 4,
+    "key_basis": "Bus over2hours, then nearly30minutes walking",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-106",
+      "N4_07_2012-AUD-107",
+      "N4_07_2012-AUD-108",
+      "N4_07_2012-AUD-109",
+      "N4_07_2012-AUD-110"
+    ]
+  },
+  {
+    "item_id": "reading-q007",
+    "printed_label": "32",
+    "principal_physical_pages": [
+      24
+    ],
+    "key": 4,
+    "key_basis": "Rest in room, then take a walk",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-111",
+      "N4_07_2012-AUD-112",
+      "N4_07_2012-AUD-113",
+      "N4_07_2012-AUD-114",
+      "N4_07_2012-AUD-115"
+    ]
+  },
+  {
+    "item_id": "reading-q008",
+    "printed_label": "33",
+    "principal_physical_pages": [
+      24
+    ],
+    "key": 1,
+    "key_basis": "Outdoor play and naps without TV/games",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-116",
+      "N4_07_2012-AUD-117",
+      "N4_07_2012-AUD-118",
+      "N4_07_2012-AUD-119"
+    ]
+  },
+  {
+    "item_id": "reading-q009",
+    "printed_label": "34",
+    "principal_physical_pages": [
+      25,
+      26
+    ],
+    "key": 3,
+    "key_basis": "Bicycle rental costs200yen even though lesson is free",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-120"
+    ]
+  },
+  {
+    "item_id": "reading-q010",
+    "printed_label": "35",
+    "principal_physical_pages": [
+      25,
+      26
+    ],
+    "key": 2,
+    "key_basis": "Learn basketball at gym by10:00 before afternoon matches",
+    "reviewed_fields": [
+      "complete stem",
+      "all four ordered options",
+      "key mapping",
+      "selective printed ruby",
+      "underlines and reference markers",
+      "punctuation",
+      "required context",
+      "optional explanation"
+    ],
+    "result": "Verified against publisher page reproduction and written key; all69 explanations read.",
+    "edit_ids": [
+      "N4_07_2012-AUD-121",
+      "N4_07_2012-AUD-122",
+      "N4_07_2012-AUD-123",
+      "N4_07_2012-AUD-124",
+      "N4_07_2012-AUD-125"
+    ]
+  }
+]

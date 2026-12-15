@@ -1,0 +1,81 @@
+{
+  "scored": [
+    {
+      "item_id": "vocab-q045",
+      "sequence": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "star_position": 3,
+      "key": 2,
+      "assembled_fragments": "なかった全く新しいデザインになっている",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q046",
+      "sequence": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "star_position": 3,
+      "key": 1,
+      "assembled_fragments": "ように10年以上一日も欠かさず日記を書くなんて",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q047",
+      "sequence": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "star_position": 3,
+      "key": 4,
+      "assembled_fragments": "真っ白だった花が夕方が近づくにつれて次第にピンクへと変化していく",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q048",
+      "sequence": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "書き直させるより自分でやってしまったほうが早いと思ってつい自分で直してしまうことも",
+      "explanation_exact": true
+    },
+    {
+      "item_id": "vocab-q049",
+      "sequence": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "どうしてもと頼まれて引き受けた塾講師の仕事だった",
+      "explanation_exact": true
+    }
+  ],
+  "example": {
+    "sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "key": 2,
+    "answer_sheet_mark": 2,
+    "all_method_steps_recovered": true,
+    "source4_and21_wrong_assembly_labels_rejected": true
+  }
+}

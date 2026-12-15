@@ -4,20 +4,20 @@
     "bytes": 600838
   },
   "astraJLPT/assets/pdfs/N1_07_2010.pdf": {
-    "sha256": "27ff27bb580f40de911fa194402f1262f0d58cd0879e566d8962561375e42489",
+    "sha256": "5af030fd5b9ea6bed69d3b41fef207db27ddbfefe9ba68b22667b7bf84e811c8",
     "bytes": 995751
   },
-  "astraJLPT/assets/pdfs/N1_set_2011_2012.pdf": {
-    "sha256": "87513420b03b11d18ea15457ef76f103950c48c2cd6151ab374d219e10ab18ab",
-    "bytes": 912726
+  "astraJLPT/assets/pdfs/N1_set_2011_2012.workbook.pdf": {
+    "sha256": "709b0c6ecf52538f5a2755d28af8a65218817eb18159b0bd2391d327cfbf3b95",
+    "bytes": 912724
   },
   "astraJLPT/assets/pdfs/N1_07_2012.pdf": {
-    "sha256": "c5835d5172a718f3b3946c9b15ca62ea151138f580a475c7a078d7c1a90bd97d",
-    "bytes": 1028039
+    "sha256": "ba4b7e03a09b2a652677503c3a6ee830fb9d8c4ac769a5b70b5d6f7d9186801d",
+    "bytes": 1028036
   },
   "astraJLPT/assets/pdfs/N1_07_2013.pdf": {
-    "sha256": "17817a2e3d35f8cd837740b191b90bf6746d5e358329ddc7edee3bae8c2096c2",
-    "bytes": 1014521
+    "sha256": "f398afbc86df9653f94e0fddd13b192d0a72c4ba7f8f600a05b16ff6a98fb285",
+    "bytes": 1014518
   },
   "astraJLPT/assets/pdfs/N1_07_2014.pdf": {
     "sha256": "eff198ecf21b163425a5bb19d58a5daefbafbaa27ebaa0c3618dc79712fcf897",
@@ -28,108 +28,108 @@
     "bytes": 927869
   },
   "astraJLPT/assets/pdfs/N1_07_2016.pdf": {
-    "sha256": "42175bfe1c315c1caa79908cd134a7bebc04258cdae5ea3fced542fe4bb96881",
-    "bytes": 937136
+    "sha256": "a29f96307caa765d7d3fcf906d0234d70c42a0e2c2694fdf168e4d681f7b987c",
+    "bytes": 937132
   },
   "astraJLPT/assets/pdfs/N1_07_2017.pdf": {
-    "sha256": "1e106a04f3919170d5ad5b5cfe032e734b1618c9dd25d0109a4acb1d7d5d7dd0",
-    "bytes": 1038824
+    "sha256": "774f9a28ef32995261d12582d5f00bbab80bf616595db4aaa6135ab16527c51e",
+    "bytes": 1038821
   },
   "astraJLPT/assets/pdfs/N1_07_2018.pdf": {
-    "sha256": "b9f64041a143de79eb7cb2aeb8954b32e6583ac4e4d2b1ed0424d48c43c66cc3",
-    "bytes": 963940
+    "sha256": "54f6f3c9668f6225bd5e737c5b93567bf6f941a2c366f177371d23cae160165e",
+    "bytes": 963932
   },
   "astraJLPT/assets/pdfs/N1_07_2019.pdf": {
-    "sha256": "ec750a0ca31438b9636dd9a3025da25345f1d320a4202c3faba4ceed57a7cacd",
-    "bytes": 984056
+    "sha256": "430cdaa8ef23df083fe5b6417d7cf04e0a23197b93e345ac51d684a9bd2acfd8",
+    "bytes": 984061
   },
   "astraJLPT/assets/pdfs/N1_07_2021.pdf": {
-    "sha256": "2f7bcbf0d818893f4c42080ae6e8ac651d85e38704a78c6845ccd24a8fb2e42a",
-    "bytes": 983659
+    "sha256": "27d9ed977265a1653cacb56cf5eb6e90a62a02ed68012a14caf2d6a1d183f497",
+    "bytes": 983658
   },
   "astraJLPT/assets/pdfs/N1_07_2022.pdf": {
-    "sha256": "5262d13940abc9086a84f997b2f95f6598cd349bb5e13016cb95c2e3f9ecfbdd",
-    "bytes": 946702
+    "sha256": "5a751bcc7ab7804a6dce537733eeaddff87db4ae0fd50d1aaa4364a01f071646",
+    "bytes": 946961
   },
   "astraJLPT/assets/pdfs/N1_07_2023.pdf": {
-    "sha256": "ca5a7f88a74d92e19606be22e8f06552b1e92a3b92d970fed8c6f9c3f9ec6451",
-    "bytes": 962425
+    "sha256": "11e76da1573fa16c895923413a4dbe4b4ced290ce7bfec68e3d43835d26e6ea2",
+    "bytes": 962423
   },
   "astraJLPT/assets/pdfs/N1_07_2024.pdf": {
-    "sha256": "9185f72068eee5b2a724ac66deceb1f71cbe27e3063b255528a37b5f61b7f5c4",
-    "bytes": 963820
+    "sha256": "7340fa1d65b27ef9bdc6d97a8f456d7d0159b1d9b9b693cd5383c693c8c72db6",
+    "bytes": 963826
   },
   "astraJLPT/assets/pdfs/N1_07_2025.pdf": {
-    "sha256": "21d82c8d406688bfa406a62108b8d57d45d1919eadd342ad339a4875fcb6fbea",
+    "sha256": "a5c918db31b52e9ee83aff38196d9ba2744a1eb33814a7e697b917e061731b68",
     "bytes": 1000320
   },
   "astraJLPT/assets/pdfs/N1_07_2026.pdf": {
-    "sha256": "2acc7dfd8bfc22ba7af9396f087bcb22ed426422dabe8fd834931a0dbe05b462",
-    "bytes": 981448
+    "sha256": "4b0779e91c752dfbfc5f890d51084666ee360559f598dedec9714c36274d1f9a",
+    "bytes": 981453
   },
   "astraJLPT/assets/pdfs/N1_12_2009.pdf": {
     "sha256": "0b003f2c414a19df56e81237a3a3b5ac18d474cbe814a4fb8e0db30756e308a2",
     "bytes": 560722
   },
   "astraJLPT/assets/pdfs/N1_12_2010.pdf": {
-    "sha256": "c69a2c2de5f538d5d051066fea4eea817a1c5c8edd6d5332a7c7a89520a1d0bf",
-    "bytes": 1022811
+    "sha256": "4bfd8d8973c53fe632d7f12f595ca06bbfeec88118af76cad739a84f748fbb4c",
+    "bytes": 1022808
   },
   "astraJLPT/assets/pdfs/N1_12_2011.pdf": {
-    "sha256": "21b52b13baf82e1b1973e32dd7ad6878eefb589dc715f5c40962c60717d7a7fe",
-    "bytes": 1011279
+    "sha256": "a20299b0170b9fa8f6ac2902215a85f030140de16df7ef5fa85a06c101a6826f",
+    "bytes": 1011281
   },
   "astraJLPT/assets/pdfs/N1_12_2012.pdf": {
-    "sha256": "a447f84bbeedba5701de3f9f407c61b0cda1f8ed9d86997d400153d1d1bdbb42",
-    "bytes": 988325
+    "sha256": "4c2e217a661651f4fc0f52b970fc4d0dafe166c30b6db53124fce2c51784202b",
+    "bytes": 988324
   },
   "astraJLPT/assets/pdfs/N1_12_2013.pdf": {
-    "sha256": "0f8eb68fca0be1af842f4c2a407141a7cfea7dfa808f29045053ba89ff2b8a21",
-    "bytes": 981407
+    "sha256": "8486faabaae1285a84ecc5d66f6971839ed495137d8e444d1185c026d2764afb",
+    "bytes": 981408
   },
   "astraJLPT/assets/pdfs/N1_12_2014.pdf": {
-    "sha256": "7bbba454c9ee6be6b643f9d9a12b9252f3020671023ba129d3a7bcf50ad84d7b",
-    "bytes": 1002086
+    "sha256": "6c6365cc5f7863fafe01077d9612f4c11f8b52cd1c2cb9c2fc1f9b6bfa03dca3",
+    "bytes": 1002081
   },
   "astraJLPT/assets/pdfs/N1_12_2015.pdf": {
-    "sha256": "210af28162edb07bf5b22552c076583ef4aa2dbf97cf17c31897c14d185f6b03",
-    "bytes": 1040784
+    "sha256": "536164010af25710fde36a6d9e209a8f72f4b5064f16de5b3a96d32dbfef07d7",
+    "bytes": 1040785
   },
   "astraJLPT/assets/pdfs/N1_12_2017.pdf": {
-    "sha256": "4793ad65bdd2e16bc94a88059b95ae2961fa6f74a540ad8f783615227d5119fc",
-    "bytes": 992484
+    "sha256": "59f0655b3915f0fa3e0003983c3d9b3c252f54f058d047da2b1130252084fd8a",
+    "bytes": 992475
   },
   "astraJLPT/assets/pdfs/N1_12_2018.pdf": {
-    "sha256": "28a96c45a20110323b6bd959c228f36e187b26f5c2c2051e3b2bf96cec1fbed3",
-    "bytes": 974053
+    "sha256": "d164af620afba186c6f5f3211fd376682943986f2cfed298b9c2d860b6e033cd",
+    "bytes": 974051
   },
   "astraJLPT/assets/pdfs/N1_12_2019.pdf": {
-    "sha256": "abcec3e104321ab4d5958861def9b279894b6378a8fb22d146c023472a7184a5",
-    "bytes": 964707
+    "sha256": "9238c9d8582d7754c89a258acc73bdece22c51a020fe5c64ccd81097fb3db0c2",
+    "bytes": 964909
   },
   "astraJLPT/assets/pdfs/N1_12_2020.pdf": {
-    "sha256": "cd03bd9d3e371621b696e0feb6432264143e34427cec87598d8bd25b48be0f67",
-    "bytes": 956621
+    "sha256": "1b10b5fd24b70330a98afa28ff259ef03360dfd49f73dedad0df34f4b5d2ec71",
+    "bytes": 956815
   },
   "astraJLPT/assets/pdfs/N1_12_2021.pdf": {
-    "sha256": "e6f6adc95887fff6a9cdb365075a949aa8929b2909f4d3628582300fca72fdda",
+    "sha256": "f5c897f043dfb8586a16f7e2c8c1827e12b5532cb4cabfcd7e9dca8583ac3728",
     "bytes": 976833
   },
   "astraJLPT/assets/pdfs/N1_12_2022.pdf": {
-    "sha256": "8cccf4274600f943c6a6ab92bb1fb887755c1b69104c2dc243a28478b44d684e",
+    "sha256": "c5a5f328db89d4320ad131c3fb7464ea1247f13f10105e690ffebb506f432d77",
     "bytes": 980766
   },
   "astraJLPT/assets/pdfs/N1_12_2023.pdf": {
-    "sha256": "4bc05e8597b6026c8c71422d980f8da735f09d620c34b44273454074ee7dee5a",
-    "bytes": 971654
+    "sha256": "05eb72c34f05f6612f9a8ed2e6cb24233946cb3147149cfd1cc729ffcc90be55",
+    "bytes": 971652
   },
   "astraJLPT/assets/pdfs/N1_12_2024.pdf": {
-    "sha256": "af60760391354e11c1e0dea5ac6ebbc6193c43faf6d3556873a82dd04c7d5ab5",
-    "bytes": 979153
+    "sha256": "4360826a5bcef0df3a9711294e79dc946377a46dccd6f8c5ae855d0c55f1c8a1",
+    "bytes": 979256
   },
   "astraJLPT/assets/pdfs/N1_12_2025.pdf": {
-    "sha256": "7f57fed9d759d81dae03c9e5fafcba0c6908337bb4affb7f57635225109f521a",
-    "bytes": 967091
+    "sha256": "1c17ff3732a61a8fea5febee54b35ce54d41a9faa13774ca4c426827caee9a64",
+    "bytes": 967090
   },
   "astraJLPT/assets/pdfs/N1_1991.pdf": {
     "sha256": "20ffe73dca7737bc8d70d0361fd8c563ca725b80d96d0c30a2eaeabebc0fc406",
@@ -204,11 +204,11 @@
     "bytes": 616897
   },
   "astraJLPT/assets/pdfs/N1_2018.workbook.pdf": {
-    "sha256": "1228c7eff0271f2cd4eaa4dd11a7ede7aaea35e4a2663d9b9b35482498e49c4d",
-    "bytes": 931730
+    "sha256": "b1d866bb8b0ec913736ee83b290b019e2b1ad387d6c7e63ca3471135ab88c5e6",
+    "bytes": 931729
   },
   "astraJLPT/assets/pdfs/N1_sample_2009.pdf": {
-    "sha256": "7832b5ebbcb9015a1888c95c12ff28e3a6b7fbaa3c63c249f66b331faa843ec2",
+    "sha256": "9c0f875368d72fad3159758ef8d646c9c832865448e4c59003cf05aaca921104",
     "bytes": 814398
   },
   "astraJLPT/assets/pdfs/N2_07_2009.pdf": {
@@ -216,7 +216,7 @@
     "bytes": 538885
   },
   "astraJLPT/assets/pdfs/N2_07_2010.pdf": {
-    "sha256": "a2766e1321e43a432dbc21b35971427e01c7c1361fa98252324a4460a53895a8",
+    "sha256": "4420453c103462841f981d3270f2cac4bbf570ecb2e4508f1ccc695eef05d235",
     "bytes": 950048
   },
   "astraJLPT/assets/pdfs/N2_07_2012.pdf": {
@@ -224,119 +224,119 @@
     "bytes": 881116
   },
   "astraJLPT/assets/pdfs/N2_07_2013.pdf": {
-    "sha256": "2538faec7ee114b38aacbce45684704cbf62252c3d5080b8c56cd6680182df82",
-    "bytes": 951467
+    "sha256": "01f5e27e70570b16681c03e15321ac77ee3fe00e809a0585a411119450a9e2a5",
+    "bytes": 951474
   },
   "astraJLPT/assets/pdfs/N2_07_2014.pdf": {
-    "sha256": "d297c66b2acf813ff85925ffd392ad61d740278469dd1aea1ee4be01daad992c",
-    "bytes": 964045
+    "sha256": "6883e8c10225f04099760bf5c58bca21a117dd7a9d4a65f7231d375fd9eaa740",
+    "bytes": 964049
   },
   "astraJLPT/assets/pdfs/N2_07_2015.pdf": {
-    "sha256": "29d61bca7b14b009b0dbde11ebc66f11d0be02aec03f3b2df8aa4daebe16ea79",
-    "bytes": 967152
+    "sha256": "0c1957fe755af6e053f97ad468339d08ade95fb3462a64bcc2cee20d6b617d35",
+    "bytes": 967155
   },
   "astraJLPT/assets/pdfs/N2_07_2016.pdf": {
-    "sha256": "b0dd01e4b2ef0fa6981ff5a4aa98acac91f47883b3d035e90415f91da7c4e761",
+    "sha256": "4d05b3ec9c9a90422fa89cc6beeeda9c1698ba1f4b978b931da04fa44609fd0f",
     "bytes": 995735
   },
   "astraJLPT/assets/pdfs/N2_07_2017.pdf": {
-    "sha256": "ad6ffef9198e8c065aa196a6f2652657e773413283dcfe6eec9e04c05cf27bdb",
-    "bytes": 946370
+    "sha256": "cb74db87a2b8081dc332ed8d72cb24600f5f7b62c5e79f2fd6f0167e9e4ed963",
+    "bytes": 946372
   },
   "astraJLPT/assets/pdfs/N2_07_2018.pdf": {
-    "sha256": "0eda0baa3d4b44c3c49e6569f28dce76741df5c03df01e9b43a2127bceb73561",
-    "bytes": 1042368
+    "sha256": "36138a44aef478476cfe1fb8639a3379ba8d9548102a84539c513c4e06ebb278",
+    "bytes": 1042361
   },
   "astraJLPT/assets/pdfs/N2_07_2019.pdf": {
-    "sha256": "0f4010ab0aeed2466393eb48ecdd874f5a69cda75632a50cffeb550e55dde9bf",
-    "bytes": 940790
+    "sha256": "51c834264f028ba9b21024e498ba55c8953a63aa03222a058f887af8991edcc6",
+    "bytes": 940792
   },
   "astraJLPT/assets/pdfs/N2_07_2021.pdf": {
-    "sha256": "fd61595860531a3559c50b8a6104b64a97fcdf796ae7ab0d2ee29181f4036374",
-    "bytes": 925795
+    "sha256": "31ea50e323654962135f3db7eb3095ecd332c24deb1a1322761aa2fdda81ad33",
+    "bytes": 925796
   },
   "astraJLPT/assets/pdfs/N2_07_2022.pdf": {
-    "sha256": "7d86a9cb03406d75466259ff50c4dbfa7daa754fcd0d813ca844a53df37b30d4",
-    "bytes": 933629
+    "sha256": "ceeb4f1a31ddd22c366712157f66a542aa8e6e94f5e3ba1d3382d7dfa34c2252",
+    "bytes": 933633
   },
   "astraJLPT/assets/pdfs/N2_07_2023.pdf": {
-    "sha256": "f25825509631f72495255b538502003d5a211f441f978b6f8a918c0d87113d6f",
-    "bytes": 940654
+    "sha256": "a1749f2f2a1cf84ae2f7c599f8c892cddf245f84f03a84ff1122912d3f0169a3",
+    "bytes": 940657
   },
   "astraJLPT/assets/pdfs/N2_07_2024.pdf": {
-    "sha256": "5d0e3be36f4f03f0ae17f39cd2e8313a8fbbdc6d5b6a2169519c636de571a4d5",
-    "bytes": 956235
+    "sha256": "9cf7f82d64375a3905bf7db2ab82c1fcb0a7e0be1f2d2f4dbc73d4500b196e1d",
+    "bytes": 956238
   },
   "astraJLPT/assets/pdfs/N2_07_2025.pdf": {
-    "sha256": "96426d40ab25284da7caf6e1410026f072ce22c94e2877a161466da875afbad5",
-    "bytes": 963236
+    "sha256": "a4fcd797e4a242e6c078592f95c5c830584d5572200e00b6aa9f71ed9e94e6a1",
+    "bytes": 963239
   },
   "astraJLPT/assets/pdfs/N2_07_2026.pdf": {
-    "sha256": "004f8853dc274f8dfe8e5166b72340a6eeacd2232cd4ef5339ae2fe8ccf208a8",
-    "bytes": 947248
+    "sha256": "636cb559700f67a92b45185d1c5f1b054455933723d3dd36e3a94a50b94cc3ad",
+    "bytes": 947251
   },
   "astraJLPT/assets/pdfs/N2_12_2009.pdf": {
     "sha256": "f880ad9663672918171def2e8f753c527bed4d2307f7abca8e42c772d4b08a61",
     "bytes": 486446
   },
   "astraJLPT/assets/pdfs/N2_12_2010.pdf": {
-    "sha256": "02bd9bd9423ef841063a3c418dafa8efd0f5b18a4396f2f6ea2f05e30013677c",
-    "bytes": 955091
+    "sha256": "8516aacd02cec879b0c1e7bf5a3b84faca43d5ae2e352ec3a2881acfe9bd2f32",
+    "bytes": 955094
   },
   "astraJLPT/assets/pdfs/N2_12_2011.pdf": {
     "sha256": "51ac4de28101671e27c9db8885c54858aa19d167b70997e4f8a74bc269dbe600",
     "bytes": 955317
   },
   "astraJLPT/assets/pdfs/N2_12_2012.pdf": {
-    "sha256": "6617c095540d057b4b97f6c2f05fb9394fcc291c6e3583f7502c676fb97c941f",
+    "sha256": "91759f4fc4ebad6e9bdbb2b84fd1322b1bfb09baf33de00347599db7b18a0388",
     "bytes": 941453
   },
   "astraJLPT/assets/pdfs/N2_12_2013.pdf": {
-    "sha256": "25c7c2c8259b5de4c5420a947c04993cf0a3f53225c1b19cf1176e473fba6d21",
-    "bytes": 968617
+    "sha256": "a5caad6aa4ebcc5c5e4d4ab94bf64740102bac0b0530f727de8a16222b8d6ce7",
+    "bytes": 968620
   },
   "astraJLPT/assets/pdfs/N2_12_2014.pdf": {
-    "sha256": "42eca8d46f119afb278a78b50c6d09b3fb9b7d53e3de1998e274b8dc5040f485",
-    "bytes": 986042
+    "sha256": "d6fe7ff370ebf858802abdec68566ad8d272f1381c41e910fd30405da5e704ee",
+    "bytes": 986046
   },
   "astraJLPT/assets/pdfs/N2_12_2015.pdf": {
-    "sha256": "d55c33ed46312e2deb1cf16399e0b9be7e36c64e619f6456fa5d2b7beadb6a66",
-    "bytes": 941232
+    "sha256": "81238569571fc94e7859f03adcf196d78afb20a7f001edac30623ad9ca2d40e7",
+    "bytes": 941235
   },
   "astraJLPT/assets/pdfs/N2_12_2017.pdf": {
-    "sha256": "91605d9516492dbd3bd55f90dd91195fe34f7a0f9be326d1b2eaa0e4a09e2b3f",
-    "bytes": 930824
+    "sha256": "00dee1ada90748481d8d549894872a5dd1b14e6218ba9dfe55c1b2f95a7c9e04",
+    "bytes": 930829
   },
   "astraJLPT/assets/pdfs/N2_12_2018.pdf": {
-    "sha256": "3ca91e4665fcccd1bcb9fe575932eefa7b12fdab0068077cec27a702dc2f1d8c",
-    "bytes": 913828
+    "sha256": "bc93e3794ada98cf172dadd4063964545c26d01a97026d18e142cb34f8a733a5",
+    "bytes": 913822
   },
   "astraJLPT/assets/pdfs/N2_12_2019.pdf": {
-    "sha256": "5ca961f84dee0ff71a1e5d7385e85f8e88ac1c8964d6094d2fc3262c9a4bb328",
-    "bytes": 931468
+    "sha256": "5470401469bb837308b4fbdac25470df5073652b19a18f466c1dd3ae03666154",
+    "bytes": 931470
   },
   "astraJLPT/assets/pdfs/N2_12_2020.pdf": {
-    "sha256": "3ff654a868d1aa58e4b0ce653f0845ff43d8e3bf647f6a92d5542847c254925a",
-    "bytes": 924779
+    "sha256": "d3ffb18643d52154e51d78e394eaa8f29f8f83cfcd154a418bdadf7fef27683a",
+    "bytes": 924781
   },
   "astraJLPT/assets/pdfs/N2_12_2021.pdf": {
-    "sha256": "1d5e871094747be92eae08e1814a53e5414ce89b0fdda0dbdb20e9b56ae57d11",
+    "sha256": "988c17ea7b2d9bc1f5d0f4653f6f96144a201cee0c1aef58bb72d652287ab4af",
     "bytes": 930320
   },
   "astraJLPT/assets/pdfs/N2_12_2022.pdf": {
-    "sha256": "a3ad5b1eaeb49c48002e14bec510e5495a58988234d8ad59da30d4ad2e9b8f9e",
-    "bytes": 922842
+    "sha256": "66d16e236319014eff301c87416e46fb1162b3aeb43bf1edcd316ca78efea96b",
+    "bytes": 922846
   },
   "astraJLPT/assets/pdfs/N2_12_2023.pdf": {
-    "sha256": "620e97d096a51b10b97ef5547beb6fe956a4001021a2df2695d79bb191a1a11e",
-    "bytes": 997080
+    "sha256": "c65a3553dfd507d3a253f168a41e2efef98680ea668baae3b5300b8bdc12f5d4",
+    "bytes": 997082
   },
   "astraJLPT/assets/pdfs/N2_12_2024.pdf": {
-    "sha256": "c8a30d5c4e17aa2a7b3d388446ab50b622668d7e6f917ec06df0dcf30d857b6b",
+    "sha256": "254fad48a8efd30fda918b3f024d9aaff7e93fda14162511cca26f2585b895a9",
     "bytes": 949840
   },
   "astraJLPT/assets/pdfs/N2_12_2025.pdf": {
-    "sha256": "d50ee8f7a689b6cb2e13f35a2acea5e70476b135a14f5d203dfbb25f90866888",
+    "sha256": "1f46b67d2d133009925855d0bbb02f8c324a7c2fc0c9db5e51369753a9b0ef5a",
     "bytes": 931926
   },
   "astraJLPT/assets/pdfs/N2_1991.pdf": {
@@ -416,68 +416,68 @@
     "bytes": 827346
   },
   "astraJLPT/assets/pdfs/N2_2018.workbook.pdf": {
-    "sha256": "d58a8eee48507172a9fe256d6d626c96b2851e1453da706d21a8dbe1097681d4",
-    "bytes": 839318
+    "sha256": "b505bf5d3eacabbf95d15bde7dd02cc0710149329819e5a21cf3e083f75345b2",
+    "bytes": 839322
   },
   "astraJLPT/assets/pdfs/N2_sample_2009.pdf": {
-    "sha256": "ce38678902d34012f90f665145cca59c549d9c2172088f9c95b9c21f7dd00022",
-    "bytes": 657630
+    "sha256": "e67a3224a499abea293eaf99d39cdab7eea9718fd54207c7cff5975020f7c35a",
+    "bytes": 657632
   },
   "astraJLPT/assets/pdfs/N3_07_2010.pdf": {
-    "sha256": "c134505a8ef7f4ab3f458cfca679acf9d116c13b0bf249b2a31bfe73583bce89",
-    "bytes": 1000455
+    "sha256": "58b90c5a9a4914fe90d9b859ddfa41fabe26c05b598b93d76aed365af1ec886d",
+    "bytes": 1000457
   },
-  "astraJLPT/assets/pdfs/N3_set_2011_2012.pdf": {
-    "sha256": "fa71187775017c5c3af6b8b383a7765c664b5b5ae96eb605346fa1f210e37fe8",
-    "bytes": 778137
+  "astraJLPT/assets/pdfs/N3_set_2011_2012.workbook.pdf": {
+    "sha256": "267f6a505347c876ecb8f65f9df1b41ead0dab3682442c008550f53084d148c0",
+    "bytes": 778144
   },
   "astraJLPT/assets/pdfs/N3_07_2012.pdf": {
-    "sha256": "5f5167daac84d20570d280637f84f83178747d4f6df9da7e1e400b0a6c564685",
-    "bytes": 1016969
+    "sha256": "c4242f58a84004ddaf7791c09d0ac0b40774bae6248a0023b5bb176f4ca150ae",
+    "bytes": 1016979
   },
   "astraJLPT/assets/pdfs/N3_07_2013.pdf": {
-    "sha256": "465daabfe1e383444727c8a1923d4a2fb3bf80e4b7a5c5cbcb1d15d5fc4b5f1d",
-    "bytes": 1035218
+    "sha256": "94d0f03630ce2e02aa1e5d97a60a5279e5dccdf1dad9f4c999dccd49706a39a0",
+    "bytes": 1035226
   },
   "astraJLPT/assets/pdfs/N3_07_2014.pdf": {
-    "sha256": "762bb1fa987e0a8de95a9279acd453c4cb960123e165c5254db4069fdd731916",
-    "bytes": 1042162
+    "sha256": "29d3d1e6dd3b367599e9eee44648eeeb894422c0cec6cc91a292f6d847596429",
+    "bytes": 1042164
   },
   "astraJLPT/assets/pdfs/N3_07_2015.pdf": {
-    "sha256": "5ba55a81ccc48a6a65ec492097e8787e15f8349bdc92e724f46b288cae6a8c6e",
-    "bytes": 1010644
+    "sha256": "773fcd833190dfe4d5982df3289b166acb255ff878fc03d586e3a94a05fecf7e",
+    "bytes": 1010646
   },
   "astraJLPT/assets/pdfs/N3_07_2016.pdf": {
-    "sha256": "eb1520e0af49cae6a0a0bfa5033d341bd3ebe67f4f589dc94abd51bb349925a7",
-    "bytes": 1017269
+    "sha256": "efe88d04f9054186c29e80cdec39ceb14c404a1832e4984b9831ea0bff4b7d5f",
+    "bytes": 1017276
   },
   "astraJLPT/assets/pdfs/N3_07_2017.pdf": {
-    "sha256": "bda86e946a419aae39623eb93090e710a3437b555b2e3ac19e1a6557843b62d0",
-    "bytes": 1040401
+    "sha256": "c490d4b43de7fe6e2aac149e8cc5746682bbc5234c1df11483d1c725ccd726f2",
+    "bytes": 1040403
   },
   "astraJLPT/assets/pdfs/N3_07_2018.pdf": {
-    "sha256": "1c1d08b9a74f2df4ea7a51065258a2b1fc2fc73c0f8a75750d164a237a043d23",
-    "bytes": 1040250
+    "sha256": "d6df7d6b093dc3d47b284621bf212cf45b0a09d21338f709d1eaf29bbd536cf1",
+    "bytes": 1040254
   },
   "astraJLPT/assets/pdfs/N3_07_2019.pdf": {
-    "sha256": "1f1b0491e025375ccc2d9b6210e9bff7db9e7e39bc64ae7eb79397253e131e36",
-    "bytes": 1012410
+    "sha256": "74e432c22c1d6dc01877d5d187819380665b9f58da7b2b613f6775f015e95d49",
+    "bytes": 1012415
   },
   "astraJLPT/assets/pdfs/N3_07_2021.pdf": {
-    "sha256": "17f345227f8a99aa7f352b6d4262384cf5a138b24afd62cd6f03fbdde247ff99",
-    "bytes": 1020983
+    "sha256": "ff432453f4a811d9a90caa47cfdec5e3892b03e3b0de15bed9789c50d792cdc0",
+    "bytes": 1020984
   },
   "astraJLPT/assets/pdfs/N3_07_2022.pdf": {
-    "sha256": "bdd3aa3de10c79192ede16270bd983bf81055c6910b9e59e9a3204563bbb63cb",
-    "bytes": 1038615
+    "sha256": "e05ee074da6403d0b1688276fd9e9dfb51dc34c1530e74112e930ce8fdb32e74",
+    "bytes": 1038620
   },
   "astraJLPT/assets/pdfs/N3_07_2023.pdf": {
     "sha256": "dcbb1f17d1ea63cfc49b08db0fcad2b089cfde7addbc6f58eafac6c408886477",
     "bytes": 1047425
   },
   "astraJLPT/assets/pdfs/N3_07_2024.pdf": {
-    "sha256": "c490f75a699414618bff8f1d160e565e02b9e9374afcaf363d25a992f1e51bbe",
-    "bytes": 1020095
+    "sha256": "5197b3ce6b4dbbe44484bec8d88b5472716740d34c86fffa4ad7a34ae7ef6282",
+    "bytes": 1020101
   },
   "astraJLPT/assets/pdfs/N3_07_2025.pdf": {
     "sha256": "a02701505f9a4045179b6d595f570a1f3661624dc4e5a03fd5305e6c85ee5741",
@@ -488,48 +488,48 @@
     "bytes": 468687
   },
   "astraJLPT/assets/pdfs/N3_12_2011.pdf": {
-    "sha256": "0c58037fed41f38ee85ef870f56f311270a2e533fb1017c4856b84d9b6cbbd65",
-    "bytes": 1038447
+    "sha256": "4cfdbb904b01da4e02cd6f51caf43387df1df807659917b43c771663e191b288",
+    "bytes": 1038451
   },
   "astraJLPT/assets/pdfs/N3_12_2012.pdf": {
-    "sha256": "74e28031b84b341acdeeda2b2e0965a9f34f41d897ade2725962e81935e1fc08",
-    "bytes": 1039526
+    "sha256": "d9f47459f690b164997a944517c012c9dbb38a3158c7ec0f99b821140ca30666",
+    "bytes": 1039532
   },
   "astraJLPT/assets/pdfs/N3_12_2013.pdf": {
     "sha256": "337c19543b87ef265e701dd192acaa8c06b298b4e546ab7b0c0a8328c4fc201b",
     "bytes": 1067222
   },
   "astraJLPT/assets/pdfs/N3_12_2014.pdf": {
-    "sha256": "79b1462b9000d2e66a77de4a23a55f10ac5c737f3c250ee6174b503a689af057",
+    "sha256": "9173eb9806e569734bacfdc7b7250e185dcf573e81d0bbaee304ee08df32bf90",
     "bytes": 1024955
   },
   "astraJLPT/assets/pdfs/N3_12_2015.pdf": {
-    "sha256": "1c178c1192ead8b8937ca274668c8d2550deb8e2b81f79f426a668da0f7e955e",
-    "bytes": 1028111
+    "sha256": "cf46c747a2033d6a23a6ec14f195d56df2271ffe40ba4591cefd2e391ebef46d",
+    "bytes": 1028112
   },
   "astraJLPT/assets/pdfs/N3_12_2017.pdf": {
-    "sha256": "0eed8c618e3666f6dbd4b31a1ee485f1be5968787a0853701d8c0227b310eaf0",
-    "bytes": 1017766
+    "sha256": "ffaa3e03d6e7aca0c348db29b61a183c560ab35553aaa80ae489bf085e65dc0d",
+    "bytes": 1017769
   },
   "astraJLPT/assets/pdfs/N3_12_2018.pdf": {
-    "sha256": "9d6ac96f2121ba2b863f4b25f3d6b0af6726b0f3a0f8f3e03d05a5ef9c990bfe",
-    "bytes": 1019365
+    "sha256": "0d8831163e5321bbc8cf87a14e0346e38f4018c9d11574f53841ad3fc2e2cefe",
+    "bytes": 1019364
   },
   "astraJLPT/assets/pdfs/N3_12_2019.pdf": {
     "sha256": "950f70ea0d0c591a88e92fbc58ee59a7ef6cfd7fb40fd150cebfdaa87f1a3f40",
     "bytes": 1017634
   },
   "astraJLPT/assets/pdfs/N3_12_2020.pdf": {
-    "sha256": "e7c76c9ecffab0e9b419ceb60155fe8069aebd9e2e100c3af59250e612166a8e",
+    "sha256": "4945831d1313f13153ef179468ad79d58b63faa15e45d672b927a4b35ce2f820",
     "bytes": 1012986
   },
   "astraJLPT/assets/pdfs/N3_12_2021.pdf": {
-    "sha256": "d56765e5aefec8b0f4ca724f72580f00012185d58785e396108ecfaa31a7cab1",
-    "bytes": 1042300
+    "sha256": "8223413be023264ac37a7917eb7b2e46c069d680b9805444c5197b17b4774d6a",
+    "bytes": 1042305
   },
   "astraJLPT/assets/pdfs/N3_12_2022.pdf": {
-    "sha256": "091d948db188da2ec81ba675f421b757bb6a4132fe9ea8b6b16592a9a87af5fa",
-    "bytes": 1033748
+    "sha256": "ddb7bb447e0ea257e271e53b768f7df7f524bf6bc1d970171c4733dd2be7109f",
+    "bytes": 1033750
   },
   "astraJLPT/assets/pdfs/N3_12_2023.pdf": {
     "sha256": "a00136fc5283015dbe5e696f66928df1e4cae4a9ac1c8ecd274dcfe0f82f526c",
@@ -620,16 +620,16 @@
     "bytes": 486049
   },
   "astraJLPT/assets/pdfs/N3_2018.workbook.pdf": {
-    "sha256": "4f75bad9c23ed5eaa201a7c40ee85b2a774d906c3522937910b459ed495661c5",
-    "bytes": 704092
+    "sha256": "aa18be055a5ed5439e5315286a9e880418dd1edb6e9f4ed22315039334cfce0f",
+    "bytes": 704094
   },
   "astraJLPT/assets/pdfs/N3_sample_2009.pdf": {
-    "sha256": "486c9c89363e6d9af2c090cf26d16a97f9232b2a2cc295c02e371c2919447300",
-    "bytes": 747590
+    "sha256": "85bfef9c37b8921468a4ee1b8e836320f9ea41e1be92c67b6394a1e9ada9aaf9",
+    "bytes": 747588
   },
   "astraJLPT/assets/pdfs/N4_07_2010.pdf": {
-    "sha256": "44745c9332ae1588f95a9ac76654c1652eef360de72d22af9f438aedb06a1fa5",
-    "bytes": 936405
+    "sha256": "724f24cdfc82c35321d8c0e5767f2b991592db71e672f1410e4f6d1832ab24b9",
+    "bytes": 936407
   },
   "astraJLPT/assets/pdfs/N4_07_2013.pdf": {
     "sha256": "0de3c3672ce293eb6084e410e5d424841e9346fed47d9da1ea92dcbaf6b77ceb",
@@ -640,16 +640,16 @@
     "bytes": 874835
   },
   "astraJLPT/assets/pdfs/N4_07_2021.pdf": {
-    "sha256": "783d506df2e76709507580cbcf650dd29102456fc62f07825cc038126d6d8970",
-    "bytes": 852552
+    "sha256": "600861b74f6e1cb9c8a441548983941ab76b793975aefc7bb1e7f3f515030afc",
+    "bytes": 852556
   },
   "astraJLPT/assets/pdfs/N4_07_2023.pdf": {
-    "sha256": "8079fe8c0f09d51af3759d1a437f7ad909b92a0a675dc9fe3da0a9d78f994d5b",
-    "bytes": 963783
+    "sha256": "662e141dd8a5ae471431fbbf6f0d3a483e384cb43499a70dcf09bd1d55d19330",
+    "bytes": 963784
   },
   "astraJLPT/assets/pdfs/N4_07_2024.pdf": {
-    "sha256": "7255f539ae665ae570904290f48a02ee4cf699649b651df5cafd286c31270ea0",
-    "bytes": 938199
+    "sha256": "e69fd92485db102e71aa9cd70baef63e05efb2f31f13b2ee1035fb640819ba77",
+    "bytes": 938207
   },
   "astraJLPT/assets/pdfs/N4_07_2025.pdf": {
     "sha256": "30f4aa0126d1fae853d0f77a9d159e2781d63535feb0aba902f4da574ef6afd0",
@@ -660,8 +660,8 @@
     "bytes": 309121
   },
   "astraJLPT/assets/pdfs/N4_12_2013.pdf": {
-    "sha256": "431889d827fd8c2d9ff75047c849a464e4a55ed71c189c595433a55fcd6c0ad7",
-    "bytes": 982033
+    "sha256": "836ef02970525dd41e7f64e3a829e09b7c2049b88733cb5e4e859e796778c505",
+    "bytes": 982039
   },
   "astraJLPT/assets/pdfs/N4_12_2021.pdf": {
     "sha256": "71d2a943183c4abac5aec92c38d8deaf5ed6e5d2bc70dfe4530a2f455f283be9",
@@ -760,8 +760,8 @@
     "bytes": 613030
   },
   "astraJLPT/assets/pdfs/N4_sample_2009.pdf": {
-    "sha256": "e26633e406c20ecdc343656977ed6d70dc6901a3bd2b6d8309ae743dc726137d",
-    "bytes": 745681
+    "sha256": "63488860c6239af3b587d9e8f45107e8a40019130f4634f6a199a9524b865315",
+    "bytes": 745682
   },
   "astraJLPT/assets/pdfs/N5_07_2013.pdf": {
     "sha256": "85d7e446d2cff3839753a56554ebb0f12f3c997267eafb9f19de21ce18dd7d1d",
@@ -772,11 +772,11 @@
     "bytes": 866493
   },
   "astraJLPT/assets/pdfs/N5_07_2024.pdf": {
-    "sha256": "00ba9094885eed4e431644c821049fd632a8b418065cab638a9b9ec505db2f0b",
-    "bytes": 843893
+    "sha256": "ae37a95327fbec18187b627b44112feb3900da95161a138956629cd479148e3b",
+    "bytes": 843899
   },
   "astraJLPT/assets/pdfs/N5_07_2025.pdf": {
-    "sha256": "96edb333996a476761bcc7fb3825dd5674c0e9513f8f280cd9498fd9c2f130c0",
+    "sha256": "04e7a8bff4e9c37f07554c4f80433a386e872d1fa030f22b2323dac3a743d62e",
     "bytes": 895364
   },
   "astraJLPT/assets/pdfs/N5_12_2012.pdf": {
@@ -784,7 +784,7 @@
     "bytes": 788103
   },
   "astraJLPT/assets/pdfs/N5_12_2021.pdf": {
-    "sha256": "ec5a8ad4f6cc2783e058b9cd64a9f9eac48fa265816d09137700a6a2421e6550",
+    "sha256": "dd69591c4e71c53da70c6e75f95370e708d06fe8298e7cb2572912316f0f7126",
     "bytes": 841821
   },
   "astraJLPT/assets/pdfs/N5_12_2025.pdf": {
@@ -792,7 +792,7 @@
     "bytes": 855416
   },
   "astraJLPT/assets/pdfs/N5_2012.workbook.pdf": {
-    "sha256": "02c4b33ea115667fd178f933ede28bce7b4acd02b402342b1ea4cb7c93d7ca9b",
+    "sha256": "4903addd31db518bca49afe63f421b47d804a9fcf0fd00b9a2ed46455eb10d17",
     "bytes": 1330164
   },
   "astraJLPT/assets/pdfs/N5_2018.workbook.pdf": {
@@ -800,28 +800,28 @@
     "bytes": 519206
   },
   "astraJLPT/assets/pdfs/N5_sample_2009.pdf": {
-    "sha256": "58b346235c20c152a2f7ead86222bd996a53df82344876485dac380cd2ba7edb",
-    "bytes": 718657
+    "sha256": "926f6d20806046688c1dd04783e6bd9f1d9a71d9ade3d93ad9ccaec9b894b45b",
+    "bytes": 718658
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2009.pdf": {
     "sha256": "969a13ea057ca965af41841874c5c06beb63272d641609d6411db847e4256901",
     "bytes": 598418
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2010.pdf": {
-    "sha256": "e2b0dd93f2fe14f1b4b31d0071bbe80202cf981df5039df4036b6150836aaf89",
-    "bytes": 993873
+    "sha256": "05429836dc86fe04f094cdb64702e2c80da880171e2781e5002045f62fcb79e2",
+    "bytes": 993876
   },
-  "astraJLPT/assets/pdfs-norubi/N1_set_2011_2012.pdf": {
-    "sha256": "2af5254d37d4466c20dfa1f4f0ff62875b32fcdb081ad22e7627a674e5ad5dea",
-    "bytes": 910411
+  "astraJLPT/assets/pdfs-norubi/N1_set_2011_2012.workbook.norubi.pdf": {
+    "sha256": "ca8d8a7ad4567057d30fa52d3106c2da5a38a7d4b55bf183c4149239b92f673f",
+    "bytes": 910408
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2012.pdf": {
-    "sha256": "88674024f856c5a4593b68597c8dd680e9aa3f714c055b02a4e33f4935974e93",
-    "bytes": 1025235
+    "sha256": "cacb105c8c2a9236fff0f99e74838c5a0cf5a4cb9d8727525353386865ba6673",
+    "bytes": 1025232
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2013.pdf": {
-    "sha256": "faad1fb6d7ef24d1777f6819053101d2712f58cf847034caf1b9c135112d7f9f",
-    "bytes": 1013394
+    "sha256": "43f0501c302fcbfb424996fb6af0f402986c60e69c000134686d2f9a650ece49",
+    "bytes": 1013389
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2014.pdf": {
     "sha256": "c672d2a7f517488af5354d3479294c82bf72002eb3541893e2673657ff636dd2",
@@ -832,108 +832,108 @@
     "bytes": 925827
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2016.pdf": {
-    "sha256": "7fae8087dbe7224d5de5e5b035ed1d604b1cae5d52478d8b0f82923e74e9bc65",
-    "bytes": 936093
+    "sha256": "cdd9fb2cb68ba69ffe9c66df3e045c9fa5635c2cc7885a0187c3d68db17c2850",
+    "bytes": 936087
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2017.pdf": {
-    "sha256": "628c79e739ba19a48e79fa7cc56fc2d3fb592802659593bfbbbe065edbb26fd6",
-    "bytes": 1036115
+    "sha256": "cb339b495e9df8aebd5899a3ecc9027f5b42939e5898347b85e457b1efb58831",
+    "bytes": 1036111
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2018.pdf": {
-    "sha256": "b205ead1af1d3e80e027dbeb7795490154f9fb98d892cdfbd671e64792d4a47a",
+    "sha256": "08b8c3a721bc0019447b3ad5a592d0e69043a7399bc3be6d4cf44711252cea01",
     "bytes": 962950
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2019.pdf": {
-    "sha256": "105d5ad4daf36a7096d551127b132c55b3f2979257237100976b6362a73b8adb",
-    "bytes": 982419
+    "sha256": "7ebb3ca2349748a11795b81bd2b571916d013119255eb813488fa6aad22e1b15",
+    "bytes": 982422
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2021.pdf": {
-    "sha256": "2d97ab734023eee8acd111d8edf05cc7320e55c2e38790c54ac9dfb2eea00c54",
-    "bytes": 982363
+    "sha256": "2d1fdf6e1368355d25bcd70c2f8c2ee7e0b2179164121e2a08a9da024d804c71",
+    "bytes": 982366
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2022.pdf": {
-    "sha256": "84caa52e0aff933ffea99f27cb1a15d57057ef08098d56adf5df6a38ac0b04ca",
-    "bytes": 945582
+    "sha256": "a793759ee1b273c7427a0e9f43f46ff5188647e3534ae613285f799964bbe00d",
+    "bytes": 945839
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2023.pdf": {
-    "sha256": "e2ee6b24b0610e052e79959bb6dc57e7fa38bae149f19b1fc3e2c636863d4a45",
-    "bytes": 961015
+    "sha256": "9beb746fe0c34b5cc9c9bab3d56c5a93716de0c32e3727952782d6876a661bba",
+    "bytes": 961009
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2024.pdf": {
-    "sha256": "3211ceb33395628ea6ef3b28f0632e420093a56a2b97ae1537af1cd3a3c361a7",
-    "bytes": 962629
+    "sha256": "6455aac4022621533c5d467a804fae5061e09b000def25f716956c33748d0e9e",
+    "bytes": 962630
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2025.pdf": {
-    "sha256": "43f17a8e15de85c6e76f9bc5d423e8e5e9c2692c88cfb24a14b4d1cf52f14978",
-    "bytes": 998480
+    "sha256": "b5fbd6d273316d084ace19087435f566a658751eec87ee528d88e35e3bc28b47",
+    "bytes": 998477
   },
   "astraJLPT/assets/pdfs-norubi/N1_07_2026.pdf": {
-    "sha256": "87b846c953bc04fcd2b6b8fb70b615f958884f6937dd1292ffeb21ef86a77fdb",
-    "bytes": 980127
+    "sha256": "6f1d5256fa5de28de3fb6de4bd784ee6250edf4390d699f2a1c1b791879dfc5a",
+    "bytes": 980126
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2009.pdf": {
     "sha256": "e93c2b83a362dee03a61da9c9d54c2989fd50b69ddbc780f5b293a874d644261",
     "bytes": 558463
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2010.pdf": {
-    "sha256": "571459b1b43d494a3caa2e5bce454eb9de530979eca1cfade4007b6ae32d2fcb",
-    "bytes": 1021071
+    "sha256": "fe05976a5967d1fed6239a5e4b2fd96fe5b5770100a6fadeb1f6f97d603529f6",
+    "bytes": 1021066
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2011.pdf": {
-    "sha256": "fe136a5338a246d218144981691dd62c3b37f94f027f561120e3f8aacab80f82",
-    "bytes": 1009582
+    "sha256": "b1a983cd021b65f3854b0ab76af20f2d2503578c3d819bad8b498f67585da70b",
+    "bytes": 1009581
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2012.pdf": {
-    "sha256": "ba21e1331c78a266547a8e9bf1c091fe81a6f96593af4a158b45213f17248cb9",
-    "bytes": 987468
+    "sha256": "1158047d14551fb13b39f89bf3d7406a09629aa7aa1502e57ff324fe227743f5",
+    "bytes": 987470
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2013.pdf": {
-    "sha256": "1e3c2cee079c1577c5fde6b8d9100c6044f55a80fb8624bd9692a8fa7b6fc2b1",
-    "bytes": 980515
+    "sha256": "56ed69730c2b7f956c0962a50fc47a90f2715e6223fa9fe24882cfd640bc6da9",
+    "bytes": 980510
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2014.pdf": {
-    "sha256": "e182c142a293a8a784880faca6a1b7c5cc2668efc05962311e0f91c139ae3372",
-    "bytes": 1000436
+    "sha256": "1a8c0a143f3d56aa00372773b46429a548e54b18eeb7241389b79725f6d1ade2",
+    "bytes": 1000435
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2015.pdf": {
-    "sha256": "6104caefd241777d6bb9e6e5cb496e5adba9ed68540d559ea1c5f25c5ff62130",
+    "sha256": "fa518e23b17433a740d2bc810b6eebc0febc158c4b16196f117cd7bd9dc43647",
     "bytes": 1038706
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2017.pdf": {
-    "sha256": "726cbfa73774ba041e5b7193490a2d54762ee3b16c9232f18ffb487e4dbb4b03",
+    "sha256": "790c6dcffb5104aa3b03defaf605ee451e73c4536271fda9a5d7f059d04f5ce3",
     "bytes": 990167
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2018.pdf": {
-    "sha256": "388971414dc873b55a4bd80f73c24db82898df00397664385c9e5760f8d2672b",
+    "sha256": "8d7fb181ea31819cadde375297d3a3d77ac7855e879aa3f47c5ba543b9450d6d",
     "bytes": 971986
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2019.pdf": {
-    "sha256": "6d6fd5d8fea5915c6c061d201eaa3fa753db682d430c60a3947ab74ad5daf174",
-    "bytes": 963246
+    "sha256": "0eb5046b9015925486d47c410c8fdb61ac90c1b25e82dd7e34b0753f83b430cb",
+    "bytes": 963445
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2020.pdf": {
-    "sha256": "5479f65f330d3a67db8f0c07a2a01663a1a6aa8995409b8c1b6b49e8e16f195e",
-    "bytes": 955452
+    "sha256": "9a86c42eec741604d8cbf83778aca83a012e08d0b770c50692822b8c5d85048f",
+    "bytes": 955632
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2021.pdf": {
-    "sha256": "7c1e8ef6e137b64767489479bdf6557e1e514e22de4b74cfa165b25990cc6b60",
-    "bytes": 975473
+    "sha256": "2af190e360377391009749fe48abc04e783b6fd3f0dac9d23464cf603a201725",
+    "bytes": 975472
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2022.pdf": {
-    "sha256": "ceea14d786fdabda114c7572bc25acb19d67cef293cc4dbbf370ea661f07d835",
+    "sha256": "4a75015ef01adbd553456b84af8edac9e8a93c2e926dc5e02aa5cfc4a6b4a016",
     "bytes": 979000
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2023.pdf": {
-    "sha256": "b257429d03f0636dff97f98e6dc2169e36cdc638bbcfa606fc65151ae92c2f61",
-    "bytes": 970004
+    "sha256": "a6621ca61987d650243a92c04476d64ffe2d5fb8b5fd8f919ecbdc249172e59e",
+    "bytes": 970003
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2024.pdf": {
-    "sha256": "a9e097f78d4ea41bba4ac2765c4422017b515360227286c9c8b2b0d015eb464c",
-    "bytes": 976617
+    "sha256": "783e1990b20bfb27b8a531eea63a685864a6794bb3dc6b24f640e2e2c579055c",
+    "bytes": 976729
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2025.pdf": {
-    "sha256": "0dbb43cf3d8cae396d79e970cf1f170aab5b3703e4d4b1ed36a14af10bf4647b",
-    "bytes": 965424
+    "sha256": "0bc51c946c66714584d315930dfb2de754ed576ea5fd7b437ff1c842e1b59980",
+    "bytes": 965421
   },
   "astraJLPT/assets/pdfs-norubi/N1_1991.pdf": {
     "sha256": "3b4610b6cb612bf8f070a4649bc5d63dd2a66454d25e4a7a5d52057a92179814",
@@ -1008,11 +1008,11 @@
     "bytes": 614496
   },
   "astraJLPT/assets/pdfs-norubi/N1_2018.workbook.norubi.pdf": {
-    "sha256": "868cc470c0521b2229eff1e436d70a9b96734c197cd118c734d39546cdde5196",
-    "bytes": 929906
+    "sha256": "54dee478acce6e7749528908d0ace2e8d3eca16d5216db0c0e01123a84c7401d",
+    "bytes": 929901
   },
   "astraJLPT/assets/pdfs-norubi/N1_sample_2009.pdf": {
-    "sha256": "e0c069955f428e6b63187a5eed23555ad13b92e0dbb5a7ecd67074f8eeded596",
+    "sha256": "e26c388b27dcaf310e7b860a8303957a9c6de34b1502afb3595a81243b0f7b0a",
     "bytes": 813486
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2009.pdf": {
@@ -1020,7 +1020,7 @@
     "bytes": 535384
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2010.pdf": {
-    "sha256": "ecc23927478989f5c6fc0de9b00f9014677e97bc5cb79cbccf3eb7822b78b713",
+    "sha256": "ad3308946295b896c9268c4dec2df775ca3d69d5a042c41304340e11773daf58",
     "bytes": 945634
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2012.pdf": {
@@ -1028,120 +1028,120 @@
     "bytes": 876792
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2013.pdf": {
-    "sha256": "4fd047a41bfc7c84cbcba03ad3bed5e6757327f826a1d17f3c8ca6104031506d",
-    "bytes": 947203
+    "sha256": "12ee11b4ae4c2ccaec835f86f99dcea75155e6c6b813a156166460b060b0904a",
+    "bytes": 947212
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2014.pdf": {
-    "sha256": "8580c1d4a137c43be50907db688d0effd8cd6c21b21e2345db09831475d28cb7",
-    "bytes": 960161
+    "sha256": "b646510acd56a023865910d28e962479ae8470ed89c85f688220ebfc77ae9033",
+    "bytes": 960162
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2015.pdf": {
-    "sha256": "a2735a7541e47eb80d7eb5d9f522be2ede2cdd723b1df7ba98767a47817d7f93",
-    "bytes": 962720
+    "sha256": "14a790f8019595530782280ca9eee8288449d1da11cf47df527ce2e807185c3a",
+    "bytes": 962721
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2016.pdf": {
-    "sha256": "74591a136a6e5616e663e3408507ef5990b056c2cc5c763117c9a2f7fe63ba2f",
-    "bytes": 989799
+    "sha256": "6c386c044e69399e3acf799dad08df241ba14c8a600cc13d339814405ab0fc36",
+    "bytes": 989800
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2017.pdf": {
-    "sha256": "579e3c74938159cc94d004319dca5bca2275c10230a3be28a58f71e59d5b18b1",
-    "bytes": 939788
+    "sha256": "ec35cb4ebdbb11bd7c7bbed894d11e29451a467350155a13a0de0b7ced615d87",
+    "bytes": 939795
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2018.pdf": {
-    "sha256": "cfefee7350c6577475e461eb4acd3d6a99e4984799fbb34f51ce354839d94139",
-    "bytes": 1037393
+    "sha256": "3c8eadd5a86d6000cfb331799fb7f59b50a38b42b191e5901354fcb277051ac4",
+    "bytes": 1037386
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2019.pdf": {
-    "sha256": "3e7ac092b634060e92b4d9ed87510d425ae49fb7d7c4faebbbbf85362fbe7e48",
-    "bytes": 936001
+    "sha256": "c16a4fbb5fff3e70eae528bfda7cdbb5ec831be0b2f67c2730011ae38e82143e",
+    "bytes": 936005
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2021.pdf": {
-    "sha256": "8dbb1ec99fc57d48a63ed5d1b69ae63f98368d3058cde8446aa0ed278eaa6aac",
-    "bytes": 921612
+    "sha256": "1b25afe14ae5960db256a70950296a5e649c99c9fe6928c6eb8a5acc8986c14a",
+    "bytes": 921616
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2022.pdf": {
-    "sha256": "2f81e6dd8c42e9a74933b148815946ba7422d16e1f37f1f2b6f88ac7697fdda3",
-    "bytes": 929189
+    "sha256": "418638f1e9af28392f059f8ecec4dbaa4603329ed12b7e48d752bc321de4bf39",
+    "bytes": 929195
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2023.pdf": {
-    "sha256": "6ecbe4bdd5ddcd4247d388ae7662114a079ea249934e246aaa0af613dbfe52a5",
-    "bytes": 936070
+    "sha256": "5bdb0d6d760dfb5dfbcff1b55c9a9964d04e2db31b1810e57aeb6e9629a3f5e5",
+    "bytes": 936077
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2024.pdf": {
-    "sha256": "5ce3174ee5f454ed7aa39d56292ae125a1ec472f7c6e57c33399bc2577f1c240",
-    "bytes": 951244
+    "sha256": "50a58d369a96a4ae4d0f81344b371bc52df81604886b7b831fa8f8d41749e2cc",
+    "bytes": 951242
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2025.pdf": {
-    "sha256": "da9904e819c61220ff2e6d6082953d4cafd488962fb1a71b49aab0576a3b7ac0",
-    "bytes": 958026
+    "sha256": "b7fbe6ccbb798174cc112bba0a43ba4cd2901c7e1eadfe860e297909a41a6d4b",
+    "bytes": 958028
   },
   "astraJLPT/assets/pdfs-norubi/N2_07_2026.pdf": {
-    "sha256": "de160eed277d5d8a9a52fad1c668496c996ceeb6f2d42faee02be08d0c4ade24",
-    "bytes": 942370
+    "sha256": "dff380575645141a3cdeaec09972f27b0e500cc55c88e874092c412c862710e2",
+    "bytes": 942372
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2009.pdf": {
     "sha256": "26adb735ccb6d357a21165d1a386eda3a5bd535baa7efbb1099f72b22aef98a9",
     "bytes": 482861
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2010.pdf": {
-    "sha256": "c01b47c3b9910876a396153981c5772da6e58117a14abfd1550dd84be75f4590",
-    "bytes": 950090
+    "sha256": "628d2f76bea0db362877fbf9dfac1995872a7f91dfe50c482b2a4ac18ad6ed3f",
+    "bytes": 950089
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2011.pdf": {
     "sha256": "4b271abdafc0972a625a7b052151c9aa3a14689b6f34b4db9093ea5010a5c2a2",
     "bytes": 950845
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2012.pdf": {
-    "sha256": "911ecdc74e0a8de2a247dad2a8dc437e59139c5292200508b99dc1c68a086923",
-    "bytes": 936467
+    "sha256": "be80d587e5b3fedeb0fa8fea9a2e2199ea3f28006ad9cae28c09d4a91e9254a8",
+    "bytes": 936471
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2013.pdf": {
-    "sha256": "a683d5fb0d62c0c3acc62ed9a023fc1826ecfdbe8a9643b875c7d6431a74ebf5",
-    "bytes": 964619
+    "sha256": "4041e019985587b7f2f0f3048173e9a6824a50fc9c171e16608d96a62e9f27cc",
+    "bytes": 964624
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2014.pdf": {
-    "sha256": "984d2ff4cc1d5f295a849caa5aecf929899d40df597da7c054906afc81968e5e",
-    "bytes": 982214
+    "sha256": "cb7d85fe009072f9ae2b1fac0ccf328d256ba1a89d28ebe1cf0a291e473aa787",
+    "bytes": 982218
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2015.pdf": {
-    "sha256": "3267938ff6b3801f17333cb804afa71e0bc71e49f30067ada750fbf4f5396b1e",
-    "bytes": 938011
+    "sha256": "2f0ff3ab5055f74d646085ce4892571897bc4a922fd1c07c441c5a90c9200de6",
+    "bytes": 938013
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2017.pdf": {
-    "sha256": "05a0360e848e4f393c1779af707def31d3fe1723802f37004dc127f5e901b52f",
-    "bytes": 925953
+    "sha256": "47224a94fa89af314f6a83b90da00f9127d30032819ffda42f9cda2571f5a887",
+    "bytes": 925954
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2018.pdf": {
-    "sha256": "23330c7e99986ddab625c13b1da66805956f6ae2e57568a4766aa05faf64b0bd",
-    "bytes": 909972
+    "sha256": "a406c06c522a5488850d7aeaff37225fcc35daccb4b32ce47d9996b408c699ba",
+    "bytes": 909971
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2019.pdf": {
-    "sha256": "44a8ce9ada381cffa721be74cf139ab466b16667d828af71f2ed2cd22f1320db",
-    "bytes": 927466
+    "sha256": "bf981e7f7569f3bdbb5af93e535675866866491c345d549f9b2501ec239c2e18",
+    "bytes": 927471
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2020.pdf": {
-    "sha256": "40d8e3a86086c0ab5b4c3d064dbae9077a496abe27fe95eb720b8913ac0f707b",
-    "bytes": 919652
+    "sha256": "036013c8c355a88fcae455cb9053445e73b430fe3ab17483356c9843e7128e48",
+    "bytes": 919656
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2021.pdf": {
-    "sha256": "49f998b20b0d007ae2ffc852f99dbd0affb9f0876f88aa913f5030d4d645330d",
-    "bytes": 927381
+    "sha256": "eb1011ce69bf4a9877567bc0c0c9df5360e319ddf3c01dcbdc1dffc1fd335b4c",
+    "bytes": 927386
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2022.pdf": {
-    "sha256": "f9a2009e256df9dba1200f67bb5685de640c6ea9b78b9446e7fcb672ed4cadba",
-    "bytes": 918897
+    "sha256": "8ca57d4a254a190f9daeed48943032d9bd070c757c2970f7a2da7b33bddceb96",
+    "bytes": 918902
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2023.pdf": {
-    "sha256": "a77fb13fff8e41bc21a00372291b14a248456ac79dc6888df9ccb92e10643913",
-    "bytes": 992559
+    "sha256": "0146c5be76d62af6f7bf5df25e083552e31c72527235b5cc6ba5bc580307e06d",
+    "bytes": 992561
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2024.pdf": {
-    "sha256": "1418c63348cdd8cc43365127caa2d376086043ec04ac6cf3a1e60f3513ac69e7",
+    "sha256": "ff9094e00aa95ea43fc77694414fea447117dc0e682313b73e49f0c07ab6b737",
     "bytes": 944318
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2025.pdf": {
-    "sha256": "1755edcd0d20c9d4337a957bca1d6ea2fb22e63e923508c7febc2769be87e3a0",
-    "bytes": 926937
+    "sha256": "45c68368cf9e25ecef84526c0e1ed19a0437fc26e6477dcb97da64b10d4aae03",
+    "bytes": 926940
   },
   "astraJLPT/assets/pdfs-norubi/N2_1991.pdf": {
     "sha256": "1c54007c5a679a993d92f161185c1398c7ef6fe345584a1ed6bdde07eba5cc79",
@@ -1220,68 +1220,68 @@
     "bytes": 822564
   },
   "astraJLPT/assets/pdfs-norubi/N2_2018.workbook.norubi.pdf": {
-    "sha256": "a17284925dd9172acda9dd848f0977ac984170c4f74bb9f607822ab70cc88dcc",
-    "bytes": 832948
+    "sha256": "7b2e243cb081ffd7d98aee10f6a237ff41f95dabe72ee28fdc7d3fc42a2e9f4f",
+    "bytes": 832951
   },
   "astraJLPT/assets/pdfs-norubi/N2_sample_2009.pdf": {
-    "sha256": "ef060ba216aef35ddcfaff4bd93a96db1899568c6ec2fcba78eff654925c3344",
+    "sha256": "e7ffe60b34ef33dcab5c11e1db4676c1107d92de55d89b37ebc1cfad973dfb8e",
     "bytes": 655603
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2010.pdf": {
-    "sha256": "5f95a199b150a0f44c8cc0fca4cefd8f2e6ceee47127c701558873c8fe9c5921",
-    "bytes": 989303
+    "sha256": "1c50c6d77943eaa2c82c7a56b961b249bbed277ff5141838f8454451cee2d8b7",
+    "bytes": 989307
   },
-  "astraJLPT/assets/pdfs-norubi/N3_set_2011_2012.pdf": {
-    "sha256": "1eb9e01a68d31ddba9d31e79c13b55ac6d4d37904064325c56bb5133095d3498",
-    "bytes": 767941
+  "astraJLPT/assets/pdfs-norubi/N3_set_2011_2012.workbook.norubi.pdf": {
+    "sha256": "dd616f16007c05fc70faa841ed31ac528e5327d68f1bbc106f7faf4ab47f020f",
+    "bytes": 767942
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2012.pdf": {
-    "sha256": "53816dcc8f5de1c2f3c43c20925087d553814b576d8d6b2ccac61ff532f80691",
-    "bytes": 1004280
+    "sha256": "5d0ca195b7ca79a8d4f1ad39ffb7603cf1469fe2a75c5843342e194560d81823",
+    "bytes": 1004285
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2013.pdf": {
-    "sha256": "349cb219812b2af7367738a169d5562593ff8c744034f87f84ae0967e068fc78",
-    "bytes": 1022134
+    "sha256": "4de56c2ca864260cc89a16a6fcf0a5438f8b0c83089a6d1b023fbe973b8de0e3",
+    "bytes": 1022145
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2014.pdf": {
-    "sha256": "922f67caf593df89b3d980991f713c0a596b1e959c2c407a4d132b32aea826ff",
-    "bytes": 1029008
+    "sha256": "473c5604eb67f459478f0fb2d36cfaec53e1021e77026e3b19e756ece8b1e0c8",
+    "bytes": 1029010
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2015.pdf": {
-    "sha256": "c7d316bd3101c1a5ff1e57735ad36fed376b1cb630f4b700442aadff8c69132b",
-    "bytes": 997238
+    "sha256": "1731cc34266cfb071622d642d7e0ee19457aa720692e28f65c95b24188376a97",
+    "bytes": 997239
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2016.pdf": {
-    "sha256": "e57359d1b3f25d5fc060f1180419ce7a438745ebe6eaac0cb500e66b67ba373e",
-    "bytes": 1003465
+    "sha256": "841fe47501702bfbd63d1dab537d460112480dcc1849d379f4f3e22be0fba841",
+    "bytes": 1003467
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2017.pdf": {
-    "sha256": "fb7f58ddae72326bcef77246bf99eab0e235c85a706bbef486ffcad312a9e0fb",
-    "bytes": 1027180
+    "sha256": "37c42c9ceb7111bd91c15749504a24f445a8cf265ff7eb6cda962499ac70fdd3",
+    "bytes": 1027187
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2018.pdf": {
-    "sha256": "0f98bdef02fffcdf055d18fa9c024526575071c2c49f02b98c3a20363a17ad61",
-    "bytes": 1028577
+    "sha256": "d4b79441ab5a1df26aac01dacd8666d8a7be7a3337ecce745d95f92c2b1f2f94",
+    "bytes": 1028580
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2019.pdf": {
-    "sha256": "5d061ef5a29874f8a4c17469126174bc8331467b972c26c9e056b21e5f94ba6d",
-    "bytes": 998140
+    "sha256": "72c3ad3f5c1260ea239e8c6d8dac66d641876a09e85a7e41bf7539fb642c59e1",
+    "bytes": 998144
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2021.pdf": {
-    "sha256": "6e262f8486c505083217419b0593c5a079f404a1446231f7d53e9a9c7be35903",
-    "bytes": 1007786
+    "sha256": "bf7d11e8a27a07c08aedcc1c277a31112b1c6e081bee542d6612bb91393cb7c4",
+    "bytes": 1007783
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2022.pdf": {
-    "sha256": "a2c04f0e0d00c860db8fd8ba7a2bad73cca76915aa00ccad26791d7213a16bbd",
-    "bytes": 1024336
+    "sha256": "d18bda6bb3d954ddb61a4b3b3353646367e14c5c07ba5e8b36b48d86f7145e62",
+    "bytes": 1024335
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2023.pdf": {
     "sha256": "35ea651bf32cabdb314708f1a765ea9bb7606fe1dc1f44c3d07a9565296b1692",
     "bytes": 1034031
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2024.pdf": {
-    "sha256": "ad444c339c7c6a7ad9f7b3183bd4e274715f2ea6d8ead54865249a4ecb5eedca",
-    "bytes": 1005356
+    "sha256": "42f5a46541b86bb12e080c5f574b96e7ab6ac65d0d81a5765d58cbdbabdd159c",
+    "bytes": 1005357
   },
   "astraJLPT/assets/pdfs-norubi/N3_07_2025.pdf": {
     "sha256": "c01f203f36a61b2d5a2e602cd986e01b3bc0bcac666117a045a768c0838351bc",
@@ -1292,48 +1292,48 @@
     "bytes": 465724
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2011.pdf": {
-    "sha256": "91f9fcd8a0005199bb6d94297cba7a2ca5a8f99fb3d7fb654caf7418dae15de6",
-    "bytes": 1022249
+    "sha256": "ddf55c972610f433ef3f24c8b0b09eb6cda838e732edfb741715db1e84ad71d8",
+    "bytes": 1022258
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2012.pdf": {
-    "sha256": "05d9a1bc4b3d85d5cedf188d600bf58a4a1e76fd3653bcf1bba3a95d531b71a0",
-    "bytes": 1026423
+    "sha256": "26e46e6dcb25da52153e5de9cf0b4a0797a8e7d95841f387bd1443a0e7dedbc1",
+    "bytes": 1026429
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2013.pdf": {
     "sha256": "a8e7f272eda839526667590b561a508641c32420697d605b45e2e6f94354406e",
     "bytes": 1051595
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2014.pdf": {
-    "sha256": "d7028f494b96232bf2ffd776f9897f87399c2511d30214c537a3ecc85e34619b",
-    "bytes": 1011819
+    "sha256": "dccdbc33fa826562192a199edf2d5aeae7bf87c9f9ceb271d80465cf7331fa04",
+    "bytes": 1011822
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2015.pdf": {
-    "sha256": "80a39ae2c7df7f775f92e2604233fafd7be5c82f7d024bd38dc3e7ce5bfb613d",
-    "bytes": 1014020
+    "sha256": "737daf0cb5420b33db953ddca54aa9471dd34e3cf98bbf7881cd5bebaad64095",
+    "bytes": 1014024
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2017.pdf": {
-    "sha256": "0a365e78b3a6a73dd8e030cc215f2abf39fa5ac7bf562d89328fd64e6e879bf7",
-    "bytes": 1005262
+    "sha256": "6e9c27d7706110af65bb969c6507ac9c231e821432a9818545f17faa9f190b09",
+    "bytes": 1005266
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2018.pdf": {
-    "sha256": "8aa5bceb054abecd2969da56094b5574d353ab727fde8c114a270bfc82cb9c1d",
-    "bytes": 1004987
+    "sha256": "10a92488dfe420f78d6aa0f6763eae37f6adfc7cb94786da0865a4be67a0669c",
+    "bytes": 1004994
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2019.pdf": {
     "sha256": "da2723181b056fd6949b44ce4fd6b385a15629d69ab0383f7ebc7d6c910399e0",
     "bytes": 1005042
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2020.pdf": {
-    "sha256": "299befc21b8e5fe567c46898221cf1387322c4a49c02480e6d5fdba9039c0665",
-    "bytes": 1000713
+    "sha256": "917ea8b115b8369ecf32c54a416883e667200a8a4916970b3551149f014e0092",
+    "bytes": 1000718
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2021.pdf": {
-    "sha256": "4fa33b3dfbbfb1413c0127b26a19d56e0109afa4e2442dc747529b2034405ca7",
-    "bytes": 1028358
+    "sha256": "48f1b3f286d3278e4c763a85fb63272c27f4e2ddc605db8a45bcc57f2ceef9ab",
+    "bytes": 1028360
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2022.pdf": {
-    "sha256": "871b51240d360105d48d527b099ac1fd2b03c8a4985e965a848b49ae1256d25c",
-    "bytes": 1019508
+    "sha256": "d78622fbcbd58c298b9dbaa7da183f6e37fc9a504fcc99e409d03ef9a9a29e3b",
+    "bytes": 1019510
   },
   "astraJLPT/assets/pdfs-norubi/N3_12_2023.pdf": {
     "sha256": "45ad745b6717ec77984bbf7453bc186d7e9b2f40ed224bd427b03df1fc5655cc",
@@ -1424,16 +1424,16 @@
     "bytes": 471803
   },
   "astraJLPT/assets/pdfs-norubi/N3_2018.workbook.norubi.pdf": {
-    "sha256": "2cce0e95da880a28afba2a56c82602bc4ab2f0a7ed47f1bdf77ff9eda54cffd5",
-    "bytes": 692757
+    "sha256": "2a2f273540c8d9ae82433e99f58cfd806ad606bc8935a2b247f76897c82b7575",
+    "bytes": 692754
   },
   "astraJLPT/assets/pdfs-norubi/N3_sample_2009.pdf": {
-    "sha256": "11ee3db0e807828d891e071136bf2e20b05c948b940a8e10e6c75a5090c3cb59",
-    "bytes": 741477
+    "sha256": "23fda1b60f8d7615bfe079569ba1b3de7cb6d8df49da2b96cf8a3ca64186ed26",
+    "bytes": 741478
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2010.pdf": {
-    "sha256": "01b56236b5ea5db9da2139e5917b0548d0c9608ad4818f79c5d404f5ab44f794",
-    "bytes": 922156
+    "sha256": "a87d9b20f13e3271a939bff225c7639685c4d17f24fbeaf123f56a7083b76082",
+    "bytes": 922159
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2013.pdf": {
     "sha256": "7b1f00f031748dca5b37386de360d78b102416c9e72087712e332a925c310ac4",
@@ -1444,16 +1444,16 @@
     "bytes": 860219
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2021.pdf": {
-    "sha256": "e6a212ea7442b5ead1afb6364fe1a47007057af22f94ae3e235cd590ebba4a11",
-    "bytes": 839199
+    "sha256": "0e0b5201cdf5496face051eea271c2cbdb8c70bd67d26a47d66836810313e5b0",
+    "bytes": 839203
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2023.pdf": {
-    "sha256": "f530c3fe5b49f748f1e2abbf3d349cff86529e69c8808a257b8f61cc6ce49be7",
-    "bytes": 949583
+    "sha256": "43232a7ad27e8f92296b3003f5fe832c6b64fb71c9889f01a0ed8eb609262f06",
+    "bytes": 949590
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2024.pdf": {
-    "sha256": "681ed7a77e793dd10e972930cb67a57a6dc17601723d7cf2138d9a3e686efa00",
-    "bytes": 924537
+    "sha256": "5996e182b6e2298a7e74fbc85493ec0001cf82be110d8c1356352e8ba336684e",
+    "bytes": 924546
   },
   "astraJLPT/assets/pdfs-norubi/N4_07_2025.pdf": {
     "sha256": "dbf61c8b0af07e0ac7420eb1e83c795411e594539534caf3dd7ab2794e6ed8ad",
@@ -1464,8 +1464,8 @@
     "bytes": 298375
   },
   "astraJLPT/assets/pdfs-norubi/N4_12_2013.pdf": {
-    "sha256": "1051a6248a809c8cd67e7810f305aeea4a7394feb79d284bf6573218b63b6d76",
-    "bytes": 968504
+    "sha256": "b1984343230b2dc1486fa8f936ae8d37ceb05828e2acee0c79ad90db881f1fd4",
+    "bytes": 968507
   },
   "astraJLPT/assets/pdfs-norubi/N4_12_2021.pdf": {
     "sha256": "29f1a302e3970449fbb8ffaffb9d904276fe3eec9014c876a60d16f965309a1d",
@@ -1564,8 +1564,8 @@
     "bytes": 607221
   },
   "astraJLPT/assets/pdfs-norubi/N4_sample_2009.pdf": {
-    "sha256": "a71f2eb842a31e2e7aac2366d1915971802172e19c4f6101bf8320ef87016a1b",
-    "bytes": 741653
+    "sha256": "0165e7462edbf481aed4a36e58a89bd6a720b7c1e3bea601652e275c770da484",
+    "bytes": 741660
   },
   "astraJLPT/assets/pdfs-norubi/N5_07_2013.pdf": {
     "sha256": "bd6c87ffc9823a1a78a096c3a6b8cf4b2bd255310c3637004b08246238f69112",
@@ -1576,51 +1576,51 @@
     "bytes": 851138
   },
   "astraJLPT/assets/pdfs-norubi/N5_07_2024.pdf": {
-    "sha256": "91cbb0f86b635e25474dca345938c7143b1a9fcaabc9d9c08cb8f597a7680b98",
-    "bytes": 831085
+    "sha256": "eed211c4602a1523d7aad1084224b8db2e1de34ac2a7c9375ad5fd7655ab7c5d",
+    "bytes": 831089
   },
   "astraJLPT/assets/pdfs-norubi/N5_07_2025.pdf": {
-    "sha256": "ed407c83410f180118a1e9b942b4f524446fb681e6072620d6587d99fba2592e",
-    "bytes": 883787
+    "sha256": "257f907b14a477e1943c98a9e4620cce8d7987e7cc3f0b1a193ae5fd312bad3a",
+    "bytes": 883788
   },
   "astraJLPT/assets/pdfs-norubi/N5_12_2012.pdf": {
     "sha256": "29f25081bcec212bed4c0b01bf28975a75e6f83cace0a3ba4ff113c64f009621",
     "bytes": 775321
   },
   "astraJLPT/assets/pdfs-norubi/N5_12_2021.pdf": {
-    "sha256": "facb83cb73dbb16a24dc4bef630c536b4e5f398457ce34f1226a74634fc28d92",
-    "bytes": 829325
+    "sha256": "fee4121b22228f9b22b2acdf105226843be030f106f0c0d86ececa16f7c3189e",
+    "bytes": 829326
   },
   "astraJLPT/assets/pdfs-norubi/N5_12_2025.pdf": {
     "sha256": "040c69251d328df087c3fbe4a1661dc04c795243476abb69a7dc101be4766d8d",
     "bytes": 844162
   },
   "astraJLPT/assets/pdfs-norubi/N5_2012.workbook.norubi.pdf": {
-    "sha256": "c932e17570a59532ea8fa30c8f238340832e9aa24072b607a054f35dca598afe",
-    "bytes": 1321646
+    "sha256": "ffab70d9ec272a89377ea1644e700f999d2f66c03b510f8b8ff7f114fa5eda87",
+    "bytes": 1321647
   },
   "astraJLPT/assets/pdfs-norubi/N5_2018.workbook.norubi.pdf": {
     "sha256": "04e2453a04d4e6214d0b7c9e9b9f282b6ae8b34fcca519fe8d7d2c2bf7d3c3c5",
     "bytes": 511248
   },
   "astraJLPT/assets/pdfs-norubi/N5_sample_2009.pdf": {
-    "sha256": "610ceba4a92a693aabff3a66f1eab8ff27f2fc6760523102036cd12473c3e60a",
-    "bytes": 714642
+    "sha256": "bbc4d254b9d65a3c49aed95b65e3dd66d2d33582e5d507e8e064c81b681878e6",
+    "bytes": 714643
   },
   "astraJLPT/assets/pdfs/N1_12_2026.pdf": {
-    "sha256": "2ed8ebab5d0bc083d1f933e709516395db29d4364918d2fe4f540536a1703237",
-    "bytes": 970417
+    "sha256": "1957cfddb0e3c10fa13829ee2d6b1ef833c1f56d299962282ea880e48fa6bbed",
+    "bytes": 985043
   },
   "astraJLPT/assets/pdfs-norubi/N1_12_2026.pdf": {
-    "sha256": "1843c85f856d7103644b487469ff53ea2a292d4515e7a67e7adfbda9e089c635",
-    "bytes": 968594
+    "sha256": "44352a137d47819bdc49ef1962c189eb175548096094b4c730b809b3336c5e42",
+    "bytes": 983181
   },
   "astraJLPT/assets/pdfs/N2_12_2026.pdf": {
-    "sha256": "f8f052a06f91fb73fa61bfb454dbf1833500b0ace6072091b3d31d81a8b9b8a9",
-    "bytes": 933579
+    "sha256": "5939fc20655c5c5d5d549aa24d615d5f8f8fffb819e1d36827ed8386cc2c3c06",
+    "bytes": 933670
   },
   "astraJLPT/assets/pdfs-norubi/N2_12_2026.pdf": {
-    "sha256": "b00a0154101d3b53dfd3dce0d60c89715a22abde24576e8f8c6fbc3d22895ae1",
-    "bytes": 928611
+    "sha256": "05bdf2598bffd966b13de7aee767108921ece75c8ed25d7aef8963f3e5174823",
+    "bytes": 928742
   }
 }

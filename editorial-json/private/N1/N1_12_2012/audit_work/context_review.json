@@ -1,0 +1,127 @@
+[
+  {
+    "id": "vocab-b001",
+    "principal_physical_pages": [
+      4
+    ],
+    "review": "Complete 大人時間 essay, five blanks, three glosses and citation. Preserve full signal sentence omitted in munja. Restore title/paragraphs; disclose note-anchor and 盛上がって variants.",
+    "public_cases": [
+      "N1_12_2012-vocab-b001-content-html"
+    ]
+  },
+  {
+    "id": "vocab-b002",
+    "principal_physical_pages": [
+      3
+    ],
+    "review": "Recovered same-sitting demonstrator with four choices, solution diagram, both instructions and marked answer2; provisionally correct swapped solution labels.",
+    "public_cases": [
+      "N1_12_2012-vocab-b002-item"
+    ]
+  },
+  {
+    "id": "reading-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Complete imitation/fashion paragraph and citation; join imported mid-word line wraps.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b002",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Complete native memorandum: date, recipient, issuer, title, five operative dates, both paragraphs and frame. Retain imageまで versus principalに; distinguish faulty structuredまでに.",
+    "public_cases": [
+      "N1_12_2012-reading-b002-content-html"
+    ]
+  },
+  {
+    "id": "reading-b003",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Internet narrow-view warning, full citation and glossary; disclose partial/full pronunciation rival without invented ruby.",
+    "public_cases": [
+      "N1_12_2012-reading-b003-content"
+    ]
+  },
+  {
+    "id": "reading-b004",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "review": "Complete vertical image transcribed as editable framed prose with both note anchors, full author/title citation and both glosses.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b005",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Two underlined references, four notes, complete prose/citation and restored paragraphs. Reference numbers and terminal stops lie outside the underlines.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b006",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "Two reference targets, inline近頃reading, one note, complete citation and paragraphs. Provisionally repair firstのが→のか in paired alternatives; key54 remains separately uncertain.",
+    "public_cases": [
+      "N1_12_2012-reading-b006-content-html"
+    ]
+  },
+  {
+    "id": "reading-b007",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "review": "Complete text across principal7–8, one unnumbered target, two glosses and citation. Note positions differ; structured body reading is not printed ruby.",
+    "public_cases": [
+      "N1_12_2012-reading-b007-content-html"
+    ]
+  },
+  {
+    "id": "reading-b008",
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "review": "Seven-paragraph educational-ideals discussion, both circled references and citation. Literal principal closing』supports inherited repair; intentional子供/子ども differences retained.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b009",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Native A/B frames, complete paragraphs, four note anchors/glosses, authors, site titles, literal URLs and dates. Correct principal name corruption while retaining image citation extent and noting structured prose variants.",
+    "public_cases": [
+      "N1_12_2012-reading-b009-content-html"
+    ]
+  },
+  {
+    "id": "reading-b010",
+    "principal_physical_pages": [
+      10
+    ],
+    "review": "Advertising argument, both reference underlines, two notes and restored paragraphs. Publisher verifies佐藤book title; repair remains provisional as historical exam wording.",
+    "public_cases": [
+      "N1_12_2012-reading-b010-content-html"
+    ]
+  },
+  {
+    "id": "reading-b011",
+    "principal_physical_pages": [
+      11
+    ],
+    "review": "Native framed notice with three benefit bullets, student ID conditions, all fees/discounts, registration/payment distinction and phone. Repair two fee labels; shorter student-payment rival disclosed.",
+    "public_cases": [
+      "N1_12_2012-reading-b011-content-html"
+    ]
+  }
+]

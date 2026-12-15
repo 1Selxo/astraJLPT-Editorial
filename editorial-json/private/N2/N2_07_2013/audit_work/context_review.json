@@ -1,0 +1,108 @@
+[
+  {
+    "id": "vocab-b002",
+    "source_coverage": "Compact4 pp4–5 and21 pp3–4; principal8 p5 absence",
+    "review": "Non-scored example restored before45. Four original options, two numbered instructions, sentence table and filled② remain. Correct internally swapped solution labels2/3 provisionally; no score or question-number shift.",
+    "public_cases": [
+      "N2_07_2013-vocab-b002-item"
+    ]
+  },
+  {
+    "id": "vocab-b001",
+    "source_coverage": "Principal8 p5; compact4 pp5–6; expanded19 pp6–7",
+    "review": "Cloze title 日本における米食の変化, author ヨハンソン ダグ, five paragraphs, frame and five blanks reviewed.1960/2010,120/60kg and fivefold meat/fourfold dairy preserved. Intro outside frame.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b001",
+    "source_coverage": "Principal8 p6; compact4 p6; expanded19 p8",
+    "review": "Imitation comparison, reference 人は感心する, two paragraphs, Yamakawa citation and汽笛 glossary reviewed. Marker position and structured ruby remain public.",
+    "public_cases": [
+      "N2_07_2013-reading-b001-content-html"
+    ]
+  },
+  {
+    "id": "reading-b002",
+    "source_coverage": "Principal8 p6; compact4 p6; expanded19 p8",
+    "review": "Native framed internal shoe-company email: July11 Thursday15 meeting,10 deadline, all staff proposals based on prior discussion, attachment and 原田 sender. Separate salutation/message/sender restored.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b003",
+    "source_coverage": "Principal8 p7; compact4 p6; expanded19 p9",
+    "review": "Native office notice: June24,2013; each department directly orders/manages from August; future explanatory meeting. Date/addressee/title/総務課長/以上 and enclosure restored. Competing extra introductions disclosed.",
+    "public_cases": [
+      "N2_07_2013-reading-b003-content-html"
+    ]
+  },
+  {
+    "id": "reading-b004",
+    "source_coverage": "Principal8 p7; compact4 p7; expanded19 p9",
+    "review": "Complete short bookstore passage/citation. Zero-sales books attract recurring custom; inherited ending ――。 preserved with expanded support and principal departure.",
+    "public_cases": [
+      "N2_07_2013-reading-b004-content"
+    ]
+  },
+  {
+    "id": "reading-b005",
+    "source_coverage": "Principal8 p7; compact4 p7; expanded19 p10",
+    "review": "Housing/container analogy complete with three notes and citation. First 汁椀, second 汁碗 directly verified; reverse erroneous earlier harmonization. Other spelling/particle/note variants disclosed.",
+    "public_cases": [
+      "N2_07_2013-reading-b005-content"
+    ]
+  },
+  {
+    "id": "reading-b006",
+    "source_coverage": "Principal8 p8; compact4 p7; expanded19 pp10–11",
+    "review": "Six paragraphs, two references, copying-cost mechanism and targeted-advertising benefit. Both sides of paper and funding relation retained; no glossary omitted.",
+    "public_cases": []
+  },
+  {
+    "id": "reading-b007",
+    "source_coverage": "Principal8 pp8–9; compact4 p8; expanded19 pp12–13",
+    "review": "Six paragraphs, seven notes, three quoted comments, performance values100/160/98/103 and author/date citation reviewed. Keep curly quoted target and tinyッ; optional structured readings not automatically restored.",
+    "public_cases": [
+      "N2_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "id": "reading-b008",
+    "source_coverage": "Principal8 p9; compact4 p9; expanded19 p14",
+    "review": "Two paragraphs, three notes, citation and 中略 complete. Underline ends atつくってしまった. Respecting interests differs from unrestricted choice; diverse experience builds interest.",
+    "public_cases": [
+      "N2_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "id": "reading-b009",
+    "source_coverage": "Principal8 p10; compact4 p9; expanded19 p15",
+    "review": "A frame, full opening, two paragraphs and citation recovered as native layout. Keep理解力/想像力/表現力 andnegative役立てるべきではありません. Compact truncation/repeated positive rejected; note anchors remain public.",
+    "public_cases": [
+      "N2_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "id": "reading-b010",
+    "source_coverage": "Principal8 p10; compact4 p9; expanded19 p16",
+    "review": "B frame and two paragraphs; shared A glossary below frame remains. Keep今では数学 punctuation; persistence rather than retained factual knowledge is the thesis.",
+    "public_cases": [
+      "N2_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "id": "reading-b011",
+    "source_coverage": "Principal8 p11; compact4 p10; expanded19 pp16–17",
+    "review": "Nine paragraphs, two numbered references, three notes, 中略 and citation. Underline2 includes final stop; both hesitation ellipses remain doubled with public shorter rival.",
+    "public_cases": [
+      "N2_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "id": "reading-b012",
+    "source_coverage": "Principal8 p12; compact4 p11; expanded19 pp18–19; full images32/33",
+    "review": "Entire indexed image33 transcribed into native table and payment enclosure, including heading,18,000entries,2×1500pages,prices/dates,methods,deliverylimits,feeanchors and URL. Principal numeral/header errors corrected; notice label/orthography edition differences disclosed.",
+    "public_cases": [
+      "N2_07_2013-reading-b012-content-html"
+    ]
+  }
+]

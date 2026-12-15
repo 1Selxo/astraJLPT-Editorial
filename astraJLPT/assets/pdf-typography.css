@@ -406,7 +406,9 @@ body[data-spacing=original]:has(#source-text[aria-pressed=true]) .paper[data-lay
 .attached-ribbon[data-edge=left]{margin-right:auto}.attached-ribbon[data-edge=right]{margin-left:auto}
 .attached-ribbon:after{content:'';position:absolute;height:var(--ribbon-rule);background:color-mix(in srgb,currentColor var(--ribbon-gray),var(--paper));bottom:calc(-1 * var(--ribbon-gap));left:calc(-1 * var(--ribbon-outset));right:calc(-1 * var(--ribbon-overhang))}
 .attached-ribbon[data-edge=right]:after{left:calc(-1 * var(--ribbon-overhang));right:calc(-1 * var(--ribbon-outset))}
-.vertical-scroll{overflow:auto;padding:1px;max-width:100%}
+/* Start at the rightmost column. Keep top-to-bottom text inside the scroll port. */
+.vertical-scroll{overflow:auto;padding:1px;max-width:100%;direction:rtl}
+.vertical-scroll>*{direction:ltr}
 .vertical-frame{writing-mode:vertical-rl;text-orientation:mixed;box-sizing:content-box;text-align:justify;width:max-content;max-width:none;margin-left:auto;margin-right:auto}
 .vertical-scroll>.old-ruled-letter{margin-left:auto;margin-right:auto}
 .vertical-frame .tex-latin{font:inherit;margin:0}.vertical-frame .source-joined-break{display:none}

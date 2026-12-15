@@ -5,6 +5,9 @@ on:
       - 'editorial-json/**'
       - 'ai-ready-json/**'
       - 'build_ai_ready_json.py'
+      - 'pdf-render/contracts/accepted-release.json'
+      - 'pdf-render/contracts/accepted-release.sha256'
+      - 'pdf-render/tools/**'
       - 'pdf-render/web-tools/question_data.py'
       - 'pdf-render/web-tools/llm_figures.py'
       - 'astraJLPT/assets/llm-figures/**'
@@ -17,6 +20,9 @@ on:
       - 'editorial-json/**'
       - 'ai-ready-json/**'
       - 'build_ai_ready_json.py'
+      - 'pdf-render/contracts/accepted-release.json'
+      - 'pdf-render/contracts/accepted-release.sha256'
+      - 'pdf-render/tools/**'
       - 'pdf-render/web-tools/question_data.py'
       - 'pdf-render/web-tools/llm_figures.py'
       - 'astraJLPT/assets/llm-figures/**'
@@ -39,6 +45,8 @@ jobs:
             editorial-json
             rubi-restore/tools
             pdf-render/web-tools
+            pdf-render/tools
+            pdf-render/contracts
             astraJLPT/assets/llm-figures
       - name: Check generated level files
         run: python3 -B build_ai_ready_json.py --check

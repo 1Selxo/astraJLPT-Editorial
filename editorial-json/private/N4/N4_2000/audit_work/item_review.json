@@ -1,0 +1,1942 @@
+{
+  "unit": "N4_2000",
+  "item_evidence": {
+    "vocab-b011": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 3,
+      "kind": "worked_example"
+    },
+    "vocab-b001": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q001": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 1,
+      "printed_label": 1
+    },
+    "vocab-q002": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 2,
+      "printed_label": 2
+    },
+    "vocab-b002": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q003": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 3,
+      "printed_label": 1
+    },
+    "vocab-q004": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 4,
+      "printed_label": 2
+    },
+    "vocab-q005": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 5,
+      "printed_label": 3
+    },
+    "vocab-b003": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q006": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 6,
+      "printed_label": 1
+    },
+    "vocab-q007": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 7,
+      "printed_label": 2
+    },
+    "vocab-b004": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q008": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 8,
+      "printed_label": 1
+    },
+    "vocab-q009": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 9,
+      "printed_label": 2
+    },
+    "vocab-q010": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 10,
+      "printed_label": 3
+    },
+    "vocab-b005": {
+      "physical_pages": [
+        1,
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q011": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 11,
+      "printed_label": 1
+    },
+    "vocab-q012": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 12,
+      "printed_label": 2
+    },
+    "vocab-b006": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q013": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 13,
+      "printed_label": 1
+    },
+    "vocab-q014": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 14,
+      "printed_label": 2
+    },
+    "vocab-q015": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 15,
+      "printed_label": 3
+    },
+    "vocab-b012": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 3,
+      "kind": "worked_example"
+    },
+    "vocab-b007": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q016": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 16,
+      "printed_label": 1
+    },
+    "vocab-q017": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 17,
+      "printed_label": 2
+    },
+    "vocab-b008": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q018": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 18,
+      "printed_label": 1
+    },
+    "vocab-q019": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 19,
+      "printed_label": 2
+    },
+    "vocab-q020": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 20,
+      "printed_label": 3
+    },
+    "vocab-b009": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q021": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 21,
+      "printed_label": 1
+    },
+    "vocab-q022": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 22,
+      "printed_label": 2
+    },
+    "vocab-q023": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 23,
+      "printed_label": 3
+    },
+    "vocab-b010": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q024": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 24,
+      "printed_label": 1
+    },
+    "vocab-q025": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 25,
+      "printed_label": 2
+    },
+    "vocab-b013": {
+      "physical_pages": [
+        1
+      ],
+      "source_index": 3,
+      "kind": "worked_example"
+    },
+    "vocab-q026": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 26,
+      "printed_label": 1
+    },
+    "vocab-q027": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 27,
+      "printed_label": 2
+    },
+    "vocab-q028": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 28,
+      "printed_label": 3
+    },
+    "vocab-q029": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 29,
+      "printed_label": 4
+    },
+    "vocab-q030": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 30,
+      "printed_label": 5
+    },
+    "vocab-q031": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 31,
+      "printed_label": 6
+    },
+    "vocab-q032": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 32,
+      "printed_label": 7
+    },
+    "vocab-q033": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 33,
+      "printed_label": 8
+    },
+    "vocab-q034": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 34,
+      "printed_label": 9
+    },
+    "vocab-q035": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 35,
+      "printed_label": 10
+    },
+    "vocab-b014": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 3,
+      "kind": "worked_example"
+    },
+    "vocab-q036": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 36,
+      "printed_label": 1
+    },
+    "vocab-q037": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 37,
+      "printed_label": 2
+    },
+    "vocab-q038": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 38,
+      "printed_label": 3
+    },
+    "vocab-q039": {
+      "physical_pages": [
+        3
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 39,
+      "printed_label": 4
+    },
+    "vocab-q040": {
+      "physical_pages": [
+        4
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 40,
+      "printed_label": 5
+    },
+    "reading-b005": {
+      "physical_pages": [
+        2
+      ],
+      "source_index": 3,
+      "kind": "worked_example"
+    },
+    "reading-q001": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 1,
+      "printed_label": 1
+    },
+    "reading-q002": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 2,
+      "printed_label": 2
+    },
+    "reading-q003": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 3,
+      "printed_label": 3
+    },
+    "reading-q004": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 4,
+      "printed_label": 4
+    },
+    "reading-q005": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 5,
+      "printed_label": 5
+    },
+    "reading-q006": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 6,
+      "printed_label": 6
+    },
+    "reading-q007": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 7,
+      "printed_label": 7
+    },
+    "reading-q008": {
+      "physical_pages": [
+        16
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 8,
+      "printed_label": 8
+    },
+    "reading-q009": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 9,
+      "printed_label": 9
+    },
+    "reading-q010": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 10,
+      "printed_label": 10
+    },
+    "reading-q011": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 11,
+      "printed_label": 11
+    },
+    "reading-q012": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 12,
+      "printed_label": 12
+    },
+    "reading-q013": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 13,
+      "printed_label": 13
+    },
+    "reading-q014": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 14,
+      "printed_label": 14
+    },
+    "reading-q015": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 15,
+      "printed_label": 15
+    },
+    "reading-q016": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 16,
+      "printed_label": 1
+    },
+    "reading-q017": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 17,
+      "printed_label": 2
+    },
+    "reading-q018": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 18,
+      "printed_label": 3
+    },
+    "reading-q019": {
+      "physical_pages": [
+        17
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 19,
+      "printed_label": 4
+    },
+    "reading-q020": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 20,
+      "printed_label": 5
+    },
+    "reading-q021": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 21,
+      "printed_label": 6
+    },
+    "reading-q022": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 22,
+      "printed_label": 7
+    },
+    "reading-q023": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 23,
+      "printed_label": 8
+    },
+    "reading-q024": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 24,
+      "printed_label": 9
+    },
+    "reading-q025": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 25,
+      "printed_label": 10
+    },
+    "reading-q026": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 26,
+      "printed_label": 11
+    },
+    "reading-q027": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 27,
+      "printed_label": 12
+    },
+    "reading-q028": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 28,
+      "printed_label": 13
+    },
+    "reading-q029": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 29,
+      "printed_label": 14
+    },
+    "reading-q030": {
+      "physical_pages": [
+        18
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 30,
+      "printed_label": 15
+    },
+    "reading-q031": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 31,
+      "printed_label": 1
+    },
+    "reading-q032": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 32,
+      "printed_label": 2
+    },
+    "reading-q033": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 33,
+      "printed_label": 3
+    },
+    "reading-q034": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 34,
+      "printed_label": 4
+    },
+    "reading-q035": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 35,
+      "printed_label": 5
+    },
+    "reading-q036": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 36,
+      "printed_label": 6
+    },
+    "reading-q037": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 37,
+      "printed_label": 1
+    },
+    "reading-q038": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 38,
+      "printed_label": 2
+    },
+    "reading-q039": {
+      "physical_pages": [
+        19
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 39,
+      "printed_label": 3
+    },
+    "reading-q040": {
+      "physical_pages": [
+        20
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 40,
+      "printed_label": 4
+    },
+    "reading-b001": {
+      "physical_pages": [
+        20
+      ],
+      "source_index": 0,
+      "kind": "context"
+    },
+    "reading-q041": {
+      "physical_pages": [
+        20
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 41,
+      "printed_label": 1
+    },
+    "reading-q042": {
+      "physical_pages": [
+        20
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 42,
+      "printed_label": 2
+    },
+    "reading-q043": {
+      "physical_pages": [
+        20,
+        21
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 43,
+      "printed_label": 3
+    },
+    "reading-q044": {
+      "physical_pages": [
+        21
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 44,
+      "printed_label": 4
+    },
+    "reading-b002": {
+      "physical_pages": [
+        21
+      ],
+      "source_index": 0,
+      "kind": "context"
+    },
+    "reading-q045": {
+      "physical_pages": [
+        21
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 45,
+      "printed_label": 1
+    },
+    "reading-b003": {
+      "physical_pages": [
+        21
+      ],
+      "source_index": 0,
+      "kind": "context"
+    },
+    "reading-q046": {
+      "physical_pages": [
+        21
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 46,
+      "printed_label": 2
+    },
+    "reading-b004": {
+      "physical_pages": [
+        22
+      ],
+      "source_index": 0,
+      "kind": "context"
+    },
+    "reading-q047": {
+      "physical_pages": [
+        22
+      ],
+      "source_index": 0,
+      "kind": "scored_question",
+      "original_number": 47,
+      "printed_label": 3
+    }
+  },
+  "answer_reasoning": [
+    {
+      "item_id": "vocab-b011",
+      "key": 4,
+      "reason": "Explicit 正解は row in complete DOC example; four choices checked.",
+      "key_source_index": 3,
+      "key_source_pages": [
+        1
+      ]
+    },
+    {
+      "item_id": "vocab-q001",
+      "key": 3,
+      "reason": "中 is read なか in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 2,
+      "reason": "三万円 is read さんまんえん in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 2,
+      "reason": "土よう日 is read どようび in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 1,
+      "reason": "朝 is read あさ in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 4,
+      "reason": "雨 is read あめ in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 1,
+      "reason": "休み is read やすみ in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 2,
+      "reason": "前 is read まえ in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 3,
+      "reason": "午後 is read ごご in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 3,
+      "reason": "一人 is read ひとり in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 1,
+      "reason": "読みます is read よみます in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 4,
+      "reason": "花 is read はな in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 3,
+      "reason": "百本 is read ひゃっぽん in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 1,
+      "reason": "北 is read きた in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 4,
+      "reason": "国 is read くに in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 2,
+      "reason": "水 is read みず in this context; incorrect readings retained.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-b012",
+      "key": 3,
+      "reason": "Explicit 正解は row in complete DOC example; four choices checked.",
+      "key_source_index": 3,
+      "key_source_pages": [
+        1
+      ]
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "Key selects 日本語. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 3,
+      "reason": "Key selects 九つ. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 4,
+      "reason": "Key selects 金よう日. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 3,
+      "reason": "Key selects 女. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 1,
+      "reason": "Key selects 先生. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 2,
+      "reason": "Key selects 時間. Duplicated choices cannot recover original wrong glyphs; fragment only.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 1,
+      "reason": "Key selects ラジオ. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 3,
+      "reason": "Key selects 聞きます. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 4,
+      "reason": "Key selects 下. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 4,
+      "reason": "Key selects カレンダー. All deliberately wrong characters remain literal.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-b013",
+      "key": 2,
+      "reason": "Explicit 正解は row in complete DOC example; four choices checked.",
+      "key_source_index": 3,
+      "key_source_pages": [
+        1
+      ]
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 1,
+      "reason": "Birds are flying:とんで.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 3,
+      "reason": "The stove makes the room warm,あたたかい.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 4,
+      "reason": "Strong/healthy body:じょうぶで.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 2,
+      "reason": "Boarding and alighting pairのったり/おりたり.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 3,
+      "reason": "Books are borrowed atとしょかん.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 1,
+      "reason": "Before the third is the second:ふつか.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 2,
+      "reason": "Leave the classroom:をでて.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 3,
+      "reason": "First instruction:はじめに, followed byつぎに.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 4,
+      "reason": "Tea answers a request forのみもの.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 1,
+      "reason": "After eating:ごちそうさま. Source問います repaired separately using DOCといいます.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-b014",
+      "key": 1,
+      "reason": "Explicit 正解は row in complete DOC example; four choices checked.",
+      "key_source_index": 3,
+      "key_source_pages": [
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 1,
+      "reason": "Birthday means the date of birth:うまれました.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 3,
+      "reason": "Parents are father and mother, both away.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 4,
+      "reason": "Good weather corresponds toはれています.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 2,
+      "reason": "Make the dark room bright:turn on the light.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "reason": "どなた asks identity/name, not home/job/country.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        23
+      ],
+      "basis": "Visible written key and DOCkey agree; actual four-choice order and complete context checked."
+    },
+    {
+      "item_id": "reading-b005",
+      "key": 3,
+      "reason": "Explicit DOC正解は3; topic particleは.",
+      "key_source_index": 3,
+      "key_source_pages": [
+        2
+      ]
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 3,
+      "reason": "Interrogative subjectだれが.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 2,
+      "reason": "待つ takes objectを.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 1,
+      "reason": "Frequency per day usesに.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 4,
+      "reason": "Nonexhaustive nominal list usesや.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 3,
+      "reason": "母は marks topic of location.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 4,
+      "reason": "Person asked/heard from takesに.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 3,
+      "reason": "Laundry also finished:も.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 1,
+      "reason": "Meeting partnerに with contrast/topicは;おと問 separately restored to DOCおととい.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 1,
+      "reason": "Bag is topicalized withは.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 1,
+      "reason": "Someone please tell:だれか. Missingう inばんご repaired separately.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 3,
+      "reason": "Alternative questions useか…か.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 2,
+      "reason": "Start/end intervalから…まで.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 4,
+      "reason": "Total amountぜんぶで8人.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 1,
+      "reason": "乗る vehicle complementに.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "reason": "Cause of dirty water雨で.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 1,
+      "reason": "DOCありませんが supports missing negativeせん. Key1あたらしく forms negative adjective.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 3,
+      "reason": "あまり with past negativeあつくなかった.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 1,
+      "reason": "いadjective directly modifiesかぜ.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 3,
+      "reason": "Nominalized cheaper one:やすいの.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 4,
+      "reason": "なadjective polite past negativeではありませんでした.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 3,
+      "reason": "Connect adjectival predicatesにぎやかでべんり.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 2,
+      "reason": "Sequential/mannerてform見て.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 4,
+      "reason": "Habitual inability from being busy uses present negative読まない.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 2,
+      "reason": "切るてformきって.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 4,
+      "reason": "Request not to sing usesうたわないで.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 4,
+      "reason": "Transitive openingをあけた.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 4,
+      "reason": "Result of deliberate placementが置いてあります.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 2,
+      "reason": "Already went to park:行ったから.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 1,
+      "reason": "Make/do quietly:しずかにする.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 3,
+      "reason": "General writing occasion uses書くとき.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 1,
+      "reason": "Which train requires attributiveどの.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 4,
+      "reason": "Plural/respectfulあなたがた.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 3,
+      "reason": "Approximate clock time何時ごろ.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 4,
+      "reason": "Polite question of originどちら.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 2,
+      "reason": "Degree/quantityどのぐらい.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 2,
+      "reason": "Wind became strong:つよくなりました.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 3,
+      "reason": "Upon entering:しつれいします. Retain doubled source punctuation.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 2,
+      "reason": "Did not know homework existed:しりませんでした. Nonkeyおばえ remains literal with uncertainty.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 2,
+      "reason": "Accepting coffee:いただきます.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 3,
+      "reason": "Accept invitation:しましょう.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 1,
+      "reason": "Rain explains abandoned mountain trip and staying home.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 2,
+      "reason": "Ask how Kim spent the day:何をしていましたか.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 2,
+      "reason": "Sister has been visiting since last week:来ています.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 4,
+      "reason": "After sister returns home tonight, invite Kim to mountain:かえった後で.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 3,
+      "reason": "Borrowed notebook will be brought tomorrow, i.e.returned; key3.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 1,
+      "reason": "Accepts offered car ride; key1overrides initial bus/taxi intention.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "reason": "Explicitly skipped breakfast yesterday; key2. Other datesおと問 restored from DOCおととい.",
+      "key_source_index": 0,
+      "key_source_pages": [
+        24
+      ],
+      "basis": "Visible written key agrees with DOCkey; checked against actual options and complete context."
+    }
+  ],
+  "omitted_question_ids": [
+    "vocab-q021"
+  ],
+  "worked_example_ids": [
+    "vocab-b011",
+    "vocab-b012",
+    "vocab-b013",
+    "vocab-b014",
+    "reading-b005"
+  ],
+  "question_order": {
+    "vocab": [
+      "vocab-q001",
+      "vocab-q002",
+      "vocab-q003",
+      "vocab-q004",
+      "vocab-q005",
+      "vocab-q006",
+      "vocab-q007",
+      "vocab-q008",
+      "vocab-q009",
+      "vocab-q010",
+      "vocab-q011",
+      "vocab-q012",
+      "vocab-q013",
+      "vocab-q014",
+      "vocab-q015",
+      "vocab-q016",
+      "vocab-q017",
+      "vocab-q018",
+      "vocab-q019",
+      "vocab-q020",
+      "vocab-q022",
+      "vocab-q023",
+      "vocab-q024",
+      "vocab-q025",
+      "vocab-q026",
+      "vocab-q027",
+      "vocab-q028",
+      "vocab-q029",
+      "vocab-q030",
+      "vocab-q031",
+      "vocab-q032",
+      "vocab-q033",
+      "vocab-q034",
+      "vocab-q035",
+      "vocab-q036",
+      "vocab-q037",
+      "vocab-q038",
+      "vocab-q039",
+      "vocab-q040"
+    ],
+    "reading": [
+      "reading-q001",
+      "reading-q002",
+      "reading-q003",
+      "reading-q004",
+      "reading-q005",
+      "reading-q006",
+      "reading-q007",
+      "reading-q008",
+      "reading-q009",
+      "reading-q010",
+      "reading-q011",
+      "reading-q012",
+      "reading-q013",
+      "reading-q014",
+      "reading-q015",
+      "reading-q016",
+      "reading-q017",
+      "reading-q018",
+      "reading-q019",
+      "reading-q020",
+      "reading-q021",
+      "reading-q022",
+      "reading-q023",
+      "reading-q024",
+      "reading-q025",
+      "reading-q026",
+      "reading-q027",
+      "reading-q028",
+      "reading-q029",
+      "reading-q030",
+      "reading-q031",
+      "reading-q032",
+      "reading-q033",
+      "reading-q034",
+      "reading-q035",
+      "reading-q036",
+      "reading-q037",
+      "reading-q038",
+      "reading-q039",
+      "reading-q040",
+      "reading-q041",
+      "reading-q042",
+      "reading-q043",
+      "reading-q044",
+      "reading-q045",
+      "reading-q046",
+      "reading-q047"
+    ]
+  }
+}

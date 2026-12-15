@@ -39,87 +39,92 @@
   "source_and_editorial_inputs": [
     {
       "path": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
-      "bytes": 127611,
-      "sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1"
+      "sha256": "789c1a65bef4b72fa7635b5a43e05fac13f4f602307fdc35a75d3d34b37fe96d",
+      "bytes": 127610
     },
     {
       "path": "editorial-json/N2/N2_12_2026/ruby_N2_12_2026.json",
-      "bytes": 106869,
-      "sha256": "e1a25ab95bd28e517070004db1c4bb394ccae218bf3313a0078860faac71d5ed"
+      "sha256": "e1a25ab95bd28e517070004db1c4bb394ccae218bf3313a0078860faac71d5ed",
+      "bytes": 106869
     },
     {
       "path": "editorial-json/N2/N2_12_2026/unresolved_cases_N2_12_2026.jsonl",
-      "bytes": 28985,
-      "sha256": "89f35f153f9533660c4a78501f88d8bb8c245291f839d1a83e7ef4e202116dff"
+      "sha256": "89f35f153f9533660c4a78501f88d8bb8c245291f839d1a83e7ef4e202116dff",
+      "bytes": 28985
     },
     {
       "path": "editorial-json/N2/N2_12_2026/principal_differences_N2_12_2026.jsonl",
-      "bytes": 46697,
-      "sha256": "35ab0b8793af6fc90cce8b47d465429a4b1a60f3d162ffc0f7b0d869316b85ad"
+      "sha256": "35ab0b8793af6fc90cce8b47d465429a4b1a60f3d162ffc0f7b0d869316b85ad",
+      "bytes": 46697
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/fixlog_N2_12_2026.jsonl",
-      "bytes": 74231,
-      "sha256": "2cbec1b90f8ab193c79b5adacd8ea7a19d51d24ba889eaadb7e2fa17ac9aad0d"
+      "sha256": "5aa2461ca9e8b8a2b87803112e5e7963801eea9449399898f7bea4ac66438baa",
+      "bytes": 75206
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/principal_baseline_N2_12_2026.json",
-      "bytes": 60419,
-      "sha256": "929564638cfece49b8e2c415e5db71acacd41e6b032ca0b330465ed3e57d3a85"
+      "sha256": "929564638cfece49b8e2c415e5db71acacd41e6b032ca0b330465ed3e57d3a85",
+      "bytes": 60419
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/rubi_review_N2_12_2026.json",
-      "bytes": 126682,
-      "sha256": "a4b7c4de02eece194a8c8e1586afc05e586db561e7201b8c48d86cc91ce2e647"
+      "sha256": "a4b7c4de02eece194a8c8e1586afc05e586db561e7201b8c48d86cc91ce2e647",
+      "bytes": 126682
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/rubi_coverage_N2_12_2026.json",
-      "bytes": 7755,
-      "sha256": "04955fe3fdd69ff1426ede30f7c71fe19c2381873ae962be27fde67ea18bcb1e"
+      "sha256": "04955fe3fdd69ff1426ede30f7c71fe19c2381873ae962be27fde67ea18bcb1e",
+      "bytes": 7755
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/index_N2_12_2026.json",
-      "bytes": 24935,
-      "sha256": "f9eeee69fc6b75ff7bb256a9235d72e5ba4aa84a11996c7d927a24a36fd0e288"
+      "sha256": "397619f7899ca90e732269b7b913716cf4a53f3e3b0be65a5cb6ccd60dd58b6d",
+      "bytes": 24994
     },
     {
       "path": "editorial-json/private/N2/N2_12_2026/cover_transcription_N2_12_2026.json",
-      "bytes": 1916,
-      "sha256": "882535fe4cfc22f15dd49e6a6f2e6523f3a701bac5251a6943fd749341ae8638"
+      "sha256": "882535fe4cfc22f15dd49e6a6f2e6523f3a701bac5251a6943fd749341ae8638",
+      "bytes": 1916
+    },
+    {
+      "path": "editorial-json/private/N2/N2_12_2026/blind_key_review_N2_12_2026.json",
+      "sha256": "eda5f79a95ffcc4bef1ccfa52f26dd2e962152c491a4884b66f4f730d5295341",
+      "bytes": 16739
     }
   ],
   "installed_outputs": [
     {
       "path": "astraJLPT/papers/N2_12_2026.html",
-      "bytes": 360742,
-      "sha256": "de8df68081d15f87afef3b374821daabcdfc477de73b8ad8ef19dfcf6109a7f8"
+      "sha256": "f9676539f413ce3f3b68cd9e48e55e365f9087f09bc94ac0063b70ac9d84bdb4",
+      "bytes": 360779
     },
     {
       "path": "astraJLPT/reviews/N2_12_2026.html",
-      "bytes": 197969,
-      "sha256": "d8e11021e018df7cb8d0209b84f994a925ddff7bd3e14fbb47cdb089a2f4f53a"
+      "sha256": "3e25eacc0e4d7a5494468d4702cebf86f59d267796e7f783f0a60ea95a63af44",
+      "bytes": 202005
     },
     {
       "path": "astraJLPT/assets/questions/N2_12_2026.js",
-      "bytes": 50620,
-      "sha256": "da54c07d1327d00875a787576bf9d210622a4bcca47c7d8dfd0f1ae3f1bf37b0"
+      "sha256": "da54c07d1327d00875a787576bf9d210622a4bcca47c7d8dfd0f1ae3f1bf37b0",
+      "bytes": 50620
     },
     {
-      "path": "astraJLPT/assets/principals/N2_12_2026.pdf",
-      "bytes": 19634563,
-      "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd"
+      "path": "additional-assets/principals/N2_12_2026.pdf",
+      "sha256": "822fdf03d7b335296f0cf33c1147755f77db80c5118c6cfd744dac12e5107cdd",
+      "bytes": 19634563
     },
     {
       "path": "ai-ready-json/astraJLPT_N2.json",
-      "bytes": 8431511,
-      "sha256": "6926e6fa08616fb5c34f7a0f88d43a70c1be7a763d20c9718fdd42a23b0dbbdc"
+      "sha256": "6926e6fa08616fb5c34f7a0f88d43a70c1be7a763d20c9718fdd42a23b0dbbdc",
+      "bytes": 8431511
     }
   ],
   "installed_pdfs": {
     "regular": {
       "path": "astraJLPT/assets/pdfs/N2_12_2026.pdf",
-      "sha256": "f8f052a06f91fb73fa61bfb454dbf1833500b0ace6072091b3d31d81a8b9b8a9",
-      "bytes": 933579,
+      "sha256": "5939fc20655c5c5d5d549aa24d615d5f8f8fffb819e1d36827ed8386cc2c3c06",
+      "bytes": 933670,
       "physical_pages_visually_reviewed": [
         1,
         2,
@@ -193,7 +198,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -263,14 +268,14 @@
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
           "physical_page": 12,
           "nonspace_glyphs": 669,
           "body_ink_bounds": [
-            115,
+            99,
             43,
             751,
             1076
@@ -313,7 +318,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -343,7 +348,7 @@
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
@@ -363,7 +368,7 @@
             75,
             43,
             713,
-            1076
+            1077
           ]
         },
         {
@@ -413,7 +418,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -443,7 +448,7 @@
             75,
             43,
             713,
-            1076
+            1077
           ]
         },
         {
@@ -473,15 +478,15 @@
             114,
             43,
             751,
-            1077
+            1076
           ]
         }
       ]
     },
     "norubi": {
       "path": "astraJLPT/assets/pdfs-norubi/N2_12_2026.pdf",
-      "sha256": "b00a0154101d3b53dfd3dce0d60c89715a22abde24576e8f8c6fbc3d22895ae1",
-      "bytes": 928611,
+      "sha256": "05bdf2598bffd966b13de7aee767108921ece75c8ed25d7aef8963f3e5174823",
+      "bytes": 928742,
       "physical_pages_visually_reviewed": [
         1,
         2,
@@ -555,7 +560,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -625,14 +630,14 @@
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
           "physical_page": 12,
           "nonspace_glyphs": 662,
           "body_ink_bounds": [
-            115,
+            99,
             43,
             751,
             1076
@@ -675,7 +680,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -705,7 +710,7 @@
             75,
             43,
             712,
-            1076
+            1077
           ]
         },
         {
@@ -725,7 +730,7 @@
             75,
             43,
             713,
-            1076
+            1077
           ]
         },
         {
@@ -775,7 +780,7 @@
             114,
             43,
             752,
-            1077
+            1076
           ]
         },
         {
@@ -805,7 +810,7 @@
             75,
             43,
             713,
-            1076
+            1077
           ]
         },
         {
@@ -835,13 +840,13 @@
             114,
             43,
             751,
-            1077
+            1076
           ]
         }
       ]
     }
   },
-  "raster_inspection": "Poppler pdftoppm rendered every physical page at 100 dpi. Both variants were read as ordered proof sheets. Each extracted word was checked against its physical page boundary.",
+  "raster_inspection": "The 32-page N2 PDFs were checked again at 100 dpi with all word bounds inside the page. The files match the versions present before the blind review.",
   "layout_observations": [
     "Physical p1 carries the native cover and the 31-body-folio instruction. All 14 section labels are unboxed.",
     "Physical p11 carries the five STAR rows, p12 the centered melody title and four cloze markers, and p27 both unframed discussion texts. Six glossary tails retain 26 glosses and 24 surviving inline anchors.",
@@ -979,5 +984,14 @@
     "existing_authored_release_bindings_unchanged": 201,
     "july_2026_same_level_regenerated_pdf_variants_matching_pre_release": 2
   },
-  "reproduction": "See pdf-render/README.md, rubi-restore/README.md and editorial-json/audit-method/verify_transcription.py."
+  "reproduction": "See pdf-render/README.md, rubi-restore/README.md and editorial-json/audit-method/verify_transcription.py.",
+  "answer_review_20261212": {
+    "path": "editorial-json/private/N2/N2_12_2026/blind_key_review_N2_12_2026.json",
+    "sha256": "eda5f79a95ffcc4bef1ccfa52f26dd2e962152c491a4884b66f4f730d5295341",
+    "bytes": 16739,
+    "questions": 71,
+    "matching_answers": 71,
+    "matching_star_orders": 5,
+    "changes": []
+  }
 }

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "vocab-b001",
+    "source_coverage": "Principal5 / compact5 / Word embedded image1 / munja / retype20physical6",
+    "review": "All eight prose paragraphs, title, five slots, citation and two notes reviewed. Frame recovered. Principalひらと andさわさわ compared literally; keepひらりと andざわざわ with case/PD. Three-note compact edition is witnessed, not invented.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "id": "vocab-b002",
+    "source_coverage": "Compact7physical4 and22physical3; principal4 absence",
+    "review": "Recover non-scored STARexample, original choices, assembly instructions and marked answer2. Correct internally swapped solution2/3 labels provisionally; no imported2025ruby.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b002-item"
+    ]
+  },
+  {
+    "id": "reading-b001",
+    "source_coverage": "Principal6 / compact6 / Word paragraph128 / munja / retype20physical7",
+    "review": "One paragraph, citation, trend note; keep comma afterそれとも despite principal omission. Source titles and note locations differ.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b001-content"
+    ]
+  },
+  {
+    "id": "reading-b002",
+    "source_coverage": "Principal6 / compact6 / Word / munja / retype20physical7",
+    "review": "One paragraph, citation and two glossary entries; retain社会の,シチリア andfinalへ, and complete-word note targets. Historical spacing and dash linework are not new semantic changes.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b002-content"
+    ]
+  },
+  {
+    "id": "reading-b003",
+    "source_coverage": "Principal6 / compact6 / Word embedded image2 / munja / retype20physical8",
+    "review": "Complete entrepreneurship paragraph; citation and author spelling reviewed. Retain今,あり得ない,活きる,閑人生生; secondary lexical/title rivals public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b003-content"
+    ]
+  },
+  {
+    "id": "reading-b004",
+    "source_coverage": "Principal6 / compact6 / Word / munja / retype20physical8",
+    "review": "Full despair/hope passage, citation and two notes; retype omission ofど and postposed anchors disclosed.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b004-content"
+    ]
+  },
+  {
+    "id": "reading-b005",
+    "source_coverage": "Principal7 / compact7 / Word / munja / retype20physical9",
+    "review": "Two principal paragraphs, two exact reference underlines and source citation. 新近効果 retained against principal親近. Explicit overwriting resolvesQ51key4 despite derivativekey2.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-b006",
+    "source_coverage": "Principal7–8 / compact7–8 / Word / munja / retype20physical10",
+    "review": "Three paragraphs, two reference targets, citation and three definitions. No invented readings; structuredんandkana supplements remain alternatives.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "id": "reading-b007",
+    "source_coverage": "Principal8 / compact8 / Word paragraph200 / munja / retype20physical11",
+    "review": "Three paragraphs with中略, citation and two targets. First underline through。confirmed; compact first underline absent. Term brackets andQ58key3 reviewed.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b007-content-html"
+    ]
+  },
+  {
+    "id": "reading-b008",
+    "source_coverage": "Principal9–10 / compact9 / Word / munja / retype20physical12–13",
+    "review": "Three paragraphs, three reference targets, complete seven-note glossary andcitation. Translator簗 and棲verified by enlarged print. All four species relations and pollution chronology checked.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "id": "reading-b009",
+    "source_coverage": "Principal10–11 / compact9–10 / Word embedded images3/4 / munja / retype20physical14–15",
+    "review": "Recover two frames and A2/B4paragraph divisions. Full customer-service versus efficiency contrast preserved; comma and spelling rivals public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "id": "reading-b010",
+    "source_coverage": "Principal11–12 / compact10–11 / Word / munja / retype20physical16–17",
+    "review": "Full long passage,中略, two underlines, citation and four notes. Author spellings preserved; principalsecondparagraph［対話］departure candidly logged.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "id": "reading-b011",
+    "source_coverage": "Principal13 / compact12 / munja image23 / retype20physical18",
+    "review": "All nine tests, weekday9:30–17:00, phone2-day/email4-daybooking, prices9450/8925,1week/extra2days,6hourfasting, glasses/case, payment, address strings and9:00–17:00phonehours reviewed. No street address printed. Recoverframe and underlinedissuer. Imagecost⑧andduplicate20markers rejected.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b011-content-html"
+    ]
+  }
+]

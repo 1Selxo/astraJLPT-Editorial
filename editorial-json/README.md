@@ -39,10 +39,29 @@ The [publication registry](publication_registry.json) distinguishes complete wor
 
 The current [Uncertainty Index](uncertainty_index.json) uses method version 3 and the format tag `uncertainty_index_v1`. It describes browsing order for the written collection. The archived [principal uncertainty index](private/principal_uncertainty_index.json.gz) assesses selected historical sources on a different scale. Read [the assessment methods](audit-method/assessment-methods.md) before joining or comparing their numbers.
 
-`private/<level>/<unit>/` also contains `editorial_audit.md` and `index_<unit>.json`. Those and the fixlogs preserve historical path strings and observations. [The resource map](../pdf-render/contracts/resource-map.json) resolves packaged dependencies; [source references](../pdf-render/contracts/source-references.json) distinguish local files from historical evidence that is not packaged. A source-set manifest’s hash is its own identity, not the hash of any PDF member.
-
 For a change to authoritative content, first preserve a baseline, review the relevant sources and public records, and update the relevant evidence and bindings together. Hash checks detect changed inputs; they do not prove linguistic correctness, source authentication, or visual fidelity. The supported release checks are `python verify.py`, the renderer’s validation/emission command, HTML body verification, and the frozen ruby replay described in their respective READMEs.
 
-The December 2026 written audits include saved principal transcriptions, independent STAR readings and a per-unit record of the installed PDF and browser checks. [N1 audit](private/N1/N1_12_2026/editorial_audit.md) · [N2 audit](private/N2/N2_12_2026/editorial_audit.md)
+## Private audit records
+
+Every `private/<level>/<unit>/` directory has an audit narrative (`editorial_audit.md`), an edit history (`fixlog_<unit>.jsonl`) and a source list (`index_<unit>.json`). Additional evidence varies by unit. Check the audit narrative for the scope of each investigation.
+
+For earlier editions, the optional `audit_work/` directory holds selected written-exam records. These include item and answer reasoning, STAR solutions, source and passage comparisons, cover transcriptions and reviews of earlier edits. Some reviews identify listening pages to explain where the written material ends. An old key comparison does not establish that the reviewer worked blind.
+
+**Use the public editorial for grading.** A historical review records what its author saw and concluded at that stage. It may describe omitted questions or preserve a choice that a later review changed. Check the public case and difference registers before reusing it.
+
+| Item | Historical review | Current practice decision |
+|---|---|---|
+| N1 December 2012, Q54 | [Choice 2](private/N1/N1_12_2012/audit_work/question_review.json) | [Choice 3](N1/N1_12_2012/unresolved_cases_N1_12_2012.jsonl) |
+| N2 July 2009, grammar Q42 | [Choice 4](private/N2/N2_07_2009/audit_work/handoff17/grammar_review.json) | [Choice 2 with the restored wording というより](N2/N2_07_2009/unresolved_cases_N2_07_2009.jsonl) |
+
+The selected files are unmodified copies. To locate the original, use [unit aliases](unit_aliases.json) to recover the old unit ID and retain the path below `audit_work/`, including any subdirectories. The original path starts with `preprocess/<level>/<old-unit>/audit_work/`. The 15 publication mappings came from the unit directory one level above it. For example, the [N2 2012 workbook mapping](private/N2/N2_workbook_2012/audit_work/publication_mapping_N2_07_2011.json) keeps its original filename and internal ID. The [publication registry](publication_registry.json) records the source paths and hashes for these mappings.
+
+The [package inventory](../pdf-render/contracts/package-files.json) gives the byte count and SHA-256 for each copy. The [verification record](../pdf-render/contracts/package-validation.json) lists the selection counts under `historical_written_evidence_20261212`. We left out processing receipts, earlier notes and drafts, redundant reviews and files containing listening edits. Old references to external sources, page images or intermediate files can remain in the records.
+
+[The resource map](../pdf-render/contracts/resource-map.json) resolves packaged dependencies; [source references](../pdf-render/contracts/source-references.json) distinguish local files from historical evidence that is not packaged. A source-set manifest’s hash is its own identity, not the hash of any PDF member.
+
+### December 2026 replay files
+
+The [N1 audit](private/N1/N1_12_2026/editorial_audit.md) and [N2 audit](private/N2/N2_12_2026/editorial_audit.md) also retain principal transcriptions, independent STAR readings, ruby restoration data and release checks for the PDFs and readers. Keep these files in place for replay. The independent written answer reviews are in [N1’s audit_work directory](private/N1/N1_12_2026/audit_work/blind_key_review_N1_12_2026.json) and [N2’s unit directory](private/N2/N2_12_2026/blind_key_review_N2_12_2026.json).
 
 From the repository root, replay the typed December changes and rehash the original members with `python editorial-json/audit-method/verify_transcription.py N1_12_2026 N2_12_2026 --sources ../src`. The portable restoration check is `python rubi-restore/december_2026.py verify`. [PDF and reader regeneration](../pdf-render/README.md#december-2026-written-editions)

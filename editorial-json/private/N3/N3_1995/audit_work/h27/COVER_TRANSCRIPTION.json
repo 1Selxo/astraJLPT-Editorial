@@ -1,0 +1,224 @@
+{
+  "at": "2026-10-27T15:31:08.068540+00:00",
+  "status": "direct_full_source_cover_review",
+  "source": {
+    "path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集3級.pdf",
+    "bytes": 5303857,
+    "mtime_ns": 1102395196000000000,
+    "sha256": "4af8ec5c1039430637c36a7bd3ac9c1c031536e32a6f5bc89e405b7210d29ae1"
+  },
+  "covers": [
+    {
+      "booklet_id": "vocabulary",
+      "section_ids": [
+        "vocab-s01",
+        "vocab-s02",
+        "vocab-s03",
+        "vocab-s04"
+      ],
+      "insert_before_section_id": "vocab-s01",
+      "cover": {
+        "unit": "N3_1995",
+        "historical_level": "3級",
+        "booklet_id": "vocabulary",
+        "status": "source_transcribed",
+        "style_id": "bilingual_four_instruction_L3",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集3級.pdf",
+          "source_sha256": "4af8ec5c1039430637c36a7bd3ac9c1c031536e32a6f5bc89e405b7210d29ae1",
+          "physical_pages": [
+            170
+          ],
+          "historical_claim": false,
+          "region": "Directly transcribed complete old Level 3 written cover with four bilingual instructions.",
+          "reference_id": "RC03_L3",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover"
+        },
+        "printed": {
+          "family": "bilingual_four_instruction",
+          "year_text": "1995",
+          "level_number": 3,
+          "title": "文字・語彙",
+          "score": 100,
+          "minutes": 35,
+          "source_body_pages": 9,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "level_unit": {
+              "html": "<ruby>級<rt>きゅう</rt></ruby>"
+            },
+            "score_unit": {
+              "html": "<ruby>点<rt>てん</rt></ruby>"
+            },
+            "minute_unit": {
+              "html": "<ruby>分<rt>ふん</rt></ruby>"
+            },
+            "notice": {
+              "html": "<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby>"
+            },
+            "registration": {
+              "html": "<ruby>受験番号<rt>じゅけんばんごう</rt></ruby>"
+            },
+            "name": {
+              "html": "<ruby>名<rt>な</rt></ruby><ruby>前<rt>まえ</rt></ruby>"
+            },
+            "title": {
+              "html": "<ruby>文<rt>も</rt></ruby><ruby>字<rt>じ</rt></ruby>・<ruby>語<rt>ご</rt></ruby><ruby>彙<rt>い</rt></ruby>"
+            },
+            "upper_right": {
+              "html": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby><ruby>用<rt>よう</rt></ruby><ruby>紙<rt>し</rt></ruby>"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "<ruby>試験<rt>しけん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるまで、この<ruby>問題用紙<rt>もんだいようし</rt></ruby>をあけないでください。"
+              },
+              "english": {
+                "html": "Do not open this question booklet before the test begins."
+              }
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この<ruby>問題用紙<rt>もんだいようし</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>ることはできません。"
+              },
+              "english": {
+                "html": "You are not allowed to keep this question booklet after the test has finished."
+              }
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "<ruby>受験番号<rt>じゅけんばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>下<rt>した</rt></ruby>の<ruby>欄<rt>らん</rt></ruby>に、<ruby>受験票<rt>じゅけんひょう</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じようにはっきりと<ruby>書<rt>か</rt></ruby>いてください。"
+              },
+              "english": {
+                "html": "Write your registration number and name clearly in each box below. Make sure that the registration number and the name on the question booklet correspond to those on the Test Voucher."
+              }
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この<ruby>問題用紙<rt>もんだいようし</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で9ページあります。"
+              },
+              "english": {
+                "html": "This question booklet contains 9 pages."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "booklet_id": "reading_grammar",
+      "section_ids": [
+        "reading-s01",
+        "reading-s02",
+        "reading-s03",
+        "reading-s04",
+        "reading-s05",
+        "reading-s06"
+      ],
+      "insert_before_section_id": "reading-s01",
+      "cover": {
+        "unit": "N3_1995",
+        "historical_level": "3級",
+        "booklet_id": "reading_grammar",
+        "status": "source_transcribed",
+        "style_id": "bilingual_four_instruction_L3",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集3級.pdf",
+          "source_sha256": "4af8ec5c1039430637c36a7bd3ac9c1c031536e32a6f5bc89e405b7210d29ae1",
+          "physical_pages": [
+            192
+          ],
+          "historical_claim": false,
+          "region": "Directly transcribed complete old Level 3 written cover with four bilingual instructions.",
+          "reference_id": "RC03_L3",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover"
+        },
+        "printed": {
+          "family": "bilingual_four_instruction",
+          "year_text": "1995",
+          "level_number": 3,
+          "title": "読解・文法",
+          "score": 200,
+          "minutes": 70,
+          "source_body_pages": 9,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "level_unit": {
+              "html": "<ruby>級<rt>きゅう</rt></ruby>"
+            },
+            "score_unit": {
+              "html": "<ruby>点<rt>てん</rt></ruby>"
+            },
+            "minute_unit": {
+              "html": "<ruby>分<rt>ふん</rt></ruby>"
+            },
+            "notice": {
+              "html": "<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby>"
+            },
+            "registration": {
+              "html": "<ruby>受験番号<rt>じゅけんばんごう</rt></ruby>"
+            },
+            "name": {
+              "html": "<ruby>名<rt>な</rt></ruby><ruby>前<rt>まえ</rt></ruby>"
+            },
+            "title": {
+              "html": "<ruby>読<rt>どっ</rt></ruby><ruby>解<rt>かい</rt></ruby>・<ruby>文<rt>ぶん</rt></ruby><ruby>法<rt>ぽう</rt></ruby>"
+            },
+            "upper_right": {
+              "html": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby><ruby>用<rt>よう</rt></ruby><ruby>紙<rt>し</rt></ruby>"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "<ruby>試験<rt>しけん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるまで、この<ruby>問題用紙<rt>もんだいようし</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けないでください。"
+              },
+              "english": {
+                "html": "Do not open this question booklet before the test begins."
+              }
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この<ruby>問題用紙<rt>もんだいようし</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>ることはできません。"
+              },
+              "english": {
+                "html": "You are not allowed to keep this question booklet after the test has finished."
+              }
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "<ruby>受験番号<rt>じゅけんばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>下<rt>した</rt></ruby>の<ruby>欄<rt>らん</rt></ruby>に、<ruby>受験票<rt>じゅけんひょう</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じようにはっきりと<ruby>書<rt>か</rt></ruby>いてください。"
+              },
+              "english": {
+                "html": "Write your registration number and name clearly in each box below. Make sure that the registration number and the name on the question booklet correspond to those on the Test Voucher."
+              }
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この<ruby>問題用紙<rt>もんだいようし</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で9ページあります。"
+              },
+              "english": {
+                "html": "This question booklet contains 9 pages."
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "findings": "Both1995/3級 covers have four bilingual instructions and9printed body pages. Vocabulary100points35minutes uses kanaあけない; reading200points70minutes uses開withあruby. Original title/label ruby retained. Folios156/178 are collection pagination, not generated cover numbers.",
+  "final_geometry_pending": true
+}

@@ -357,10 +357,10 @@
     "result": "pass",
     "practice_rankings": "pass",
     "ai_ready_json": "pass",
-    "packaged_files": 5107,
+    "packaged_files": 5457,
     "paired_pdf_files": 406,
-    "local_html_links": 16500,
-    "website_bytes": 915452291,
+    "local_html_links": 16944,
+    "website_bytes": 888509570,
     "failures": []
   },
   "documentation_and_unit_identity_migration": {
@@ -3115,13 +3115,13 @@
         "unit": "N1_12_2026",
         "editorial": {
           "path": "editorial-json/N1/N1_12_2026/editorial_N1_12_2026.json",
-          "sha256": "442cbc171f8c1f4a9c1eb39b724aee96254ede6e95856d779fa5c7b06cf68a56",
-          "bytes": 125176
+          "sha256": "864b124b92106a6131e0fae8066d6c192436bfc6162d2ba09db76ad2537c962c",
+          "bytes": 141150
         },
         "sidecar": {
           "path": "editorial-json/N1/N1_12_2026/ruby_N1_12_2026.json",
-          "sha256": "772494c0dd83db54de9e4018a0eb74812c6b20c6695f2d3d2d9b9245d7e5c082",
-          "bytes": 32131
+          "sha256": "27f2e66afc4fb5475e9752abcef7076b3cc7b7a27cf8b8c558bf1a19f75098bf",
+          "bytes": 33805
         },
         "source": {
           "class": "restored",
@@ -3162,39 +3162,40 @@
         },
         "fixlog": {
           "path": "editorial-json/private/N1/N1_12_2026/fixlog_N1_12_2026.jsonl",
-          "sha256": "929b9b931fce31dadaf3be6a082981a7ad2a9166a0b1a1d94b05e77602f31f08",
-          "bytes": 198978,
-          "entries": 90
+          "sha256": "478a8eabb003c70ef51e75f735601c59dfc3bb9f2fdc798b2a5844d3e6492c53",
+          "bytes": 328691,
+          "entries": 154
         },
         "unresolved_cases": {
           "path": "editorial-json/N1/N1_12_2026/unresolved_cases_N1_12_2026.jsonl",
-          "sha256": "b02c233d57fed26c4466741574ccb46ed04d12837c8628dfec824255da6b138e",
-          "bytes": 74826,
-          "entries": 14,
+          "sha256": "c6300e225b51e47c10e8142626a5f2442e40fe99b3ea049c6664e3cb8a0fabb1",
+          "bytes": 121206,
+          "entries": 21,
           "statuses": {
-            "provisional_fix": 4,
-            "unresolved": 10
+            "provisional_fix": 11,
+            "resolved": 8,
+            "unresolved": 2
           }
         },
         "principal_differences": {
           "path": "editorial-json/N1/N1_12_2026/principal_differences_N1_12_2026.jsonl",
-          "sha256": "55910261c3999270006c4a14e79f9385c56f6200fbb986d539f3f8bab765f94d",
-          "bytes": 45414,
-          "entries": 22
+          "sha256": "3d9f01c1bed4ec360d3edb72d7e3aea2578ed4a8792742f030c0fa2573a1a536",
+          "bytes": 146496,
+          "entries": 63
         },
         "audit": {
           "path": "editorial-json/private/N1/N1_12_2026/editorial_audit.md",
-          "sha256": "8875d4340d6afce015d32d69cf760a3beddf5a30c2912571fa8109d29d0b7946",
-          "bytes": 18885
+          "sha256": "ca1532284e6756f9611e1082674fd920017c70f00e79c6de4a8f48fe39cee88b",
+          "bytes": 24890
         },
         "release_verification": {
           "path": "editorial-json/private/N1/N1_12_2026/release_verification_N1_12_2026.json",
-          "sha256": "036997719a27cd4660f8e7553e5c20276917267fc3cad0037d99a04ca231e8dc",
-          "bytes": 26812
+          "sha256": "70f226890e1dc18874e7b74ddfbcf1e3d6f56511c860596d6338da0ef4ae56e8",
+          "bytes": 30882
         },
         "content": {
           "section_count": 13,
-          "supporting_blocks": 14,
+          "supporting_blocks": 15,
           "scored": {
             "vocab": 25,
             "grammar": 19,
@@ -3203,52 +3204,52 @@
           "star_questions": 5
         },
         "rubi": {
-          "kanji": 4631,
+          "kanji": 4769,
           "source_groups": 0,
           "source_covered_kanji": 0,
-          "additional_allowance": 69,
-          "added_groups": 38,
-          "added_covered_kanji": 66,
+          "additional_allowance": 73,
+          "added_groups": 40,
+          "added_covered_kanji": 70,
           "unused_allowance": 3
         },
-        "uncertainty_index": 1040,
+        "uncertainty_index": 1078,
         "installed_pdfs": {
           "regular": {
             "path": "astraJLPT/assets/pdfs/N1_12_2026.pdf",
-            "sha256": "2ed8ebab5d0bc083d1f933e709516395db29d4364918d2fe4f540536a1703237",
-            "bytes": 970417,
-            "pages": 32,
-            "body_pages": 31,
+            "sha256": "1957cfddb0e3c10fa13829ee2d6b1ef833c1f56d299962282ea880e48fa6bbed",
+            "bytes": 985043,
+            "pages": 34,
+            "body_pages": 33,
             "cover_pages": 1
           },
           "norubi": {
             "path": "astraJLPT/assets/pdfs-norubi/N1_12_2026.pdf",
-            "sha256": "1843c85f856d7103644b487469ff53ea2a292d4515e7a67e7adfbda9e089c635",
-            "bytes": 968594,
-            "pages": 32,
-            "body_pages": 31,
+            "sha256": "44352a137d47819bdc49ef1962c189eb175548096094b4c730b809b3336c5e42",
+            "bytes": 983181,
+            "pages": 34,
+            "body_pages": 33,
             "cover_pages": 1
           }
         },
         "reader": {
           "path": "astraJLPT/papers/N1_12_2026.html",
-          "sha256": "30f97f12bbd4f7e54177c8b655ed7e7b8bd51f88d97ec7ca6c3ac1682fb702bc",
-          "bytes": 348914
+          "sha256": "a5c15cc76405b991f4d1ce63aac94df27cef9933ac86b7f64a5373eeb6d9771e",
+          "bytes": 374676
         },
         "review": {
           "path": "astraJLPT/reviews/N1_12_2026.html",
-          "sha256": "dbe7984bbf5b89254051eadbb1c48c09accde952913146e60007c398926c9039",
-          "bytes": 266910
+          "sha256": "3ad0f5af15c3ebc37846b7681d505b2435bf4ef854819984f3af36ffa722a00d",
+          "bytes": 528057
         },
         "clipboard_export": {
           "path": "astraJLPT/assets/questions/N1_12_2026.js",
-          "sha256": "202529516e51ae7a4af48e3e8c3cdfb091c90af7bd7f0a26ad6fb8a040cf97da",
-          "bytes": 55094
+          "sha256": "2d98c416e40b5589e8f51a4a2320d487c26e9a2380f795a803b63e9d8480528d",
+          "bytes": 57245
         },
         "ai_ready_export": {
           "path": "ai-ready-json/astraJLPT_N1.json",
-          "sha256": "247751df9f3732c6fe47aeebe22bbda01073f3edde5e703a4c3af29ed762d631",
-          "bytes": 6867992
+          "sha256": "e9d75127f0331725c3bdb48809c9da1b7b299b4c88542653a803cd1be53981a0",
+          "bytes": 6871807
         },
         "reflow_checks": {
           "engine": "Chromium",
@@ -3272,7 +3273,7 @@
             "checked_answers": 66,
             "star_orders": 5,
             "score": "Subtotal: 120 / 120  ( 語彙 A • 文法 A )",
-            "review_records": 36,
+            "review_records": 84,
             "rubi_modes": 2,
             "errors": []
           },
@@ -3282,7 +3283,7 @@
             "checked_answers": 66,
             "star_orders": 5,
             "score": "Subtotal: 120 / 120  ( 語彙 A • 文法 A )",
-            "review_records": 36,
+            "review_records": 84,
             "rubi_modes": 2,
             "errors": []
           }
@@ -3292,8 +3293,8 @@
         "unit": "N2_12_2026",
         "editorial": {
           "path": "editorial-json/N2/N2_12_2026/editorial_N2_12_2026.json",
-          "sha256": "3e771a6028eb833548773196f7c5a28ef563db0acea54527cb906a6192f67bb1",
-          "bytes": 127611
+          "sha256": "789c1a65bef4b72fa7635b5a43e05fac13f4f602307fdc35a75d3d34b37fe96d",
+          "bytes": 127610
         },
         "sidecar": {
           "path": "editorial-json/N2/N2_12_2026/ruby_N2_12_2026.json",
@@ -3343,9 +3344,9 @@
         },
         "fixlog": {
           "path": "editorial-json/private/N2/N2_12_2026/fixlog_N2_12_2026.jsonl",
-          "sha256": "2cbec1b90f8ab193c79b5adacd8ea7a19d51d24ba889eaadb7e2fa17ac9aad0d",
-          "bytes": 74231,
-          "entries": 17
+          "sha256": "5aa2461ca9e8b8a2b87803112e5e7963801eea9449399898f7bea4ac66438baa",
+          "bytes": 75206,
+          "entries": 18
         },
         "unresolved_cases": {
           "path": "editorial-json/N2/N2_12_2026/unresolved_cases_N2_12_2026.jsonl",
@@ -3365,13 +3366,13 @@
         },
         "audit": {
           "path": "editorial-json/private/N2/N2_12_2026/editorial_audit.md",
-          "sha256": "53b726b1f9748b596af49d5d5c5d14ef0606d92673d7d708774071f3290b8a47",
-          "bytes": 31425
+          "sha256": "e7441f9ddd5a718b80e748f47915f32e8b8bbe9c768fdeddd1516057ef39eb6f",
+          "bytes": 33050
         },
         "release_verification": {
           "path": "editorial-json/private/N2/N2_12_2026/release_verification_N2_12_2026.json",
-          "sha256": "f2bc1a8f2708fb2aa507efb225fb5d4163fbb1f7f30169acc5b90fa25e22eedf",
-          "bytes": 21821
+          "sha256": "cffa4c3305be18356d921be90c9f00614d9792f6d67cf464a70583b887fade59",
+          "bytes": 22320
         },
         "content": {
           "section_count": 14,
@@ -3396,16 +3397,16 @@
         "installed_pdfs": {
           "regular": {
             "path": "astraJLPT/assets/pdfs/N2_12_2026.pdf",
-            "sha256": "f8f052a06f91fb73fa61bfb454dbf1833500b0ace6072091b3d31d81a8b9b8a9",
-            "bytes": 933579,
+            "sha256": "5939fc20655c5c5d5d549aa24d615d5f8f8fffb819e1d36827ed8386cc2c3c06",
+            "bytes": 933670,
             "pages": 32,
             "body_pages": 31,
             "cover_pages": 1
           },
           "norubi": {
             "path": "astraJLPT/assets/pdfs-norubi/N2_12_2026.pdf",
-            "sha256": "b00a0154101d3b53dfd3dce0d60c89715a22abde24576e8f8c6fbc3d22895ae1",
-            "bytes": 928611,
+            "sha256": "05bdf2598bffd966b13de7aee767108921ece75c8ed25d7aef8963f3e5174823",
+            "bytes": 928742,
             "pages": 32,
             "body_pages": 31,
             "cover_pages": 1
@@ -3413,13 +3414,13 @@
         },
         "reader": {
           "path": "astraJLPT/papers/N2_12_2026.html",
-          "sha256": "de8df68081d15f87afef3b374821daabcdfc477de73b8ad8ef19dfcf6109a7f8",
-          "bytes": 360742
+          "sha256": "f9676539f413ce3f3b68cd9e48e55e365f9087f09bc94ac0063b70ac9d84bdb4",
+          "bytes": 360779
         },
         "review": {
           "path": "astraJLPT/reviews/N2_12_2026.html",
-          "sha256": "d8e11021e018df7cb8d0209b84f994a925ddff7bd3e14fbb47cdb089a2f4f53a",
-          "bytes": 197969
+          "sha256": "3e25eacc0e4d7a5494468d4702cebf86f59d267796e7f783f0a60ea95a63af44",
+          "bytes": 202005
         },
         "clipboard_export": {
           "path": "astraJLPT/assets/questions/N2_12_2026.js",
@@ -3484,7 +3485,7 @@
         "norubi": "de160eed277d5d8a9a52fad1c668496c996ceeb6f2d42faee02be08d0c4ade24"
       }
     },
-    "native_output_inspection": "All four compiled PDF files inspected, 128 pages.",
+    "native_output_inspection": "The original December review covered 128 pages. The supplementary N1 review covered all 68 updated N1 pages. The two N2 PDFs retain 32 pages each.",
     "n1_presentation_revision": {
       "unchanged_answer_rows": 66,
       "unchanged_n2_files": 25,
@@ -3536,7 +3537,7 @@
       "renditions": 406,
       "result": "pass"
     },
-    "supplied_originals_with_verified_hashes": 87,
+    "supplied_originals_with_verified_hashes": 88,
     "schema_composition": "Modern 4.1.0 and canonical STAR schema, field/owner/source bindings and two renditions passed for both owners.",
     "transcription": "Exact typed baseline ledger replay, current differences/cases and source inventory byte hashes verified.",
     "font_supplements": "All 14 WOFF2 derivatives reproduced from native sources with original glyph outlines and advances.",
@@ -3561,6 +3562,435 @@
       "final_pass4_groups": 13534,
       "installed_final_annotations": 13616,
       "unreviewed_selected": 0
+    },
+    "supplementary_review_20261212": {
+      "blind_answers": {
+        "N1_12_2026": {
+          "path": "editorial-json/private/N1/N1_12_2026/audit_work/blind_key_review_N1_12_2026.json",
+          "sha256": "b001980d26c2ce9a44b1e68fd57b1e0575bd0317acef47e84131fc6e11e2ea3e",
+          "bytes": 17262,
+          "questions": 66,
+          "matching_answers": 66,
+          "matching_star_orders": 5,
+          "changes": []
+        },
+        "N2_12_2026": {
+          "path": "editorial-json/private/N2/N2_12_2026/blind_key_review_N2_12_2026.json",
+          "sha256": "eda5f79a95ffcc4bef1ccfa52f26dd2e962152c491a4884b66f4f730d5295341",
+          "bytes": 16739,
+          "questions": 71,
+          "matching_answers": 71,
+          "matching_star_orders": 5,
+          "changes": []
+        }
+      },
+      "keys_changed": 0,
+      "star_orders_changed": 0,
+      "matched_questions": 137,
+      "matched_orders": 10,
+      "new_source": "src/2026_12/N1_2026-12-1.pdf",
+      "supplementary_alignment": {
+        "path": "editorial-json/private/N1/N1_12_2026/audit_work/supplementary_comparison_N1_12_2026.json",
+        "sha256": "e6bfcd0d0c2bfccd9ed4d769efad358d3cc5b3e74359cefac9454271a77429d3",
+        "bytes": 25493
+      },
+      "q45_vertical_scope": "Body only, based on reported examinee recollection.",
+      "progress_compatibility": "Verified 13 revised answer bindings and one control against the earlier reader on Chromium at 1280 and 390 px.",
+      "reader_reflow": "28 configurations across the two levels, shown and hidden ruby.",
+      "source_verification": "Both typed fixlogs replayed with raw source hashes and sanitized blind review inputs verified.",
+      "renderer_tests": {
+        "command": "python -B -X utf8 -m unittest discover -s pdf-render/tests",
+        "passed": 160,
+        "failed": 0
+      }
     }
+  },
+  "reader_repairs_20261212": {
+    "scope": [
+      "Closing-brace choice indentation and answer-cell clipping",
+      "December 2026 grammar passage frames",
+      "Hide disabled LLM settings without resetting preferences"
+    ],
+    "pdf_comparison": [
+      {
+        "unit": "N1_12_2026",
+        "variant": "pdfs",
+        "pages": 32,
+        "changed_pages": [
+          10
+        ],
+        "text": "unchanged",
+        "latex": "no missing characters or overfull boxes"
+      },
+      {
+        "unit": "N1_12_2026",
+        "variant": "pdfs-norubi",
+        "pages": 32,
+        "changed_pages": [
+          10
+        ],
+        "text": "unchanged",
+        "latex": "no missing characters or overfull boxes"
+      },
+      {
+        "unit": "N2_12_2026",
+        "variant": "pdfs",
+        "pages": 32,
+        "changed_pages": [
+          12
+        ],
+        "text": "unchanged",
+        "latex": "no missing characters or overfull boxes"
+      },
+      {
+        "unit": "N2_12_2026",
+        "variant": "pdfs-norubi",
+        "pages": 32,
+        "changed_pages": [
+          12
+        ],
+        "text": "unchanged",
+        "latex": "no missing characters or overfull boxes"
+      }
+    ],
+    "cloze_frame_paint_order": "All four border edges paint after the white background; regression checked in both editions of both units, with visual Poppler review at reduced zoom.",
+    "brace_regressions": {
+      "units": 17,
+      "groups": 29,
+      "fixed_closing_groups": 9,
+      "fixed_units": 7,
+      "states_per_engine": 174,
+      "engines": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ]
+    },
+    "llm_settings": "Saved preferences, unsaved settings prompts and paper drafts preserved; reload and re-enable tested at 1280 and 390 px on catalog and reader pages. Engines match brace_regressions.",
+    "llm_export_regressions": "Existing conditional-loading, prompt-visit and clipboard/report tests passed in Chromium.",
+    "toolbar": "Read-only investigation; toolbar source and layout rules unchanged.",
+    "translation_drafts": "Excluded from the release snapshot and commit; working files left unchanged."
+  },
+  "n1_grammar_frames_20261212": {
+    "physical_pages": {
+      "N1_12_2019": [
+        10,
+        11
+      ],
+      "N1_12_2020": [
+        10,
+        11
+      ],
+      "N1_07_2022": [
+        10,
+        11
+      ],
+      "N1_12_2024": [
+        11,
+        12
+      ]
+    },
+    "editions": [
+      "regular",
+      "norubi"
+    ],
+    "result": "pass",
+    "pdf_checks": [
+      "Compared all eight PDF files to the preceding editions at 96 dpi. Only the two passage pages in each file changed. Text, page dimensions, page counts and question locations were preserved.",
+      "Inspected all 16 changed pages in Poppler. Each frame continues on the second page and closes above the notes and choices. The typesetting logs have no overfull boxes or missing characters.",
+      "Verified aligned sides and border paint order on both pages in both editions. Blank 44 continues on the second page in December 2020 and July 2022."
+    ],
+    "reader_checks": "Verified all four reader bodies, question bindings and PDF references. Checked frames in Chromium at 1280, 390 and 320 CSS pixels with ruby visible and hidden."
+  },
+  "compact_toolbar_labels_20261212": {
+    "change": "Use the available space for both labels, then hide correct before shortening settings to the gear icon.",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "checks": [
+      "Checked both ruby and grading modes from 265 to 1280 CSS pixels, including timer controls, label order, and score changes without resizing.",
+      "Checked N1_12_2026, N1_07_2025 and N2_1999 at effective widths of 384, 360 and 357.33 CSS pixels. Firefox and Chromium displayed both labels in all four cases. WebKit used the gear alone for the 121/121 score at 357.33 pixels.",
+      "Verified timer and grading controls, current and cached reader initialization, and cache link changes on 421 HTML pages."
+    ],
+    "result": "pass"
+  },
+  "revealed_toolbar_score_20261212": {
+    "change": "Keep correct when removing it would leave the score just as wide. Use 3 px between section links in compact mode.",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "checks": [
+      "Revealed and hid the grade on N2_1999 with Answered 121/121. The score and navigation stayed in place. At 362 CSS pixels both labels fit in Firefox and Chromium. WebKit kept correct and showed the gear.",
+      "Checked label priority for shorter first tries and a three-digit count changing without a resize. Rechecked the timer, grading controls, and reader initialization with current and cached pages."
+    ],
+    "result": "pass"
+  },
+  "historical_written_evidence_20261212": {
+    "source_git_baseline": "670993c08d6d7eb1eb1a57cc7716acd62d215a12",
+    "screened": {
+      "audit_files": 359,
+      "publication_mappings": 15
+    },
+    "excluded": {
+      "administrative_receipts": 79,
+      "earlier_cover_notes": 9,
+      "fully_duplicated_context": 4,
+      "generic_or_repeated_history": 2,
+      "includes_listening_edits": 4,
+      "unfinished_section_drafts": 3
+    },
+    "retained_by_type": {
+      "answer_logic_review": 7,
+      "context_review": 22,
+      "cover_transcription": 21,
+      "full_source_review": 18,
+      "grammar_review": 3,
+      "historical_review": 21,
+      "item_review": 12,
+      "key_and_weight_review": 4,
+      "key_comparison": 27,
+      "key_review": 9,
+      "principal_comparison_coverage": 33,
+      "publication_mapping": 15,
+      "question_review": 28,
+      "reading_key_review": 2,
+      "reading_review": 3,
+      "source_review": 15,
+      "star_review": 15,
+      "verified_keys": 8,
+      "vocabulary_key_review": 2,
+      "vocabulary_review": 3,
+      "written_key_comparison": 5
+    },
+    "retained": {
+      "files": 273,
+      "units": 102,
+      "bytes": 12718031
+    },
+    "original_sha256_and_bytes_matched": 273,
+    "publication_registry_sha256_matched": 15,
+    "duplicate_payloads": 0,
+    "original_filename_or_content_changes": 0,
+    "explicit_item_key_checks": {
+      "scope": "Rows with an explicit vocabulary or reading question ID and integer key. Unlabelled answer grids are outside this comparison.",
+      "same_key": 5195,
+      "resolved_differences": [
+        {
+          "case_id": "N1_12_2012-reading-q009-key",
+          "review_key": 2,
+          "practice_key": 3
+        },
+        {
+          "case_id": "N2_07_2009-reading-q042-practice-key",
+          "review_key": 4,
+          "practice_key": 2
+        }
+      ],
+      "omitted_items_with_open_cases": 17
+    },
+    "existing_unit_records_changed": 0,
+    "public_editorials_or_exports_changed": 0,
+    "website_files_changed": 0,
+    "previous_payload_bytes": 2119948595,
+    "previous_website_bytes": 915766800
+  },
+  "review_json_20261213": {
+    "source_git_baseline": "c67955c552999437594d6c7465a50c1a70f61e84",
+    "review_html_bytes_before": 44141830,
+    "review_html_bytes_after": 41170880,
+    "website_bytes_saved": 2970950,
+    "canonical_reviews": 203,
+    "changed_reviews": 181,
+    "unchanged_redirects": 10,
+    "changed_json_blocks": 4868,
+    "double_quote_entities_removed": 592716,
+    "apostrophe_entities_removed": 1474,
+    "preserved": {
+      "assessment_histories": 203,
+      "principal_differences": 3125,
+      "cases": 2578,
+      "item_groups": 3424,
+      "editorial_previews": 3300,
+      "image_evidence_links": 173
+    },
+    "comparison": "All parsed tags, attributes and text match the baseline. Only quote entities inside the two technical JSON disclosures changed.",
+    "second_pass_changes": 0,
+    "unittest": {
+      "test_generated_outputs": 7,
+      "test_practice_pages": 16,
+      "test_rebuild": 11
+    },
+    "december_2026_first_reader_and_refresh_changes": 0,
+    "browser_checks": {
+      "engines": [
+        "chromium",
+        "firefox"
+      ],
+      "routes": [
+        "file",
+        "localhost"
+      ],
+      "javascript": [
+        true,
+        false
+      ],
+      "units": [
+        "N1_12_2013",
+        "N3_workbook_2018",
+        "N1_1995",
+        "N1_12_2026"
+      ],
+      "result": "All 32 cases passed. Groups and selected text match the baseline. Checked fragment navigation, keyboard disclosure, and scripted filtering and search."
+    }
+  },
+  "december_principals_20261213": {
+    "source_git_baseline": "375dc1f275bdff7f779c13984de9491597096fb5",
+    "units": {
+      "N1_12_2026": {
+        "repository_path": "additional-assets/principals/N1_12_2026.pdf",
+        "review_references": 123,
+        "page_references_retained": 98
+      },
+      "N2_12_2026": {
+        "repository_path": "additional-assets/principals/N2_12_2026.pdf",
+        "review_references": 39,
+        "page_references_retained": 30
+      }
+    },
+    "principal_bytes_moved": 21291135,
+    "website_bytes_before": 912795850,
+    "website_bytes_after": 891521574,
+    "website_bytes_saved": 21274276
+  },
+  "review_reader_20261213": {
+    "source_git_baseline": "375dc1f275bdff7f779c13984de9491597096fb5",
+    "review_pages_with_citation_repairs": 156,
+    "citations_restored_as_text": 5608,
+    "workbook_links_retargeted": 3,
+    "vertical_scroll_regions": 18,
+    "vertical_readers": 17
+  },
+  "shared_font_roles_20261213": {
+    "source_git_baseline": "e52f31c7801149c4abe804a30ec765b640152e4a",
+    "pages": 421,
+    "fonts": {
+      "05817e8ecde26621-0.woff2": {
+        "old": 459728,
+        "new": 100368,
+        "saved": 359360,
+        "removed": 2328,
+        "sha256": "11f8da711185578bc962b34a6c4d1799ba60bf9e9eb12be35c7f8cbfc25ca035"
+      },
+      "1fd6d7dddab714f8-0.woff2": {
+        "old": 1375676,
+        "new": 464696,
+        "saved": 910980,
+        "removed": 1897,
+        "sha256": "ca6dc9675bf7bff51ce91f37e5c6f21c729d9e183aad3d5747f63c5249db13df"
+      },
+      "5905a6fb914d6f27-0.woff2": {
+        "old": 2078204,
+        "new": 572340,
+        "saved": 1505864,
+        "removed": 2326,
+        "sha256": "c7068b3c59be926a4206a08ca708cfb868b049df06d36631a3a11724f20c819d"
+      },
+      "8563d912f7a90640-0.woff2": {
+        "old": 1820716,
+        "new": 680328,
+        "saved": 1140388,
+        "removed": 1773,
+        "sha256": "69ee24c8a08fabbca9b0f284e7d7c2c54fdb6482beb9180164069cf18d111db0"
+      },
+      "b338caa746daa6ac-0.woff2": {
+        "old": 2312172,
+        "new": 882540,
+        "saved": 1429632,
+        "removed": 1887,
+        "sha256": "e718fc7751b64b4f6ee1aed5149dde432067331f6e777329577fe77373912f7b"
+      },
+      "cf33366000ee2314-0.woff2": {
+        "old": 1379944,
+        "new": 422996,
+        "saved": 956948,
+        "removed": 1983,
+        "sha256": "5db9aacb46ebc340ac06326557f74bda6c7484103e5e7fefe9135d7ab44df6bd"
+      }
+    }
+  },
+  "workbook_downloads_20261214": {
+    "baseline_git": "5c6374ad3c974da3f9fd6a7b2862aeabb2e862f1",
+    "verified_containment": {
+      "N1_set_2011_2012": {
+        "mapped": 69,
+        "additional": 3,
+        "index": 163
+      },
+      "N3_set_2011_2012": {
+        "mapped": 72,
+        "additional": 2,
+        "index": 379
+      }
+    },
+    "mapping_keys_matched": 141,
+    "installed_pdf_hashes_preserved": 406,
+    "moved_pdf_sha256": {
+      "astraJLPT/assets/pdfs/N1_set_2011_2012.workbook.pdf": "87513420b03b11d18ea15457ef76f103950c48c2cd6151ab374d219e10ab18ab",
+      "astraJLPT/assets/pdfs-norubi/N1_set_2011_2012.workbook.norubi.pdf": "2af5254d37d4466c20dfa1f4f0ff62875b32fcdb081ad22e7627a674e5ad5dea",
+      "astraJLPT/assets/pdfs/N3_set_2011_2012.workbook.pdf": "fa71187775017c5c3af6b8b383a7765c664b5b5ae96eb605346fa1f210e37fe8",
+      "astraJLPT/assets/pdfs-norubi/N3_set_2011_2012.workbook.norubi.pdf": "1eb9e01a68d31ddba9d31e79c13b55ac6d4d37904064325c56bb5133095d3498"
+    },
+    "native_tex_renditions": 406,
+    "compiled_comparison": "All four new builds match fresh builds from the baseline commit byte for byte. The copies installed before the cloze-frame paint order change in 483cf304 retain their accepted hashes.",
+    "reader_answer_tokens_preserved": 16925,
+    "official_workbook_files": 50,
+    "official_workbook_bytes": 41602285,
+    "workbook_links": 25,
+    "sample_links": 10,
+    "catalogue_round_trip": "All 449 HTML files matched after switching the mirror off and on. Chromium and Firefox verified the mirror links at 1366, 390 and 320 px."
+  },
+  "pdf_and_sample_timers_20261215": {
+    "baseline_git": "e75c7c992a74dde5fffbd404b6627d1de6749397",
+    "result": "pass",
+    "native_engine": "LuaHBTeX 1.24.0, TeX Live 2026",
+    "fresh_builds": 406,
+    "byte_identical_to_baseline": 222,
+    "updated_renditions": 184,
+    "updated_readers": 92,
+    "pages_checked": 10708,
+    "changed_pages": 197,
+    "reordered_frame_borders": 207,
+    "pdf_checks": "Every changed page stream matches the exact left border and white background swap. Text, positions, embedded resources and page geometry are preserved. Compared affected pages in MuPDF at 72, 108 and 144 dpi and Poppler at 48, 72, 80 and 108 dpi.",
+    "historical_pagination": "The first N2 2006 regular build moved text from physical page 11 to 12. The stable pass with all seven measured reductions matches the 26 published body page streams. This verified output is now required for that rendition.",
+    "second_clean_build_byte_matches": 406,
+    "sample_minutes": {
+      "N1_sample_2009": 62,
+      "N2_sample_2009": 55,
+      "N3_sample_2009": 48,
+      "N4_sample_2009": 44,
+      "N5_sample_2009": 30
+    },
+    "upgrade_from": "c9e92944",
+    "unchanged_reader_timers": 203,
+    "saved_answer_bindings_checked": 16925,
+    "prior_bindings_accepted": 13,
+    "browser_checks": "Chromium and Firefox restored saved selections, positions, preferences and limits. Running, paused, custom, completed and hidden timers retained their respective behavior.",
+    "reader_regeneration": "Checked 203 readers. Preserved existing HTML serialization and original path-dependent artwork checksums. Only the regular and no-rubi PDF hashes changed in affected reader files."
+  },
+  "sample_defaults_20261215": {
+    "baseline_git": "b7eda990ce74a7b3711e962131c5a07b71f9d11e",
+    "upgrade_from": "c9e92944",
+    "result": "pass",
+    "sample_minutes": {
+      "N1_sample_2009": 63,
+      "N2_sample_2009": 56
+    },
+    "unchanged_reader_timers": 201,
+    "site_changes": "Only the seconds and reference ratios changed in the two sample readers.",
+    "browser_checks": "Chromium and Firefox verified fresh limits, saved limits, elapsed time, answers and the “use exam limit” action across reloads."
   }
 }

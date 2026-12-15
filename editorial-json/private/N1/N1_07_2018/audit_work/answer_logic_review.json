@@ -1,0 +1,432 @@
+{
+  "unit": "N1_07_2018",
+  "question_count": 70,
+  "printed_key_source": {
+    "sha256": "ebcb564ad9a4b29900b60c3b0df2205a129e2d0f7bfe31168125672c2ebec753",
+    "physical_page": 21,
+    "scope": "Written answers Q1–70 only"
+  },
+  "native_key_match": true,
+  "questions": [
+    {
+      "item_id": "vocab-q001",
+      "original_number": 1,
+      "key": 2,
+      "basis": "回顧 is かいこ; reject similar-sounding readings."
+    },
+    {
+      "item_id": "vocab-q002",
+      "original_number": 2,
+      "key": 4,
+      "basis": "偽り is いつわり."
+    },
+    {
+      "item_id": "vocab-q003",
+      "original_number": 3,
+      "key": 1,
+      "basis": "嫌悪感 is けんおかん."
+    },
+    {
+      "item_id": "vocab-q004",
+      "original_number": 4,
+      "key": 2,
+      "basis": "自粛 is じしゅく."
+    },
+    {
+      "item_id": "vocab-q005",
+      "original_number": 5,
+      "key": 4,
+      "basis": "戒めたい is いましめたい."
+    },
+    {
+      "item_id": "vocab-q006",
+      "original_number": 6,
+      "key": 3,
+      "basis": "丘陵 is きゅうりょう."
+    },
+    {
+      "item_id": "vocab-q007",
+      "original_number": 7,
+      "key": 4,
+      "basis": "店舗に在庫がない means stock is exhausted."
+    },
+    {
+      "item_id": "vocab-q008",
+      "original_number": 8,
+      "key": 3,
+      "basis": "海外進出はリスクを伴う."
+    },
+    {
+      "item_id": "vocab-q009",
+      "original_number": 9,
+      "key": 2,
+      "basis": "堅実な経営 explains surviving a downturn."
+    },
+    {
+      "item_id": "vocab-q010",
+      "original_number": 10,
+      "key": 3,
+      "basis": "光を遮断する prevents light damage."
+    },
+    {
+      "item_id": "vocab-q011",
+      "original_number": 11,
+      "key": 1,
+      "basis": "がらりと describes a complete change."
+    },
+    {
+      "item_id": "vocab-q012",
+      "original_number": 12,
+      "key": 2,
+      "basis": "なだめられて calms anger."
+    },
+    {
+      "item_id": "vocab-q013",
+      "original_number": 13,
+      "key": 2,
+      "basis": "開始時期に言及する means mention the date."
+    },
+    {
+      "item_id": "vocab-q014",
+      "original_number": 14,
+      "key": 3,
+      "basis": "すみやかに = できるだけ早く."
+    },
+    {
+      "item_id": "vocab-q015",
+      "original_number": 15,
+      "key": 1,
+      "basis": "漠然としていた = ぼんやりしていた."
+    },
+    {
+      "item_id": "vocab-q016",
+      "original_number": 16,
+      "key": 4,
+      "basis": "妨害する = じゃまする."
+    },
+    {
+      "item_id": "vocab-q017",
+      "original_number": 17,
+      "key": 3,
+      "basis": "エレガント = 上品な."
+    },
+    {
+      "item_id": "vocab-q018",
+      "original_number": 18,
+      "key": 1,
+      "basis": "つかの間 = 短い."
+    },
+    {
+      "item_id": "vocab-q019",
+      "original_number": 19,
+      "key": 2,
+      "basis": "しくじって = 失敗して."
+    },
+    {
+      "item_id": "vocab-q020",
+      "original_number": 20,
+      "key": 4,
+      "basis": "巧みな技術 is the appropriate collocation; retain the three printed misuse distractors."
+    },
+    {
+      "item_id": "vocab-q021",
+      "original_number": 21,
+      "key": 2,
+      "basis": "Employees are 配属される to departments; other assigned roles do not fit."
+    },
+    {
+      "item_id": "vocab-q022",
+      "original_number": 22,
+      "key": 3,
+      "basis": "政府が調査に乗り出した is the intended embark-on-an-initiative usage."
+    },
+    {
+      "item_id": "vocab-q023",
+      "original_number": 23,
+      "key": 1,
+      "basis": "面識 is personal acquaintance, fitting a known professor one has not met."
+    },
+    {
+      "item_id": "vocab-q024",
+      "original_number": 24,
+      "key": 4,
+      "basis": "A portion of a paper can be 抜粋した; extraction/selection distractors are intentionally inappropriate."
+    },
+    {
+      "item_id": "vocab-q025",
+      "original_number": 25,
+      "key": 1,
+      "basis": "心当たり is a possible explanation for being disliked, not simple recall of price or schedule."
+    },
+    {
+      "item_id": "vocab-q026",
+      "original_number": 26,
+      "key": 4,
+      "basis": "便利さと引きかえに失ったもの: exchange or trade-off."
+    },
+    {
+      "item_id": "vocab-q027",
+      "original_number": 27,
+      "key": 3,
+      "basis": "守るべく expresses the company purpose."
+    },
+    {
+      "item_id": "vocab-q028",
+      "original_number": 28,
+      "key": 3,
+      "basis": "なにも…怒らなくても rejects the need to be so angry."
+    },
+    {
+      "item_id": "vocab-q029",
+      "original_number": 29,
+      "key": 1,
+      "basis": "探すったって objects to the impractical request."
+    },
+    {
+      "item_id": "vocab-q030",
+      "original_number": 30,
+      "key": 2,
+      "basis": "なんと美しかったことか is exclamation."
+    },
+    {
+      "item_id": "vocab-q031",
+      "original_number": 31,
+      "key": 2,
+      "basis": "そうかと思えば introduces the cat’s contrasting behavior."
+    },
+    {
+      "item_id": "vocab-q032",
+      "original_number": 32,
+      "key": 1,
+      "basis": "何も言われないのをいいことに: take advantage of lack of restraint."
+    },
+    {
+      "item_id": "vocab-q033",
+      "original_number": 33,
+      "key": 4,
+      "basis": "聞かせていただく中で fits receiving victims’ accounts humbly; retain other forms as distractors."
+    },
+    {
+      "item_id": "vocab-q034",
+      "original_number": 34,
+      "key": 2,
+      "basis": "交渉を重ねていくしかあるまい: no other realistic course."
+    },
+    {
+      "item_id": "vocab-q035",
+      "original_number": 35,
+      "key": 3,
+      "basis": "声をかけてくれればよかったのに expresses regret."
+    },
+    {
+      "item_id": "vocab-q036",
+      "original_number": 36,
+      "key": 1,
+      "basis": "Order 3-4-1-2; third slot/STAR is 買えずにいた."
+    },
+    {
+      "item_id": "vocab-q037",
+      "original_number": 37,
+      "key": 3,
+      "basis": "Order 4-1-3-2; third slot/STAR is 聞こえはいいが."
+    },
+    {
+      "item_id": "vocab-q038",
+      "original_number": 38,
+      "key": 2,
+      "basis": "Order 4-1-2-3; third slot/STAR is 新人に務まるのかと."
+    },
+    {
+      "item_id": "vocab-q039",
+      "original_number": 39,
+      "key": 4,
+      "basis": "Order 2-1-4-3; third slot/STAR is 進めた."
+    },
+    {
+      "item_id": "vocab-q040",
+      "original_number": 40,
+      "key": 3,
+      "basis": "Order 2-3-4-1; second slot/STAR is における."
+    },
+    {
+      "item_id": "vocab-q041",
+      "original_number": 41,
+      "key": 3,
+      "basis": "消すように is the self-reminder written in the notebook."
+    },
+    {
+      "item_id": "vocab-q042",
+      "original_number": 42,
+      "key": 1,
+      "basis": "やつ identifies one troublesome self; unlicensed demonstrative/plural options fail."
+    },
+    {
+      "item_id": "vocab-q043",
+      "original_number": 43,
+      "key": 2,
+      "basis": "が contrasts the troublesome novelist with the other working selves."
+    },
+    {
+      "item_id": "vocab-q044",
+      "original_number": 44,
+      "key": 4,
+      "basis": "外すわけにもいかない: the central novelist cannot be removed."
+    },
+    {
+      "item_id": "vocab-q045",
+      "original_number": 45,
+      "key": 1,
+      "basis": "励ます completes the current description of encouraging the novelist self."
+    },
+    {
+      "item_id": "reading-q001",
+      "original_number": 46,
+      "key": 2,
+      "basis": "The author treats goals as a premise, not optional advice: option 2."
+    },
+    {
+      "item_id": "reading-q002",
+      "original_number": 47,
+      "key": 3,
+      "basis": "The difference is gaze lowering before versus after the smile peak: option 3."
+    },
+    {
+      "item_id": "reading-q003",
+      "original_number": 48,
+      "key": 1,
+      "basis": "Do not be constrained by the imagined perfect result; adapt to reality: option 1."
+    },
+    {
+      "item_id": "reading-q004",
+      "original_number": 49,
+      "key": 1,
+      "basis": "Assuming others speak truth makes signs of lies easy to overlook: option 1."
+    },
+    {
+      "item_id": "reading-q005",
+      "original_number": 50,
+      "key": 4,
+      "basis": "Selling well does not guarantee a good book: option 4."
+    },
+    {
+      "item_id": "reading-q006",
+      "original_number": 51,
+      "key": 4,
+      "basis": "Selection requires judging quality outside one’s own specialty: option 4."
+    },
+    {
+      "item_id": "reading-q007",
+      "original_number": 52,
+      "key": 3,
+      "basis": "A shared award decision feels like recognition of one’s values: option 3."
+    },
+    {
+      "item_id": "reading-q008",
+      "original_number": 53,
+      "key": 4,
+      "basis": "Restructuring reflects the market, not merely the company’s decision: option 4."
+    },
+    {
+      "item_id": "reading-q009",
+      "original_number": 54,
+      "key": 3,
+      "basis": "Pay depends on whether the employee generated company profit: option 3."
+    },
+    {
+      "item_id": "reading-q010",
+      "original_number": 55,
+      "key": 4,
+      "basis": "Act as an individual facing consumers rather than expecting company protection: option 4."
+    },
+    {
+      "item_id": "reading-q011",
+      "original_number": 56,
+      "key": 2,
+      "basis": "Accepting the opponent’s grounds entails recognizing their conclusion: option 2."
+    },
+    {
+      "item_id": "reading-q012",
+      "original_number": 57,
+      "key": 1,
+      "basis": "Losing feels bad because one must submit/follow: option 1; looking-down alternatives remain distractors."
+    },
+    {
+      "item_id": "reading-q013",
+      "original_number": 58,
+      "key": 1,
+      "basis": "Argument formally pursues truth: option 1; following the other person is conditional, not an end itself."
+    },
+    {
+      "item_id": "reading-q014",
+      "original_number": 59,
+      "key": 1,
+      "basis": "The public sees inconsistent attitudes toward privacy: option 1."
+    },
+    {
+      "item_id": "reading-q015",
+      "original_number": 60,
+      "key": 3,
+      "basis": "Advance self-disclosure prevents others constructing the image: option 3."
+    },
+    {
+      "item_id": "reading-q016",
+      "original_number": 61,
+      "key": 2,
+      "basis": "The tool enables independent public information release: option 2, not guaranteed effects."
+    },
+    {
+      "item_id": "reading-q017",
+      "original_number": 62,
+      "key": 1,
+      "basis": "People try to retain or regain initiative in self-construction: option 1."
+    },
+    {
+      "item_id": "reading-q018",
+      "original_number": 63,
+      "key": 3,
+      "basis": "A downplays strict accuracy; B stresses observation and thought: option 3."
+    },
+    {
+      "item_id": "reading-q019",
+      "original_number": 64,
+      "key": 4,
+      "basis": "Both value enjoyment when drawing: option 4."
+    },
+    {
+      "item_id": "reading-q020",
+      "original_number": 65,
+      "key": 2,
+      "basis": "Embodied skills cannot be fully communicated in language: option 2."
+    },
+    {
+      "item_id": "reading-q021",
+      "original_number": 66,
+      "key": 4,
+      "basis": "Continued effort was necessary to approach a distant goal: option 4."
+    },
+    {
+      "item_id": "reading-q022",
+      "original_number": 67,
+      "key": 2,
+      "basis": "Efficiency and machines made acquiring bodily skills unnecessary: option 2."
+    },
+    {
+      "item_id": "reading-q023",
+      "original_number": 68,
+      "key": 3,
+      "basis": "Find work’s meaning and joy in the changed era: option 3."
+    },
+    {
+      "item_id": "reading-q024",
+      "original_number": 69,
+      "key": 3,
+      "basis": "Year-round flower work is volunteer 2; apply a week before March 15 and attend either March 15 or 16: option 3."
+    },
+    {
+      "item_id": "reading-q025",
+      "original_number": 70,
+      "key": 1,
+      "basis": "Volunteer 1 participants owe no extra fee for event 3; arrive two hours before the event: option 1."
+    }
+  ]
+}

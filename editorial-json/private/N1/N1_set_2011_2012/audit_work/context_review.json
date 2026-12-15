@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "vocab-b002",
+    "type": "example",
+    "decision": "Restored complete local example; worked labels uniquely corrected1-3-2-4 with official corroboration; options and key2 remain identical to source.",
+    "complete": true
+  },
+  {
+    "item_id": "vocab-b001",
+    "type": "passage",
+    "decision": "Full title, six paragraphs, seven gap labels41/42/43a/43b/44/45a/45b, date/byline and two notes; 感興 reading body+note; layout enclosure.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b001",
+    "type": "passage",
+    "decision": "Two full pottery paragraphs, note and byline. Publisher/NDL 江口滉 retained over clearly printed 混.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b002",
+    "type": "passage",
+    "decision": "Full weak/strong quotation; both 嘘 aids; 吉田脩二 publisher identity retained over print 修二.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b003",
+    "type": "passage",
+    "decision": "Full enclosed tyre notice, company/date/title/two paragraphs/以上; temporal noに wording retained. Distinct from official workbook short selection.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b004",
+    "type": "passage",
+    "decision": "Full adolescent-stress passage unchanged; exact official parallelQ48 confirms text.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b005",
+    "type": "passage",
+    "decision": "Three science paragraphs; 理想化 underline exact; 愛 and 花弁 aids restored; two notes and byline retained.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b006",
+    "type": "passage",
+    "decision": "Four housing paragraphs; source-supported 経済状勢 retained, not polished; 終 and 住処 readings in both body and note.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b007",
+    "type": "passage",
+    "decision": "All five paragraphs and three notes; both targets exact and circled references separate; nine distinct ruby bases with witnessed repeats, without changing words.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b008",
+    "type": "passage",
+    "decision": "Full three-paragraph cultivation analogy with two underlines and three notes; 気質は already correct; repeated 大風呂敷/農夫 and selective other readings restored.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b009",
+    "type": "passage",
+    "decision": "Complete A and three B paragraphs, 中略, both citations and three notes; separate enclosures; inherited URL retained from compact and official exact parallel.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b010",
+    "type": "passage",
+    "decision": "Complete thought/expression prose through final domination sentence; 中略 and target exact; only printed 頃 ruby restored.",
+    "complete": true
+  },
+  {
+    "item_id": "reading-b011",
+    "type": "table",
+    "decision": "Ten complete jobs/five substantive columns, now valid caption and ruled semantic grid. Both indexed standalone images inspected; text cells unchanged. Fictional July25 Saturday preserved; no real-world calendar substitution.",
+    "complete": true
+  }
+]

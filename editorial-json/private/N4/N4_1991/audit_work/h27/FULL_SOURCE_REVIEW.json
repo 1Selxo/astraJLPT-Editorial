@@ -1,0 +1,320 @@
+{
+  "at": "2026-10-28T05:13:57.521600+00:00",
+  "source": {
+    "path": "src/JLPT N1-N5, Past papers/N4/N4-1991-2009年/（1991年-2009年）N4真题听力/日语能力考试1991～1999年试题集4级.pdf",
+    "bytes": 5076347,
+    "mtime_ns": 1674975546000000000,
+    "sha256": "6da6084a74b617608dfaef9bc70072dd8ea7bac410ef77de7ae90f5603c569db",
+    "tier": 3,
+    "pages": 361,
+    "vision": "preprocess/N4/N4_multiple/VisionOCR/pdf_1",
+    "paddle": "preprocess/N4/N4_multiple/PaddleOCR/pdf_1",
+    "role": "approved_primary",
+    "aliases": [
+      "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集4級.pdf"
+    ]
+  },
+  "approved_written_pages": [
+    {
+      "page": 15,
+      "source_folio": 1,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-15.png",
+        "bytes": 180409,
+        "mtime_ns": 1793162840183583000,
+        "sha256": "58605aaea6e931cf4a12fc81e94f8dc5cc6d161d678b656a52ce9abdaea2a99a"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 16,
+      "source_folio": 2,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-16.png",
+        "bytes": 135112,
+        "mtime_ns": 1793162840234804600,
+        "sha256": "d93349990fddda42aed8acfbcb82b642425697052efe722426769933d241165d"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 17,
+      "source_folio": 3,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-17.png",
+        "bytes": 80859,
+        "mtime_ns": 1793162966723412800,
+        "sha256": "2a6372bcdd0a4af52e8c8094f180347b39e0d50105c5a07ab7d71d9b9cf0663f"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 18,
+      "source_folio": 4,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-18.png",
+        "bytes": 138148,
+        "mtime_ns": 1793162966775486100,
+        "sha256": "d69343041c06d14c99452fa7da338ce83aaa688b00f47ba6c00d11da3631c881"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 19,
+      "source_folio": 5,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-19.png",
+        "bytes": 36594,
+        "mtime_ns": 1793162966819494800,
+        "sha256": "5cfa8da8fab85cc20bb7ecc3ed37573c3f9c278f3a95b063e130267afbcc7d3c"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 20,
+      "source_folio": 6,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-20.png",
+        "bytes": 117847,
+        "mtime_ns": 1793162966869540300,
+        "sha256": "fb84d0f9d9ff4e329b4848f4e118accc57b12449dd623180af467d7cf45aaac2"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 21,
+      "source_folio": 7,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-21.png",
+        "bytes": 66399,
+        "mtime_ns": 1793162966914581400,
+        "sha256": "6b26b21b37a173ba37265f3de852b3b9698f186843552a26c34331a1feefa099"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 22,
+      "source_folio": 8,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-22.png",
+        "bytes": 120019,
+        "mtime_ns": 1793162966965268500,
+        "sha256": "7919070ba6eb36848ae3224abf8960d4a7af9719994ea29b25a7bd9f0292f6a1"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 23,
+      "source_folio": 9,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-23.png",
+        "bytes": 93787,
+        "mtime_ns": 1793162967012312400,
+        "sha256": "f77b6037d78e884651e52f063f9b3d41d9a971275de43d46df28b1e52545b80f"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 38,
+      "source_folio": 24,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-38.png",
+        "bytes": 189307,
+        "mtime_ns": 1793162967068182600,
+        "sha256": "84d8ff911904bdd774824287a03d9feb0f4a16d24cb21e70a62c3d82a52b22ab"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 39,
+      "source_folio": 25,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-39.png",
+        "bytes": 111519,
+        "mtime_ns": 1793162967118502200,
+        "sha256": "f5bb6491108e5ee15ac560870d641ba7f80cd54e3b327578320d9d3226bfea27"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 40,
+      "source_folio": 26,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-40.png",
+        "bytes": 113552,
+        "mtime_ns": 1793162967167548000,
+        "sha256": "c57d551b94a48d70e1f1c8650a0c48c0a28aecc4e4e879da40dc1f73b53343ef"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 41,
+      "source_folio": 27,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-41.png",
+        "bytes": 21185,
+        "mtime_ns": 1793162967210587100,
+        "sha256": "0e43bd52c67e267a947497ac9a41f3f440604a5958098e354fd3678e71ff2f0e"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 42,
+      "source_folio": 28,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-42.png",
+        "bytes": 132860,
+        "mtime_ns": 1793162967262634300,
+        "sha256": "6dac14ce2ad5639290e2f83289fc9d756bd522ea8b75eb7d03724dd8ff9e00c3"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 43,
+      "source_folio": 29,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-43.png",
+        "bytes": 101194,
+        "mtime_ns": 1793162967311679800,
+        "sha256": "3e438dbfd38069d644cfa8bca613cd29105d4f96239cbe6f04b8246b4a4a09dc"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 44,
+      "source_folio": 30,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-44.png",
+        "bytes": 109728,
+        "mtime_ns": 1793162967359722800,
+        "sha256": "c8724369336f7405aca20b222217e55d87fce8f60927ec9654eec094ad1a2789"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 45,
+      "source_folio": 31,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-45.png",
+        "bytes": 113313,
+        "mtime_ns": 1793162967408767100,
+        "sha256": "b2e9045583dfd57cfd773c383b7ee1367c52c9a5ed03d6bc9fb299f12f064263"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 46,
+      "source_folio": 32,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-46.png",
+        "bytes": 28543,
+        "mtime_ns": 1793162967452886700,
+        "sha256": "c3e797e532b24affe9a7b93d3f8ac7a0c5044ed87aa4ed03919374af4d2a8b75"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 47,
+      "source_folio": 33,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-47.png",
+        "bytes": 176261,
+        "mtime_ns": 1793162967505444000,
+        "sha256": "35b56514b7a401571facd1b22d5e829dd5dccf569655cf8d8e1a2c5e9629dbbb"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 48,
+      "source_folio": 34,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-48.png",
+        "bytes": 141609,
+        "mtime_ns": 1793162967557202500,
+        "sha256": "5a4c114a661d50d1d73aa8d2b02bc6492a6c3eac321cd8af5de27cfe49a24f99"
+      },
+      "full_page_directly_read": true
+    },
+    {
+      "page": 49,
+      "source_folio": 35,
+      "raster": {
+        "path": "preprocess/N4/N4_1991/audit_work/h27/source-pages/primary-49.png",
+        "bytes": 129588,
+        "mtime_ns": 1793162967607248700,
+        "sha256": "67331eba43e4ec9017c8a6a3488f3050cedc5691fa9fff28a9b53b7b1e0826a0"
+      },
+      "full_page_directly_read": true
+    }
+  ],
+  "covers": 2,
+  "body_pages": 19,
+  "questions": 87,
+  "choices": 348,
+  "examples": 6,
+  "contexts_and_passages": 12,
+  "source_body_ruby": 0,
+  "project_body_ruby": 0,
+  "source_only_ruby": true,
+  "primary_key_regions_read": {
+    "page": 53,
+    "regions": [
+      "vocabulary upper list",
+      "reading/grammar lower list"
+    ],
+    "outside_approval": true
+  },
+  "written_forms_inspected": [
+    50,
+    52
+  ],
+  "administration_fully_read": [
+    54,
+    55,
+    56
+  ],
+  "listening_deferred": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "secondary_comparison": {
+    "path": "preprocess/N4/N4_1991/audit_work/h27/FOCUSED_SECONDARY_PIXEL_COMPARISON.json",
+    "bytes": 15160,
+    "mtime_ns": 1793163719131659100,
+    "sha256": "3a7fd31ed57af09b7a4d65a26e0fc4374150dd919f7c4045e3cda924e9ecc292"
+  },
+  "manual_sources": [
+    {
+      "path": "preprocess/N4/N4_1991/audit_work/h27/vocabulary_source.py",
+      "bytes": 6922,
+      "mtime_ns": 1793163181227878200,
+      "sha256": "332af1a5d3d287b09a402af2c294381e98183a5901b5b879b950b08540776107"
+    },
+    {
+      "path": "preprocess/N4/N4_1991/audit_work/h27/reading_source.py",
+      "bytes": 10641,
+      "mtime_ns": 1793163584060995700,
+      "sha256": "8e97bbee9dc483ea12eb09147953e3569570628c851430bffd761ea351d3d707"
+    }
+  ],
+  "findings": [
+    "All 87 keys reasoned from the complete questions and all four choices before comparison with the separate printed key; all agree.",
+    "Vocabulary example II retains four source glyph crops; the two-bar distractor is not forced into Unicode.",
+    "Scored orthography q022 options 3/4 are スクタイ/スタクイ; q023 preserves ウイシュツ/ワイシュツ distractors.",
+    "Headings retain source えらびなさい and source-specific task descriptions.",
+    "All 24 picture options retain source frames and labels; eight graph and four schematic map panels still require the final all-owner native-graphic assessment.",
+    "No missing written content, source departure or provisional text/key field identified."
+  ]
+}

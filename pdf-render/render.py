@@ -18,7 +18,8 @@ def render(unit,variant,compile_pdf=True):
     (work/'paper.tex').write_text(generate(model,work),encoding='utf-8')
     if not compile_pdf:return {'unit':unit,'variant':variant,'status':'native-tex-validated'}
     env=environment()
-    from line_clearance import plan,write_plan,boundaries,reserves,preserve_page
+    from line_clearance import plan,write_plan,boundaries,reserves,preserve_page,check_body_streams
+    approved=contract()['owners'][unit].get('clearance_body_sha256',{}).get(variant)
     targets={};held=set();pass_number=0
     while True:
         pass_number+=1
@@ -32,6 +33,13 @@ def render(unit,variant,compile_pdf=True):
             reductions=reserves(work,measured)
             before=boundaries(work) if measured else None
         elif {k:v for k,v in measured.items() if k not in held}==targets:
+            # A reviewed layout may already include the measured reductions.
+            # Require every approved page stream before accepting that break.
+            if approved is not None:
+                import fitz
+                with fitz.open(work/'paper.pdf') as body:
+                    check_body_streams(body,approved)
+                break
             if before is None:
                 break
             after=boundaries(work)
@@ -46,9 +54,10 @@ def render(unit,variant,compile_pdf=True):
             raise RuntimeError(f'Unstable annotation positions in {work}')
         targets={k:v for k,v in measured.items() if k not in held}
         write_plan(work,targets)
-    from public_paths import RENAMED,stem
-    name=stem(unit)+('.norubi' if variant=='norubi' and unit in RENAMED else '' )+'.pdf' if unit in RENAMED else unit+'.'+model['public_output']['class']+'.pdf'
-    target=BASE/('outputnorubi' if variant=='norubi' else 'output')/name
+    from public_paths import renderer_pdf
+    output=model['public_output']['complete_path']
+    if variant=='norubi':output=output.replace('output/', 'outputnorubi/', 1)
+    target=BASE/renderer_pdf(unit,output,variant)
     target.parent.mkdir(exist_ok=True)
     if model['layout'].get('booklets'):
         from assemble import assemble

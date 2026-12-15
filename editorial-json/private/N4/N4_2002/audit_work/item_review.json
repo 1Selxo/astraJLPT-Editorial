@@ -1,0 +1,1651 @@
+{
+  "unit": "N4_2002",
+  "item_evidence": {
+    "vocab-b001": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q001": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 1,
+      "printed_label": 1
+    },
+    "vocab-q002": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 2,
+      "printed_label": 2
+    },
+    "vocab-q003": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 3,
+      "printed_label": 3
+    },
+    "vocab-b002": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q004": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 4,
+      "printed_label": 1
+    },
+    "vocab-q005": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 5,
+      "printed_label": 2
+    },
+    "vocab-b003": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q006": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 6,
+      "printed_label": 1
+    },
+    "vocab-q007": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 7,
+      "printed_label": 2
+    },
+    "vocab-q008": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 8,
+      "printed_label": 3
+    },
+    "vocab-b004": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q009": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 9,
+      "printed_label": 1
+    },
+    "vocab-q010": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 10,
+      "printed_label": 2
+    },
+    "vocab-q011": {
+      "physical_pages": [
+        1
+      ],
+      "kind": "scored_question",
+      "original_number": 11,
+      "printed_label": 3
+    },
+    "vocab-b005": {
+      "physical_pages": [
+        1,
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q012": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 12,
+      "printed_label": 1
+    },
+    "vocab-q013": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 13,
+      "printed_label": 2
+    },
+    "vocab-b006": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q014": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 14,
+      "printed_label": 1
+    },
+    "vocab-q015": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 15,
+      "printed_label": 2
+    },
+    "vocab-b007": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q016": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 16,
+      "printed_label": 1
+    },
+    "vocab-q017": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 17,
+      "printed_label": 2
+    },
+    "vocab-q018": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 18,
+      "printed_label": 3
+    },
+    "vocab-q019": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 19,
+      "printed_label": 4
+    },
+    "vocab-b008": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q020": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 20,
+      "printed_label": 1
+    },
+    "vocab-q021": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 21,
+      "printed_label": 2
+    },
+    "vocab-b009": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q022": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 22,
+      "printed_label": 1
+    },
+    "vocab-q023": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 23,
+      "printed_label": 2
+    },
+    "vocab-b010": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q024": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 24,
+      "printed_label": 1
+    },
+    "vocab-q025": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 25,
+      "printed_label": 2
+    },
+    "vocab-q026": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 26,
+      "printed_label": 1
+    },
+    "vocab-q027": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 27,
+      "printed_label": 2
+    },
+    "vocab-q028": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 28,
+      "printed_label": 3
+    },
+    "vocab-q029": {
+      "physical_pages": [
+        2
+      ],
+      "kind": "scored_question",
+      "original_number": 29,
+      "printed_label": 4
+    },
+    "vocab-q030": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 30,
+      "printed_label": 5
+    },
+    "vocab-q031": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 31,
+      "printed_label": 6
+    },
+    "vocab-q032": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 32,
+      "printed_label": 7
+    },
+    "vocab-q033": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 33,
+      "printed_label": 8
+    },
+    "vocab-q034": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 34,
+      "printed_label": 9
+    },
+    "vocab-q035": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 35,
+      "printed_label": 10
+    },
+    "vocab-q036": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 36,
+      "printed_label": 1
+    },
+    "vocab-q037": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 37,
+      "printed_label": 2
+    },
+    "vocab-q038": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 38,
+      "printed_label": 3
+    },
+    "vocab-q039": {
+      "physical_pages": [
+        3
+      ],
+      "kind": "scored_question",
+      "original_number": 39,
+      "printed_label": 4
+    },
+    "vocab-q040": {
+      "physical_pages": [
+        3,
+        4
+      ],
+      "kind": "scored_question",
+      "original_number": 40,
+      "printed_label": 5
+    },
+    "reading-q001": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 1,
+      "printed_label": 1
+    },
+    "reading-q002": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 2,
+      "printed_label": 2
+    },
+    "reading-q003": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 3,
+      "printed_label": 3
+    },
+    "reading-q004": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 4,
+      "printed_label": 4
+    },
+    "reading-q005": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 5,
+      "printed_label": 5
+    },
+    "reading-q006": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 6,
+      "printed_label": 6
+    },
+    "reading-q007": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 7,
+      "printed_label": 7
+    },
+    "reading-q008": {
+      "physical_pages": [
+        22
+      ],
+      "kind": "scored_question",
+      "original_number": 8,
+      "printed_label": 8
+    },
+    "reading-q009": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 9,
+      "printed_label": 9
+    },
+    "reading-q010": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 10,
+      "printed_label": 10
+    },
+    "reading-q011": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 11,
+      "printed_label": 11
+    },
+    "reading-q012": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 12,
+      "printed_label": 12
+    },
+    "reading-q013": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 13,
+      "printed_label": 13
+    },
+    "reading-q014": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 14,
+      "printed_label": 14
+    },
+    "reading-q015": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 15,
+      "printed_label": 15
+    },
+    "reading-q016": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 16,
+      "printed_label": 1
+    },
+    "reading-q017": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 17,
+      "printed_label": 2
+    },
+    "reading-q018": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 18,
+      "printed_label": 3
+    },
+    "reading-q019": {
+      "physical_pages": [
+        23
+      ],
+      "kind": "scored_question",
+      "original_number": 19,
+      "printed_label": 4
+    },
+    "reading-q020": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 20,
+      "printed_label": 5
+    },
+    "reading-q021": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 21,
+      "printed_label": 6
+    },
+    "reading-q022": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 22,
+      "printed_label": 7
+    },
+    "reading-q023": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 23,
+      "printed_label": 8
+    },
+    "reading-q024": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 24,
+      "printed_label": 9
+    },
+    "reading-q025": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 25,
+      "printed_label": 10
+    },
+    "reading-q026": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 26,
+      "printed_label": 11
+    },
+    "reading-q027": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 27,
+      "printed_label": 12
+    },
+    "reading-q028": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 28,
+      "printed_label": 13
+    },
+    "reading-q029": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 29,
+      "printed_label": 14
+    },
+    "reading-q030": {
+      "physical_pages": [
+        24
+      ],
+      "kind": "scored_question",
+      "original_number": 30,
+      "printed_label": 15
+    },
+    "reading-q031": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 31,
+      "printed_label": 1
+    },
+    "reading-q032": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 32,
+      "printed_label": 2
+    },
+    "reading-q033": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 33,
+      "printed_label": 3
+    },
+    "reading-q034": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 34,
+      "printed_label": 4
+    },
+    "reading-q035": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 35,
+      "printed_label": 5
+    },
+    "reading-q036": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 36,
+      "printed_label": 1
+    },
+    "reading-q037": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 37,
+      "printed_label": 2
+    },
+    "reading-q038": {
+      "physical_pages": [
+        25
+      ],
+      "kind": "scored_question",
+      "original_number": 38,
+      "printed_label": 3
+    },
+    "reading-q039": {
+      "physical_pages": [
+        25,
+        26
+      ],
+      "kind": "scored_question",
+      "original_number": 39,
+      "printed_label": 4
+    },
+    "reading-q040": {
+      "physical_pages": [
+        26
+      ],
+      "kind": "scored_question",
+      "original_number": 40,
+      "printed_label": 5
+    },
+    "reading-b001": {
+      "physical_pages": [
+        26
+      ],
+      "kind": "required_dialogue"
+    },
+    "reading-q041": {
+      "physical_pages": [
+        26
+      ],
+      "kind": "scored_question",
+      "original_number": 41,
+      "printed_label": 1
+    },
+    "reading-q042": {
+      "physical_pages": [
+        26
+      ],
+      "kind": "scored_question",
+      "original_number": 42,
+      "printed_label": 2
+    },
+    "reading-q043": {
+      "physical_pages": [
+        26
+      ],
+      "kind": "scored_question",
+      "original_number": 43,
+      "printed_label": 3
+    },
+    "reading-q044": {
+      "physical_pages": [
+        26,
+        27
+      ],
+      "kind": "scored_question",
+      "original_number": 44,
+      "printed_label": 4
+    },
+    "reading-q045": {
+      "physical_pages": [
+        27
+      ],
+      "kind": "scored_question",
+      "original_number": 45,
+      "printed_label": 1
+    },
+    "reading-q046": {
+      "physical_pages": [
+        27
+      ],
+      "kind": "scored_question",
+      "original_number": 46,
+      "printed_label": 2
+    },
+    "reading-q047": {
+      "physical_pages": [
+        27
+      ],
+      "kind": "scored_question",
+      "original_number": 47,
+      "printed_label": 3
+    }
+  },
+  "answer_reasoning": [
+    {
+      "item_id": "vocab-q001",
+      "key": 3,
+      "reason": "八日 is read ようか here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 3,
+      "reason": "十日 is read とおか here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 4,
+      "reason": "父 is read ちち here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "reason": "西 is read にし here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 1,
+      "reason": "空 is read そら here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 4,
+      "reason": "一週間 is read いっしゅうかん here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 1,
+      "reason": "会社 is read かいしゃ here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 2,
+      "reason": "休んで is read やすんで here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 3,
+      "reason": "女の子 is read おんなのこ here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 2,
+      "reason": "外国 is read がいこく here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 1,
+      "reason": "生まれました is read うまれました here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 3,
+      "reason": "千円 is read せんえん here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 1,
+      "reason": "魚 is read さかな here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 2,
+      "reason": "午前中 is read ごぜんちゅう here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 4,
+      "reason": "耳 is read みみ here; all other readings preserved.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "The key selects 高い. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 3,
+      "reason": "The key selects 山. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 1,
+      "reason": "The key selects 上. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 4,
+      "reason": "The key selects 学校. Unrecovered wrong-character forms prevent use of the full question.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 2,
+      "reason": "The key selects バス. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 1,
+      "reason": "The key selects タクシー. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 3,
+      "reason": "The key selects 店. Unrecovered wrong-character forms prevent use of the full question.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 4,
+      "reason": "The key selects 左. Unrecovered wrong-character forms prevent use of the full question.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 1,
+      "reason": "The key selects 南. Unrecovered wrong-character forms prevent use of the full question.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 4,
+      "reason": "The key selects 多い. All four surviving spellings checked; retain wrong forms.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 2,
+      "reason": "が marks the desired object withほしい; key2.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 1,
+      "reason": "いろいろな countries fits the workplace description; other choices fail syntax or meaning.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 3,
+      "reason": "かぶる takes a hat:ぼうし.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 1,
+      "reason": "Sugar is put into coffee:いれて. Preserve the distinctはいて/はいって distractors.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 4,
+      "reason": "Pages count reading quantity:10ページ.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 4,
+      "reason": "それでは announces the next action when the time arrives.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 1,
+      "reason": "Accepting the cleaning offer usesおねがいします. All witnesses show non-keyどうしたしまして; preserve with a public uncertainty case rather than silently regularizing it.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 3,
+      "reason": "Polite introduction of a person usesこちら.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 3,
+      "reason": "ちがいます denies that the camera is yours.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 2,
+      "reason": "Being tired motivates sleeping immediately:すぐに.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 4,
+      "reason": "Not very cold is closest to a little cold, key4.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 3,
+      "reason": "The library visit aligns with borrowing a book, key3.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 4,
+      "reason": "Lively park means many people, key4.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "reason": "Always leaving at7 corresponds to leaving daily, not arriving or sometimes.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "reason": "A bank is where money is withdrawn, key2.",
+      "key_source_pages": [
+        28
+      ],
+      "basis": "All three local vocabulary key panels agree; evaluated against actual wording and every option. Missing-glyph fragments are not playable."
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 2,
+      "reason": "や joins examples in a purchased list.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 3,
+      "reason": "を marks the place being left.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 1,
+      "reason": "で marks telephone as the means of conversation.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 4,
+      "reason": "を marks the invited person.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 2,
+      "reason": "から marks the starting time.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 4,
+      "reason": "から marks the reference point for distance.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 1,
+      "reason": "会う takes the person met withに. Repair友どち to友だち separately; key unchanged.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 3,
+      "reason": "The contrastive object/topic before the negative predicate takesは. Restore the missing answer slot afterテレビ separately.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 3,
+      "reason": "だけ fits only Ogawa with affirmative飲みます;しか needs a negative.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 4,
+      "reason": "ね seeks agreement about the heat.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 2,
+      "reason": "で marks the wind as cause.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 4,
+      "reason": "で marks where the boarding action occurs.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 2,
+      "reason": "に expresses frequency per day.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 3,
+      "reason": "Verb stem＋に行く expresses purpose.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 1,
+      "reason": "から gives the reason for not going out.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 2,
+      "reason": "Negative request:食べないでください.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 2,
+      "reason": "はいて connects putting on shoes to going outside.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 1,
+      "reason": "あまり with negative na-adjective predicate:すきではありません.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 3,
+      "reason": "Past relative clauseきのう買った modifiesカメラ.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 2,
+      "reason": "で links the na-adjectiveしずか toいい.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 1,
+      "reason": "ます-stem聞き＋ながら expresses simultaneous action.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 3,
+      "reason": "Dictionary formねる before前に.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 1,
+      "reason": "Past formした beforeあとで.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 4,
+      "reason": "なった時 identifies having become ill; other forms fail meaning or syntax.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 4,
+      "reason": "Desire predicate食べたいです takes the desired food withが.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 2,
+      "reason": "い-adjectiveく＋する:あかるくする.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 1,
+      "reason": "Noun directly precedesでしょう.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 4,
+      "reason": "しずかにしてください asks for quiet.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 3,
+      "reason": "いい changes toよく beforeなる.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 4,
+      "reason": "Adverbialはやく modifiesねます.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 2,
+      "reason": "いくつ asks the number of apples.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 4,
+      "reason": "ぐらい gives approximate duration.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 3,
+      "reason": "こちら indicates the location;その/どんな require a following noun.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "reason": "One cylindrical object isいっぽん.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 3,
+      "reason": "Current possession isもっています.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 3,
+      "reason": "たいへんですね expresses sympathy.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 1,
+      "reason": "Having work explains declining tomorrow’s invitation.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 1,
+      "reason": "Identify which person by the visible glasses, key1.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 2,
+      "reason": "わかりました acknowledges the instruction.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 4,
+      "reason": "そうですね agrees to the suggested break.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 2,
+      "reason": "どう asks how to use the tape recorder.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 1,
+      "reason": "これですね points to a button; B then corrects the choice to blue. Askingどれ or naming blue would not fit that correction.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 3,
+      "reason": "つぎに asks whether the next step is the white button.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 4,
+      "reason": "First press blue, then insert the tape, then white. Only option4 has the correct sequence.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 2,
+      "reason": "Both pets are cute; colors differ and both play outside, so key2.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 1,
+      "reason": "After the source-supported opening is restored, B explains not bringing an umbrella because the morning was fine; A offers one. Key1 follows; unrepaired local fragment alone is insufficient.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 4,
+      "reason": "Neither of the two calls reached the friend; the narrator did not speak with the friend, key4.",
+      "key_source_pages": [
+        29
+      ],
+      "basis": "All three local reading key panels agree; checked against all choices and the complete context, including separately recorded source repairs."
+    }
+  ],
+  "omitted_question_ids": [
+    "vocab-q019",
+    "vocab-q022",
+    "vocab-q023",
+    "vocab-q024"
+  ],
+  "question_order": {
+    "vocab": [
+      "vocab-q001",
+      "vocab-q002",
+      "vocab-q003",
+      "vocab-q004",
+      "vocab-q005",
+      "vocab-q006",
+      "vocab-q007",
+      "vocab-q008",
+      "vocab-q009",
+      "vocab-q010",
+      "vocab-q011",
+      "vocab-q012",
+      "vocab-q013",
+      "vocab-q014",
+      "vocab-q015",
+      "vocab-q016",
+      "vocab-q017",
+      "vocab-q018",
+      "vocab-q020",
+      "vocab-q021",
+      "vocab-q025",
+      "vocab-q026",
+      "vocab-q027",
+      "vocab-q028",
+      "vocab-q029",
+      "vocab-q030",
+      "vocab-q031",
+      "vocab-q032",
+      "vocab-q033",
+      "vocab-q034",
+      "vocab-q035",
+      "vocab-q036",
+      "vocab-q037",
+      "vocab-q038",
+      "vocab-q039",
+      "vocab-q040"
+    ],
+    "reading": [
+      "reading-q001",
+      "reading-q002",
+      "reading-q003",
+      "reading-q004",
+      "reading-q005",
+      "reading-q006",
+      "reading-q007",
+      "reading-q008",
+      "reading-q009",
+      "reading-q010",
+      "reading-q011",
+      "reading-q012",
+      "reading-q013",
+      "reading-q014",
+      "reading-q015",
+      "reading-q016",
+      "reading-q017",
+      "reading-q018",
+      "reading-q019",
+      "reading-q020",
+      "reading-q021",
+      "reading-q022",
+      "reading-q023",
+      "reading-q024",
+      "reading-q025",
+      "reading-q026",
+      "reading-q027",
+      "reading-q028",
+      "reading-q029",
+      "reading-q030",
+      "reading-q031",
+      "reading-q032",
+      "reading-q033",
+      "reading-q034",
+      "reading-q035",
+      "reading-q036",
+      "reading-q037",
+      "reading-q038",
+      "reading-q039",
+      "reading-q040",
+      "reading-q041",
+      "reading-q042",
+      "reading-q043",
+      "reading-q044",
+      "reading-q045",
+      "reading-q046",
+      "reading-q047"
+    ]
+  }
+}

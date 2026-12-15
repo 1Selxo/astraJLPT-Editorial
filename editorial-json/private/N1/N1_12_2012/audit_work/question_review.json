@@ -1,0 +1,2833 @@
+[
+  {
+    "id": "vocab-q001",
+    "printed_number": 1,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "枠 is わく; keep the distinct kanji-reading distractors.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q002",
+    "printed_number": 2,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "網羅 is もうら; terminal punctuation is a documented source variant.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-vocab-q002-stem-html"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q003",
+    "printed_number": 3,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "名誉 is めいよ; do not repair the invented reading distractors; ending punctuation remains bounded.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-vocab-q003-stem-html"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q004",
+    "printed_number": 4,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "費やした is ついやした, contrasted with 冷やした and malformed readings; underline excludes the stop.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q005",
+    "printed_number": 5,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "由緒 is ゆいしょ; no extra long vowels.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q006",
+    "printed_number": 6,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "手際 is てぎわ, the efficiency/skill term in the work description.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q007",
+    "printed_number": 7,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "急遽 fits unexpected replacement of a department head immediately before a meeting; the other adverbs do not describe that contingency naturally.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q008",
+    "printed_number": 8,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "言い張って is continuing to insist that the application was submitted; retain the three distinct 言い compounds.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q009",
+    "printed_number": 9,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "互いに妥協 is mutual compromise to reach agreement; reconciliation or assimilation is not the stated negotiation action.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q010",
+    "printed_number": 10,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "寄与する describes a contribution to future medicine; distribution/diffusion distractors remain intact.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q011",
+    "printed_number": 11,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "人出 is the number of people expected at an event; 人込み、人波、人通り describe different phenomena.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q012",
+    "printed_number": 12,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "リストアップ is enumerating all needed tasks before assignment.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q013",
+    "printed_number": 13,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "痛みが和らいできた describes easing pain, rather than the person weakening or resting.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q014",
+    "printed_number": 14,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "当面 means しばらくは in this future price statement.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q015",
+    "printed_number": 15,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "スケール means 規模, not policy, purpose or significance.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q016",
+    "printed_number": 16,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "しきりに describes repeatedly nodding; 何度も fits rather than size or occasional occurrence.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q017",
+    "printed_number": 17,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "先方 is the other party 相手, not necessarily an expert or superior.",
+    "principal_physical_pages": [
+      1
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q018",
+    "printed_number": 18,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "けなされる means being spoken of badly; retain its passive target and contrast with praise or disagreement.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q019",
+    "printed_number": 19,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "おっくうだ means 面倒だ; source underline excludes both quotation brackets.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q020",
+    "printed_number": 20,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "広大 appropriately describes a spacious campus. The damage, industries and building-size collocations are deliberately wrong.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q021",
+    "printed_number": 21,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "情熱を内に秘めている is the intended usage. Exact targets in choices1/2 end at 秘めて, before いる; do not repair the wrong usages.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N1_12_2012-AUD-004",
+      "N1_12_2012-AUD-005"
+    ]
+  },
+  {
+    "id": "vocab-q022",
+    "printed_number": 22,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "発散 describes releasing heat from a refrigerator; information publication and sprinkling/scattering are intentional distractors.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q023",
+    "printed_number": 23,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "仕業 negatively attributes the shutter graffiti; its positive deed, ordinary error and garden-care uses remain wrong.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q024",
+    "printed_number": 24,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "無造作 fits casually tying hair. Purchase availability, taste indifference and an approachable atmosphere require different words.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q025",
+    "printed_number": 25,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "総じて describes stores generally increasing sales; it does not mean almost, continuously since childhood, or a numeric total.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q026",
+    "printed_number": 26,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "にともない links growing energy consumption with economic growth.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q027",
+    "printed_number": 27,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "お届けに上がりたい is humble visiting/delivery language; preserve both telephone speaker turns.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q028",
+    "printed_number": 28,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "君も君だ is reciprocal criticism after conceding the other person's fault; final quotation punctuation varies.",
+    "principal_physical_pages": [
+      2
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-vocab-q028-stem"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q029",
+    "printed_number": 29,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "帰るべく expresses a purpose for hurrying through tasks, not an injunction or prohibition.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q030",
+    "printed_number": 30,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "雨だろうと雪だろうと expresses commuting regardless of weather; retain all four wrong/right constructions.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q031",
+    "printed_number": 31,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "子供のためを思ってのこと gives the parents' motive; no concessive も is needed.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q032",
+    "printed_number": 32,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "疑いようがないものの concedes undeniable ability while judging it too early to become prime minister.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q033",
+    "printed_number": 33,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "私たち営業の立場から言わせてもらえば humbly introduces the sales staff viewpoint; all roles/turns remain intact.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q034",
+    "printed_number": 34,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "間に合いそうになかったら gives the prospective condition for another call; the past/completed and causal options do not fit.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q035",
+    "printed_number": 35,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "といいましょうか hedges the speaker's description of a soothing design.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q036",
+    "printed_number": 36,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "STAR4-2-3-1: やめたいがスタッフ不足からやめるにやめられず; third slot3. Purpose-clauseため/ために is independent of the assembly.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-vocab-q036-stem"
+    ],
+    "edits": []
+  },
+  {
+    "id": "vocab-q037",
+    "printed_number": 37,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "STAR1-3-2-4: だったら人よりも詳しく知っているつもりの私でも; third slot2. Remove the sentence-breaking stop and the invented のこと in the explanatory assembly.",
+    "principal_physical_pages": [
+      3
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-vocab-q037-stem"
+    ],
+    "edits": [
+      "N1_12_2012-AUD-006",
+      "N1_12_2012-AUD-007"
+    ]
+  },
+  {
+    "id": "vocab-q038",
+    "printed_number": 38,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "STAR3-1-4-2: 自体がすでに才能なのであって好きだという気持ちがあればこそ; third slot4.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q039",
+    "printed_number": 39,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "STAR2-1-3-4: 仲間だとでも思っていたのだろうか; third slot3. Keep the conjectural でも placement.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q040",
+    "printed_number": 40,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "STAR2-4-1-3: 情報技術や交通手段の発達などで異文化間の交流が活発化した現代にあってはこれまでの考え方にこだわらず異なる価値観を理解しようとする; third slot1.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q041",
+    "printed_number": 41,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Blank41 is 大人: the following discussion contrasts children's earlier time with adults taking over.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q042",
+    "printed_number": 42,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Blank42 is そういう, referring back to the unspoken injunction against children disturbing adults.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q043",
+    "printed_number": 43,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Blank43 is そして, continuing from the growing adult dance circle into the narrator's memory.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q044",
+    "printed_number": 44,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Blank44 is 思わされた: the child is made to realize there is no role left for children.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "vocab-q045",
+    "printed_number": 45,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Blank45 is いうものである, concluding the assessment of adult-only time; the other modal endings conflict with that assertion.",
+    "principal_physical_pages": [
+      4
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q001",
+    "printed_number": 46,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Trends require imitation by many people; sales restricted to one designer are explicitly insufficient.",
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-reading-q001-stem"
+    ],
+    "edits": []
+  },
+  {
+    "id": "reading-q002",
+    "printed_number": 47,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Phone application is due7月10日 and charges through7月31日 must arrive by8月31日; separate the distribution date7月17日 and prohibition date8月1日.",
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q003",
+    "printed_number": 48,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "The internet can narrow one's world unless consciously used; choice3 captures the warning rather than merely affirming convenience.",
+    "principal_physical_pages": [
+      5
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q004",
+    "printed_number": 49,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Each person generates meaning and is a center; acknowledging many centers makes choice3 stronger than generic recognition of others.",
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q005",
+    "printed_number": 50,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Oversimplification from inadequate knowledge can distort facts or the overall picture; this is the stated frightening risk.",
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q006",
+    "printed_number": 51,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "The intermediate slump arises because increased knowledge makes clear explanation harder, not because understanding remains shallow.",
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q007",
+    "printed_number": 52,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Continue studying and think thoroughly about the essential point キモ; that is the specified path beyond the slump.",
+    "principal_physical_pages": [
+      6
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q008",
+    "printed_number": 53,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "The mismatch arises when an adult viewpoint reads writing framed through children's eyes; different childhood scenery alone is too narrow.",
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q009",
+    "printed_number": 54,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Retain printed/commentary key2 with public uncertainty: comparison with the childhood self in paragraph3 supports2, while childhood-viewpoint recollection in paragraph2 strongly supports3 and the archive selects3.",
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-reading-q009-key"
+    ],
+    "edits": []
+  },
+  {
+    "id": "reading-q010",
+    "printed_number": 55,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Opening children's books can reveal the child within and renew the adult's view; it is not primarily diagnosing current children's problems.",
+    "principal_physical_pages": [
+      7
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q011",
+    "printed_number": 56,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Changed relationships and diverse individual life patterns explain fast-food growth; uniform tastes or complete indifference are overstatements.",
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-reading-q011-stem"
+    ],
+    "edits": []
+  },
+  {
+    "id": "reading-q012",
+    "printed_number": 57,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "The symptom is fast food entering and exerting a homogenizing force within local urban food cultures, not merely increased outlet numbers.",
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q013",
+    "printed_number": 58,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Unnoticed weakening of social ties and habituation to standardized food forms captures the final paragraph; join the split 考えて in the prompt.",
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": [
+      "N1_12_2012-AUD-025"
+    ]
+  },
+  {
+    "id": "reading-q014",
+    "printed_number": 59,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "The definition combines livelihood skills/knowledge and the ability to relate suitably to others; neither freedom alone nor deference is sufficient.",
+    "principal_physical_pages": [
+      8
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q015",
+    "printed_number": 60,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Competing social and human views collide, making a shared educational ideal difficult.",
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q016",
+    "printed_number": 61,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Even the demand for independent critical judgment is a social/adult expectation, sharing the author's underlying structure rather than escaping it.",
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q017",
+    "printed_number": 62,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "Education involves some compulsion; what matters is whether necessary adult conditions are carefully identified and shared.",
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q018",
+    "printed_number": 63,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Both texts mention rapid access to a wanted word; A alone emphasizes portability/data capacity.",
+    "principal_physical_pages": [
+      9
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q019",
+    "printed_number": 64,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "A describes paper-specific reading pleasure; B reports students actively using paper and electronic dictionaries differently. B is descriptive, not a prescription to use both.",
+    "principal_physical_pages": [
+      10
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q020",
+    "printed_number": 65,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "The more fundamental issue is whether advertising is noticed at all, before expression or product-appeal discussion.",
+    "principal_physical_pages": [
+      10
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q021",
+    "printed_number": 66,
+    "key": 1,
+    "choices_reviewed": 4,
+    "full_item_review": "Recipients are preoccupied with their own affairs and screen out surplus information, not unwilling to remember things in general.",
+    "principal_physical_pages": [
+      10
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-reading-q021-options-0"
+    ],
+    "edits": []
+  },
+  {
+    "id": "reading-q022",
+    "printed_number": 67,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Mere stimulus briefly surprises without entering the heart; restore こういう意見 underline and retain the independently witnessed final punctuation.",
+    "principal_physical_pages": [
+      10
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [
+      "N1_12_2012-reading-q022-stem-html",
+      "N1_12_2012-reading-q022-options-3"
+    ],
+    "edits": [
+      "N1_12_2012-AUD-008"
+    ]
+  },
+  {
+    "id": "reading-q023",
+    "printed_number": 68,
+    "key": 4,
+    "choices_reviewed": 4,
+    "full_item_review": "Organize the intended message and plan how to convey it through the recipient's barrier; persistence or directness alone is not the core argument.",
+    "principal_physical_pages": [
+      11
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q024",
+    "printed_number": 69,
+    "key": 2,
+    "choices_reviewed": 4,
+    "full_item_review": "Student membership gives15% off every performance at 東西劇場; affiliate performances are only partly eligible and the magazine is bimonthly.",
+    "principal_physical_pages": [
+      11
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  },
+  {
+    "id": "reading-q025",
+    "printed_number": 70,
+    "key": 3,
+    "choices_reviewed": 4,
+    "full_item_review": "An ordinary member pays entry fees at the office and registers bank details there for annual-fee automatic transfer about two months later; no separate bank visit is required.",
+    "principal_physical_pages": [
+      11
+    ],
+    "key_witnesses": [
+      {
+        "source_index": 22,
+        "pages": [
+          14
+        ]
+      },
+      {
+        "source_index": 11,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "source_index": 20,
+        "pages": [
+          28
+        ]
+      },
+      {
+        "source_index": 6,
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "printed_key_match": true,
+    "munja_key_match": true,
+    "public_cases": [],
+    "edits": []
+  }
+]

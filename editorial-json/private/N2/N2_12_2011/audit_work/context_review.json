@@ -1,0 +1,225 @@
+[
+  {
+    "item_id": "vocab-b002",
+    "principal_physical_pages": [
+      4,
+      5
+    ],
+    "type": "example",
+    "review": "Full recovered worked example, four choices, both instructions, corrected1–3–2–4 ordering and marked answer2.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-084"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-016"
+    ]
+  },
+  {
+    "item_id": "vocab-b001",
+    "principal_physical_pages": [
+      5
+    ],
+    "type": "passage",
+    "review": "Complete four-paragraph housing column, title/frame, all five gaps; inherited couple phrase remains public.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-089"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-vocab-b001-couple-phrase"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-018"
+    ]
+  },
+  {
+    "item_id": "reading-b001",
+    "principal_physical_pages": [
+      6
+    ],
+    "type": "passage",
+    "review": "Full cold-water passage, three postfixed anchors/definitions and book credit; corrected寒さ.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-090"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-019"
+    ]
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_physical_pages": [
+      6
+    ],
+    "type": "passage",
+    "review": "Complete business letter, date, recipient/sender alignment,90/10 split, product3 variant and note.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-091"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b002-product-suffix"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_physical_pages": [
+      6,
+      7
+    ],
+    "type": "passage",
+    "review": "Complete textbook email, restoredこちらが, right-aligned addressee/signature, book titles and notes.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-093"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-021",
+      "N2_12_2011-PD-045"
+    ]
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_physical_pages": [
+      7
+    ],
+    "type": "passage",
+    "review": "Complete elephant hierarchy passage and notes; inferredの recorded publicly.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-095"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b004-rank-particle"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-023"
+    ]
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_physical_pages": [
+      7
+    ],
+    "type": "passage",
+    "review": "Full photography passage, three exact note anchors and definitions; half-and-half punctuation variant disclosed.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-096"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-024",
+      "N2_12_2011-PD-025"
+    ]
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "type": "passage",
+    "review": "Complete creativity passage, two reference underlines, note anchors, full curiosity definition and title.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-097"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-026",
+      "N2_12_2011-PD-027",
+      "N2_12_2011-PD-028"
+    ]
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_physical_pages": [
+      8
+    ],
+    "type": "passage",
+    "review": "Complete dog passage, two paragraphs, five notes and full credit; inherited育った/怖がらせる retained.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-098"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-029",
+      "N2_12_2011-PD-030"
+    ]
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_physical_pages": [
+      9
+    ],
+    "type": "passage",
+    "review": "Six full postcard paragraphs, two reference underlines, five notes, credit, public noun/topic and definition-reading variants.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-100"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b008-postcard-wording-and-readings"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-032",
+      "N2_12_2011-PD-033",
+      "N2_12_2011-PD-034"
+    ]
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "type": "passage",
+    "review": "Complete A/B sprinting passages in separate frames; retained働き explicitly uncertain.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-101"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b009-running-noun"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-036",
+      "N2_12_2011-PD-037"
+    ]
+  },
+  {
+    "item_id": "reading-b010",
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "type": "passage",
+    "review": "Four novel/criticism paragraph groups, full credit/four notes; retained predicate variant public.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-108"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b010-interpretation-predicate"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-039",
+      "N2_12_2011-PD-040",
+      "N2_12_2011-PD-041"
+    ]
+  },
+  {
+    "item_id": "reading-b011",
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "type": "passage",
+    "review": "Complete text notice recovered from pixels: all ages, prices, tours, six times, ID alternatives, group limit, methods and application dates.",
+    "current_edit_ids": [
+      "N2_12_2011-AUD-109"
+    ],
+    "public_case_ids": [
+      "N2_12_2011-reading-b011-notice-transcription-and-particle"
+    ],
+    "principal_difference_ids": [
+      "N2_12_2011-PD-044"
+    ]
+  }
+]

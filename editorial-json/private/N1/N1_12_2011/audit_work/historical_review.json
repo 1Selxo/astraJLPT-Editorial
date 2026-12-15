@@ -1,0 +1,1762 @@
+[
+  {
+    "historical_row": 1,
+    "sequence": 202,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "尐",
+    "new": "少",
+    "current_disposition": "Keep source-supported 少; no raw OCR-confusable substitution is reapplied.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 2,
+    "sequence": 205,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "尐",
+    "new": "少",
+    "current_disposition": "Keep source-supported 少 in vocabulary contexts; options retain intended distractors.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 3,
+    "sequence": 434,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "お手数をおかけいますが",
+    "new": "お手数をおかけしますが",
+    "current_disposition": "Keep おかけしますが, clearly printed in the email.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 4,
+    "sequence": 435,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "虫やカビ増殖した",
+    "new": "虫やカビが増殖した",
+    "current_disposition": "Keep the required subject particle in 虫やカビが増殖した.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 5,
+    "sequence": 436,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "にようる",
+    "new": "による",
+    "current_disposition": "Keep the correct citation ending による.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 6,
+    "sequence": 450,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "以上は、筆者が著書の中で「哲学の役割」",
+    "new": "以下は、筆者が著書の中で「哲学の役割」",
+    "current_disposition": "Keep 以下は as the forward introduction to the philosophy passage.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 7,
+    "sequence": 451,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "水面に浮いた生活するアメンボ",
+    "new": "水面に浮いて生活するアメンボ",
+    "current_disposition": "Keep 浮いて生活する.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 8,
+    "sequence": 452,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "人工のものであとうとも",
+    "new": "人工のものであろうとも",
+    "current_disposition": "Keep 人工のものであろうとも.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 9,
+    "sequence": 539,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "わたちは、ぺﾝが書いてゆくにつれて考える。",
+    "new": "わたしは、ペンが書いてゆくにつれて考える。",
+    "current_disposition": "Supersede the guessed singular わたしは with the clearly witnessed plural 私たちは.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 10,
+    "sequence": 540,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "一つ二つで危うく連れなって光っていた言葉",
+    "new": "一つ二つで危うく連なって光っていた言葉",
+    "current_disposition": "Keep 連なって and reject the intrusive れ.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 11,
+    "sequence": 541,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "私たちは自分の考えたことを文章に表現しようとすることによって。実際には。考えていた以上のことをその表現された文章の内に発見する。これが文章表現における発見である。書かれた内容（世界）についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。",
+    "new": "私たちは自分の考えたことを文章に表現しようとすることによって、実際には、考えていた以上のことを表現された文章の内に発見する。これが文章表現における発見である。書かれた内容（世界）についての発見と、それが自分の中から出てきたという驚き。文章を書くということは、言葉によって、世界を知り自分を知るという二つの驚きを同時に経験することでもある。",
+    "current_disposition": "Retain the duplicate-sentence cleanup but restore その removed incidentally from その表現された文章.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 12,
+    "sequence": 542,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "松川由博编",
+    "new": "松川由博編",
+    "current_disposition": "Keep Japanese 編 in the author credit.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 13,
+    "sequence": 543,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "自分に関わのない客観的事象",
+    "new": "自分に関わりのない客観的事象",
+    "current_disposition": "Keep 関わり; restore the selectively witnessed 関 reading provisionally.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 14,
+    "sequence": 544,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "取しゃしょうり上げ",
+    "new": "取り上げ",
+    "current_disposition": "Remove intrusive しゃしょう from 取り上げ, but restore that reading on the exact 捨象 base provisionally.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 15,
+    "sequence": 545,
+    "candidate_id": null,
+    "scope": "written reviewed",
+    "old": "捨象し、（注）",
+    "new": "捨象し（注）、",
+    "current_disposition": "Retain the comma cleanup; move the note to the printed 捨象（注）し anchor.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 16,
+    "sequence": 6879,
+    "candidate_id": "2011-12-N1-R-001",
+    "scope": "written reviewed",
+    "old": "問題８ 次の（1）から（４）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・４から一つ選びなさい。",
+    "new": "問題8 次の（1）から（4）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 17,
+    "sequence": 6880,
+    "candidate_id": "2011-12-N1-R-002",
+    "scope": "written reviewed",
+    "old": "問題９  次の（1）から（3）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・４から一つ選びなさい。",
+    "new": "問題9 次の（1）から（3）の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 18,
+    "sequence": 6881,
+    "candidate_id": "2011-12-N1-R-003",
+    "scope": "written reviewed",
+    "old": "問題1０．次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・４から一つ選びなさい。",
+    "new": "問題10 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 19,
+    "sequence": 6882,
+    "candidate_id": "2011-12-N1-R-004",
+    "scope": "written reviewed",
+    "old": "問題11次のA とB の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・４から一つ選びなさい。",
+    "new": "問題11 次のAとBの文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 20,
+    "sequence": 6883,
+    "candidate_id": "2011-12-N1-R-005",
+    "scope": "written reviewed",
+    "old": "問題12 次の文章を読んで、後の問いに対する答えとして最もよいものを、12 34から一つ選びなさい。",
+    "new": "問題12 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 21,
+    "sequence": 6884,
+    "candidate_id": "2011-12-N1-R-006",
+    "scope": "written reviewed",
+    "old": "問題13 右のページは、「機器・道具コンテスト」の案内である。下の問いに対する答えとしてもともよいものを、1・2・3・４からひとつ選びなさい。",
+    "new": "問題13 次は、「機器・道具コンテスト」の案内である。下の問いに対する答えとしてもっともよいものを、1・2・3・4からひとつ選びなさい。",
+    "current_disposition": "Retain corrected もっとも but overturn the prior spatial-instruction rewrite: 右のページは is now restored. Residual title punctuation/kana variants are disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 22,
+    "sequence": 6885,
+    "candidate_id": "2011-12-N1-R-007",
+    "scope": "written reviewed",
+    "old": "実際には, 頭の中では",
+    "new": "実際には、頭の中では",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 23,
+    "sequence": 6886,
+    "candidate_id": "2011-12-N1-R-008",
+    "scope": "written reviewed",
+    "old": "勘がいいとか，察しがいい",
+    "new": "勘がいいとか、察しがいい",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 24,
+    "sequence": 6887,
+    "candidate_id": "2011-12-N1-R-009",
+    "scope": "written reviewed",
+    "old": "脳のお記憶",
+    "new": "脳の記憶",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 25,
+    "sequence": 6888,
+    "candidate_id": "2011-12-N1-R-010",
+    "scope": "written reviewed",
+    "old": "（米山公啓 「頭がいい」とはどういうことか  による）",
+    "new": "（米山公啓『「頭がいい」とはどういうことか』による）",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 26,
+    "sequence": 6889,
+    "candidate_id": "2011-12-N1-R-011",
+    "scope": "written reviewed",
+    "old": "11月５日にご注文",
+    "new": "11月5日にご注文",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 27,
+    "sequence": 6890,
+    "candidate_id": "2011-12-N1-R-012",
+    "scope": "written reviewed",
+    "old": "につきましては，誠に",
+    "new": "につきましては、誠に",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 28,
+    "sequence": 6891,
+    "candidate_id": "2011-12-N1-R-013",
+    "scope": "written reviewed",
+    "old": "５０箱のみの発送",
+    "new": "50箱のみの発送",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 29,
+    "sequence": 6892,
+    "candidate_id": "2011-12-N1-R-014",
+    "scope": "written reviewed",
+    "old": "斜面林や里山などの破壊",
+    "new": "斜面林や里山（注）などの破壊",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 30,
+    "sequence": 6893,
+    "candidate_id": "2011-12-N1-R-015",
+    "scope": "written reviewed",
+    "old": "環境問題に取り込んでいる",
+    "new": "環境問題に取り組んでいる",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 31,
+    "sequence": 6894,
+    "candidate_id": "2011-12-N1-R-016",
+    "scope": "written reviewed",
+    "old": "ステースタを維持",
+    "new": "ステータスを維持",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 32,
+    "sequence": 6895,
+    "candidate_id": "2011-12-N1-R-017",
+    "scope": "written reviewed",
+    "old": "（御代川貴久夫・関啓子「環境教育を学ぶ人のために」による）",
+    "new": "（御代川貴久夫・関啓子『環境教育を学ぶ人のために』による）",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 33,
+    "sequence": 6896,
+    "candidate_id": "2011-12-N1-R-018",
+    "scope": "written reviewed",
+    "old": "人家の近くにあって、、人の生活",
+    "new": "人家の近くにあって、人の生活",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 34,
+    "sequence": 6897,
+    "candidate_id": "2011-12-N1-R-019",
+    "scope": "written reviewed",
+    "old": "仙人のよな人でなければ",
+    "new": "仙人（注1）のような人でなければ",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 35,
+    "sequence": 6898,
+    "candidate_id": "2011-12-N1-R-020",
+    "scope": "written reviewed",
+    "old": "しかも, その世の中",
+    "new": "しかも、その世の中",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 36,
+    "sequence": 6899,
+    "candidate_id": "2011-12-N1-R-021",
+    "scope": "written reviewed",
+    "old": "ではなく, ものすごい",
+    "new": "ではなく、ものすごい",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 37,
+    "sequence": 6900,
+    "candidate_id": "2011-12-N1-R-022",
+    "scope": "written reviewed",
+    "old": "変えていて, それに",
+    "new": "変えていて、それに",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 38,
+    "sequence": 6901,
+    "candidate_id": "2011-12-N1-R-023",
+    "scope": "written reviewed",
+    "old": "いくのには, 体力",
+    "new": "いくのには、体力",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 39,
+    "sequence": 6902,
+    "candidate_id": "2011-12-N1-R-024",
+    "scope": "written reviewed",
+    "old": "そんな化け物のような世の中",
+    "new": "そんな（注2）化け物のような世の中",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 40,
+    "sequence": 6903,
+    "candidate_id": "2011-12-N1-R-025",
+    "scope": "written reviewed",
+    "old": "守るために, 一人きりで孤高の城",
+    "new": "守るために、一人きりで（注3）孤高の城",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 41,
+    "sequence": 6904,
+    "candidate_id": "2011-12-N1-R-026",
+    "scope": "written reviewed",
+    "old": "ここでは, 外部との接触",
+    "new": "ここでは、外部との接触",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 42,
+    "sequence": 6905,
+    "candidate_id": "2011-12-N1-R-027",
+    "scope": "written reviewed",
+    "old": "（1）以下は, 市民向け講座",
+    "new": "（1）以下は、市民向け講座",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 43,
+    "sequence": 6906,
+    "candidate_id": "2011-12-N1-R-028",
+    "scope": "written reviewed",
+    "old": "NHK 文化センターで, 美術史の話をするのは, 最初",
+    "new": "NHK文化センターで、美術史の話をするのは、最初",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 44,
+    "sequence": 6907,
+    "candidate_id": "2011-12-N1-R-029",
+    "scope": "written reviewed",
+    "old": "見識なり専門なりを持ている人々",
+    "new": "見識なり専門なりを持っている人々",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 45,
+    "sequence": 6908,
+    "candidate_id": "2011-12-N1-R-030",
+    "scope": "written reviewed",
+    "old": "興味を持つだるうなど",
+    "new": "興味を持つだろうなど",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 46,
+    "sequence": 6909,
+    "candidate_id": "2011-12-N1-R-031",
+    "scope": "written reviewed",
+    "old": "美術品を, 楽しんで",
+    "new": "美術品を、楽しんで",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 47,
+    "sequence": 6910,
+    "candidate_id": "2011-12-N1-R-032",
+    "scope": "written reviewed",
+    "old": "にせものでない, 深い興味",
+    "new": "にせものでない、深い興味",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 48,
+    "sequence": 6911,
+    "candidate_id": "2011-12-N1-R-033",
+    "scope": "written reviewed",
+    "old": "若者たちは, 多くの場合, 単位",
+    "new": "若者たちは、多くの場合、単位",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 49,
+    "sequence": 6912,
+    "candidate_id": "2011-12-N1-R-034",
+    "scope": "written reviewed",
+    "old": "心からきょうみを抱いて",
+    "new": "心から興味を抱いて",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 50,
+    "sequence": 6913,
+    "candidate_id": "2011-12-N1-R-035",
+    "scope": "written reviewed",
+    "old": "かつて, 喜びもなく",
+    "new": "かつて、喜びもなく",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 51,
+    "sequence": 6914,
+    "candidate_id": "2011-12-N1-R-036",
+    "scope": "written reviewed",
+    "old": "ノスタルシーの場合なのであるうか",
+    "new": "ノスタルジー（注）の場合なのであろうか",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 52,
+    "sequence": 6915,
+    "candidate_id": "2011-12-N1-R-037",
+    "scope": "written reviewed",
+    "old": "というわけなのか. 私は",
+    "new": "というわけなのか、私は",
+    "current_disposition": "The inherited comma after なのか remains an attested compact-edition variant; principal full-stop departure is recorded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 53,
+    "sequence": 6916,
+    "candidate_id": "2011-12-N1-R-038",
+    "scope": "written reviewed",
+    "old": "芸術とは, 人生の経験",
+    "new": "芸術とは、人生の経験",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 54,
+    "sequence": 6917,
+    "candidate_id": "2011-12-N1-R-039",
+    "scope": "written reviewed",
+    "old": "一片の絵にも, 人生",
+    "new": "一片の絵にも、人生",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 55,
+    "sequence": 6918,
+    "candidate_id": "2011-12-N1-R-040",
+    "scope": "written reviewed",
+    "old": "（みどり「レット・イット・ビー」による）",
+    "new": "（みどり『レット・イット・ビー』による）",
+    "current_disposition": "The earlier title-bracket repair was incomplete; restore the missing surname 若桑 in the author credit.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 56,
+    "sequence": 6919,
+    "candidate_id": "2011-12-N1-R-041",
+    "scope": "written reviewed",
+    "old": "８月上旪、地下1階",
+    "new": "8月上旬、地下1階",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 57,
+    "sequence": 6920,
+    "candidate_id": "2011-12-N1-R-042",
+    "scope": "written reviewed",
+    "old": "６６箱の段ボール",
+    "new": "66箱の段ボール",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 58,
+    "sequence": 6921,
+    "candidate_id": "2011-12-N1-R-043",
+    "scope": "written reviewed",
+    "old": "運びこまれた。 に置いた６本のボンベ",
+    "new": "運びこまれた。脇に置いた6本のボンベ",
+    "current_disposition": "Preserve inherited 脇／卵までが／これまでも as legible variants; a public case explains their differences from principal ここ／まで／では. Do not call the principal defective merely because the baseline differs.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 59,
+    "sequence": 6922,
+    "candidate_id": "2011-12-N1-R-044",
+    "scope": "written reviewed",
+    "old": "濃度６０％の二酸化炭素ガス流し込まれた",
+    "new": "濃度60％の二酸化炭素ガスが流し込まれた",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 60,
+    "sequence": 6923,
+    "candidate_id": "2011-12-N1-R-045",
+    "scope": "written reviewed",
+    "old": "1９3０～４０年代",
+    "new": "1930～40年代",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 61,
+    "sequence": 6924,
+    "candidate_id": "2011-12-N1-R-046",
+    "scope": "written reviewed",
+    "old": "室温2５度、濃度６０％で2週間燻蒸すると",
+    "new": "室温25度、濃度60％で2週間燻蒸する（注1）と",
+    "current_disposition": "Complete 燻蒸する and the note are retained, correcting the principal’s omitted する; restore the printed note reading separately.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 62,
+    "sequence": 6925,
+    "candidate_id": "2011-12-N1-R-047",
+    "scope": "written reviewed",
+    "old": "卵までか駆除できます",
+    "new": "卵までが駆除できます",
+    "current_disposition": "Preserve inherited 脇／卵までが／これまでも as legible variants; a public case explains their differences from principal ここ／まで／では. Do not call the principal defective merely because the baseline differs.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 63,
+    "sequence": 6926,
+    "candidate_id": "2011-12-N1-R-048",
+    "scope": "written reviewed",
+    "old": "書庫の大半は閉架で",
+    "new": "書庫の大半は閉架（注2）で",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 64,
+    "sequence": 6927,
+    "candidate_id": "2011-12-N1-R-049",
+    "scope": "written reviewed",
+    "old": "和紙の巻物2本が",
+    "new": "和紙の巻物（注3）2本が",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 65,
+    "sequence": 6928,
+    "candidate_id": "2011-12-N1-R-050",
+    "scope": "written reviewed",
+    "old": "０７年には書庫内でカビ発生し",
+    "new": "07年には書庫内でカビが発生し",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 66,
+    "sequence": 6929,
+    "candidate_id": "2011-12-N1-R-051",
+    "scope": "written reviewed",
+    "old": "図書館内で増する可能性",
+    "new": "図書館内で増殖する可能性",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 67,
+    "sequence": 6930,
+    "candidate_id": "2011-12-N1-R-052",
+    "scope": "written reviewed",
+    "old": "最大のメリットとうい",
+    "new": "最大のメリットという",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 68,
+    "sequence": 6931,
+    "candidate_id": "2011-12-N1-R-053",
+    "scope": "written reviewed",
+    "old": "（ 朝日新聞2０1０年８月1７日付く夕刊による）",
+    "new": "（朝日新聞2010年8月17日付く夕刊による）",
+    "current_disposition": "Earlier width cleanup left an intrusive く in the newspaper date; current repair is 付夕刊.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 69,
+    "sequence": 6932,
+    "candidate_id": "2011-12-N1-R-054",
+    "scope": "written reviewed",
+    "old": "その言葉がおぼろげな内容",
+    "new": "その言葉が（注）おぼろげな内容",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 70,
+    "sequence": 6933,
+    "candidate_id": "2011-12-N1-R-055",
+    "scope": "written reviewed",
+    "old": "気配が感じられる．紙の上",
+    "new": "気配が感じられる。紙の上",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 71,
+    "sequence": 6934,
+    "candidate_id": "2011-12-N1-R-056",
+    "scope": "written reviewed",
+    "old": "梅田卓夫．清水良典．服部左右一．松川由博編",
+    "new": "梅田卓夫・清水良典・服部左右一・松川由博編",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 72,
+    "sequence": 6935,
+    "candidate_id": "2011-12-N1-R-057",
+    "scope": "written reviewed",
+    "old": "部署が存在しないのと、同様である</br></br>",
+    "new": "部署が存在しないのと、同様である。</br></br>",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 73,
+    "sequence": 6936,
+    "candidate_id": "2011-12-N1-R-058",
+    "scope": "written reviewed",
+    "old": "いかに生きるべきかをよく考え、決断し",
+    "new": "いかに生きるべきかをよく考えて、決断し",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 74,
+    "sequence": 6937,
+    "candidate_id": "2011-12-N1-R-059",
+    "scope": "written reviewed",
+    "old": "人生観・世界観の根本的にほかならない",
+    "new": "人生観・世界観の根本知にほかならない",
+    "current_disposition": "The old 根本的→根本知 replacement is superseded by provisional 根本的知; source 12 has 根本的 and source 19 has 根本的な知. Exact crops, full passage meaning and alternate ruby are recorded publicly.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 75,
+    "sequence": 6938,
+    "candidate_id": "2011-12-N1-R-060",
+    "scope": "written reviewed",
+    "old": "（ 二郎 『現代の哲学』 による ）",
+    "new": "（渡邊二郎『現代の哲学』による）",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 76,
+    "sequence": 6939,
+    "candidate_id": "2011-12-N1-R-061",
+    "scope": "written reviewed",
+    "old": "後は堰（せき）（注1）を切ったように",
+    "new": "後は（注1）堰を切ったように",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 77,
+    "sequence": 6940,
+    "candidate_id": "2011-12-N1-R-062",
+    "scope": "written reviewed",
+    "old": "アートの価値が分かる用になる",
+    "new": "アートの価値が分かるようになる",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 78,
+    "sequence": 6941,
+    "candidate_id": "2011-12-N1-R-063",
+    "scope": "written reviewed",
+    "old": "買うと言うステッブに至らない",
+    "new": "買うと言うステップに至らない",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 79,
+    "sequence": 6942,
+    "candidate_id": "2011-12-N1-R-064",
+    "scope": "written reviewed",
+    "old": "数万円にしろ、数万円にしろ",
+    "new": "数万円にしろ、数百万円にしろ",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 80,
+    "sequence": 6943,
+    "candidate_id": "2011-12-N1-R-065",
+    "scope": "written reviewed",
+    "old": "ギャラリー（注2）で作品と対峙（注3）して",
+    "new": "（注2）ギャラリーで作品と（注3）対峙して",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 81,
+    "sequence": 6944,
+    "candidate_id": "2011-12-N1-R-066",
+    "scope": "written reviewed",
+    "old": "『その絵、いくら? 現代アート",
+    "new": "『その絵、いくら？ 現代アート",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 82,
+    "sequence": 6945,
+    "candidate_id": "2011-12-N1-R-067",
+    "scope": "written reviewed",
+    "old": "それらは町人や人家に「適応」",
+    "new": "それらは町や人家に「適応」",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 83,
+    "sequence": 6946,
+    "candidate_id": "2011-12-N1-R-068",
+    "scope": "written reviewed",
+    "old": "ツバメがめっきりすくなくなった",
+    "new": "ツバメがめっきり少なくなった",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 84,
+    "sequence": 6947,
+    "candidate_id": "2011-12-N1-R-069",
+    "scope": "written reviewed",
+    "old": "都会には棲ま（注1）なくなった",
+    "new": "都会には（注1）棲まなくなった",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 85,
+    "sequence": 6948,
+    "candidate_id": "2011-12-N1-R-070",
+    "scope": "written reviewed",
+    "old": "水面に浮いて生活するアメンボは",
+    "new": "水面に浮いて生活する（注3）アメンボは",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 86,
+    "sequence": 6949,
+    "candidate_id": "2011-12-N1-R-071",
+    "scope": "written reviewed",
+    "old": "水が汚かろうと富栄養化して",
+    "new": "水が汚かろうと（注4）富栄養化して",
+    "current_disposition": "Reassess note placement from pixels rather than moving every note to a uniform position. Final body anchors follow the selected page, and the embedded A/B ruby/definitions are restored; old deletion or prefix-placement decisions are superseded.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 87,
+    "sequence": 6950,
+    "candidate_id": "2011-12-N1-R-072",
+    "scope": "written reviewed",
+    "old": "（注４）富栄養化",
+    "new": "（注4）富栄養化",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 88,
+    "sequence": 6951,
+    "candidate_id": "2011-12-N1-R-073",
+    "scope": "written reviewed",
+    "old": "せいかつを便利にするオリジナルな機器",
+    "new": "生活を便利にするオリジナルな機器",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 89,
+    "sequence": 6952,
+    "candidate_id": "2011-12-N1-R-074",
+    "scope": "written reviewed",
+    "old": "何でもかもいません",
+    "new": "何でも構いません",
+    "current_disposition": "Keep the inherited grammatical contest-notice spelling variant and disclose the literal principal difference. These variants are separate from the restored missing selection subsection.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 90,
+    "sequence": 6953,
+    "candidate_id": "2011-12-N1-R-075",
+    "scope": "written reviewed",
+    "old": "開発部門の応あわかる募には",
+    "new": "開発部門の応募には",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 91,
+    "sequence": 6954,
+    "candidate_id": "2011-12-N1-R-076",
+    "scope": "written reviewed",
+    "old": "イラストが必要です. 応募は",
+    "new": "イラストが必要です。応募は",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 92,
+    "sequence": 6955,
+    "candidate_id": "2011-12-N1-R-077",
+    "scope": "written reviewed",
+    "old": "）からいってください。.",
+    "new": "）から行ってください。",
+    "current_disposition": "Keep the inherited grammatical contest-notice spelling variant and disclose the literal principal difference. These variants are separate from the restored missing selection subsection.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 93,
+    "sequence": 6956,
+    "candidate_id": "2011-12-N1-R-078",
+    "scope": "written reviewed",
+    "old": "必要事頄を記入の上",
+    "new": "必要事項を記入のうえ",
+    "current_disposition": "Keep the inherited grammatical contest-notice spelling variant and disclose the literal principal difference. These variants are separate from the restored missing selection subsection.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 94,
+    "sequence": 6957,
+    "candidate_id": "2011-12-N1-R-079",
+    "scope": "written reviewed",
+    "old": "送信してください。.",
+    "new": "送信してください。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 95,
+    "sequence": 6958,
+    "candidate_id": "2011-12-N1-R-080",
+    "scope": "written reviewed",
+    "old": "2012年6月15日 ― 7月15日",
+    "new": "2012年6月15日～7月15日",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 96,
+    "sequence": 6959,
+    "candidate_id": "2011-12-N1-R-081",
+    "scope": "written reviewed",
+    "old": "独創性のほか、実用性",
+    "new": "独創性の他、実用性",
+    "current_disposition": "Keep the inherited grammatical contest-notice spelling variant and disclose the literal principal difference. These variants are separate from the restored missing selection subsection.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 97,
+    "sequence": 6960,
+    "candidate_id": "2011-12-N1-R-082",
+    "scope": "written reviewed",
+    "old": "基準に審査します. 一次審査",
+    "new": "基準に審査します。一次審査",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 98,
+    "sequence": 6961,
+    "candidate_id": "2011-12-N1-R-083",
+    "scope": "written reviewed",
+    "old": "４．発表・表彰",
+    "new": "4．発表・表彰",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 99,
+    "sequence": 6962,
+    "candidate_id": "2011-12-N1-R-084",
+    "scope": "written reviewed",
+    "old": "アイデア部門の入賞作品は，同フォーラム",
+    "new": "アイデア部門の入賞作品は、同フォーラム",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 100,
+    "sequence": 6963,
+    "candidate_id": "2011-12-N1-R-085",
+    "scope": "written reviewed",
+    "old": "試作品されます",
+    "new": "試作品が作成されます",
+    "current_disposition": "Retain the complete predicate 試作品が作成されます supported by compact/expanded notices despite the principal’s malformed 試作品されます.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 101,
+    "sequence": 6964,
+    "candidate_id": "2011-12-N1-R-086",
+    "scope": "written reviewed",
+    "old": "3) 頭の中に蓄積した情報を上手に上手に活用し、目の前のものごとを瞬時に判断できる。",
+    "new": "3) 頭の中に蓄積した情報を上手に活用し、目の前のものごとを瞬時に判断できる。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 102,
+    "sequence": 6965,
+    "candidate_id": "2011-12-N1-R-087",
+    "scope": "written reviewed",
+    "old": "1) 家庭を持って人が市民講座を聞きに来るとは思えなかったこと",
+    "new": "1) 家庭を持っている人が市民講座を聞きに来るとは思えなかったこと",
+    "current_disposition": "Overturn guessed 持っている: question witnesses print 家庭を持った人.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 103,
+    "sequence": 6966,
+    "candidate_id": "2011-12-N1-R-088",
+    "scope": "written reviewed",
+    "old": "４) 絵は人の生き方を表したをもである",
+    "new": "４) 絵は人の生き方を表したものである",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 104,
+    "sequence": 6967,
+    "candidate_id": "2011-12-N1-R-089",
+    "scope": "written reviewed",
+    "old": "1) 2００６年に虫食い被害がみつかった本に対する一斉調査が行われた。",
+    "new": "1) 2006年に虫食い被害がみつかった本に対する一斉調査が行われた。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 105,
+    "sequence": 6968,
+    "candidate_id": "2011-12-N1-R-090",
+    "scope": "written reviewed",
+    "old": "3) 個人や団体が所有していて和紙製の本などの害虫駆除作業がおこなわれた。",
+    "new": "3) 個人や団体が所有していた和紙製の本などの害虫駆除作業が行われた。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 106,
+    "sequence": 6969,
+    "candidate_id": "2011-12-N1-R-091",
+    "scope": "written reviewed",
+    "old": "４) 1) ９3０－４０年代から同図書館が所蔵していた書籍の害虫駆除作業がおこなわれた。",
+    "new": "４) 1930～40年代から同図書館が所蔵していた書籍の害虫駆除作業が行われた。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 107,
+    "sequence": 6970,
+    "candidate_id": "2011-12-N1-R-092",
+    "scope": "written reviewed",
+    "old": "1) 以前は二酸化炭素ガスを使用していやが，最近では低費用で人や環境への影響が少ない薬品を使用するになった。",
+    "new": "1) 以前は二酸化炭素ガスを使用していたが、最近では低費用で人や環境への影響が少ない薬品を使用するようになった。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 108,
+    "sequence": 6971,
+    "candidate_id": "2011-12-N1-R-093",
+    "scope": "written reviewed",
+    "old": "2) 以前は問題がみつかった本だけを処理していたが、最近ては新しい受け入れた本について処理するようになった。",
+    "new": "2) 以前は問題がみつかった本だけを処理していたが、最近では新しく受け入れた本について処理するようになった。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 109,
+    "sequence": 6972,
+    "candidate_id": "2011-12-N1-R-094",
+    "scope": "written reviewed",
+    "old": "1) 書きたいことがあってもそれがほんやりしている状態",
+    "new": "1) 書きたいことがあってもそれがぼんやりしている状態",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 110,
+    "sequence": 6973,
+    "candidate_id": "2011-12-N1-R-095",
+    "scope": "written reviewed",
+    "old": "3) 考え内容以上のことを表現でき、自分を発見するものである",
+    "new": "3) 考えた内容以上のことを表現でき、自分を発見するものである",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 111,
+    "sequence": 6974,
+    "candidate_id": "2011-12-N1-R-096",
+    "scope": "written reviewed",
+    "old": "４) 人間的知の全体を客観的な立場からだけとらえる。",
+    "new": "４) 人間的知の全体を客観的立場からだけとらえる。",
+    "current_disposition": "Retain inherited 客観的立場 without な as an attested compound; public difference identifies the principal’s 客観的な立場.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 112,
+    "sequence": 6975,
+    "candidate_id": "2011-12-N1-R-097",
+    "scope": "written reviewed",
+    "old": "3) 人間全体を解明すろことができないから。",
+    "new": "3) 人間全体を解明することができないから。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 113,
+    "sequence": 6976,
+    "candidate_id": "2011-12-N1-R-098",
+    "scope": "written reviewed",
+    "old": "2) 主体的に考え方法を示せること。",
+    "new": "2) 主体的に考える方法を示せること。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 114,
+    "sequence": 6977,
+    "candidate_id": "2011-12-N1-R-099",
+    "scope": "written reviewed",
+    "old": "3) 科学的な世界えを視野に入れられること。",
+    "new": "3) 科学的な世界を視野に入れられること。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 115,
+    "sequence": 6978,
+    "candidate_id": "2011-12-N1-R-100",
+    "scope": "written reviewed",
+    "old": "４) 世界のあり方を客観的にたらえられること。",
+    "new": "４) 世界のあり方を客観的にとらえられること。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 116,
+    "sequence": 6979,
+    "candidate_id": "2011-12-N1-R-101",
+    "scope": "written reviewed",
+    "old": "2) アートの価値と、買い続けることで分かるものである。",
+    "new": "2) アートの価値とは、買い続けることで分かるものである。",
+    "current_disposition": "Overturn guessed 価値とは in option 2: the selected and compact papers print 価値は. Preserve the unrelated correct option 3 wording as a disclosed variant.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 117,
+    "sequence": 6980,
+    "candidate_id": "2011-12-N1-R-102",
+    "scope": "written reviewed",
+    "old": "2) アイデアぶもんの自由課題に応募し、模型とイラストを提出する。",
+    "new": "2) アイデア部門の自由課題に応募し、模型とイラストを提出する。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 118,
+    "sequence": 6981,
+    "candidate_id": "2011-12-N1-R-103",
+    "scope": "written reviewed",
+    "old": "46. 筆者によると，勘や察しがいいとはどういうことか。",
+    "new": "46. 筆者によると、勘や察しがいいとはどういうことか。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 119,
+    "sequence": 6982,
+    "candidate_id": "2011-12-N1-R-104",
+    "scope": "written reviewed",
+    "old": "50. 大変な間違いだたあるが、何が間違いだったのか。",
+    "new": "50. 大変な間違いだとあるが、何が間違いだったのか。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 120,
+    "sequence": 6983,
+    "candidate_id": "2011-12-N1-R-105",
+    "scope": "written reviewed",
+    "old": "53. この記事によると、国立国会図書館で2０1０年８月上旪に何が行われたか",
+    "new": "53. この記事によると、国立国会図書館で2010年8月上旬に何が行われたか。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 121,
+    "sequence": 6984,
+    "candidate_id": "2011-12-N1-R-106",
+    "scope": "written reviewed",
+    "old": "59. 科学的にもごとを見るとういうことを、筆者はどうのようにとらえているか。",
+    "new": "59. 科学的にものごとを見るということを、筆者はどのようにとらえているか。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 122,
+    "sequence": 6985,
+    "candidate_id": "2011-12-N1-R-107",
+    "scope": "written reviewed",
+    "old": "70. 前川さんは、小さい子供を乗せたまま階段をスムーズに上り下りできる仕組みを持ったベビーカーの実物を見て審査してもらいたいと思っているが、前川さんはどの部門に応募するのが適切化。また、応募の段階で必ず提出しなければならないものは何か。",
+    "new": "70. 前川さんは、小さい子供を乗せたまま階段をスムーズに上り下りできる仕組みを持ったベビーカーの実物を見て審査してもらいたいと思っているが、前川さんはどの部門に応募するのが適切か。また、応募の段階で必ず提出しなければならないものは何か。",
+    "current_disposition": "Retain 適切か and 見て審査; additionally recover the omitted prototype clause from the selected and expanded questions. The rejected proposed truncation is not source-faithful.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 123,
+    "sequence": 6986,
+    "candidate_id": "2011-12-N1-R-108",
+    "scope": "written reviewed",
+    "old": "2００６年に館内一斉調査",
+    "new": "2006年に館内一斉調査",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 124,
+    "sequence": 6987,
+    "candidate_id": "2011-12-N1-V-001",
+    "scope": "written reviewed",
+    "old": "の言葉に意見が最も近いもの",
+    "new": "の言葉に意味が最も近いもの",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 125,
+    "sequence": 6988,
+    "candidate_id": "2011-12-N1-V-002",
+    "scope": "written reviewed",
+    "old": "問題４ 次の読み方として最もよいもの",
+    "new": "問題4 次の言葉の使い方として最もよいもの",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 126,
+    "sequence": 6989,
+    "candidate_id": "2011-12-N1-V-003",
+    "scope": "written reviewed",
+    "old": "1．2．3．４から一つ選びなさい。",
+    "new": "1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 127,
+    "sequence": 6990,
+    "candidate_id": "2011-12-N1-V-004",
+    "scope": "written reviewed",
+    "old": "問題６次の文の☆に入る最もよいものを、123４から一つ選びなさい。",
+    "new": "問題6 次の文の★に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 128,
+    "sequence": 6991,
+    "candidate_id": "2011-12-N1-V-005",
+    "scope": "written reviewed",
+    "old": "問題７ 次の文章を読ん出、文章全体の趣旨を踏まえて、４1から４５の中に入る最もよいものを、1．2．3．４．かぁ一つ選びなさい",
+    "new": "問題7 次の文章を読んで、文章全体の趣旨を踏まえて、41から45の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 129,
+    "sequence": 6992,
+    "candidate_id": "2011-12-N1-V-006",
+    "scope": "written reviewed",
+    "old": "高校生のごる、｢将来は海外で動きたい｣と",
+    "new": "高校生のころ、「将来は海外で働きたい」と",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 130,
+    "sequence": 6993,
+    "candidate_id": "2011-12-N1-V-007",
+    "scope": "written reviewed",
+    "old": "4) ばうぜん",
+    "new": "4) ぼうぜん",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 131,
+    "sequence": 6994,
+    "candidate_id": "2011-12-N1-V-008",
+    "scope": "written reviewed",
+    "old": "カワンｸ―に戻してください。",
+    "new": "カウンターに戻してください。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 132,
+    "sequence": 6995,
+    "candidate_id": "2011-12-N1-V-009",
+    "scope": "written reviewed",
+    "old": "4) えつけん",
+    "new": "4) えっけん",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 133,
+    "sequence": 6996,
+    "candidate_id": "2011-12-N1-V-010",
+    "scope": "written reviewed",
+    "old": "ようや景気回復の",
+    "new": "ようやく景気回復の",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 134,
+    "sequence": 6997,
+    "candidate_id": "2011-12-N1-V-011",
+    "scope": "written reviewed",
+    "old": "8. ぞんな軽装で冬の山に登るなんて、（ ）だ。",
+    "new": "8. そんな軽装で冬の山に登るなんて、（ ）だ。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 135,
+    "sequence": 6998,
+    "candidate_id": "2011-12-N1-V-012",
+    "scope": "written reviewed",
+    "old": "17．ぞの結果を聞いて",
+    "new": "17．その結果を聞いて",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 136,
+    "sequence": 6999,
+    "candidate_id": "2011-12-N1-V-013",
+    "scope": "written reviewed",
+    "old": "夕食をとる時間な",
+    "new": "夕食をとる時間が",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 137,
+    "sequence": 7000,
+    "candidate_id": "2011-12-N1-V-014",
+    "scope": "written reviewed",
+    "old": "につ包んでもちった",
+    "new": "に包んでもらった",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 138,
+    "sequence": 7001,
+    "candidate_id": "2011-12-N1-V-015",
+    "scope": "written reviewed",
+    "old": "がなくなった",
+    "new": "がなくなった。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 139,
+    "sequence": 7002,
+    "candidate_id": "2011-12-N1-V-016",
+    "scope": "written reviewed",
+    "old": "最新ニュースがすくに",
+    "new": "最新ニュースがすぐに",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 140,
+    "sequence": 7003,
+    "candidate_id": "2011-12-N1-V-017",
+    "scope": "written reviewed",
+    "old": "だれる。",
+    "new": "される。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 141,
+    "sequence": 7004,
+    "candidate_id": "2011-12-N1-V-018",
+    "scope": "written reviewed",
+    "old": "歩いていから、友達",
+    "new": "歩いていたら、友達",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 142,
+    "sequence": 7005,
+    "candidate_id": "2011-12-N1-V-019",
+    "scope": "written reviewed",
+    "old": "30. 1００年の伝統を誇る",
+    "new": "30. １００年の伝統を誇る",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 143,
+    "sequence": 7006,
+    "candidate_id": "2011-12-N1-V-020",
+    "scope": "written reviewed",
+    "old": "33. (インタビューで)",
+    "new": "33. （インタビューで）",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 144,
+    "sequence": 7007,
+    "candidate_id": "2011-12-N1-V-021",
+    "scope": "written reviewed",
+    "old": "田中監督語自身の今のお気持ち",
+    "new": "田中監督ご自身の今のお気持ち",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 145,
+    "sequence": 7008,
+    "candidate_id": "2011-12-N1-V-022",
+    "scope": "written reviewed",
+    "old": "1) お聞きいただけません。",
+    "new": "1) お聞きいただけませんか",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 146,
+    "sequence": 7009,
+    "candidate_id": "2011-12-N1-V-023",
+    "scope": "written reviewed",
+    "old": "3) お話になるでしょうか。",
+    "new": "3) お話になるでしょうか",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 147,
+    "sequence": 7010,
+    "candidate_id": "2011-12-N1-V-024",
+    "scope": "written reviewed",
+    "old": "1) までにならないとしても",
+    "new": "1) までにはならないとしても",
+    "current_disposition": "Keep までにはならない distractors provisionally; principal omits は. The incorrect choices cannot be reconstructed from grammatical preference alone, and both fields have public cases.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 148,
+    "sequence": 7011,
+    "candidate_id": "2011-12-N1-V-025",
+    "scope": "written reviewed",
+    "old": "2) めでにならないとすれば",
+    "new": "2) までにはならないとすれば",
+    "current_disposition": "Keep までにはならない distractors provisionally; principal omits は. The incorrect choices cannot be reconstructed from grammatical preference alone, and both fields have public cases.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 149,
+    "sequence": 7012,
+    "candidate_id": "2011-12-N1-V-026",
+    "scope": "written reviewed",
+    "old": "理解出来ても。長年そこで商売",
+    "new": "理解出来ても、長年そこで商売",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 150,
+    "sequence": 7013,
+    "candidate_id": "2011-12-N1-V-027",
+    "scope": "written reviewed",
+    "old": "というわけでわないだろう。",
+    "new": "というわけではないだろう。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 151,
+    "sequence": 7014,
+    "candidate_id": "2011-12-N1-V-028",
+    "scope": "written reviewed",
+    "old": "X 社",
+    "new": "X社",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 152,
+    "sequence": 7015,
+    "candidate_id": "2011-12-N1-V-029",
+    "scope": "written reviewed",
+    "old": "しなくれいいよ。",
+    "new": "しなくていいよ。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 153,
+    "sequence": 7016,
+    "candidate_id": "2011-12-N1-V-030",
+    "scope": "written reviewed",
+    "old": "手始め自動車税の引き上げ",
+    "new": "手始めに自動車税の引き上げ",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 154,
+    "sequence": 7017,
+    "candidate_id": "2011-12-N1-V-031",
+    "scope": "written reviewed",
+    "old": "2) 増税",
+    "new": "2) 増税は",
+    "current_disposition": "Supersede historical 増税は with provisional 増税を after comparing actual pages and assembled explanations. Sequence 2–4–3–1 and star key 3 are unchanged; は remains a public alternative.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 155,
+    "sequence": 7018,
+    "candidate_id": "2011-12-N1-V-032",
+    "scope": "written reviewed",
+    "old": "自らを客観的して精神活動である。",
+    "new": "自らを客観的に観察して行う精神活動である。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 156,
+    "sequence": 7019,
+    "candidate_id": "2011-12-N1-V-033",
+    "scope": "written reviewed",
+    "old": "1) 借りているのっは",
+    "new": "1) 借りているのは",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 157,
+    "sequence": 7020,
+    "candidate_id": "2011-12-N1-V-034",
+    "scope": "written reviewed",
+    "old": "友人の野間氏似当てて書いた手紙",
+    "new": "友人の野間氏にあてて書いた手紙",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 158,
+    "sequence": 7021,
+    "candidate_id": "2011-12-N1-V-035",
+    "scope": "written reviewed",
+    "old": "(前略) ご無沙汰",
+    "new": "前略\r\nご無沙汰",
+    "current_disposition": "Restore provisional parenthesized （前略） after comparing both complete letter layouts; bare 前略 remains a viable source variant.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 159,
+    "sequence": 7022,
+    "candidate_id": "2011-12-N1-V-036",
+    "scope": "written reviewed",
+    "old": "お知らしたとおり",
+    "new": "お知らせしたとおり",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 160,
+    "sequence": 7023,
+    "candidate_id": "2011-12-N1-V-037",
+    "scope": "written reviewed",
+    "old": "三月に引つ越しをしました",
+    "new": "三月に引っ越しをしました",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 161,
+    "sequence": 7024,
+    "candidate_id": "2011-12-N1-V-038",
+    "scope": "written reviewed",
+    "old": "大阪にくることがれば",
+    "new": "大阪にくることがあれば",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 162,
+    "sequence": 7025,
+    "candidate_id": "2011-12-N1-V-039",
+    "scope": "written reviewed",
+    "old": "泊まりがけで着てもらえるなら",
+    "new": "泊まりがけで来てもらえるなら",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 163,
+    "sequence": 7026,
+    "candidate_id": "2011-12-N1-V-040",
+    "scope": "written reviewed",
+    "old": "お送り下アモン. デユール∐の、『ウルフ. ｼデイ』ハ",
+    "new": "お送りしたアモン・デュールⅡの、『ウルフ・シティ』は",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 164,
+    "sequence": 7027,
+    "candidate_id": "2011-12-N1-V-041",
+    "scope": "written reviewed",
+    "old": "【４1】借りたもののばすです",
+    "new": "【41】借りたもの（のはず）です",
+    "current_disposition": "Retain the attested parenthesized のはず wording and disclose the principal’s unparenthesized phrase, rather than treating the earlier repair as proof of original punctuation.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 165,
+    "sequence": 7028,
+    "candidate_id": "2011-12-N1-V-042",
+    "scope": "written reviewed",
+    "old": "二十年以上もか借りてしまって",
+    "new": "二十年以上も借りてしまって",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 166,
+    "sequence": 7029,
+    "candidate_id": "2011-12-N1-V-043",
+    "scope": "written reviewed",
+    "old": "[なくしたと思ってＣＤで買い直した]",
+    "new": "「なくしたと思ってＣＤで買い直した」",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 167,
+    "sequence": 7030,
+    "candidate_id": "2011-12-N1-V-044",
+    "scope": "written reviewed",
+    "old": "引つ越し後二整理をしていたら",
+    "new": "引っ越し後に整理をしていたら",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 168,
+    "sequence": 7031,
+    "candidate_id": "2011-12-N1-V-045",
+    "scope": "written reviewed",
+    "old": "人様から借り他ままの本レコード",
+    "new": "人様から借りたままの本やレコード",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 169,
+    "sequence": 7032,
+    "candidate_id": "2011-12-N1-V-046",
+    "scope": "written reviewed",
+    "old": "項に持ち主へ返還",
+    "new": "順に持ち主へ返還",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 170,
+    "sequence": 7033,
+    "candidate_id": "2011-12-N1-V-047",
+    "scope": "written reviewed",
+    "old": "[ある筈なのに見当 足らない本]",
+    "new": "「あるはずなのに見当たらない本」",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 171,
+    "sequence": 7034,
+    "candidate_id": "2011-12-N1-V-048",
+    "scope": "written reviewed",
+    "old": "それを誰に貸しをたか",
+    "new": "それを誰に貸したか",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 172,
+    "sequence": 7035,
+    "candidate_id": "2011-12-N1-V-049",
+    "scope": "written reviewed",
+    "old": "神戸で合った時",
+    "new": "神戸で会った時",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 173,
+    "sequence": 7036,
+    "candidate_id": "2011-12-N1-V-050",
+    "scope": "written reviewed",
+    "old": "[ホテルに財布を忘れてきた]",
+    "new": "「ホテルに財布を忘れてきた」",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 174,
+    "sequence": 7037,
+    "candidate_id": "2011-12-N1-V-051",
+    "scope": "written reviewed",
+    "old": "</br>",
+    "new": "<br>",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 175,
+    "sequence": 7038,
+    "candidate_id": "2011-12-N1-V-052",
+    "scope": "written reviewed",
+    "old": "二００四年五月十六日",
+    "new": "二〇〇四年五月十六日",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 176,
+    "sequence": 7039,
+    "candidate_id": "2011-12-N1-V-053",
+    "scope": "written reviewed",
+    "old": "時間がたつのが早く驚きます。",
+    "new": "時間がたつのが早くて驚きます。",
+    "current_disposition": "Historical correction reviewed against the complete current item and actual question witnesses. Its valid corrected text is retained; later source-based refinements, restored formatting and residual variants are recorded by the linked current item edits and differences.",
+    "historical_bytes_preserved": true
+  }
+]

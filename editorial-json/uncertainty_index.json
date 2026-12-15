@@ -48960,14 +48960,14 @@
       "month": 12,
       "evidence_base": 1000,
       "evidence_tier": 3,
-      "concern_points": 40,
-      "index": 1040,
+      "concern_points": 78,
+      "index": 1078,
       "concern_counts": {
         "metadata_flags": 2,
-        "missing_units": 0,
-        "major_defects": 5,
-        "minor_defects": 3,
-        "uncertain_fields": 5
+        "missing_units": 1,
+        "major_defects": 10,
+        "minor_defects": 5,
+        "uncertain_fields": 4
       },
       "principal_history": {
         "unit": "N1_12_2026",
@@ -48982,11 +48982,11 @@
         "provenance_points": 200,
         "provenance_basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction.",
         "metadata_flags": 2,
-        "missing_units": 0,
-        "major_defects": 5,
-        "minor_defects": 3,
-        "uncertain_fields": 5,
-        "uncertainty_index": 240,
+        "missing_units": 1,
+        "major_defects": 10,
+        "minor_defects": 5,
+        "uncertain_fields": 4,
+        "uncertainty_index": 278,
         "score_evidence": [
           {
             "id": "N1_12_2026-S-001",
@@ -49015,10 +49015,11 @@
             "kind": "major_defects",
             "item_id": "vocab-q031",
             "field": "/stem",
-            "locator": "Q31; clause between the teammates’ quotation and 涙が出る",
-            "evidence": "Retain the witnessed wording. Several fluent reconstructions take different paths and the Xianyu detailed explanation repeats precisely the same gap.",
+            "locator": "Q31, physical p. 8",
+            "evidence": "The principal omits the predicate of 仲間が and the new sentence linking encouragement to the speaker’s reaction.",
             "audit_records": [
-              "N1_12_2026-q031-stem"
+              "N1_12_2026-q031-stem",
+              "N1_12_2026-PD-q31-stem"
             ]
           },
           {
@@ -49038,12 +49039,13 @@
             "kind": "major_defects",
             "item_id": "reading-b004",
             "field": "/content/html",
-            "locator": "Physical page 13; Q48, body, quotation following 文句を言うこと / Physical page 13; Q48, body, second quotation / Physical page 13; Q48, first definition",
-            "evidence": "The intended idiom matches the printed gloss and the alternate practice spelling. The Japanese distributive expression requires でも; the alternate practice transcription supplies the missing kana. The headword repeats the corrected expression and is independently constrained by its definition.",
+            "locator": "Q48, physical p. 13",
+            "evidence": "The faulty idiom and repeated definition obscure the difference between evaluating correctness and deciding whether to agree.",
             "audit_records": [
               "N1_12_2026-PD-003",
               "N1_12_2026-PD-004",
-              "N1_12_2026-PD-005"
+              "N1_12_2026-PD-005",
+              "N1_12_2026-reading-criterion"
             ]
           },
           {
@@ -49051,15 +49053,13 @@
             "kind": "major_defects",
             "item_id": "reading-b009",
             "field": "/content/html",
-            "locator": "Physical page 18; Q57–59, second prose paragraph after 商品特徴や価値が / Physical page 18; Q57–59, third prose paragraph at the repeated 専門家を招く / Physical page 18; Q57–59, final paragraph immediately before それに基づいて / Q57–59, second prose paragraph after 商品特徴や価値が / Q57–59, third prose paragraph at the repeated 専門家を招く / Q57–59, final paragraph immediately before それに基づいて",
-            "evidence": "The two left-standing subjects conflate a market-needs test and an assessment of the product design. Restore the missing predicate using the author’s distinction and the wording already present in the question reproduction. The original assigns trade buyers and experts to the precommercial check. Consumers then judge how the verified advantages appear in the finished product. Restore the displaced phrase and its missing subject together. The principal makes acknowledging survey limitations lead to inevitable failure. The author specifically attaches that consequence to designing from a merely cosmetic survey, which fits the concluding warning.",
+            "locator": "Q57–59, physical p. 18",
+            "evidence": "The merged stages of the survey and the altered conclusion omit the shift from individual observation to planning for diverse needs.",
             "audit_records": [
               "N1_12_2026-PD-008",
               "N1_12_2026-PD-009",
               "N1_12_2026-PD-010",
-              "N1_12_2026-survey-needs",
-              "N1_12_2026-survey-experts",
-              "N1_12_2026-survey-conclusion"
+              "N1_12_2026-PD-passage-reading-b009"
             ]
           },
           {
@@ -49076,14 +49076,15 @@
           },
           {
             "id": "N1_12_2026-S-008",
-            "kind": "minor_defects",
+            "kind": "major_defects",
             "item_id": "reading-b005",
             "field": "/content/html",
-            "locator": "Physical page 14; Q49–50, fourth definition / Q49–50, prose versus definition 4",
-            "evidence": "疑いようもない defines 紛れもない. The competing printed headword has no corresponding sense. The missing point of attachment remains separately registered. Correct the definitional headword, and leave all six notes in order. No position for an in-text anchor can be identified.",
+            "locator": "Q49–50, physical p. 14",
+            "evidence": "The principal substitutes a particular solvent for the general medium and loses the book sentence that explains note 4.",
             "audit_records": [
-              "N1_12_2026-PD-006",
-              "N1_12_2026-translation-note"
+              "N1_12_2026-translation-note",
+              "N1_12_2026-translation-ending",
+              "N1_12_2026-PD-passage-reading-b005"
             ]
           },
           {
@@ -49091,30 +49092,32 @@
             "kind": "minor_defects",
             "item_id": "reading-b008",
             "field": "/content/html",
-            "locator": "Physical page 17; Q55–56, paragraph beginning 今の会社の, before でしょう",
-            "evidence": "The established adjective meaning quick and simple takes the sokuon. The surrounding 即時 business-advice construction selects it.",
+            "locator": "Q55–56, physical p. 17",
+            "evidence": "The principal has 手取り早い, lacks the excerpt break and narrows a check of skills to 不足. The main advice remains recoverable.",
             "audit_records": [
-              "N1_12_2026-PD-007"
+              "N1_12_2026-PD-007",
+              "N1_12_2026-career-excerpt"
             ]
           },
           {
             "id": "N1_12_2026-S-010",
-            "kind": "minor_defects",
+            "kind": "major_defects",
             "item_id": "reading-b012",
             "field": "/content/html",
-            "locator": "Physical page 22; Q62–64, fifth paragraph, immediately before the painter’s ear incident",
-            "evidence": "The identifiable artist is Van Gogh. Both the same-order practice and differently ordered recall name him.",
+            "locator": "Q62–64, physical p. 22",
+            "evidence": "The AI essay lacks the paragraph directly contrasting apparent perfection with the value of human weakness and failure.",
             "audit_records": [
-              "N1_12_2026-PD-011"
+              "N1_12_2026-PD-011",
+              "N1_12_2026-PD-passage-reading-b012"
             ]
           },
           {
             "id": "N1_12_2026-S-011",
-            "kind": "uncertain_fields",
+            "kind": "major_defects",
             "item_id": "reading-b001",
             "field": "/content/html",
-            "locator": "Q45, final two sentences before the single definition",
-            "evidence": "Preserve the visible sentence without supplying an unattested subject. The question remains answerable from its complete context.",
+            "locator": "Q45, physical p. 12",
+            "evidence": "The missing subject of 喚起する removes the contrast between money as an economic symbol and the attachment it can arouse.",
             "audit_records": [
               "N1_12_2026-art-subject"
             ]
@@ -49132,39 +49135,118 @@
           },
           {
             "id": "N1_12_2026-S-013",
-            "kind": "uncertain_fields",
+            "kind": "minor_defects",
             "item_id": "reading-b007",
             "field": "/content/html",
-            "locator": "Q53–54, second costume function, ensuing sentence and note 2",
-            "evidence": "Retain the two printed expressions and the unmatched definition. The later phrase 1週間と待たなくては also reads awkwardly. No image gives a different particle.",
+            "locator": "Q53–54, physical p. 16",
+            "evidence": "The principal substitutes 一貫性 for the defined 斉一性 and has a disputed weekly interval. The separate opening 同一性 stands.",
             "audit_records": [
-              "N1_12_2026-costume-identity"
+              "N1_12_2026-costume-identity",
+              "N1_12_2026-weekly-interval"
             ]
           },
           {
             "id": "N1_12_2026-S-014",
-            "kind": "uncertain_fields",
+            "kind": "major_defects",
             "item_id": "reading-q059",
             "field": "/options/0",
-            "locator": "Q59, distractor 1, before バランス良く取り入れるべきだ",
-            "evidence": "Keep the original choice text. Its cue about balancing methods differs from the author’s goal, and independent reasoning still yields option 4.",
+            "locator": "Q59 option 1, physical p. 19",
+            "evidence": "The broken syntax prevents the reader from considering the intended recommendation to combine methods.",
             "audit_records": [
               "N1_12_2026-survey-distractor"
             ]
           },
           {
             "id": "N1_12_2026-S-015",
-            "kind": "uncertain_fields",
+            "kind": "minor_defects",
             "item_id": "reading-b013",
             "field": "/content/html",
-            "locator": "Q65–66, rightmost table header after columns ①②③",
-            "evidence": "Retain ⑤, all four observed time periods, and all twenty prices. The stated times and fees make both answers determinate.",
+            "locator": "Facility schedule, physical p. 25",
+            "evidence": "The rightmost of four price columns is misnumbered. Hours and amounts agree.",
             "audit_records": [
               "N1_12_2026-notice-slot"
             ]
+          },
+          {
+            "id": "N1_12_2026-S-016",
+            "kind": "missing_units",
+            "item_id": "vocab-b002",
+            "field": "/content",
+            "locator": "問題6, physical p. 9",
+            "evidence": "The principal omits the complete unscored worked example seen on supplementary page 8. All five scored questions survive.",
+            "audit_records": [
+              "N1_12_2026-worked-example",
+              "N1_12_2026-PD-star-example"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-017",
+            "kind": "minor_defects",
+            "item_id": "vocab-b001",
+            "field": "/content/html",
+            "locator": "Grammar passage, physical p. 10",
+            "evidence": "The principal lacks the glossary support for 途方に暮れた and the comma after [43].",
+            "audit_records": [
+              "N1_12_2026-PD-passage-vocab-b001"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-018",
+            "kind": "major_defects",
+            "item_id": "reading-q049",
+            "field": "/stem",
+            "locator": "Q49, physical p. 14",
+            "evidence": "The question asks about a different term of comparison. The medium and its solvent example play different roles.",
+            "audit_records": [
+              "N1_12_2026-PD-q49-stem"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-019",
+            "kind": "minor_defects",
+            "item_id": "reading-q055",
+            "field": "/stem",
+            "locator": "Q55, physical p. 17",
+            "evidence": "The quotation omits いる from the matching words in the passage.",
+            "audit_records": [
+              "N1_12_2026-PD-q55-stem"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-020",
+            "kind": "uncertain_fields",
+            "item_id": "vocab-q020",
+            "field": "/options/3",
+            "locator": "Q20 choice 4, physical p. 5",
+            "evidence": "The time phrase before the description of ordering is disputed. The usage target remains いびつ.",
+            "audit_records": [
+              "N1_12_2026-order-timing"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-021",
+            "kind": "uncertain_fields",
+            "item_id": "reading-q059",
+            "field": "/options/1",
+            "locator": "Q59 choice 2, physical p. 19",
+            "evidence": "The adverbial construction varies between witnesses.",
+            "audit_records": [
+              "N1_12_2026-survey-priority"
+            ]
+          },
+          {
+            "id": "N1_12_2026-S-022",
+            "kind": "uncertain_fields",
+            "item_id": "reading-b011",
+            "field": "/content/html",
+            "locator": "Q61 passage B, physical p. 20",
+            "evidence": "The competing endings differ in whether they explicitly limit the timing of advice.",
+            "audit_records": [
+              "N1_12_2026-coaching-advice"
+            ]
           }
         ],
-        "assessment_origin": "December 2026 new written audit, using the published assessment definitions."
+        "assessment_origin": "12 December 2026 supplemental comparison of the selected principal. Each content field counts once. The absent worked demonstration counts as one unscored block. Pure formatting variants do not add separate defects."
       },
       "evidence": [
         {
@@ -49174,6 +49256,14 @@
           "locator": "2-25",
           "audit": "editorial-json/private/N1/N1_12_2026/editorial_audit.md",
           "basis": "The Xianyu question PDF reproduces the complete scored sequence in a retyped setting. The cover extent and administrative wording, the conflated survey passage, and question-specific differences from independent pre-exam passages document reconstruction."
+        },
+        {
+          "kind": "supplementary_written_comparison",
+          "source": "src/2026_12/N1_2026-12-1.pdf",
+          "sha256": "7c4cb0142af672815f063ee552d778891ed875c20dc16033e38792a4e87ef840",
+          "locator": "2-27",
+          "audit": "editorial-json/private/N1/N1_12_2026/audit_work/supplementary_comparison_N1_12_2026.json",
+          "basis": "Matched all 66 written questions by content. The new retype supplies additional wording and presentation evidence with uncertain independence."
         }
       ]
     }

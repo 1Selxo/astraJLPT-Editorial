@@ -46,33 +46,9 @@ def approved_paths(text):
 
 
 def classify(unit, witness, publications, approvals):
-    """Pure classifier. approvals are exact path/hash/page records, never labels."""
-    if not re.fullmatch(r'N[1-5]_\d{2}_\d{4}', unit):
-        raise ValueError('Invalid immutable unit identity')
-    owned = [p for p in publications if p.get('content_unit') == unit and p.get('content_kind') == 'workbook']
-    if len(owned) > 1:
-        raise ValueError('Ambiguous workbook ownership')
-    if any(unit in p.get('legacy_aliases', []) for p in publications):
-        raise ValueError('A historical alias cannot become a public content owner')
-    if owned:
-        p = owned[0]
-        if not p.get('publication_id') or not isinstance(p.get('publication_year'), int) or not p.get('canonical_content_revision'):
-            raise ValueError('Incomplete workbook identity')
-        return {'class': 'workbook', 'basis': 'registered_workbook_owner',
-                'publication': {'kind': 'workbook', 'publication_id': p['publication_id'],
-                                'year': p['publication_year'], 'title': p['title']}}
-    approved = approvals.get(unit)
-    if approved and witness.get('source_path') == approved['path']:
-        if witness.get('source_sha256') != approved['sha256']:
-            raise ValueError('Approved source hash differs from the bound witness')
-        pages = approved.get('written_physical_pages')
-        if not pages or any(type(n) is not int or n < 1 for n in pages) or len(set(pages)) != len(pages):
-            raise ValueError('Approval requires an exact nonempty physical-page scope')
-        if unit == 'N2_07_2018' and not set(pages) <= (set(range(2, 10)) | set(range(11, 30))):
-            raise ValueError('N2 July 2018 forbidden or unapproved source page')
-        return {'class': 'base', 'basis': 'user_approved_exact_reference', 'approved_reference': approved}
-    return {'class': 'restored', 'basis': 'no_approved_exact_reference',
-            'historical_appearance': 'editorial_restoration_not_authenticated'}
+    # Keep both public entry points on the same registry rules.
+    from modern_public_output import classify as classify_modern
+    return classify_modern(unit, witness, publications, approvals)
 
 
 def identity(unit, witness=None, edition=None):

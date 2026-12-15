@@ -1,0 +1,150 @@
+[
+  {
+    "item_id": "reading-b010",
+    "principal_physical_pages": [
+      5
+    ],
+    "review": "Full STAR example, both instructions, four choices, worked1–3–2–4 and marked2.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-066"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-006"
+    ]
+  },
+  {
+    "item_id": "reading-b001",
+    "principal_physical_pages": [
+      5,
+      6
+    ],
+    "review": "Composition introduction/title/byline, all three paragraph groups and gaps19–23; topic inference public.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-067"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-reading-b001-friends-topic"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-007",
+      "N3_12_2011-PD-008"
+    ]
+  },
+  {
+    "item_id": "reading-b002",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Entire framed restaurant email transcribed from image42, addressee/body/deadline/signature; verb/deadline provisional.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-069"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-reading-b002-email-verb-and-deadline"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-010"
+    ]
+  },
+  {
+    "item_id": "reading-b003",
+    "principal_physical_pages": [
+      6
+    ],
+    "review": "Complete two-paragraph chewing passage; retain attestedないので versus selectedありませんので.",
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-011"
+    ]
+  },
+  {
+    "item_id": "reading-b004",
+    "principal_physical_pages": [
+      6,
+      7
+    ],
+    "review": "Framed memo, all four tasks, shopping quantities3/8/2,7sheets×30copies, books1/2, inspection request and signature.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-070"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-b005",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "Complete politician anecdote; initial subject particle inherited and public, later学生が directly printed.",
+    "current_edit_ids": [],
+    "public_case_ids": [
+      "N3_12_2011-reading-b005-student-particle"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-012"
+    ]
+  },
+  {
+    "item_id": "reading-b006",
+    "principal_physical_pages": [
+      7
+    ],
+    "review": "Complete fish survey27.0/15.0/82.7/72.1; ageorder60,20,30,50,40; exact two reference underlines, comparison provisional.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-071"
+    ],
+    "public_case_ids": [
+      "N3_12_2011-reading-b006-survey-comparison"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-013",
+      "N3_12_2011-PD-014"
+    ]
+  },
+  {
+    "item_id": "reading-b007",
+    "principal_physical_pages": [
+      8
+    ],
+    "review": "Full cherry passage, two reference targets and recovery wish. First body underline absent in principal but present in other printed copies.",
+    "current_edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-015",
+      "N3_12_2011-PD-016"
+    ]
+  },
+  {
+    "item_id": "reading-b008",
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "review": "Full jogging passage and three targets; correctedconstruction supported by analysis35; potentialverb inherited and public.",
+    "current_edit_ids": [],
+    "public_case_ids": [
+      "N3_12_2011-reading-b008-potential-verb"
+    ],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-017",
+      "N3_12_2011-PD-018",
+      "N3_12_2011-PD-019"
+    ]
+  },
+  {
+    "item_id": "reading-b009",
+    "principal_physical_pages": [
+      9
+    ],
+    "review": "Fullguide, groupedtime/rateHTMLtable,4ratepositions×4categories, seasonal200円 note, contact, all age/payment/cancellation terms.",
+    "current_edit_ids": [
+      "N3_12_2011-AUD-072"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N3_12_2011-PD-021"
+    ]
+  }
+]

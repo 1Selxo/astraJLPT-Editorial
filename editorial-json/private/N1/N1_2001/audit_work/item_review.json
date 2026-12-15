@@ -1,0 +1,2153 @@
+{
+  "unit": "N1_2001",
+  "item_evidence": {
+    "vocab-b001": {
+      "physical_pages": [
+        362
+      ],
+      "question_ids": [
+        "vocab-q001",
+        "vocab-q002",
+        "vocab-q003",
+        "vocab-q004"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q001": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q002": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q003": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q004": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b002": {
+      "physical_pages": [
+        362
+      ],
+      "question_ids": [
+        "vocab-q005",
+        "vocab-q006",
+        "vocab-q007"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q005": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q006": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q007": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b003": {
+      "physical_pages": [
+        362
+      ],
+      "question_ids": [
+        "vocab-q008",
+        "vocab-q009",
+        "vocab-q010",
+        "vocab-q011"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q008": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q009": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q010": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q011": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b004": {
+      "physical_pages": [
+        362
+      ],
+      "question_ids": [
+        "vocab-q012",
+        "vocab-q013",
+        "vocab-q014",
+        "vocab-q015"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q012": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q013": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q014": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q015": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q016": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q017": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q018": {
+      "physical_pages": [
+        362
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q019": {
+      "physical_pages": [
+        362,
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q020": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b005": {
+      "physical_pages": [
+        363
+      ],
+      "question_ids": [
+        "vocab-q021",
+        "vocab-q022",
+        "vocab-q023",
+        "vocab-q024"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q021": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q022": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q023": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q024": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b006": {
+      "physical_pages": [
+        363
+      ],
+      "question_ids": [
+        "vocab-q025",
+        "vocab-q026",
+        "vocab-q027",
+        "vocab-q028"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q025": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q026": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q027": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q028": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b007": {
+      "physical_pages": [
+        363
+      ],
+      "question_ids": [
+        "vocab-q029",
+        "vocab-q030",
+        "vocab-q031"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q029": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q030": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q031": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b008": {
+      "physical_pages": [
+        363
+      ],
+      "question_ids": [
+        "vocab-q032",
+        "vocab-q033",
+        "vocab-q034",
+        "vocab-q035"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q032": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q033": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q034": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q035": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q036": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q037": {
+      "physical_pages": [
+        363
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q038": {
+      "physical_pages": [
+        363,
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q039": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q040": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q041": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q042": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q043": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q044": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q045": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q046": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q047": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q048": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q049": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q050": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q051": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q052": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q053": {
+      "physical_pages": [
+        364
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q054": {
+      "physical_pages": [
+        364,
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q055": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q056": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q057": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q058": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q059": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q060": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q061": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q062": {
+      "physical_pages": [
+        365
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q063": {
+      "physical_pages": [
+        365,
+        366
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q064": {
+      "physical_pages": [
+        366
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q065": {
+      "physical_pages": [
+        366
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b001": {
+      "physical_pages": [
+        370,
+        371
+      ],
+      "question_ids": [
+        "reading-q001",
+        "reading-q002",
+        "reading-q003",
+        "reading-q004",
+        "reading-q005"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q001": {
+      "physical_pages": [
+        371
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q002": {
+      "physical_pages": [
+        371
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q003": {
+      "physical_pages": [
+        371
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q004": {
+      "physical_pages": [
+        371
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q005": {
+      "physical_pages": [
+        371
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b002": {
+      "physical_pages": [
+        372
+      ],
+      "question_ids": [
+        "reading-q006",
+        "reading-q007",
+        "reading-q008"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q006": {
+      "physical_pages": [
+        372
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q007": {
+      "physical_pages": [
+        372
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q008": {
+      "physical_pages": [
+        372
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b003": {
+      "physical_pages": [
+        372,
+        373
+      ],
+      "question_ids": [
+        "reading-q009",
+        "reading-q010",
+        "reading-q011"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q009": {
+      "physical_pages": [
+        373
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q010": {
+      "physical_pages": [
+        373
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q011": {
+      "physical_pages": [
+        373
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b004": {
+      "physical_pages": [
+        373,
+        374
+      ],
+      "question_ids": [
+        "reading-q012",
+        "reading-q013",
+        "reading-q014"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q012": {
+      "physical_pages": [
+        374
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q013": {
+      "physical_pages": [
+        374
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q014": {
+      "physical_pages": [
+        374
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b005": {
+      "physical_pages": [
+        374
+      ],
+      "question_ids": [
+        "reading-q015",
+        "reading-q016",
+        "reading-q017"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q015": {
+      "physical_pages": [
+        374
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q016": {
+      "physical_pages": [
+        374,
+        375
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q017": {
+      "physical_pages": [
+        375
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b006": {
+      "physical_pages": [
+        375
+      ],
+      "question_ids": [
+        "reading-q018"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q018": {
+      "physical_pages": [
+        375
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b007": {
+      "physical_pages": [
+        375
+      ],
+      "question_ids": [
+        "reading-q019",
+        "reading-q020"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q019": {
+      "physical_pages": [
+        376
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q020": {
+      "physical_pages": [
+        376
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b008": {
+      "physical_pages": [
+        376
+      ],
+      "question_ids": [
+        "reading-q021"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q021": {
+      "physical_pages": [
+        376
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q022": {
+      "physical_pages": [
+        376
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q023": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q024": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q025": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q026": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q027": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q028": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q029": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q030": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q031": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q032": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q033": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q034": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q035": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q036": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q037": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q038": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q039": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q040": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q041": {
+      "physical_pages": [
+        377
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q042": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q043": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q044": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q045": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q046": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q047": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q048": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q049": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q050": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q051": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q052": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q053": {
+      "physical_pages": [
+        378
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q054": {
+      "physical_pages": [
+        378,
+        379
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q055": {
+      "physical_pages": [
+        379
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q056": {
+      "physical_pages": [
+        379
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q057": {
+      "physical_pages": [
+        379
+      ],
+      "kind": "scored_question"
+    }
+  },
+  "answer_reasoning": [
+    {
+      "item_id": "vocab-q001",
+      "key": 4,
+      "reason": "隣 is read となり in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 2,
+      "reason": "花壇 is read かだん in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 3,
+      "reason": "頑丈 is read がんじょう in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "reason": "垣根 is read かきね in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 4,
+      "reason": "怪獣 is read かいじゅう in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 2,
+      "reason": "襲う is read おそう in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 1,
+      "reason": "架空 is read かくう in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 3,
+      "reason": "尽くして is read つくして in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 3,
+      "reason": "自己 is read じこ in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 1,
+      "reason": "挑む is read いどむ in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 2,
+      "reason": "意義 is read いぎ in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 4,
+      "reason": "寮 is read りょう in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 3,
+      "reason": "廊下 is read ろうか in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 2,
+      "reason": "踏み場 is read ふみば in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 1,
+      "reason": "火災 is read かさい in the shared sentence; the other readings do not match the printed word.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 4,
+      "reason": "背景 and 拝啓 are はいけい.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 2,
+      "reason": "行為 and 好意 are こうい.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 3,
+      "reason": "街頭 and 該当 are がいとう.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 4,
+      "reason": "降伏 and 幸福 are こうふく.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 1,
+      "reason": "動揺 and 同様 are どうよう.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 3,
+      "reason": "The contextual spelling is 雰囲気; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 2,
+      "reason": "The contextual spelling is 華やか; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 2,
+      "reason": "The contextual spelling is 人柄; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 4,
+      "reason": "The contextual spelling is 魅力; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 3,
+      "reason": "The contextual spelling is 還暦; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 1,
+      "reason": "The contextual spelling is 隠居; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 1,
+      "reason": "The contextual spelling is 田舎; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 4,
+      "reason": "The contextual spelling is 質素; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 1,
+      "reason": "The contextual spelling is 猛烈; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 3,
+      "reason": "The contextual spelling is 煩わしい; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 4,
+      "reason": "The contextual spelling is 裸; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 1,
+      "reason": "The contextual spelling is 自慢; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 3,
+      "reason": "The contextual spelling is 僕; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 2,
+      "reason": "The contextual spelling is 威張る; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 2,
+      "reason": "The contextual spelling is 憤慨; preserve every deliberately wrong character in the alternatives.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 1,
+      "reason": "境遇 and 国境 share 境; 凶作,享受,脅迫 differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 3,
+      "reason": "中傷 and 負傷 share 傷; 合唱,車掌,弁償 differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 4,
+      "reason": "抗議 and 反抗 share 抗; 孝行,攻撃,交付 differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "reason": "偏見 and 会見 share 見; 真剣,顕微鏡,倹約 differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 2,
+      "reason": "緊張 and 誇張 share 張; 聴講,通帳,協調 differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q041",
+      "key": 1,
+      "reason": "A model ship is 模型.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q042",
+      "key": 1,
+      "reason": "Declining an offered opportunity is 辞退.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q043",
+      "key": 2,
+      "reason": "さも intensifies the appearance of disgust.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q044",
+      "key": 3,
+      "reason": "Firmly asserting a proposition is 断言する.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q045",
+      "key": 2,
+      "reason": "A venue accommodates people: 収容.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q046",
+      "key": 4,
+      "reason": "Persuasion through logic is 論理で.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q047",
+      "key": 2,
+      "reason": "An embarrassing quarrel is みぐるしい.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q048",
+      "key": 3,
+      "reason": "A file holds データ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q049",
+      "key": 1,
+      "reason": "に負うところが大きい expresses substantial indebtedness.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q050",
+      "key": 4,
+      "reason": "An inherent bodily capacity is 備わっている.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q051",
+      "key": 3,
+      "reason": "Understanding deepens: 深まった.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q052",
+      "key": 1,
+      "reason": "Daily personal tasks are 身の回りのこと.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q053",
+      "key": 1,
+      "reason": "Police enforcement is 取り締まり.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q054",
+      "key": 3,
+      "reason": "A small technique or knack is こつ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q055",
+      "key": 2,
+      "reason": "An estimate of expenses is 見積もる.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q056",
+      "key": 2,
+      "reason": "The opposing party, as in negotiation, matches the opposing team.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q057",
+      "key": 3,
+      "reason": "A complimentary extra matches the free photo album. Missing contextual underline repaired in commit.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q058",
+      "key": 4,
+      "reason": "Conforming to etiquette matches serving the purpose; wishes, superiority and endurance differ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q059",
+      "key": 2,
+      "reason": "Mental distress matches emotional pain in option2; frying or physical damage differs.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q060",
+      "key": 4,
+      "reason": "Profound meaning matches considered thought; physical depth, density and color saturation differ. Source 晴 repaired to 青 in commit.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q061",
+      "key": 4,
+      "reason": "よほど naturally strengthens the comparison in option4.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q062",
+      "key": 3,
+      "reason": "Repeated apologetic bowing is ぺこぺこ.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q063",
+      "key": 4,
+      "reason": "A provisional assumed exchange rate correctly uses 仮に.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q064",
+      "key": 2,
+      "reason": "Trauma from a major event is ショック; the other uses misuse the noun.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "vocab-q065",
+      "key": 4,
+      "reason": "Vivid colors correctly use あざやか. Preserve 畳 distractor and key4; the auxiliary explanation wrongly names option2 and 友好.",
+      "key_source_pages": [
+        379
+      ],
+      "basis": "Japanese reasoning checked against visibly read key379 and explanations380–384; incorrect ancillary explanation is disclosed separately."
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 1,
+      "reason": "The second paragraph explicitly says parental-income barriers have decreased as national income rose. M referents are provisionally repaired at commit.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 4,
+      "reason": "The cited reasons combine presumed student quality and lower selection cost, not loyalty or immediate productivity.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 3,
+      "reason": "The antecedent is students outside the designated universities, excluded from employment testing.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 4,
+      "reason": "Earlier access to university exams does not settle fairness because high-school students cannot be expected to know future employer restrictions.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 3,
+      "reason": "The final paragraph insists on equal opportunities as an ideal despite practical complexity. Option2 invents an increase in discrimination; the ancillary explanation mischaracterizes it.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 2,
+      "reason": "Failure to dislike complete parental control raises concern about dependence and lack of independence.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 3,
+      "reason": "Architecture should not encourage the immediately mentioned tendency to withdraw into a private room.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 4,
+      "reason": "The author recommends a room that is not excessively comfortable, encouraging return to shared spaces.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 2,
+      "reason": "The passage says society is organized through documentation in every aspect.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 3,
+      "reason": "Good prose conveys the intended meaning; literary beauty or emotional force is not required.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 1,
+      "reason": "Both reasoning and external fact-gathering are required; evidence cannot simply be supplied by thought alone.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 1,
+      "reason": "A strongly distinctive face leaves an immediate impression, making caricature easy.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 4,
+      "reason": "The artist compares an apparently featureless face with neighboring portraits to expose its individuality.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 2,
+      "reason": "Identifying the distinctive feature is central; prolonged close observation can obscure it.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 1,
+      "reason": "Ordinary sensation is suppressed while foreign material activates sensitivity.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 4,
+      "reason": "The demonstrative refers to the preceding infant hand-mouth information connection.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 4,
+      "reason": "The hidden system remains present and becomes sensitive at particular moments, not continuously.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 2,
+      "reason": "Improved communication still depends on physical production, transport and maintenance labor.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 4,
+      "reason": "Outside a teaching relationship, the title feels like flattery or appeasement.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 1,
+      "reason": "The media interviewer is reluctant to omit the title because another professor became offended.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 3,
+      "reason": "Male car/rail times are similar in Tokyo and A, but B has long car and very short rail time. Female leisure and rail comparisons rule out1/2; B rail disproves4. Original scales and markers preserved as pixels.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 4,
+      "reason": "Company reputation is at stake: 評判にかかわる.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 1,
+      "reason": "とあって gives the special circumstance causing the queue.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 3,
+      "reason": "Despite it being Sunday, work is required: とはいえ.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 2,
+      "reason": "そばから expresses immediately undoing the tidying.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 1,
+      "reason": "にしては contrasts maturity with expectations for a primary-school pupil. Retain principal option3 despite unresolved counterpart から variant.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 2,
+      "reason": "がゆえに marks poverty as the reason for insufficient education.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 3,
+      "reason": "やりようによっては means depending on the method.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 4,
+      "reason": "かけまいとして expresses the resolve not to burden the parents.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 3,
+      "reason": "をふまえて means basing the next plan on this year’s reflection.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 1,
+      "reason": "といい…といい lists two aspects receiving the same favorable assessment.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 2,
+      "reason": "思えばこそ emphasizes concern for the child as the very reason.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 3,
+      "reason": "にとどまらず extends beyond the mountain’s foot to the surrounding region.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "reason": "のみか…までも extends the loss from property to close family.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 4,
+      "reason": "のなんのと lists excuses disparagingly.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "reason": "Volitional passive ようとも forms a strong concession.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 4,
+      "reason": "にかこつけて means using the illness as a pretext.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 3,
+      "reason": "ずじまい describes ultimately failing to stop anywhere.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 4,
+      "reason": "とあいまって combines the song with childhood memories.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 2,
+      "reason": "一瞬たりとも…ない excludes even a moment of carelessness.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 1,
+      "reason": "によらず means irrespective of educational credentials.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 1,
+      "reason": "だけましだ expresses the consolation of surviving the theft.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 1,
+      "reason": "The intended idiom is 想像にかたくない, easy to imagine; principal dakuten typo repaired at commit, supported by both local counterparts and dictionary.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 2,
+      "reason": "いうまでもない means the joy goes without saying.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 2,
+      "reason": "これまでだ expresses the end of the company’s prospects.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 3,
+      "reason": "ことになっている states the established entry rule.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "reason": "といったところだ gives an approximate assessment.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 4,
+      "reason": "変更を余儀なくされた expresses being forced to alter the plan.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q049",
+      "key": 4,
+      "reason": "なんだって reports the telephone message. Non-key なんかだ verified from focused source crop.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q050",
+      "key": 2,
+      "reason": "Causative 行かせる with ものではない advises against letting a young child go alone.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q051",
+      "key": 3,
+      "reason": "といったらなかった expresses the exceptional degree of joy.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q052",
+      "key": 4,
+      "reason": "一方で requires contrast with passionate religious commitment.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q053",
+      "key": 1,
+      "reason": "You are not a child: the admonition expects independent basic manners.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q054",
+      "key": 4,
+      "reason": "かいもなく requires the disappointing failure to be selected despite hard training.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q055",
+      "key": 2,
+      "reason": "願ってやまない expresses an unceasing heartfelt wish.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q056",
+      "key": 1,
+      "reason": "こととて explains the inability to prepare hospitality for an unexpected visit.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    },
+    {
+      "item_id": "reading-q057",
+      "key": 1,
+      "reason": "名ばかり contrasts the title with lacking actual knowledge or competence.",
+      "key_source_pages": [
+        380
+      ],
+      "basis": "Japanese passage/grammar and option identity checked against written table380 and explanations386–395. Auxiliary explanation errors are separately recorded."
+    }
+  ],
+  "question_order": {
+    "vocab": [
+      "vocab-q001",
+      "vocab-q002",
+      "vocab-q003",
+      "vocab-q004",
+      "vocab-q005",
+      "vocab-q006",
+      "vocab-q007",
+      "vocab-q008",
+      "vocab-q009",
+      "vocab-q010",
+      "vocab-q011",
+      "vocab-q012",
+      "vocab-q013",
+      "vocab-q014",
+      "vocab-q015",
+      "vocab-q016",
+      "vocab-q017",
+      "vocab-q018",
+      "vocab-q019",
+      "vocab-q020",
+      "vocab-q021",
+      "vocab-q022",
+      "vocab-q023",
+      "vocab-q024",
+      "vocab-q025",
+      "vocab-q026",
+      "vocab-q027",
+      "vocab-q028",
+      "vocab-q029",
+      "vocab-q030",
+      "vocab-q031",
+      "vocab-q032",
+      "vocab-q033",
+      "vocab-q034",
+      "vocab-q035",
+      "vocab-q036",
+      "vocab-q037",
+      "vocab-q038",
+      "vocab-q039",
+      "vocab-q040",
+      "vocab-q041",
+      "vocab-q042",
+      "vocab-q043",
+      "vocab-q044",
+      "vocab-q045",
+      "vocab-q046",
+      "vocab-q047",
+      "vocab-q048",
+      "vocab-q049",
+      "vocab-q050",
+      "vocab-q051",
+      "vocab-q052",
+      "vocab-q053",
+      "vocab-q054",
+      "vocab-q055",
+      "vocab-q056",
+      "vocab-q057",
+      "vocab-q058",
+      "vocab-q059",
+      "vocab-q060",
+      "vocab-q061",
+      "vocab-q062",
+      "vocab-q063",
+      "vocab-q064",
+      "vocab-q065"
+    ],
+    "reading": [
+      "reading-q001",
+      "reading-q002",
+      "reading-q003",
+      "reading-q004",
+      "reading-q005",
+      "reading-q006",
+      "reading-q007",
+      "reading-q008",
+      "reading-q009",
+      "reading-q010",
+      "reading-q011",
+      "reading-q012",
+      "reading-q013",
+      "reading-q014",
+      "reading-q015",
+      "reading-q016",
+      "reading-q017",
+      "reading-q018",
+      "reading-q019",
+      "reading-q020",
+      "reading-q021",
+      "reading-q022",
+      "reading-q023",
+      "reading-q024",
+      "reading-q025",
+      "reading-q026",
+      "reading-q027",
+      "reading-q028",
+      "reading-q029",
+      "reading-q030",
+      "reading-q031",
+      "reading-q032",
+      "reading-q033",
+      "reading-q034",
+      "reading-q035",
+      "reading-q036",
+      "reading-q037",
+      "reading-q038",
+      "reading-q039",
+      "reading-q040",
+      "reading-q041",
+      "reading-q042",
+      "reading-q043",
+      "reading-q044",
+      "reading-q045",
+      "reading-q046",
+      "reading-q047",
+      "reading-q048",
+      "reading-q049",
+      "reading-q050",
+      "reading-q051",
+      "reading-q052",
+      "reading-q053",
+      "reading-q054",
+      "reading-q055",
+      "reading-q056",
+      "reading-q057"
+    ]
+  }
+}

@@ -6,7 +6,8 @@ import json
 import re
 import sys
 from pathlib import Path
-from catalog_coverage import question_summary
+from catalog_coverage import official_warning, question_summary
+from review_json import json_text
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -109,9 +110,7 @@ def review_page(markup, row):
             expected["unit"] = expected.pop("legacy_unit")
         if stored == expected:
             return match[0]
-        text = json.dumps(expected, ensure_ascii=False, indent=2)
-        quoted = match[2].lstrip("{ \t\r\n").startswith("&quot;")
-        return match[1] + html.escape(text, quote=quoted) + "</pre>"
+        return match[1] + json_text(expected) + "</pre>"
 
     markup = replace_once(markup, r'(?<=<p>Uncertainty index: <strong>)(?:\d+|Unassessed)(?=</strong>)', score(row))
     markup = replace_once(markup, r'<p>(?:Evidence base \d+ \+ source concerns \d+ = \d+\.[^<]*'
@@ -136,13 +135,15 @@ def level_page(markup, assessments, listed, root=ROOT):
     output = []
     for rank, (_, row, card) in enumerate(sorted(ordered, key=lambda item: item[0])):
         card = replace_once(card, r'(?<=data-rank=")\d+(?=")', str(rank))
-        # Older catalogs append the Official Download sentence directly to the domain list.
-        card = replace_once(card, r'<p>(\d+)(?: of \d+)? questions(?: available)? · ([^<]*?)'
-                            r'(?:\. WARNING: Official Download[^<]*)?\.?</p>'
-                            r'(?:<p class="catalog-warning">.*?</p>)?'
+        card = replace_once(card, r'<p class="metadata">.*?<span class="scope">'
+                            r'(\d+)(?: of \d+)? questions(?: available)? · ([^<]*?)\.?</span></p>'
                             r'(?:<div class="missing-questions">.*?</div>)?',
-                            lambda m: question_summary(row["unit"], int(m[1]), m[2], root))
-        output.append(replace_once(card, r'(?<=<p>Uncertainty index: )(?:\d+|Unassessed)(?=</p>)', score(row)))
+                            lambda m: question_summary(row["unit"], int(m[1]), m[2], root,
+                                                       sample=row["sample"], partial='class="badge"' in card))
+        card = replace_once(card, r'(<div class="paper-launch-links">.*?</div>)'
+                            r'(?:<p class="catalog-warning developer-only">.*?</p>)?',
+                            lambda m: m[1] + official_warning(row["unit"]))
+        output.append(replace_once(card, r'(?<=<span>Uncertainty index: )(?:\d+|Unassessed)(?=</span>)', score(row)))
     intro = markup[:cards[0].start()].replace("in Github additional-assets/", "in GitHub additional-assets/")
     return intro + "".join(output) + markup[cards[-1].end():]
 

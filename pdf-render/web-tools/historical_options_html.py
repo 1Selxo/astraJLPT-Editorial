@@ -141,6 +141,11 @@ def enhance(soup,m,q,s):
         braced_stem(q,s)
         stem=article.select_one('.question-content');wrapper=soup.new_tag('div',attrs={'class':'old-braced-choices'})
         grid.insert_before(wrapper);wrapper.append(grid.extract());add_style(wrapper,display='flex',align_items='center',max_width='100%',overflow_x='auto')
+        if sides==['suffix']:
+            # The ordinary choice indent belongs outside the entire closing-
+            # brace group. Padding also keeps the cell's negative inset inside
+            # the scroll viewport, so its left border is not clipped.
+            add_style(wrapper,padding_left='calc(var(--nominal-em) * var(--option-indent-em))',box_sizing='border-box')
         # Shared phrases reserve their source-bound widths. Do not squeeze the
         # choices to one glyph between them on narrow screens. Keep wrapping
         # within the available measure, down to ten nominal glyph widths

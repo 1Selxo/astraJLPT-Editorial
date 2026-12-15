@@ -9,7 +9,7 @@ import fitz
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'pdf-render/tools'))
-from line_clearance import Glyph, SP, preserve_page, target_pitch
+from line_clearance import Glyph, SP, check_body_streams, preserve_page, target_pitch
 
 
 class ClearancePolicy(unittest.TestCase):
@@ -54,6 +54,21 @@ class ClearancePolicy(unittest.TestCase):
 
 
 class PublishedSpacing(unittest.TestCase):
+    def test_approved_adjusted_pagination_matches_every_n2_2006_body_page(self):
+        from release_contract import contract
+        approved = contract()['owners']['N2_2006']['clearance_body_sha256']
+        self.assertEqual(set(approved), {'regular'})
+        with fitz.open(ROOT/'astraJLPT/assets/pdfs/N2_2006.pdf') as doc:
+            # Physical pages 1 and 10 are the two booklet covers.
+            self.assertEqual(len(doc), 28)
+            pages = [p for p in doc if p.number not in (0, 9)]
+            check_body_streams(pages, approved['regular'])
+            self.assertIn('さて、昼寝をたっぷりとると', doc[10].get_text())
+            self.assertNotIn('さて、昼寝をたっぷりとると', doc[11].get_text())
+            pages[8], pages[9] = pages[9], pages[8]
+            with self.assertRaisesRegex(ValueError, 'approved page streams'):
+                check_body_streams(pages, approved['regular'])
+
     def page(self, paper, number, folder='pdfs'):
         doc = fitz.open(ROOT / 'astraJLPT/assets' / folder / (paper + '.pdf'))
         self.addCleanup(doc.close)

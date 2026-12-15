@@ -1027,7 +1027,7 @@
     },
     "N1_12_2026": {
       "reading-b013": {
-        "content_sha256": "8466b32b61a6b20021e2594c932faa2cfd18f57c1aa54ae404fbaf29bef84485",
+        "content_sha256": "1cc6722ee846e493909e64276810371748d14ae017de0c8aa0f2558089708184",
         "kind": "final_notice_exercise",
         "basis": "Final information-retrieval notice, selected question PDF physical page 25. The native notice style follows the same-level shared family."
       }

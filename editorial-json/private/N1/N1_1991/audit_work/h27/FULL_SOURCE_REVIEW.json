@@ -1,0 +1,490 @@
+{
+  "at": "2026-10-28T01:12:18.089933+00:00",
+  "source": {
+    "path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集1級.pdf",
+    "bytes": 6524220,
+    "mtime_ns": 1102394838000000000,
+    "sha256": "8560bf8ef92b4e2d58559b3e14882b76d3307586f5d55b0e7fa33cc2f5fa931f",
+    "tier": "unranked",
+    "aliases": [],
+    "vision": "",
+    "paddle": "",
+    "role": "approved_primary",
+    "pages": 447,
+    "native_text_characters": {
+      "16": 0,
+      "17": 0
+    }
+  },
+  "pages": [
+    {
+      "page": 15,
+      "source_folio": 1,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-15.png",
+        "bytes": 154631,
+        "mtime_ns": 1793148112338120100,
+        "sha256": "447f394e92450335caf4d8499e56448c5074d7d299d15d750c3ac3046bc61f9b"
+      },
+      "full_page_directly_read": true,
+      "items": []
+    },
+    {
+      "page": 16,
+      "source_folio": 2,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-16.png",
+        "bytes": 182706,
+        "mtime_ns": 1793148112390814700,
+        "sha256": "794c36d3847d38ac995b4bbaa20d23e888928029689e5d4cdc590b956c3e882b"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-b001",
+        "vocab-q001",
+        "vocab-q002",
+        "vocab-q003",
+        "vocab-b002",
+        "vocab-q004",
+        "vocab-q005",
+        "vocab-q006",
+        "vocab-q007",
+        "vocab-q008",
+        "vocab-q009",
+        "vocab-q010",
+        "vocab-b003",
+        "vocab-q011",
+        "vocab-q012",
+        "vocab-q013",
+        "vocab-q014",
+        "vocab-q015"
+      ]
+    },
+    {
+      "page": 17,
+      "source_folio": 3,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-17.png",
+        "bytes": 138725,
+        "mtime_ns": 1793148112441413600,
+        "sha256": "e7257bdd8b634e9385670d6baa9d5026c561ff9a4275407b1085f429559b4a8a"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-b004",
+        "vocab-q016",
+        "vocab-q017",
+        "vocab-q018",
+        "vocab-q019",
+        "vocab-q020"
+      ]
+    },
+    {
+      "page": 18,
+      "source_folio": 4,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-18.png",
+        "bytes": 182390,
+        "mtime_ns": 1793148310985915900,
+        "sha256": "8135f4807cba5c735fa28974cc8788fb8c2aaaaa7bc6d81c6eaf74a127117ff0"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-b005",
+        "vocab-q021",
+        "vocab-q022",
+        "vocab-q023",
+        "vocab-b006",
+        "vocab-q024",
+        "vocab-q025",
+        "vocab-q026",
+        "vocab-q027",
+        "vocab-q028",
+        "vocab-b007",
+        "vocab-q029",
+        "vocab-q030",
+        "vocab-q031",
+        "vocab-q032",
+        "vocab-b008",
+        "vocab-q033",
+        "vocab-q034",
+        "vocab-q035"
+      ]
+    },
+    {
+      "page": 19,
+      "source_folio": 5,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-19.png",
+        "bytes": 196499,
+        "mtime_ns": 1793148311045770600,
+        "sha256": "f7717636c3b94817a4a8e818d055a3c8082d9c8925e8e483e08756cf5602a9c2"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-b009",
+        "vocab-q036",
+        "vocab-q037",
+        "vocab-q038"
+      ]
+    },
+    {
+      "page": 20,
+      "source_folio": 6,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-20.png",
+        "bytes": 75037,
+        "mtime_ns": 1793148311114331600,
+        "sha256": "13683fd66bab35d4aecc26e3cbdea69e481eb36830cb24fe5c7cf5a04253fbdb"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-q039",
+        "vocab-q040"
+      ]
+    },
+    {
+      "page": 21,
+      "source_folio": 7,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-21.png",
+        "bytes": 186516,
+        "mtime_ns": 1793148311171382700,
+        "sha256": "55a96d4b237f9439cfea7d4d6b6d24475d8c33a4b0b28953de2cf85024ef4621"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-q041",
+        "vocab-q042",
+        "vocab-q043",
+        "vocab-q044",
+        "vocab-q045",
+        "vocab-q046",
+        "vocab-q047",
+        "vocab-q048",
+        "vocab-q049",
+        "vocab-q050",
+        "vocab-q051",
+        "vocab-q052",
+        "vocab-q053"
+      ]
+    },
+    {
+      "page": 22,
+      "source_folio": 8,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-22.png",
+        "bytes": 38482,
+        "mtime_ns": 1793148311221430200,
+        "sha256": "326d9409f985e614976a18601d7352bad4e87924e6fac1feb3eed024df08ed0e"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-q054",
+        "vocab-q055"
+      ]
+    },
+    {
+      "page": 23,
+      "source_folio": 9,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-23.png",
+        "bytes": 174848,
+        "mtime_ns": 1793148311278481900,
+        "sha256": "790486bcc7a5724c4c196adfe5c751802531daebe74efe9bff4cb82381188a5e"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-q056",
+        "vocab-q057",
+        "vocab-q058",
+        "vocab-q059",
+        "vocab-q060"
+      ]
+    },
+    {
+      "page": 24,
+      "source_folio": 10,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-24.png",
+        "bytes": 147006,
+        "mtime_ns": 1793148311333534000,
+        "sha256": "9e2115b29e5c967f1e5b976f4c074955b6a8f40b4d74ce95de329c81e990e740"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "vocab-q061",
+        "vocab-q062",
+        "vocab-q063",
+        "vocab-q064",
+        "vocab-q065"
+      ]
+    },
+    {
+      "page": 33,
+      "source_folio": 19,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-33.png",
+        "bytes": 145259,
+        "mtime_ns": 1793148311392587300,
+        "sha256": "9c9d99daf50a053c50fcce901608a3d0b0b1fc28cddb644004b80f3fcb58f2db"
+      },
+      "full_page_directly_read": true,
+      "items": []
+    },
+    {
+      "page": 34,
+      "source_folio": 20,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-34.png",
+        "bytes": 295343,
+        "mtime_ns": 1793148311457647000,
+        "sha256": "e47140879bbe88a89292920a22a5e23e5e7afb22087d688a0914cb842f956d1e"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b001"
+      ]
+    },
+    {
+      "page": 35,
+      "source_folio": 21,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-35.png",
+        "bytes": 139349,
+        "mtime_ns": 1793148311512698700,
+        "sha256": "1489a230e14a151fb16271d956e9f1eac4a5e7bd19a73aa5c6debe5f9cd008fe"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b001",
+        "reading-q001",
+        "reading-q002",
+        "reading-q003",
+        "reading-q004",
+        "reading-q005"
+      ]
+    },
+    {
+      "page": 36,
+      "source_folio": 22,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-36.png",
+        "bytes": 142316,
+        "mtime_ns": 1793148311567748500,
+        "sha256": "7efb64969974d05bdfb6faa3281f50759ef5ac7f385f58ad729c48a0842fbcc0"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q006",
+        "reading-q007",
+        "reading-q008",
+        "reading-q009"
+      ]
+    },
+    {
+      "page": 37,
+      "source_folio": 23,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-37.png",
+        "bytes": 284601,
+        "mtime_ns": 1793148311632809000,
+        "sha256": "f1ab924eea6230c9d77f438e448c413b254a3ea96fb61772cf9fb47feee8858f"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b002"
+      ]
+    },
+    {
+      "page": 38,
+      "source_folio": 24,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-38.png",
+        "bytes": 143147,
+        "mtime_ns": 1793148311688867000,
+        "sha256": "acae32b46cf6182fe9f341afd88ea2fbccde5dd5a4f62b5d55eb703c50732353"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q010",
+        "reading-q011",
+        "reading-q012",
+        "reading-q013",
+        "reading-q014"
+      ]
+    },
+    {
+      "page": 39,
+      "source_folio": 25,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-39.png",
+        "bytes": 78996,
+        "mtime_ns": 1793148311739908400,
+        "sha256": "e2936d3e86b478c89268db4c9036dc64dcc7a0333d8e5efd95bd6c473781da88"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q015",
+        "reading-q016"
+      ]
+    },
+    {
+      "page": 40,
+      "source_folio": 26,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-40.png",
+        "bytes": 162116,
+        "mtime_ns": 1793148311796959700,
+        "sha256": "7b20c3ff102e383bbd67bdcdcbd98c49a922f4f51f0973807d8824ab700c6613"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b003",
+        "reading-q017",
+        "reading-b004",
+        "reading-q018"
+      ]
+    },
+    {
+      "page": 41,
+      "source_folio": 27,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-41.png",
+        "bytes": 247471,
+        "mtime_ns": 1793148311859016400,
+        "sha256": "0235f456f3e63526d37f7488255939f743dcce042873829e4b0aa7440bd984e9"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b005",
+        "reading-q019",
+        "reading-b006",
+        "reading-q020",
+        "reading-q021"
+      ]
+    },
+    {
+      "page": 42,
+      "source_folio": 28,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-42.png",
+        "bytes": 184749,
+        "mtime_ns": 1793148311917918300,
+        "sha256": "ae2f5fc7bae0a9eb3908d178dddd80ce6e5ab90a088e227a939a5f355679bf92"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-b007",
+        "reading-q022",
+        "reading-q023"
+      ]
+    },
+    {
+      "page": 43,
+      "source_folio": 29,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-43.png",
+        "bytes": 149043,
+        "mtime_ns": 1793148311972969500,
+        "sha256": "f66bf0cdf8aeb6a1f92b5743fd2ede1ccbd512cd799c07ef22b191d6eb684ef7"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q024",
+        "reading-q025",
+        "reading-q026",
+        "reading-q027",
+        "reading-q028",
+        "reading-q029",
+        "reading-q030",
+        "reading-q031",
+        "reading-q032"
+      ]
+    },
+    {
+      "page": 44,
+      "source_folio": 30,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-44.png",
+        "bytes": 162563,
+        "mtime_ns": 1793148312029829700,
+        "sha256": "92681722a50fe6d546fd851838e269fd1e1f464ee4545075853313690a0737c0"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q033",
+        "reading-q034",
+        "reading-q035",
+        "reading-q036",
+        "reading-q037",
+        "reading-q038",
+        "reading-q039",
+        "reading-q040",
+        "reading-q041",
+        "reading-q042"
+      ]
+    },
+    {
+      "page": 45,
+      "source_folio": 31,
+      "raster": {
+        "path": "preprocess/N1/N1_1991/audit_work/h27/source-pages/primary-45.png",
+        "bytes": 133882,
+        "mtime_ns": 1793148312083880200,
+        "sha256": "98daa75e5b55b22d6c7faccc115e9a899f24e908f24ccb42f6e0dfe3cc3367ea"
+      },
+      "full_page_directly_read": true,
+      "items": [
+        "reading-q043",
+        "reading-q044",
+        "reading-q045",
+        "reading-q046",
+        "reading-q047",
+        "reading-q048",
+        "reading-q049",
+        "reading-q050"
+      ]
+    }
+  ],
+  "body_pages": 21,
+  "covers": 2,
+  "questions": 115,
+  "choices": 460,
+  "examples": 2,
+  "contexts_and_passages": 14,
+  "source_only_ruby": true,
+  "graphic_assets": {
+    "path": "preprocess/N1/N1_1991/audit_work/h27/ART_EXTRACTION.json",
+    "bytes": 3741,
+    "mtime_ns": 1793149474637627000,
+    "sha256": "5cb3f99d0ad9dcad06a6eb1aa7da528c6d8aa9c1eee5faf37fc1571097c41d84"
+  },
+  "graphic_crops_visually_reviewed": 3,
+  "principal_score": 100,
+  "principal_difference_rows": 0,
+  "listening_deferred": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "additional_written_evidence": [
+    46,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "key_comparison": {
+    "path": "preprocess/N1/N1_1991/audit_work/h27/WRITTEN_KEY_COMPARISON.json",
+    "bytes": 3020,
+    "mtime_ns": 1793149543895461600,
+    "sha256": "9a12bba19d5b15af50222ca008246c1fb3b653d9be86fea9bdcd30020960f9c8"
+  }
+}

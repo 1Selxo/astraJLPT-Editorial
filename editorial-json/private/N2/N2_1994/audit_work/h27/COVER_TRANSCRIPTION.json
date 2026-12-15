@@ -1,0 +1,211 @@
+{
+  "at": "2026-10-27T17:33:32.789979+00:00",
+  "status": "direct_full_cover_review",
+  "source": {
+    "path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集2級.pdf",
+    "bytes": 5975516,
+    "mtime_ns": 1102395054000000000,
+    "sha256": "0a6634758dce0a258ffaf92c6c8ea1a738a4b8ceb52cd75cb44a4d8d340dfa64",
+    "tier": "unranked",
+    "vision": "",
+    "paddle": ""
+  },
+  "covers": [
+    {
+      "booklet_id": "vocabulary",
+      "section_ids": [
+        "vocab-s01",
+        "vocab-s02",
+        "vocab-s03",
+        "vocab-s04"
+      ],
+      "insert_before_section_id": "vocab-s01",
+      "cover": {
+        "unit": "N2_1994",
+        "historical_level": "2級",
+        "booklet_id": "vocabulary",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L2",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集2級.pdf",
+          "source_sha256": "0a6634758dce0a258ffaf92c6c8ea1a738a4b8ceb52cd75cb44a4d8d340dfa64",
+          "physical_pages": [
+            133
+          ],
+          "reference_id": "RC03_L2",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Written booklet cover only; collection folios, scanner marks, borders and damage excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1994",
+          "level_number": 2,
+          "title": "文字・語彙",
+          "score": 100,
+          "minutes": 35,
+          "source_body_pages": 7,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "文字・語彙"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の<ruby>欄<rt>らん</rt></ruby>に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で7ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "booklet_id": "reading_grammar",
+      "section_ids": [
+        "reading-s01",
+        "reading-s02",
+        "reading-s03",
+        "reading-s04",
+        "reading-s05",
+        "reading-s06"
+      ],
+      "insert_before_section_id": "reading-s01",
+      "cover": {
+        "unit": "N2_1994",
+        "historical_level": "2級",
+        "booklet_id": "reading_grammar",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L2",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/日本語能力1991～1999年試験問題集2級.pdf",
+          "source_sha256": "0a6634758dce0a258ffaf92c6c8ea1a738a4b8ceb52cd75cb44a4d8d340dfa64",
+          "physical_pages": [
+            150
+          ],
+          "reference_id": "RC03_L2",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Written booklet cover only; collection folios, scanner marks, borders and damage excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1994",
+          "level_number": 2,
+          "title": "読解・文法",
+          "score": 200,
+          "minutes": 70,
+          "source_body_pages": 16,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "読解・文法"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            }
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の<ruby>欄<rt>らん</rt></ruby>に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で16ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "observations": "1994/2級;文字・語彙100点35分7pages;読解・文法200点70分16pages. Four Japanese instructions; third explicitly解答用紙 and printed欄らんruby. Examinee Registration No./Name labels. Collection folios119/136 excluded from exam furniture. Printed body counts remain distinct from generated pagination.",
+  "original_font_identity_unverified": true
+}

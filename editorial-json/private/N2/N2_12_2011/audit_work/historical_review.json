@@ -1,0 +1,1091 @@
+[
+  {
+    "historical_row": 1,
+    "sequence": 377,
+    "candidate_id": null,
+    "old": "鏡界線",
+    "new": "境界線",
+    "current_disposition": "Retain境界線; structured text and alternative question pixels support it.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 2,
+    "sequence": 378,
+    "candidate_id": null,
+    "old": "創るセンス工作ん思考",
+    "new": "創るセンス工作の思考",
+    "current_disposition": "Retain工作の思考; actual structured text and publisher bibliography confirm the title.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 3,
+    "sequence": 379,
+    "candidate_id": null,
+    "old": "好奇心:新しいに対する興味",
+    "new": "好奇心:新しい物事・事柄に対する興味",
+    "current_disposition": "Retain the complete好奇心 definition explicitly present in actual structured JSON; the printed truncation is real.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 4,
+    "sequence": 380,
+    "candidate_id": null,
+    "old": "風景や美術品の絵のはがきは発生した",
+    "new": "風景や美術品の絵はがきが発生した",
+    "current_disposition": "Retain絵はがきが provisionally, with public alternative絵のはがきは; the old OCR-error label was too certain.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 5,
+    "sequence": 381,
+    "candidate_id": null,
+    "old": "『食べるお仕事』にとる",
+    "new": "『食べるお仕事』による",
+    "current_disposition": "Retainによる, directly printed in the selected credit.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 6,
+    "sequence": 382,
+    "candidate_id": null,
+    "old": "わたしによって、歩きなれた道",
+    "new": "わたしにとって、歩きなれた道",
+    "current_disposition": "Retainにとって, directly printed and contextually correct.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 7,
+    "sequence": 7040,
+    "candidate_id": "2011-12-N2-R-001",
+    "old": "問題10次の（1）から（5）の文章を読んで、後の問いに対する答えとして最もよいものを、1.2.3.4から一つ選びなさい。",
+    "new": "問題10 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Overturn the earlier removal of the explicitly printed (1)–(5)/(1)–(3) passage ranges; they are restored.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 8,
+    "sequence": 7041,
+    "candidate_id": "2011-12-N2-R-002",
+    "old": "問題11次の（1）から（3）の文章を読んで、後の問いに対する答えとして最もよいものを、1.2.3.4から一つ選びなさい。",
+    "new": "問題11 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Overturn the earlier removal of the explicitly printed (1)–(5)/(1)–(3) passage ranges; they are restored.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 9,
+    "sequence": 7042,
+    "candidate_id": "2011-12-N2-R-003",
+    "old": "問題12次のA とB の文章を読んで、後ろの問に対する答えとして最もよいものを、1.2.3.4から一つ選びなさい。",
+    "new": "問題12 次のAとBはそれぞれ、ノートやメモの取り方について書かれた文章である。二つの文章を読んで、後の問いに対する答えとして最も良いものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Overturn the unrelated note-taking heading; restore the source-supported generic A/B instruction for sprinting.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 10,
+    "sequence": 7043,
+    "candidate_id": "2011-12-N2-R-004",
+    "old": "問題13. 次の文章を読んで、後の問いに対する答えとして最もよいものを、1. 2. 3. 4から一つ選びなさい。",
+    "new": "問題13 次の文章を読んで、後の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 11,
+    "sequence": 7044,
+    "candidate_id": "2011-12-N2-R-005",
+    "old": "問題14　右のページは、留学生のために就職セミナーの案内である。下の問いに対する答えとして最もよいものを、1.2.3.4から一つ選びなさい。",
+    "new": "問題14 右のページは、留学生のために就職セミナーの案内である。下の問いに対する答えとして最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Supersede the job-seminar instruction with the attested museum-specific heading, with medium public disclosure.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 12,
+    "sequence": 7045,
+    "candidate_id": "2011-12-N2-R-006",
+    "old": "頭をさえさせる（注1）のに",
+    "new": "（注1）頭をさえさせるのに",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 13,
+    "sequence": 7046,
+    "candidate_id": "2011-12-N2-R-007",
+    "old": "寒さの変化に早く適応\r\n（注2）できる",
+    "new": "寒さの変化に早く（注2）適応できる",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 14,
+    "sequence": 7047,
+    "candidate_id": "2011-12-N2-R-008",
+    "old": "うまく適応する条件反射（注3）を",
+    "new": "うまく適応する（注3）条件反射を",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 15,
+    "sequence": 7048,
+    "candidate_id": "2011-12-N2-R-009",
+    "old": "（正木健雄【新. いきいき体調――トレー二ング】による）",
+    "new": "（正木健雄【新・いきいき体調――トレーニング】による）",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 16,
+    "sequence": 7049,
+    "candidate_id": "2011-12-N2-R-010",
+    "old": "(注1) 頭をさえさせる：",
+    "new": "（注1）頭をさえさせる：",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 17,
+    "sequence": 7050,
+    "candidate_id": "2011-12-N2-R-011",
+    "old": "(注2) 適応：",
+    "new": "（注2）適応：",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 18,
+    "sequence": 7051,
+    "candidate_id": "2011-12-N2-R-012",
+    "old": "(注3) 条件反射：",
+    "new": "（注3）条件反射：",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 19,
+    "sequence": 7052,
+    "candidate_id": "2011-12-N2-R-013",
+    "old": "初秋の侯",
+    "new": "初秋の候",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited suffix3, directly printed in the selected booklet and Word letter. The shorter variant is also clear; source-family repetition cannot establish which product name originally appeared.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 20,
+    "sequence": 7053,
+    "candidate_id": "2011-12-N2-R-014",
+    "old": "９月1５日付",
+    "new": "9月15日付",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited suffix3, directly printed in the selected booklet and Word letter. The shorter variant is also clear; source-family repetition cannot establish which product name originally appeared.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 21,
+    "sequence": 7054,
+    "candidate_id": "2011-12-N2-R-015",
+    "old": "注：貴社：相手の会社",
+    "new": "（注）貴社：相手の会社",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited suffix3, directly printed in the selected booklet and Word letter. The shorter variant is also clear; source-family repetition cannot establish which product name originally appeared.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 22,
+    "sequence": 7055,
+    "candidate_id": "2011-12-N2-R-016",
+    "old": "さっそく開封しましたところこちらが注文した",
+    "new": "さっそく開封しましたところ、注文した",
+    "current_disposition": "Restore the visibly printedこちらが, removed by the earlier edit; retain the inherited comma before it as an ordinary boundary variant.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 23,
+    "sequence": 7056,
+    "candidate_id": "2011-12-N2-R-017",
+    "old": "「日本語の友. 中級」ではなく、「日本語の友. 初級」",
+    "new": "「日本語の友・中級」ではなく、「日本語の友・初級」",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 24,
+    "sequence": 7057,
+    "candidate_id": "2011-12-N2-R-018",
+    "old": "「日本語の友. 中級」とありました",
+    "new": "「日本語の友・中級」とありました",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 25,
+    "sequence": 7058,
+    "candidate_id": "2011-12-N2-R-019",
+    "old": "お送り下さるように",
+    "new": "お送りくださるように",
+    "current_disposition": "Retain attested kanaくださる, explicitly registering the principal下さる spelling.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 26,
+    "sequence": 7059,
+    "candidate_id": "2011-12-N2-R-020",
+    "old": "「日本語の友. 初級」は",
+    "new": "「日本語の友・初級」は",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 27,
+    "sequence": 7060,
+    "candidate_id": "2011-12-N2-R-021",
+    "old": "お預かります。",
+    "new": "お預かりします。",
+    "current_disposition": "Retainお預かりします, directly present in the principal; do not copy the defectiveお預かります or unnecessarily expand the verb.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 28,
+    "sequence": 7061,
+    "candidate_id": "2011-12-N2-R-022",
+    "old": "注1：貴社：相手の会社",
+    "new": "（注1）貴社：相手の会社",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 29,
+    "sequence": 7062,
+    "candidate_id": "2011-12-N2-R-023",
+    "old": "注2：納品書：",
+    "new": "（注2）納品書：",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 30,
+    "sequence": 7063,
+    "candidate_id": "2011-12-N2-R-024",
+    "old": "57. この文書は最も伝えたいことは何か。",
+    "new": "57. この手紙の要件は何か。",
+    "current_disposition": "Reassess Q57 as a coupled full question version. Prefer expanded用件 and reverse the second distractor to中級→初級; keep key4 and disclose alternate short/full versions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 31,
+    "sequence": 7064,
+    "candidate_id": "2011-12-N2-R-025",
+    "old": "1) 商品到着の連絡。",
+    "new": "1) 「日本語の友・初級」から「日本語の友・中級」に注文を変更したい。",
+    "current_disposition": "Reassess Q57 as a coupled full question version. Prefer expanded用件 and reverse the second distractor to中級→初級; keep key4 and disclose alternate short/full versions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 32,
+    "sequence": 7065,
+    "candidate_id": "2011-12-N2-R-026",
+    "old": "2) 「日本語の友・初級」 を預かる。",
+    "new": "2) 「日本語の友・初級」を「日本語の友・中級」に交換してもらいたい。",
+    "current_disposition": "Reassess Q57 as a coupled full question version. Prefer expanded用件 and reverse the second distractor to中級→初級; keep key4 and disclose alternate short/full versions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 33,
+    "sequence": 7066,
+    "candidate_id": "2011-12-N2-R-027",
+    "old": "3) 「日本語の友・ 初級」 を急いで送ってほしい。",
+    "new": "3) 「日本語の友・初級」を至急取りにきてもらいたい。",
+    "current_disposition": "Reassess Q57 as a coupled full question version. Prefer expanded用件 and reverse the second distractor to中級→初級; keep key4 and disclose alternate short/full versions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 34,
+    "sequence": 7067,
+    "candidate_id": "2011-12-N2-R-028",
+    "old": "4) 「日本語の友 中級」 を急いで送ってほしい。",
+    "new": "4) 「日本語の友・中級」を急いで送ってほしい。",
+    "current_disposition": "Reassess Q57 as a coupled full question version. Prefer expanded用件 and reverse the second distractor to中級→初級; keep key4 and disclose alternate short/full versions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 35,
+    "sequence": 7068,
+    "candidate_id": "2011-12-N2-R-029",
+    "old": "ゾウは人に序列をつけます（注1）。",
+    "new": "ゾウは人に（注1）序列をつけます。",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 36,
+    "sequence": 7069,
+    "candidate_id": "2011-12-N2-R-030",
+    "old": "反発して（注2）鼻や体で",
+    "new": "（注2）反発して鼻や体で",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 37,
+    "sequence": 7070,
+    "candidate_id": "2011-12-N2-R-031",
+    "old": "共同作業が必要なのです</br>",
+    "new": "共同作業が必要なのです。</br>",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Infer の in 経験者の順位 to restore the noun relation and contrast with 新しく係に入ってきた人の順位. All inspected copies repeat を, so this minimal particle repair remains provisional. Restore the directly printed postfixed anchors, credit and two definitions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 38,
+    "sequence": 7071,
+    "candidate_id": "2011-12-N2-R-032",
+    "old": "注1：序列をつける：",
+    "new": "（注1）序列をつける：",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Infer の in 経験者の順位 to restore the noun relation and contrast with 新しく係に入ってきた人の順位. All inspected copies repeat を, so this minimal particle repair remains provisional. Restore the directly printed postfixed anchors, credit and two definitions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 39,
+    "sequence": 7072,
+    "candidate_id": "2011-12-N2-R-033",
+    "old": "注2：反発して：",
+    "new": "（注2）反発して：",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Infer の in 経験者の順位 to restore the noun relation and contrast with 新しく係に入ってきた人の順位. All inspected copies repeat を, so this minimal particle repair remains provisional. Restore the directly printed postfixed anchors, credit and two definitions.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 40,
+    "sequence": 7073,
+    "candidate_id": "2011-12-N2-R-034",
+    "old": "写真は50:50の表現物",
+    "new": "写真は50・50の表現物",
+    "current_disposition": "Retain attested half-and-half punctuation; register the principal colon variants rather than claim exact agreement.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 41,
+    "sequence": 7074,
+    "candidate_id": "2011-12-N2-R-035",
+    "old": "フィフティ： フィフティ（注1）の割合",
+    "new": "（注1）フィフティ・フィフティの割合",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 42,
+    "sequence": 7075,
+    "candidate_id": "2011-12-N2-R-036",
+    "old": "カメラでサッと横取りして（注2）いるにすぎないでも一方で",
+    "new": "カメラでサッと（注2）横取りしているにすぎない。でも一方で",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 43,
+    "sequence": 7076,
+    "candidate_id": "2011-12-N2-R-037",
+    "old": "生かされて像に結実する（注3）わけだ",
+    "new": "生かされて（注3）像に結実するわけだ",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 44,
+    "sequence": 7077,
+    "candidate_id": "2011-12-N2-R-038",
+    "old": "注1：フィフティ： フィフティ：50対50、半分ずつ",
+    "new": "（注1）フィフティ・フィフティ：50対50、半分ずつ",
+    "current_disposition": "Retain attested half-and-half punctuation; register the principal colon variants rather than claim exact agreement.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 45,
+    "sequence": 7078,
+    "candidate_id": "2011-12-N2-R-039",
+    "old": "注2：横取りして：奪う",
+    "new": "（注2）横取りして：奪う",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 46,
+    "sequence": 7079,
+    "candidate_id": "2011-12-N2-R-040",
+    "old": "注3：～～に結実する：～～として完成する",
+    "new": "（注3）～に結実する：～として完成する",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 47,
+    "sequence": 7080,
+    "candidate_id": "2011-12-N2-R-041",
+    "old": "依頼された仕事である、そういうものは",
+    "new": "依頼された仕事である。そういうものは",
+    "current_disposition": "Retain the inherited sentence-boundary variant while recording the principal comma; neither is a confirmed source defect merely for punctuation.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 48,
+    "sequence": 7081,
+    "candidate_id": "2011-12-N2-R-042",
+    "old": "そこが『完成』になる、そしてこの場合",
+    "new": "そこが『完成』になる。そしてこの場合",
+    "current_disposition": "Retain the inherited sentence-boundary variant while recording the principal comma; neither is a confirmed source defect merely for punctuation.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 49,
+    "sequence": 7082,
+    "candidate_id": "2011-12-N2-R-043",
+    "old": "達成感もあるだろう、レース(注1) で",
+    "new": "達成感もあるだろう。（注1）レースで",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 50,
+    "sequence": 7083,
+    "candidate_id": "2011-12-N2-R-044",
+    "old": "ゴールがはっきりとしていない、このことは",
+    "new": "ゴールがはっきりとしていない。このことは",
+    "current_disposition": "Retain the inherited sentence-boundary variant while recording the principal comma; neither is a confirmed source defect merely for punctuation.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 51,
+    "sequence": 7084,
+    "candidate_id": "2011-12-N2-R-045",
+    "old": "場合以外でも同じである、たとえば",
+    "new": "場合以外でも同じである。たとえば",
+    "current_disposition": "Retain the inherited sentence-boundary variant while recording the principal comma; neither is a confirmed source defect merely for punctuation.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 52,
+    "sequence": 7085,
+    "candidate_id": "2011-12-N2-R-046",
+    "old": "好奇心(注2) に從って",
+    "new": "（注2）好奇心に従って",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 53,
+    "sequence": 7086,
+    "candidate_id": "2011-12-N2-R-047",
+    "old": "(森博嗣『創るセンス工作の思考』による)",
+    "new": "（森博嗣『創るセンス 工作の思考』による）",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 54,
+    "sequence": 7087,
+    "candidate_id": "2011-12-N2-R-048",
+    "old": "(注1) レース:競争",
+    "new": "（注1）レース：競争",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 55,
+    "sequence": 7088,
+    "candidate_id": "2011-12-N2-R-049",
+    "old": "(注2) 好奇心:新しい物事・事柄に対する興味",
+    "new": "（注2）好奇心：新しい物事・事柄に対する興味",
+    "current_disposition": "The full好奇心 definition is confirmed in actual structured JSON, despite its truncation in question PDFs. Retain it without claiming all copies contain those words.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 56,
+    "sequence": 7089,
+    "candidate_id": "2011-12-N2-R-050",
+    "old": "4) 自分が決めたルールに從って仕事を終えた場合",
+    "new": "4) 自分が決めたルールに従って仕事を終えた場合",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 57,
+    "sequence": 7090,
+    "candidate_id": "2011-12-N2-R-051",
+    "old": "1) 依頼されたのもを作るときは、完成までの時間が楽しい",
+    "new": "1) 依頼されたものを作るときは、完成までの時間が楽しい",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 58,
+    "sequence": 7091,
+    "candidate_id": "2011-12-N2-R-052",
+    "old": "イヌ、もしくは(注1) 、飼い主",
+    "new": "イヌ、（注1）もしくは、飼い主",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 59,
+    "sequence": 7092,
+    "candidate_id": "2011-12-N2-R-053",
+    "old": "順位制(注2) を感じる",
+    "new": "（注2）順位制を感じる",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 60,
+    "sequence": 7093,
+    "candidate_id": "2011-12-N2-R-054",
+    "old": "すれ違い、近づいたとき",
+    "new": "すれ違い近づいたとき",
+    "current_disposition": "Retain the inherited omitted comma but disclose the principalすれ違い、近づいた boundary.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 61,
+    "sequence": 7094,
+    "candidate_id": "2011-12-N2-R-055",
+    "old": "甘やかされて育ってイヌ",
+    "new": "甘やかされて育ったイヌ",
+    "current_disposition": "Retain grammatical育った/怖がらせる supported by the actual structured passage; principal’s corresponding forms are accidental damage.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 62,
+    "sequence": 7095,
+    "candidate_id": "2011-12-N2-R-056",
+    "old": "威嚇する(注3) こと",
+    "new": "（注3）威嚇すること",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 63,
+    "sequence": 7096,
+    "candidate_id": "2011-12-N2-R-057",
+    "old": "生得的(注4) あるいは習得的(学習的) の",
+    "new": "（注4）生得的あるいは習得的（学習的）の",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 64,
+    "sequence": 7097,
+    "candidate_id": "2011-12-N2-R-058",
+    "old": "円滑に(注5) 実行",
+    "new": "（注5）円滑に実行",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 65,
+    "sequence": 7098,
+    "candidate_id": "2011-12-N2-R-059",
+    "old": "(針山孝彦『生き物たちの情報戦略------生存をかけた静かなる戦い』による)",
+    "new": "（針山孝彦『生き物たちの情報戦略――――――生存をかけた静かなる戦い』による）",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 66,
+    "sequence": 7099,
+    "candidate_id": "2011-12-N2-R-060",
+    "old": "(注1) もしくは:または",
+    "new": "（注1）もしくは：または",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 67,
+    "sequence": 7100,
+    "candidate_id": "2011-12-N2-R-061",
+    "old": "(注2) 順位制:上下関係にもとづいてできた順序の決まり",
+    "new": "（注2）順位制：上下関係にもとづいてできた順序の決まり",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 68,
+    "sequence": 7101,
+    "candidate_id": "2011-12-N2-R-062",
+    "old": "(注3) 威嚇する:ここでは、ほえて相手を怖がるせる",
+    "new": "（注3）威嚇する：ここでは、ほえて相手を怖がらせる",
+    "current_disposition": "Retain grammatical育った/怖がらせる supported by the actual structured passage; principal’s corresponding forms are accidental damage.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 69,
+    "sequence": 7102,
+    "candidate_id": "2011-12-N2-R-063",
+    "old": "(注4) 生得的:生まれたときから持っている",
+    "new": "（注4）生得的：生まれたときから持っている",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 70,
+    "sequence": 7103,
+    "candidate_id": "2011-12-N2-R-064",
+    "old": "(注5) 円滑に:スムーズに、滑らかに",
+    "new": "（注5）円滑に：スムーズに、滑らかに",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 71,
+    "sequence": 7104,
+    "candidate_id": "2011-12-N2-R-065",
+    "old": "2) 自分が訪れた場所の季節の変化を、イネージできるようにするため",
+    "new": "2) 自分が訪れた場所の季節の変化を、イメージできるようにするため",
+    "current_disposition": "Retainイメージ; principalイネージ is an accidental character error, confirmed against expanded/structured witnesses.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 72,
+    "sequence": 7105,
+    "candidate_id": "2011-12-N2-R-066",
+    "old": "一気に加速する、そして最高速度",
+    "new": "一気に加速する。そして最高速度",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the universally witnessed 働き with explicit uncertainty. 動き is tempting in a movement instruction, but physiological work/effort is a possible reading of 働き, and fluency alone does not justify replacing it. The inherited exhortative ending is also attested.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 73,
+    "sequence": 7106,
+    "candidate_id": "2011-12-N2-R-067",
+    "old": "力を抜いて走る。",
+    "new": "力を抜いて走ろう。",
+    "current_disposition": "Retain the attested inherited exhortative ending; register principal走る/ゴールする as variants, not defects.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 74,
+    "sequence": 7107,
+    "candidate_id": "2011-12-N2-R-068",
+    "old": "後半のスピートが落ちて",
+    "new": "後半のスピードが落ちて",
+    "current_disposition": "Retainスピード, correcting principalスピート.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 75,
+    "sequence": 7108,
+    "candidate_id": "2011-12-N2-R-069",
+    "old": "イメージでゴールする。",
+    "new": "イメージでゴールしよう。",
+    "current_disposition": "Retain the attested inherited exhortative ending; register principal走る/ゴールする as variants, not defects.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 76,
+    "sequence": 7109,
+    "candidate_id": "2011-12-N2-R-070",
+    "old": "『ちょっとな．．．．．．．』",
+    "new": "『ちょっとな……』",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 77,
+    "sequence": 7110,
+    "candidate_id": "2011-12-N2-R-071",
+    "old": "回りくどい(注1) 表現形式",
+    "new": "（注1）回りくどい表現形式",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 78,
+    "sequence": 7111,
+    "candidate_id": "2011-12-N2-R-072",
+    "old": "と思うからだ、はじめから",
+    "new": "と思うからだ。はじめから",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 79,
+    "sequence": 7112,
+    "candidate_id": "2011-12-N2-R-073",
+    "old": "表現形式である、世界は",
+    "new": "表現形式である。世界は",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 80,
+    "sequence": 7113,
+    "candidate_id": "2011-12-N2-R-074",
+    "old": "小説を『自由』に解釈でくる",
+    "new": "小説を『自由』に解釈できる",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 81,
+    "sequence": 7114,
+    "candidate_id": "2011-12-N2-R-075",
+    "old": "解釈が競われるこどがあえうが",
+    "new": "解釈が競われることがありうるが",
+    "current_disposition": "Retain structuredことがありうる with a public case. The selected principal actually hasこどがあるが, notこどがあえうが; simpleことがある is a coherent rival.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 82,
+    "sequence": 7115,
+    "candidate_id": "2011-12-N2-R-076",
+    "old": "知的な虚栄心(注2) という",
+    "new": "知的な（注2）虚栄心という",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 83,
+    "sequence": 7116,
+    "candidate_id": "2011-12-N2-R-077",
+    "old": "あわてふためいて(注3) 本屋さんが図書館に行って",
+    "new": "（注3）あわてふためいて本屋さんか図書館に行って",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 84,
+    "sequence": 7117,
+    "candidate_id": "2011-12-N2-R-078",
+    "old": "座標軸(注4) をできるだけ",
+    "new": "（注4）座標軸をできるだけ",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 85,
+    "sequence": 7118,
+    "candidate_id": "2011-12-N2-R-079",
+    "old": "(石原千秋『未来形の読書術』による)",
+    "new": "（石原千秋『未来形の読書術』による）",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 86,
+    "sequence": 7119,
+    "candidate_id": "2011-12-N2-R-080",
+    "old": "(注1) 回りくどい:直接的でなくわかりにくい",
+    "new": "（注1）回りくどい：直接的でなくわかりにくい",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 87,
+    "sequence": 7120,
+    "candidate_id": "2011-12-N2-R-081",
+    "old": "(注2) 虚栄心:実際以上によく見せたいと思う心",
+    "new": "（注2）虚栄心：実際以上によく見せたいと思う心",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 88,
+    "sequence": 7121,
+    "candidate_id": "2011-12-N2-R-082",
+    "old": "(注3) あわてふためいて:とてもあわてて",
+    "new": "（注3）あわてふためいて：とてもあわてて",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 89,
+    "sequence": 7122,
+    "candidate_id": "2011-12-N2-R-083",
+    "old": "(注4) 座標軸:ここでは、基準",
+    "new": "（注4）座標軸：ここでは、基準",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited ことがありうる, directly attested in the structured paper. The principal’s こど is accidental, but its simple ある could also be original; correcting Japanese alone cannot choose between possible occurrence and actual occurrence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 90,
+    "sequence": 7123,
+    "candidate_id": "2011-12-N2-R-084",
+    "old": "4) 流行に右左されない知識を身につけていること",
+    "new": "4) 流行に左右されない知識を身につけていること",
+    "current_disposition": "Retain左右; this agrees with the selected principal. No principal defect is charged for the alternate right-left reversal.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 91,
+    "sequence": 7124,
+    "candidate_id": "2011-12-N2-R-085",
+    "old": "名所旧跡(注1) に",
+    "new": "名所（注1）旧跡に",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 92,
+    "sequence": 7125,
+    "candidate_id": "2011-12-N2-R-086",
+    "old": "街なかの雑踏(注2) を",
+    "new": "街なかの（注2）雑踏を",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 93,
+    "sequence": 7126,
+    "candidate_id": "2011-12-N2-R-087",
+    "old": "駆け引き(注4) など",
+    "new": "（注4）駆け引きなど",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 94,
+    "sequence": 7127,
+    "candidate_id": "2011-12-N2-R-088",
+    "old": "ふるまい(注5) を",
+    "new": "（注5）ふるまいを",
+    "current_disposition": "Reject the earlier blanket prefix-note convention: restore the actual postfixed base/anchor positions. Retain independent valid spelling/full-stop corrections and complete definitions; current variants remain disclosed.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 95,
+    "sequence": 7128,
+    "candidate_id": "2011-12-N2-R-089",
+    "old": "(石毛直道『食べるお仕事』による)",
+    "new": "（石毛直道『食べるお仕事』による）",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited 絵はがきが wording explicitly attested in the structured paper and the three definition readings printed in the compact lineage. Both noun/topic variants are interpretable, and the principal’s missing note readings cannot by itself show which presentation was original.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 96,
+    "sequence": 7129,
+    "candidate_id": "2011-12-N2-R-090",
+    "old": "(注1) 旧跡:歴史上の出来事があった場所や、歴史上の物が残っている所",
+    "new": "（注1）旧跡（きゅうせき）：歴史上の出来事があった場所や、歴史上の物が残っている所",
+    "current_disposition": "Retain the compact-lineage parenthetical readings, explicitly registering their absence from the principal and the historical uncertainty.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 97,
+    "sequence": 7130,
+    "candidate_id": "2011-12-N2-R-091",
+    "old": "(注2) 雑踏:人がたくさんいて込み合っている所",
+    "new": "（注2）雑踏（ざっとう）：人がたくさんいて込み合っている所",
+    "current_disposition": "Retain the compact-lineage parenthetical readings, explicitly registering their absence from the principal and the historical uncertainty.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 98,
+    "sequence": 7131,
+    "candidate_id": "2011-12-N2-R-092",
+    "old": "(注3) 投函する:ポストに入れる",
+    "new": "（注3）投函（とうかん）する：ポストに入れる",
+    "current_disposition": "Retain the compact-lineage parenthetical readings, explicitly registering their absence from the principal and the historical uncertainty.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 99,
+    "sequence": 7132,
+    "candidate_id": "2011-12-N2-R-093",
+    "old": "(注4) 駆け引き:自分に有利になるように相手とやり取りすること",
+    "new": "（注4）駆け引き：自分に有利になるように相手とやり取りすること",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited 絵はがきが wording explicitly attested in the structured paper and the three definition readings printed in the compact lineage. Both noun/topic variants are interpretable, and the principal’s missing note readings cannot by itself show which presentation was original.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 100,
+    "sequence": 7133,
+    "candidate_id": "2011-12-N2-R-094",
+    "old": "(注5) ふるまい:行動",
+    "new": "（注5）ふるまい：行動",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the inherited 絵はがきが wording explicitly attested in the structured paper and the three definition readings printed in the compact lineage. Both noun/topic variants are interpretable, and the principal’s missing note readings cannot by itself show which presentation was original.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 101,
+    "sequence": 7134,
+    "candidate_id": "2011-12-N2-V-001",
+    "old": "問題1___の言葉の読み方として最もよいものを、1. 2. 3. 4から一つ選びなさい。",
+    "new": "問題1 _____の言葉の読み方として最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 102,
+    "sequence": 7135,
+    "candidate_id": "2011-12-N2-V-002",
+    "old": "問題2___の言葉を漢字で書くとき、最もよいものを1. 2. 3. 4からひとつ選びなさい。",
+    "new": "問題2 _____の言葉を漢字で書くとき、最もよいものを1・2・3・4からひとつ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 103,
+    "sequence": 7136,
+    "candidate_id": "2011-12-N2-V-003",
+    "old": "問題  3（   ）に入れるのに最もよいもの、1.  2.  3.  4からひとつ選びなさい。",
+    "new": "問題3 （   ）に入れるのに最もよいものを、1・2・3・4からひとつ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 104,
+    "sequence": 7137,
+    "candidate_id": "2011-12-N2-V-004",
+    "old": "問題  4（   ）に入れるのに最もよいものを、1.  2.  3.  4からひとつ選びなさい。",
+    "new": "問題4 （   ）に入れるのに最もよいものを、1・2・3・4からひとつ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 105,
+    "sequence": 7138,
+    "candidate_id": "2011-12-N2-V-005",
+    "old": "問題5___の言葉に意味が最も近いものを、1.  2.  3.  4から一つ選びなさい。",
+    "new": "問題5 _____の言葉に意味が最も近いものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 106,
+    "sequence": 7139,
+    "candidate_id": "2011-12-N2-V-006",
+    "old": "問題6　次の言葉の使い方として最もよいものを、1.  2.  3.  4から一つ選びなさい。",
+    "new": "問題6 次の言葉の使い方として最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 107,
+    "sequence": 7140,
+    "candidate_id": "2011-12-N2-V-007",
+    "old": "問題7次の文の（   ）に入れるのに最もよいものを、1.  2.  3.  4から一つ選びなさい。",
+    "new": "問題7 次の文の（   ）に入れるのに最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 108,
+    "sequence": 7141,
+    "candidate_id": "2011-12-N2-V-008",
+    "old": "問題８次の文の_★_に入る最もよいものを、1.  2.  3.  4から一つ選びなさい。",
+    "new": "問題8 次の文の _★_ に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 109,
+    "sequence": 7142,
+    "candidate_id": "2011-12-N2-V-009",
+    "old": "問題９次の文章を読んで、文章全体の内容を考えて、50から54の中に入る最もよいものを、1.2.3.4から一つ選びなさい。",
+    "new": "問題9 次の文章を読んで、文章全体の内容を考えて、50から54の中に入る最もよいものを、1・2・3・4から一つ選びなさい。",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 110,
+    "sequence": 7143,
+    "candidate_id": "2011-12-N2-V-010",
+    "old": "3) じけん",
+    "new": "3) じげん",
+    "current_disposition": "Overturn the dictionary-based distractor correction toじげん. Prefer selected/high-resolution/Wordじけん with medium confidence; both readings remain possible distractors.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 111,
+    "sequence": 7144,
+    "candidate_id": "2011-12-N2-V-011",
+    "old": "条件がいくつも重ねってしまって",
+    "new": "条件がいくつも重なってしまって",
+    "current_disposition": "Retain重なって, actually printed in the principal; structured重ねて and Word重ねって do not override it.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 112,
+    "sequence": 7145,
+    "candidate_id": "2011-12-N2-V-012",
+    "old": "この1０年で、この鳥の自然環境<u>わずかに</u>",
+    "new": "この10年で、この鳥の自然環境は<u>わずかに</u>",
+    "current_disposition": "Prefer island島 from expanded/structured evidence; retain inferredは, with both uncertainties in the public full-stem case.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 113,
+    "sequence": 7146,
+    "candidate_id": "2011-12-N2-V-013",
+    "old": "大臣は満足な回答できなかったどころか",
+    "new": "大臣は満足な回答ができなかったどころか",
+    "current_disposition": "Retainが, witnessed in the expanded question/analysis and required by回答ができる; principal omitted it.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 114,
+    "sequence": 7147,
+    "candidate_id": "2011-12-N2-V-014",
+    "old": "インターネット本が注文できます、",
+    "new": "インターネットで本が注文できます、",
+    "current_disposition": "Retainで, already printed in the principal. The earlier inherited repair adds no principal defect.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 115,
+    "sequence": 7148,
+    "candidate_id": "2011-12-N2-V-015",
+    "old": "面接官：　「恐れ入りますが、この仕事にむける資格は",
+    "new": "面接官「恐れ入りますが、この仕事に向ける資格は",
+    "current_disposition": "Supersede the mixed interview wording and wrong option order as a coupled version; expanded employment interview makes key3 valid atお持ちですか.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 116,
+    "sequence": 7149,
+    "candidate_id": "2011-12-N2-V-016",
+    "old": "応募者：　「はい、電力エンジニア",
+    "new": "応募者「はい、電力エンジニア",
+    "current_disposition": "Supersede the mixed interview wording and wrong option order as a coupled version; expanded employment interview makes key3 valid atお持ちですか.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 117,
+    "sequence": 7150,
+    "candidate_id": "2011-12-N2-V-017",
+    "old": "もう秋になるの、今日の暑さは",
+    "new": "もう秋になるのに、今日の暑さは",
+    "current_disposition": "Retainのに, directly printed in the principal and consistent with the complete STAR sentence.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 118,
+    "sequence": 7151,
+    "candidate_id": "2011-12-N2-V-018",
+    "old": "支配人:「お客様を間違った部屋に案内してしまったそうだね」",
+    "new": "支配人「お客様を間違った部屋に案内してしまったそうだね」",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 119,
+    "sequence": 7152,
+    "candidate_id": "2011-12-N2-V-019",
+    "old": "従業員:「はい。事前にリストをしっかり",
+    "new": "従業員「はい。事前にリストをしっかり",
+    "current_disposition": "Reassessed the earlier correction in its full context. Retain valid character, word-boundary and punctuation repairs; this earlier acceptance does not establish source fidelity. Current refinements and literal principal departures are item-linked.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 120,
+    "sequence": 7153,
+    "candidate_id": "2011-12-N2-V-020",
+    "old": "年をとった夫婦ためには住むのに適した家",
+    "new": "年をとった夫婦のためには住むのに適した家",
+    "current_disposition": "Retain the minimal inheritedの insertion only provisionally; all question copies share the malformed full phrase, so a public case records stronger but unwitnessed rewrites.",
+    "historical_bytes_preserved": true
+  },
+  {
+    "historical_row": 121,
+    "sequence": 7154,
+    "candidate_id": "2011-12-N2-V-021",
+    "old": "</br>",
+    "new": "<br>",
+    "current_disposition": "Reviewed in the complete item and actual source witnesses. Current disposition: Retain the earlier minimal の insertion provisionally. It makes 夫婦のためには interpretable but leaves a marked phrase; neither shared defective copies nor improved fluency establish the original wording. No further speculative rewrite is preferred.",
+    "historical_bytes_preserved": true
+  }
+]

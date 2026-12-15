@@ -1,0 +1,83 @@
+{
+  "scored": [
+    {
+      "item_id": "vocab-q045",
+      "sequence": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "star_position": 2,
+      "key": 1,
+      "assembled_fragments": "来たんだからもう少しゆっくりしていけば",
+      "full_solution_exact": true
+    },
+    {
+      "item_id": "vocab-q046",
+      "sequence": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "star_position": 3,
+      "key": 1,
+      "assembled_fragments": "する上で注意すべき",
+      "full_solution_exact": true
+    },
+    {
+      "item_id": "vocab-q047",
+      "sequence": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "star_position": 3,
+      "key": 2,
+      "assembled_fragments": "つらいことがあってもそんな様子を全く見せずいつもにこにこしている石川さんを尊敬している",
+      "full_solution_exact": true
+    },
+    {
+      "item_id": "vocab-q048",
+      "sequence": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "star_position": 3,
+      "key": 3,
+      "assembled_fragments": "になるとはずいぶん勇気",
+      "full_solution_exact": true
+    },
+    {
+      "item_id": "vocab-q049",
+      "sequence": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "star_position": 3,
+      "key": 4,
+      "assembled_fragments": "思うんだったら続けることもないと",
+      "full_solution_exact": true
+    }
+  ],
+  "example": {
+    "sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "key": 2,
+    "answer_sheet_mark": 2,
+    "both_steps_present": true,
+    "principal_correct_assembly_used": true,
+    "missing_step2_and_sheet_recovered_from_source4_page5": true,
+    "source4_21_wrong_assembly_labels_not_copied": true
+  }
+}

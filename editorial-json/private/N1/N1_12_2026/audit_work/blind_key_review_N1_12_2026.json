@@ -1,0 +1,447 @@
+{
+  "unit": "N1_12_2026",
+  "date": "2026-12-12",
+  "scope": "Written questions only",
+  "method": "A new reviewer with no prior conversation received only section headings and ungraded item IDs, types, text, stems and choices. The reviewer was instructed to work offline from those inputs alone. Examples, answer tokens, key fields, solved orders, provenance and audit notes were withheld. Printed STAR slots remained visible. Responses were compared after submission.",
+  "input_projection": "Sections in published order. Retain heading and items. Exclude examples. For each item retain existing id, type, content, stem and options fields.",
+  "input_canonical_sha256": "2231a8dba35c8f609b9e18e7d2e5ad100eacfd73dc9c6cbd135b532173f84822",
+  "questions": 66,
+  "matches": 66,
+  "star_orders_checked": 5,
+  "star_orders_matching": 5,
+  "reviewer_disagreements": [],
+  "medium_confidence": [
+    "vocab-q013",
+    "vocab-q041",
+    "reading-q064"
+  ],
+  "key_changes": [],
+  "results": [
+    {
+      "item_id": "vocab-q001",
+      "choice": 1,
+      "reason": "培う（つちかう）means to cultivate a skill. Its て-form is つちかって.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q002",
+      "choice": 4,
+      "reason": "宣言 combines 宣（せん）and 言（げん）for a public declaration.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q003",
+      "choice": 3,
+      "reason": "掌握 is しょうあく, as in 実権を掌握する, to seize effective control.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q004",
+      "choice": 2,
+      "reason": "甚だしい is はなはだしい, meaning extreme in degree. おびただしい is written 夥しい.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q005",
+      "choice": 4,
+      "reason": "必至 is read ひっし and describes the price rise as inevitable.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q006",
+      "choice": 1,
+      "reason": "郷愁 combines 郷（きょう）and 愁（しゅう）for nostalgia evoked by the melody.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q007",
+      "choice": 1,
+      "reason": "下位に低迷する describes the team languishing near the bottom after repeated defeats.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q008",
+      "choice": 4,
+      "reason": "虫の駆除 is the elimination of pests in a field. 削除 and 抹消 concern erasing entries or records.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q009",
+      "choice": 3,
+      "reason": "A ローカルな番組 has a regional broadcast area, explaining its absence in the adjacent prefecture.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q010",
+      "choice": 2,
+      "reason": "かりかり describes a crisp texture after moisture has been fried away.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q011",
+      "choice": 1,
+      "reason": "分散させる means distributing the capital’s functions among regions to spread risk.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q012",
+      "choice": 3,
+      "reason": "線の上をペンでなぞる means to trace over the preliminary pencil lines in ink.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q013",
+      "choice": 4,
+      "reason": "貫禄がある conveys the president’s commanding presence. 態度 describes conduct and usually takes 態度を取る here. 堂々としている貫禄 is somewhat awkward wording.",
+      "confidence": "medium"
+    },
+    {
+      "item_id": "vocab-q014",
+      "choice": 2,
+      "reason": "さっそく means promptly, here buying tickets as soon as sales opened.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q015",
+      "choice": 2,
+      "reason": "本領 means one’s true capabilities, captured by 本来の力.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q016",
+      "choice": 4,
+      "reason": "痛恨のミス is a bitterly regrettable mistake, conveying intense くやしさ.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q017",
+      "choice": 4,
+      "reason": "物々しい警備 is conspicuously heavy security. 厳重な captures its strictness.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q018",
+      "choice": 1,
+      "reason": "せかされる is the passive of 急かす, equivalent to being urged to hurry, 急がされる.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q019",
+      "choice": 1,
+      "reason": "看過する means to overlook or let something pass, as in 見逃すことができない.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q020",
+      "choice": 1,
+      "reason": "いびつ describes an irregular or distorted shape, naturally the asymmetry of a vessel. Unsteady flight alone does not imply a distorted shape.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q021",
+      "choice": 4,
+      "reason": "習性 is a characteristic pattern of behavior such as moving in groups. A fish’s markings are a physical feature.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q022",
+      "choice": 4,
+      "reason": "口コミ is word of mouth among users that can boost sales. A family recipe passed down orally would use 口伝.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q023",
+      "choice": 2,
+      "reason": "政府を樹立する is the established expression for forming a government. Founding a company takes 設立.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q024",
+      "choice": 3,
+      "reason": "費用を捻出する means finding money in a tight budget, here by cutting living expenses.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q025",
+      "choice": 2,
+      "reason": "食い止める checks an advancing threat such as disease progression. A driver stopping their own car would say 車を止める.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q026",
+      "choice": 3,
+      "reason": "The repeated-noun pattern 壁という壁 means every single wall in the café.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q027",
+      "choice": 1,
+      "reason": "読みきってはじめてわかる means appreciation comes only after finishing the book. からでないと would require a negative result such as わからない.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q028",
+      "choice": 4,
+      "reason": "たまに人からもらって食べるくらいだ sets occasional gifts as the extent of the speaker’s sweet eating. までだ would sound like a decision or simple recourse.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q029",
+      "choice": 1,
+      "reason": "健康であればこそ emphasizes good health as the very condition that enables full effort, supporting the advice to get checkups.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q030",
+      "choice": 2,
+      "reason": "回復しつつある marks ongoing recovery, and ものの contrasts that national trend with the difficulties of smaller firms.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q031",
+      "choice": 2,
+      "reason": "涙が出る思いだった describes feeling close to tears at the teammates’ kindness.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q032",
+      "choice": 3,
+      "reason": "触らせてくれたらいいのに expresses a wish for permission to pet the cat. 触ってくれたら reverses who touches whom, and なんて would convey dismay.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q033",
+      "choice": 4,
+      "reason": "柱であるといっても過言ではない emphasizes that calling training a pillar of growth is no exaggeration.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q034",
+      "choice": 2,
+      "reason": "初めから漫画家になるつもりだったわけではない qualifies the apparent assumption that the now-famous artist always intended this career. The double negative in 4 weakens the contrast.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q035",
+      "choice": 3,
+      "reason": "ストーブが takes the description of a resulting state, つけっぱなしになってたよ. An instruction with しないで would normally take ストーブを.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q036",
+      "choice": 1,
+      "reason": "安全確保に支障が出るおそれがある以上 gives the risk as grounds for やむをえない判断.",
+      "confidence": "high",
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "item_id": "vocab-q037",
+      "choice": 2,
+      "reason": "笑えないどころか escalates from finding the joke unfunny to 怒りすら覚えた, even feeling angry.",
+      "confidence": "high",
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "item_id": "vocab-q038",
+      "choice": 1,
+      "reason": "食材がある場合は introduces the condition. その旨お伝えいただければ asks the diner to communicate that fact.",
+      "confidence": "high",
+      "order": [
+        4,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q039",
+      "choice": 4,
+      "reason": "あきらめない限り可能性はゼロではないと is what the speaker kept telling themselves. 言い聞かせながら modifies 努力し続けて.",
+      "confidence": "high",
+      "order": [
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "item_id": "vocab-q040",
+      "choice": 3,
+      "reason": "燃料や肥料などにかかるコストの上昇により gives the cause. 農家の経営が圧迫されている modifies 状況を踏まえ.",
+      "confidence": "high",
+      "order": [
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "item_id": "vocab-q041",
+      "choice": 3,
+      "reason": "続いていて … 並んでいて trails off as a spoken description of seemingly endless shelves. 並んでいるのか could express wonder, but the narrator is describing a familiar sight. The concessive endings lack a contrast.",
+      "confidence": "medium"
+    },
+    {
+      "item_id": "vocab-q042",
+      "choice": 1,
+      "reason": "とても pairs with the negative potential 制御しきれない to express something far too vast to control.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q043",
+      "choice": 2,
+      "reason": "見せつけられるようで gives the narrator’s feeling of being confronted with their own smallness. そうで after the dictionary form would report hearsay.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "vocab-q044",
+      "choice": 4,
+      "reason": "にとって sets the child’s point of view for the question about how this vast store of knowledge appears.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q045",
+      "choice": 4,
+      "reason": "Buying art with money can evoke affection like that felt for one’s child. Choice 1 adds an unsupported claim that payment is necessary for such attachment.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q046",
+      "choice": 1,
+      "reason": "十分に調べ and 知識に裏打ちされた require thorough inquiry to underpin conviction. Choice 2 captures the conviction alone.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q047",
+      "choice": 3,
+      "reason": "Random variations useless in current conditions can aid survival elsewhere. Choice 2 makes changes responsive to the environment, losing the emphasis on randomness.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q048",
+      "choice": 2,
+      "reason": "Critical reading means weighing claims against criteria and forming a reasoned judgment. Choice 4 narrows this to checking whether the claims have supporting grounds.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q049",
+      "choice": 1,
+      "reason": "The solvent disappears after doing its work, leaving readers with the original scene and no distracting sense of translation. 読み心地 refers to the original reading experience, even if unpleasant.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q050",
+      "choice": 2,
+      "reason": "The translator accepts that perfect transfer is impossible, then balances conflicting judgments across several levels. Choice 3 overlooks 曲がりなりにも, the acceptance of an imperfect result.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q051",
+      "choice": 4,
+      "reason": "After harvest, ongoing life processes consume stored sugar for energy, gradually reducing the sweetness that makes these vegetables desirable.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q052",
+      "choice": 3,
+      "reason": "Continuous cooling preserves appearance relatively well, but the three-day-old greens still lose flavor during transport.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q053",
+      "choice": 2,
+      "reason": "Expressing a character’s individuality and enabling merchandising are the first and third functions listed. Gaining new readers is never asserted.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q054",
+      "choice": 1,
+      "reason": "Costumes are comparatively easy to reproduce and identify a character even across differences in appearance, helping explain cosplay’s popularity.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q055",
+      "choice": 3,
+      "reason": "保有効果 makes employees overvalue what they already have and feel reluctant to let it go, more specific than a general preference for staying.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q056",
+      "choice": 4,
+      "reason": "The author recommends assessing company performance and regularly checking personal skills and market value with career alternatives in mind, even when the firm is doing well.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q057",
+      "choice": 2,
+      "reason": "The survey used leading questions and mixed in items intended for trade partners or distributors instead of consumers.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q058",
+      "choice": 1,
+      "reason": "The typical failure is a product makers consider good locally whose features fail to compete in the wider market, leaving it unsold.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q059",
+      "choice": 4,
+      "reason": "The purpose is to test value objectively and avoid self-serving assumptions. The author discusses different methods for different aims, without prescribing a blanket priority as in choice 2.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q060",
+      "choice": 2,
+      "reason": "Both writers warn that excessive instruction makes athletes passive and less likely to think and act independently.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q061",
+      "choice": 3,
+      "reason": "In A the coach identifies the shortcomings, then discusses methods together. Choice 4 makes the initial diagnosis joint. B asks questions and waits for the athlete to seek advice.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q062",
+      "choice": 1,
+      "reason": "The painting itself and the artist’s life and struggles behind it jointly move the viewer, as the Van Gogh example illustrates.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q063",
+      "choice": 2,
+      "reason": "The author allows that AI could surpass novelists in some genres, yet sees little cause for panic because AI lacks a lived creative history behind its output.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q064",
+      "choice": 3,
+      "reason": "AI’s apparent perfection may make human frailty more valuable by comparison. Choice 4 shifts the claim to personal worth increasing through failure. Choice 3 loosely paraphrases the weaknesses AI cannot experience.",
+      "confidence": "medium"
+    },
+    {
+      "item_id": "reading-q065",
+      "choice": 3,
+      "reason": "Only 和室A permits snacks and fits 40. The full-day rate is ¥5,700, with only the 50% paid-event surcharge for a resident, totaling ¥8,550.",
+      "confidence": "high"
+    },
+    {
+      "item_id": "reading-q066",
+      "choice": 2,
+      "reason": "Only 集会室 seats 80 and offers both devices. A returning user submits the registration card and form, requesting equipment on it. Free admission removes the need to explain the event.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\2010.7\\2010年7月N3听力原文.pdf",
+    "sha256": "cf1c6f3832d992dc24da9ebaadb4b067e401913959c9ea958bb8f934e1c44ca2",
+    "initial_tier": "unranked",
+    "review": "Listening PDF excluded;one byte-identical alias retained."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\2010.7\\2010年7月日本语能力考试N3真题答案解析.pdf",
+    "sha256": "ee4b937df6712e9bcfc4f8eb2383d6b87a129024c91cc6299766af7ddceac4d1",
+    "initial_tier": 3,
+    "review": "Native9-page commentary: all written1–6 and upper7 read in native text;printed upper7 visually checked for notice Japanese quotations. Lower7–9 listening excluded. Prepared1–4 renders not all claimed viewed."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\2010.7\\2010年7月真题.pdf",
+    "sha256": "49e6ceb2b4e752e473edc0fbea247aa139d12ee0739e239aa720450f1b681598",
+    "initial_tier": 2,
+    "review": "Native Tokyo15-page packet: all written1–12 fully visually read and native text inspected. Page13 inspected for boundary only: duplicated notice tail and appended listening. Pages14–15 listening excluded. One alias preserved."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\2010-07_N3.json",
+    "sha256": "023fdf30a32ad77d2dae3ccfea023c6f2da00b70c8562717e64d4b3746758e77",
+    "initial_tier": "unranked",
+    "review": "All74 structured written questions,296 choices,12 headings and9 contexts content-aligned and read;notice/cards images25/26 visually inspected. R18 is a merged cross-level identity with coherent reordered alternatives/key. Listening excluded."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2010\\Đáp án+Scrip N3 7-2010.pdf",
+    "sha256": "0534751aea5575a7786f3976ba51596114bd4b3bf592bb178cc66b86d6e25131",
+    "initial_tier": "unranked",
+    "review": "Overlaid14-page answer/script:page1 visually read. Other pages not freshly fully inspected;navigation only where used."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2010\\Đề N3 7-2010 (1).pdf",
+    "sha256": "489d3c782bcbb1ed0b3d555d1851cbdb0c0d92470000a2787edb53e69bd4ae8b",
+    "initial_tier": 1,
+    "review": "Overlaid12-page questions:all written2–9 and upper10 fully visually read. Cover1 prepared,not claimed viewed. Listening lower10–11 and advertisement12 excluded. Full example compared;middle solved labels and R18thirdSTAR are internally inconsistent. One alias preserved."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\N3_07_2010_listening.html",
+    "sha256": "f5f1ac2ea14ea4f7a30fece2e391b5cb9646977df8603b14dd64694bf220a8ad",
+    "initial_tier": "unranked",
+    "review": "Archived listening HTML excluded."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\reading\\N3_07_2010_reading.html",
+    "sha256": "ef7891e4bc5e4a3013e66729a4631a5c7f028984eba3d168de6cc83fa3aeeef9",
+    "initial_tier": "unranked",
+    "review": "Archived reading HTML not freshly read;fallback not needed. Immutable lineage only."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\vocab\\N3_07_2010_vocab.html",
+    "sha256": "b1315e419b86c69e248f8f9a35a649d735cf8e37682ebf1d990a332ce57e12d6",
+    "initial_tier": "unranked",
+    "review": "Archived vocabulary HTML not freshly read;fallback not needed. Immutable lineage only."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2010\\2010.07\\2010年07月N3真题.pdf",
+    "sha256": "0c3cc203e0224d3b30e4d8a608e5783c87a644ca90624babfa3b382210c94515",
+    "initial_tier": 2,
+    "review": "Compact13-page question packet:page2 visually inspected. Preparedcover1 not claimed viewed;relatedsource16 identified only within the compared page."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N3听力原文.pdf",
+    "sha256": "92517751f5051a79a403f87f9bbeb42442cd2a7e7e9aace0f23244cfe34243a0",
+    "initial_tier": "unranked",
+    "review": "Listening5-page PDF excluded."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年07月N3答案解析.pdf",
+    "sha256": "ad93f2fd1c418af8dfd0ef51a1c79f1f5b00959f982c38b2c61d9462fd6f812a",
+    "initial_tier": "unranked",
+    "review": "Raster9-page answers:page1 visually inspected;same page body as17page1. Remaining pages not claimed fully read."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年7月听力译文.pdf",
+    "sha256": "59372ddc08ebf1c7a3c9fe1c6375daafbe6ef9fda837fa1e58f335f0232d6e78",
+    "initial_tier": "unranked",
+    "review": "Listening translation excluded."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2010\\2010.07\\答案解析和听力原文\\2010年7月阅读译文.pdf",
+    "sha256": "88de565c71a0b1f7aa99f65e934bf92625274554152ed1087a2a7aeb5dff2f85",
+    "initial_tier": "unranked",
+    "review": "Reading translation7-page PDF:page1 visually inspected;Paddle navigation1–7 used for boundary/content characterization. Chinese translation not back-translated as literal Japanese authority."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3分数计算说明.xls",
+    "sha256": "41ca46105be02fb10a68f4089462f70bd9c587299feaf8782250c093ba5a13c3",
+    "initial_tier": "unranked",
+    "review": "Scoring spreadsheet and two aliases excluded from literal exam-source authority."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3答题卡.pdf",
+    "sha256": "bfbc89f3a6c67b5f2f96269af6c8bed60b47ef86f3aa26d37e08bc61f769dc4a",
+    "initial_tier": "unranked",
+    "review": "Blank3-page answer card and two aliases excluded from question content."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2010年7月\\【1】2010年07月N3 真题.pdf",
+    "sha256": "7aefc11b99d9abe2c5dd4cfa0ad4f1ebc800c28cd727d92aca1866b19ce3f814",
+    "initial_tier": 2,
+    "review": "Compact13-page source【1】:page2 visually read,relatedbody to9page2. Preparedcover1 not claimed viewed;no whole-paper claim."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2010年7月\\【1】2010年07月N3答案解析+听力原文.pdf",
+    "sha256": "a9aba5a447ad86d58db04ff8a3d5011795c240a3bb7f9bc9994a46cb95002e67",
+    "initial_tier": "unranked",
+    "review": "【1】14-page answer/script:page1 visually read,same as11page1. Remaining pages not claimed fully read."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2010年7月\\【2】2010年07月N3 真题.pdf",
+    "sha256": "49ce3045fb082a28df25e5c79e7d9f412e6f4b52eefcf534c991dd87bf19f263",
+    "initial_tier": 2,
+    "review": "Selected14-page principal:cover1,all written2–11 and upperwrittenkey14 fully visually read. Listening12–13 and lower14 excluded. Enlarged consequential spans checked.74questions,9contexts,12headings;no worked example. Cover correction request does not establish custody or positive recollection reconstruction."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2010年7月\\【2】2010年7月N3答案解析+听力原文.pdf",
+    "sha256": "c2678562865313d60c76a16f47e341c099dcd84e2ee3ad9ef2498cd6c3e97b93",
+    "initial_tier": "unranked",
+    "review": "【2】11-page commentary:pages1 and7 fully visually inspected. Paddle3–6 used for relevant explanations/navigation,not claimed as full visual review. Written ends7,listening8–11 excluded. Notice Japanese quotes share native1 commentary and are not independent votes."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_l-p1-q01-img01.jpg",
+    "sha256": "0fa58e05b0ba58e9d445b3bdfc400549617243ce0592b3ffc4c5b5af666b58b3",
+    "initial_tier": "unranked",
+    "review": "Listening image excluded."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_l-p4-q01-img01.jpg",
+    "sha256": "43409f8eda65ee1b83d46452d9accaa8140bc5d029b27ceb17ff90687d45cb1b",
+    "initial_tier": "unranked",
+    "review": "Listening image excluded."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_l-p4-q02-img01.jpg",
+    "sha256": "691f4f9b6c86364e5f6db37111e2c440217674963864563f03e79735ac1d6465",
+    "initial_tier": "unranked",
+    "review": "Listening image excluded."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_l-p4-q03-img01.jpg",
+    "sha256": "24375a84be1493a88d213c79e5e8b9e67a28d83a5ff7f49edd5b01efe24ff233",
+    "initial_tier": "unranked",
+    "review": "Listening image excluded."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_l-p4-q04-img01.jpg",
+    "sha256": "7d593f5b096da2535635f254cf25760bb09aa757efe8135d3d352690cffb30ac",
+    "initial_tier": "unranked",
+    "review": "Listening image excluded."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_s12-q01-img01.jpg",
+    "sha256": "e23694b3655e02dd31592d9272551590ce9162e68eb67aba8b8fc223594780dc",
+    "initial_tier": "unranked",
+    "review": "Whole Munja camera-notice image visually read,including all rows,operative clipping and9-digit contact. Textual defects shared with principal do not imply independent acquisition."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\munjaJLPT\\N3\\2010-07_N3\\images\\2010-07_N3_s12-q01-img02.jpg",
+    "sha256": "a74077e6f80eab2bbd5ed3115448c8e7621a89484838f8f1260b1b046cf0e0d9",
+    "initial_tier": "unranked",
+    "review": "Whole Munja application-card image visually read. All four cards compared by name,grade,address,phone and loan request."
+  },
+  {
+    "source_index": 27,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201007N31-1.jpg",
+    "sha256": "88db9550ab3850ed1cd7e3c482a73e2b14eb4616a80969bc568e9fddb943c204",
+    "initial_tier": "unranked",
+    "review": "Archived listening image excluded."
+  },
+  {
+    "source_index": 28,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201007N34-1.jpg",
+    "sha256": "fe907c17e357eca6430dea258a5c05042e9d2c59e21e240fedd065f4e71ffe26",
+    "initial_tier": "unranked",
+    "review": "Archived listening image excluded."
+  },
+  {
+    "source_index": 29,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201007N34-2.jpg",
+    "sha256": "491c3b89b2694bfb6ff0dd33914f726453afb1cf3c7eca5dab517d3211f272f1",
+    "initial_tier": "unranked",
+    "review": "Archived listening image excluded."
+  },
+  {
+    "source_index": 30,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201007N34-3.jpg",
+    "sha256": "22b4046af486e56d0ba11d3ac2a560d381aa4e7147e4efcbb7682a9f105f1855",
+    "initial_tier": "unranked",
+    "review": "Archived listening image excluded."
+  },
+  {
+    "source_index": 31,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201007N34-4.jpg",
+    "sha256": "70d7badddcae1aa728551decc13a42a5f76a0154869f5af73ae1acaad0891029",
+    "initial_tier": "unranked",
+    "review": "Archived listening image excluded."
+  }
+]

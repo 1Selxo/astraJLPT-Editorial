@@ -1246,6 +1246,115 @@ async function checkCachedGrading(browser){
     }finally{await context.close();}
   }
 }
+async function checkLocalUpgrade(browser){
+  // Use the same origin, real saved records and a fixed wall clock across the update.
+  const previous='c9e92944',start=Date.UTC(2026,11,15),away=73000;
+  const scenarios=[
+    ['N1_sample_2009','paused'],['N2_sample_2009','running'],['N2_sample_2009','custom'],['N3_sample_2009','custom'],
+    ['N4_sample_2009','completed'],['N5_sample_2009','hidden'],
+    ['N1_set_2011_2012','running'],['N3_set_2011_2012','paused'],['N1_12_2026','corrected']
+  ];
+  for(const [unit,mode] of scenarios){
+    const context=await browser.newContext();
+    try{
+      const url=origin+'/papers/'+unit+'.html',page=await context.newPage();
+      const errors=await route(page,previous);
+      await page.clock.setFixedTime(new Date(start));
+      await page.goto(url);await settle(page);
+      const data=p=>p.evaluate(()=>JSON.parse(document.querySelector('#page-data').textContent));
+      const {paper,questions}=await data(page);
+      const key=paper.storage_unit||unit;
+      const read=p=>p.evaluate(({key,prefix})=>{
+        const get=name=>JSON.parse(localStorage.getItem(prefix+name));
+        return {paper:get('paper3:'+key),timer:get('timer3:'+key),prefs:get('preferences')};
+      },{key,prefix});
+      const click=selector=>page.locator(selector).first().evaluate(e=>e.click());
+      await setRubi(page,'hide');
+      if(mode==='hidden')await click('[name=timer-enabled][value=no]');
+      if(mode==='custom'){
+        await page.evaluate(()=>{
+          const field=document.querySelector('#timer-limit');
+          field.value='0:47:32';field.dispatchEvent(new Event('input',{bubbles:true}));
+          field.form.requestSubmit();
+        });
+      }
+      await page.clock.setFixedTime(new Date(start+17000));
+      if(mode==='paused'||mode==='custom')await click('[data-timer-action=pause]');
+      const chosen=['completed','corrected'].includes(mode)?questions:questions.slice(0,2);
+      await page.evaluate(rows=>{
+        for(const q of rows)document.getElementById(q.id+'-'+q.key).click();
+      },chosen);
+      await page.evaluate(()=>window.scrollTo(0,1300));
+      await page.waitForFunction(k=>JSON.parse(localStorage.getItem(k))?.position>0,prefix+'paper3:'+key);
+      // Navigate out to let the previous reader flush its timer on pagehide.
+      await page.goto(origin+'/levels/'+unit.slice(0,2)+'.html');
+      const before=await read(page);
+      assert.equal(before.timer.limit,mode==='custom'?2852000:paper.timer.seconds*1000);
+      assert.equal(before.timer.running,!['paused','custom'].includes(mode));
+      assert.equal(before.timer.frozen,chosen.length===questions.length);
+      assert.equal(Object.keys(before.paper.answers).length,chosen.length);
+      await page.close();
+      const next=await context.newPage(),newErrors=await route(next);
+      await next.clock.setFixedTime(new Date(start+17000+away));
+      await next.goto(url);await settle(next);
+      const updated=await data(next);
+      const revisedMinutes={N1_sample_2009:63,N2_sample_2009:56}[unit];
+      if(revisedMinutes){
+        assert.equal(paper.timer.seconds,(revisedMinutes-1)*60);
+        const {ratios}=updated.paper.timer;
+        assert.equal(Math.round(ratios[0]*paper.timer.written_minutes[0]),revisedMinutes);
+        assert.deepEqual(updated.paper.timer,{...paper.timer,seconds:revisedMinutes*60,ratios});
+      }else assert.deepEqual(updated.paper.timer,paper.timer);
+      assert.equal(updated.paper.storage_unit||unit,key);
+      const checked=await next.evaluate(()=>Array.from(document.querySelectorAll('input.answer-radio:checked'),e=>e.id));
+      assert.deepEqual(checked.sort(),chosen.map(q=>q.id+'-'+q.key).sort());
+      assert.equal(await next.locator('[name=rubi][value=hide]').first().isChecked(),true);
+      assert.equal(await next.locator('#timer-banner').isVisible(),mode!=='hidden');
+      await next.waitForFunction(()=>window.scrollY>0);
+      await next.goto(origin+'/levels/'+unit.slice(0,2)+'.html');
+      const after=await read(next);
+      assert.deepEqual(after.paper.answers,before.paper.answers);
+      for(const q of updated.questions){
+        if(before.paper.answers[q.id])assert.equal(after.paper.bindings[q.id],q.binding);
+      }
+      assert.equal(after.paper.position,before.paper.position);
+      assert.deepEqual(after.paper.anchor,before.paper.anchor);
+      for(const field of ['limit','running','frozen','direction','notified'])assert.equal(after.timer[field],before.timer[field],field);
+      assert.equal(after.timer.elapsed,before.timer.elapsed+(before.timer.running&&!before.timer.frozen?away:0));
+      assert.equal(after.timer.realElapsed,before.timer.realElapsed+(before.timer.running?away:0));
+      if(revisedMinutes){
+        const limit=revisedMinutes*60000;
+        const display=ms=>new Date(ms).toISOString().slice(11,19).replace(/^0/,'');
+        await next.goto(url);await settle(next);
+        assert.equal(await next.locator('#timer-display').textContent(),display(after.timer.limit-after.timer.elapsed));
+        await next.locator('#settings>summary').click();
+        await next.locator('[name=settings-view][value=timer]').evaluate(e=>e.click());
+        await next.locator('#timer-settings [data-timer-action=exam]').click();
+        const restored=await read(next);
+        assert.equal(restored.timer.limit,limit);
+        for(const field of ['elapsed','realElapsed','running','frozen'])assert.equal(restored.timer[field],after.timer[field],field);
+        assert.deepEqual(restored.paper.answers,after.paper.answers);
+        assert.equal(await next.locator('#timer-display').textContent(),display(limit-after.timer.elapsed));
+        await next.reload();await settle(next);
+        assert.equal(await next.locator('#timer-display').textContent(),display(limit-after.timer.elapsed));
+        if(mode!=='custom'){
+          // A clean profile must start at the new limit without any timer edits.
+          const fresh=await browser.newPage();
+          try{
+            const freshErrors=await route(fresh);
+            await fresh.clock.setFixedTime(new Date(start));
+            await fresh.goto(url);await settle(fresh);
+            assert.equal((await read(fresh)).timer.limit,limit);
+            assert.equal(await fresh.locator('#timer-display').textContent(),display(limit));
+            assert.deepEqual(freshErrors,[]);
+          }finally{await fresh.close();}
+        }
+      }
+      assert.deepEqual([...errors,...newErrors],[]);
+      console.log('PASS local upgrade',unit,mode);
+    }finally{await context.close();}
+  }
+}
 async function checkTimerPreferences(browser){
   const preferenceKey=prefix+'preferences',saved={remember:true,values:{timerControls:false,allowUnclick:false,spacingVersion:2}};
   const context=await browser.newContext({storageState:{cookies:[],origins:[{origin,localStorage:[{name:preferenceKey,value:JSON.stringify(saved)}]}]}});
@@ -1319,21 +1428,24 @@ async function checkBanner(browser,rubi){
   const page=await context.newPage(),errors=await route(page);
   try{
     await page.goto(origin+'/papers/N1_12_2025.html');await setRubi(page,rubi);
-    await page.evaluate(paused=>{
-      if(paused){document.querySelector('[name=auto-grade][value=hide]').click();document.querySelector('#timer-banner [data-timer-action=pause]').click();}
+    const examMode=rubi==='show';
+    await page.evaluate(examMode=>{
+      if(examMode){document.querySelector('[name=auto-grade][value=hide]').click();document.querySelector('#timer-banner [data-timer-action=pause]').click();}
       for(const node of [...document.querySelectorAll('.question[data-question-id]')].slice(0,3))node.querySelector('input').click();
-    },rubi==='show');
+    },examMode);
     const layouts=new Set();
-    let previous=[true,true,true],alreadyStacked=false;
-    for(const width of [1280,910,830,700,665,651,650,640,590,560,545,530,510,450,420,400,390,385,380,375,370,360,335,320,315,300,290,280,270,265]){
+    let previous=[true,true,true,true],alreadyStacked=false;
+    for(const width of [1280,910,830,700,665,651,650,640,590,560,545,530,510,450,420,400,390,385,380,375,370,360,357,345,335,320,315,300,290,280,270,265]){
       await page.setViewportSize({width,height:850});await settle(page);
       const state=await page.locator('.reader-subbar').evaluate(bar=>{
         const node=s=>bar.querySelector(s),rect=s=>node(s).getBoundingClientRect();
         const start=rect('.reader-start'),nav=rect('.section-nav'),actions=rect('.reader-actions');
         const controls=['.return-top','#timer-banner [data-timer-action=pause]','#timer-banner [data-timer-action=reset]','.settings summary'];
         const [top,pause,reset,settings]=controls.map(rect);
+        const count=rect('#progress-count'),correct=rect('.progress-correct'),detail=rect('#progress-detail');
         return {layout:bar.dataset.layout,width:bar.clientWidth,height:bar.getBoundingClientRect().height,overflow:bar.scrollWidth-bar.clientWidth,
-          labels:['.timer-action-label','.return-top-label','.settings-label-text'].map(s=>rect(s).width>0),stacked:reset.top>pause.top,
+          labels:['.timer-action-label','.return-top-label','.settings-label-text','.progress-correct'].map(s=>rect(s).width>0),stacked:reset.top>pause.top,
+          afterCount:correct.left>=count.right-.1&&Math.abs(correct.top-count.top)<1,secondLine:detail.top>count.top,
           gap:reset.left-pause.right,overlap:start.right>nav.left+.1||nav.right>actions.left+.1,
           heights:[top.height,pause.height,reset.height,settings.height],radii:controls.map(s=>getComputedStyle(node(s)).borderRadius),
           center:nav.left+nav.width/2,controlNames:controls.slice(1,3).map(s=>node(s).getAttribute('aria-label'))};
@@ -1345,12 +1457,17 @@ async function checkBanner(browser,rubi){
       assert.deepEqual(state.heights,state.stacked?[36,23,23,36]:[36,36,36,36],label);
       assert.ok(!state.labels[0]||state.labels[1],label+' timer words returned before top');
       assert.ok(!state.labels[1]||state.labels[2],label+' settings hidden before top');
+      assert.ok(!state.labels[3]||state.labels[2],label+' settings takes priority when correct widens the score');
+      if(examMode)assert.ok(!state.labels[3],label+' hidden grades must omit correct');
+      else if(state.width>=357)assert.ok(state.labels[3],label+' both labels fit beside a short score');
+      if(state.labels[3])assert.ok(state.afterCount,label+' correct must follow the count on the same line');
+      if(state.layout!=='full')assert.ok(state.secondLine,label+' feedback detail must be on the second line');
       assert.ok(state.labels.every((visible,i)=>!visible||previous[i]),label+' a label reappeared');
       assert.ok(!alreadyStacked||state.stacked,label+' timer buttons unstacked');
       if(!state.stacked)assert.ok(Math.abs(state.gap)<.1,label+' separated timer hitboxes');
       assert.ok(state.controlNames.every(Boolean),label+' icon buttons need accessible names');
       if(width===1280)assert.ok(Math.abs(state.center-state.width/2)<1,label+' section links centered');
-      if(width===650)assert.deepEqual(state.labels,[true,true,true],label+' full labels fit');
+      if(width===650)assert.deepEqual(state.labels,[true,true,true,!examMode],label+' full labels fit');
       if(width===315)assert.equal(state.stacked,false,label+' timer buttons still fit side by side');
       previous=state.labels;alreadyStacked=state.stacked;
     }
@@ -1358,7 +1475,7 @@ async function checkBanner(browser,rubi){
     await page.locator('[name=timer-enabled][value=no]').evaluate(el=>el.click());await settle(page);
     assert.equal(await page.locator('#timer-banner').isVisible(),false);assert.equal(await page.locator('.reader-subbar').evaluate(el=>el.scrollWidth-el.clientWidth),0);
     // A finished historical paper has three-digit totals in both feedback modes.
-    await page.goto(origin+'/papers/N1_1996.html');
+    await page.goto(origin+(examMode?'/papers/N2_1999.html':'/papers/N1_1996.html'));
     await page.evaluate(()=>{
       document.querySelector('[name=timer-enabled][value=yes]').click();
       document.querySelector('[name=spoil-all][value=yes]').click();
@@ -1372,6 +1489,50 @@ async function checkBanner(browser,rubi){
         const box=bar.getBoundingClientRect(),progress=bar.querySelector('#progress').getBoundingClientRect();
         return bar.scrollWidth===bar.clientWidth&&progress.top>=box.top&&progress.bottom<=box.bottom;
       }),rubi+' completed score must fit inside the toolbar at 265 px');
+    }
+    const correct=page.locator('.progress-correct'),settings=page.locator('.settings-label-text');
+    const resize=async width=>{await page.setViewportSize({width,height:850});await settle(page);};
+    if(examMode){
+      // "Answered 121/121" already reserves enough width for "121 / 121 correct".
+      const toggle=()=>page.locator('[data-practice=top] [data-grade]').evaluate(el=>el.click());
+      const geometry=()=>page.locator('.reader-subbar').evaluate(bar=>{
+        const rect=s=>bar.querySelector(s).getBoundingClientRect();
+        return [rect('.section-nav').left,rect('#progress').width,rect('.settings summary').width];
+      });
+      for(const width of [362,320]){
+        await resize(width);
+        assert.equal(await page.locator('#progress-detail').textContent(),'Answered 121/121');
+        assert.equal(await correct.isVisible(),false);
+        const hidden=await geometry();
+        await toggle();await page.locator('#score-dialog [data-dialog-close]').evaluate(el=>el.click());await settle(page);
+        assert.equal(await page.locator('#progress-count').textContent(),'121 / 121');
+        assert.ok(await correct.isVisible(),'keep correct when hiding it saves no space at '+width);
+        assert.deepEqual(await geometry(),hidden,'revealing the grade should not move the controls');
+        if(width===362&&engine!=='webkit')assert.ok(await settings.isVisible(),'both labels fit at 362 px');
+        if(width===320)assert.equal(await settings.isVisible(),false,'exercise the gear-only fallback');
+        await toggle();await settle(page);
+        assert.equal(await page.locator('#progress-count').textContent(),'? / 121');
+        assert.equal(await correct.isVisible(),false);
+      }
+    }else{
+      await page.locator('[name=auto-grade][value=show]').evaluate(el=>el.click());
+      // Find the last pixel before both labels fit, allowing for browser font metrics.
+      let low=320,high=390;
+      while(high-low>1){
+        const width=Math.floor((low+high)/2);await resize(width);
+        if(await correct.isVisible())high=width;else low=width;
+      }
+      await resize(low);
+      assert.ok(!await correct.isVisible()&&await settings.isVisible(),'keep settings when the full score is too wide');
+      // Reduce the count to two digits while the wider First try line stays fixed.
+      await page.evaluate(()=>{
+        const rows=JSON.parse(document.querySelector('#page-data').textContent).questions;
+        for(const q of rows.slice(0,22))document.getElementById(q.id+'-'+(q.key%4+1)).click();
+      });
+      await settle(page);
+      assert.equal(await page.locator('#progress-count').textContent(),'99 / 121');
+      assert.equal(await page.locator('#progress-detail').textContent(),'First try 121/121');
+      assert.ok(await correct.isVisible()&&await settings.isVisible(),'restore correct without a window resize');
     }
     assert.deepEqual(errors,[]);
   }finally{await context.close();}
@@ -2181,15 +2342,25 @@ async function checkLlmLoading(browser){
     await toggle('no');await visit(second);await page.reload();
     assert.deepEqual(requests,[file(first)]);
     assert.equal(await page.locator('#llm-export').isHidden(),true);
-    const q=questions(second)[0];
-    await click('#'+q.id+'-'+q.key);
+    const [correct,q]=questions(second),wrong=q.key===1?2:1;
+    await click('#'+correct.id+'-'+correct.key);
+    await click('#'+q.id+'-'+wrong);
     assert.match(await page.locator('#progress-count').textContent(),/^1 \/ /);
     const gate=new Promise(resolve=>{release=resolve;});
     await page.route('**'+file(second)+'?*',async r=>{await gate;await r.fallback();});
     const started=page.waitForRequest(r=>new URL(r.url()).pathname===file(second));
     await toggle('yes');await started;
-    await toggle('no');await toggle('yes');await click('#llm-export');
+    const edit=text=>page.locator('#llm-paper-prompt').evaluate((el,value)=>{
+      el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}));
+    },text);
+    await toggle('no');await toggle('yes');await edit('click-time prompt');await click('#llm-export');
+    await edit('later prompt');await click('#'+q.id+'-'+wrong);
     release();await page.waitForFunction(()=>window.copiedExport);
+    const copied=await page.evaluate(()=>window.copiedExport);
+    assert.ok(copied.startsWith('click-time prompt'));
+    const payload=JSON.parse(copied.slice(copied.indexOf('{'),copied.lastIndexOf('}')+1));
+    const exported=payload.sections.flatMap(s=>s.groups.flatMap(g=>g.questions));
+    assert.deepEqual(exported.map(q=>[q.id,q.user_answer]),[[q.id,wrong]]);
     assert.deepEqual(requests,[file(first),file(second)]);
 
     await page.unroute('**'+file(second)+'?*');
@@ -2330,6 +2501,45 @@ async function checkLlmPromptVisits(browser){
     assert.equal(await editor.inputValue(),builtIn);assert.equal(await page.evaluate(()=>window.prefAttempts),0);
     assert.deepEqual(errors,[]);
   }finally{await context.close();}
+}
+async function checkLlmSettingsVisibility(browser){
+  for(const width of [1280,390])for(const name of ['index.html','papers/N1_1991.html']){
+    const context=await browser.newContext({viewport:{width,height:844}}),page=await context.newPage(),errors=await route(page);
+    const click=selector=>page.locator(selector).evaluate(el=>el.click());
+    const prefs=()=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)).values,prefix+'preferences');
+    try{
+      await page.goto(origin+'/'+name);
+      await click('#settings>summary');await click('[name=settings-view][value=llm]');
+      await click('[name=llm-scope][value=full]');await click('[name=llm-position][value=end]');
+      const field=page.locator('#llm-default-prompt');
+      await field.fill('Saved prompt');await click('#llm-save');
+      await field.fill('Unsaved prompt');
+      if(name.startsWith('papers/'))await page.locator('#llm-paper-prompt').evaluate(el=>{
+        el.value='Paper draft';el.dispatchEvent(new Event('input',{bubbles:true}));
+      });
+      const before=await prefs();
+      await click('[name=llm-enabled][value=no]');
+      assert.equal(await page.locator('#llm-settings').isVisible(),false);
+      assert.equal(await page.locator('label:has([name=llm-enabled][value=yes])').isVisible(),true);
+      assert.deepEqual(await prefs(),{...before,llmEnabled:false});
+      assert.equal(await field.inputValue(),'Unsaved prompt');
+      assert.equal(await page.locator('#llm-save').isEnabled(),true);
+      await click('[name=llm-enabled][value=yes]');
+      assert.equal(await page.locator('#llm-settings').isVisible(),true);
+      assert.equal(await field.inputValue(),'Unsaved prompt');
+      assert.deepEqual(await prefs(),before);
+      if(name.startsWith('papers/'))assert.equal(await page.locator('#llm-paper-prompt').inputValue(),'Paper draft');
+      await field.fill('Saved prompt');await click('[name=llm-enabled][value=no]');await page.reload();
+      await click('#settings>summary');await click('[name=settings-view][value=llm]');
+      assert.equal(await page.locator('#llm-settings').isVisible(),false);
+      await click('[name=llm-enabled][value=yes]');
+      assert.equal(await field.inputValue(),'Saved prompt');
+      assert.equal(await page.locator('[name=llm-scope][value=full]').isChecked(),true);
+      assert.equal(await page.locator('[name=llm-position][value=end]').isChecked(),true);
+      assert.deepEqual(errors,[]);
+    }finally{await context.close();}
+  }
+  console.log('PASS LLM settings hide/show and saved/unsaved values at desktop and phone widths');
 }
 async function checkLlmExport(browser){
   const context=await browser.newContext({viewport:{width:390,height:844}});
@@ -2523,6 +2733,15 @@ async function checkLlmExport(browser){
 (async()=>{
   const browser=await browsers[engine].launch({headless:true,...(process.env.ASTRA_BROWSER?{executablePath:process.env.ASTRA_BROWSER}:{})});let checks=0;
   try{
+    if(process.argv.includes('--upgrade'))return await checkLocalUpgrade(browser);
+    if(process.argv.includes('--banner')){
+      for(const rubi of ['show','hide']){
+        await checkBanner(browser,rubi);console.log('PASS responsive banner '+rubi);
+      }
+      return;
+    }
+    if(process.argv.includes('--braces'))return await require('./test_reader_braces.cjs').checkBracedChoices(browser,{origin,route,settle,setRubi});
+    if(process.argv.includes('--llm-settings'))return await checkLlmSettingsVisibility(browser);
     if(process.argv.includes('--circle-spacing')||process.argv.includes('--clearance')){
       const circleRoute=process.argv.includes('--circle-spacing')&&baseline?page=>route(page,true):route;
       await require('./test_reader_circles.cjs').checkCircleSpacing(browser,{origin,route:circleRoute,setRubi});
@@ -2583,6 +2802,7 @@ async function checkLlmExport(browser){
     await checkPrintedColumns(browser);checks++;console.log('PASS printed rows and answer choices at Auto and enlarged text');
     await checkChronologyChoices(browser);checks++;console.log('PASS historical chronology glyphs, scrolling and answer selection');
     if(baseline){await checkCachedGrading(browser);checks++;console.log('PASS cached grading, corrected first tries and genuine pre-correction saves');}
+    await checkLlmSettingsVisibility(browser);checks++;
     await checkLlmLoading(browser);checks++;console.log('PASS conditional export requests, grading, preference persistence and retries');
     await checkLlmPromptVisits(browser);checks++;console.log('PASS visit-only paper prompts, legacy cleanup, navigation and JSON-only exports');
     await checkLlmExport(browser);checks++;console.log('PASS LLM settings, paper prompts, clipboard contents and report snapshots');

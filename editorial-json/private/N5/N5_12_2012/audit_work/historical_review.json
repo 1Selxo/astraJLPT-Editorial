@@ -1,0 +1,50 @@
+[
+  {
+    "historical_row": 1,
+    "sequence": 1,
+    "locator": null,
+    "review_status": "reviewed",
+    "disposition": "retained_historical_result",
+    "rationale": "Retain the small-yoon spelling ぶんしょう. Two current reading headings still use it; the third is now restored to its actual shorter instruction."
+  },
+  {
+    "historical_row": 2,
+    "sequence": 6394,
+    "locator": "Passage 3 parenthetical",
+    "review_status": "reviewed",
+    "disposition": "retained_historical_result",
+    "rationale": "Retain source-supported fullwidth company parentheses."
+  },
+  {
+    "historical_row": 3,
+    "sequence": 6395,
+    "locator": "Q3 hidden explanation sender label",
+    "review_status": "reviewed",
+    "disposition": "retained_with_public_variant",
+    "rationale": "Retain the preferred 大西 translation, while publishing exact uncertainty about the Japanese signature 大西 versus 大西山田; earlier confidence does not prove the historical name."
+  },
+  {
+    "historical_row": 4,
+    "sequence": 6396,
+    "locator": "Long passage Japanese comma",
+    "review_status": "reviewed",
+    "disposition": "retained_historical_result",
+    "rationale": "Retain Japanese comma 、 in the full letter."
+  },
+  {
+    "historical_row": 5,
+    "sequence": 6397,
+    "locator": "Long passage word-boundary spacing",
+    "review_status": "reviewed",
+    "disposition": "retained_historical_result",
+    "rationale": "Retain また 学校 word-unit spacing."
+  },
+  {
+    "historical_row": 6,
+    "sequence": 6398,
+    "locator": "Q5 duplicated prompt typo",
+    "review_status": "reviewed",
+    "disposition": "retained_historical_result",
+    "rationale": "Retain 言いたいですか in the reading question; corresponding malformed structured text remains rejected."
+  }
+]

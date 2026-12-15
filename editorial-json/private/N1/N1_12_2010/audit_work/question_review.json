@@ -1,0 +1,862 @@
+[
+  {
+    "number": 1,
+    "item_id": "vocab-q001",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "本筋 isほんすじ; the other three compound readings are distractors.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 2,
+    "item_id": "vocab-q002",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "伴奏 isばんそう, including voicing and long vowel.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 3,
+    "item_id": "vocab-q003",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "推理 isすいり, not the other lexical readings.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 4,
+    "item_id": "vocab-q004",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "極めて isきわめて.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 5,
+    "item_id": "vocab-q005",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "練って isねって in developing an idea.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 6,
+    "item_id": "vocab-q006",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "締めた isしめた for fastening shoelaces.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 7,
+    "item_id": "vocab-q007",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "News is報じる; physical delivery/distribution verbs do not fit television reporting.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 8,
+    "item_id": "vocab-q008",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "影響を及ぼす supplies the causative collocation.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 9,
+    "item_id": "vocab-q009",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "A lawyer積むキャリア; titles/status and positions are not accumulated in this construction.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 10,
+    "item_id": "vocab-q010",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "歴史上の人物 uses上 as the domain suffix.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 11,
+    "item_id": "vocab-q011",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Successful negotiations進む円滑に;性急に remains a deliberate distractor.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 12,
+    "item_id": "vocab-q012",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "チームの結束 is the unity strengthened for a tournament.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 13,
+    "item_id": "vocab-q013",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "巨大な資本を背景に states the backing for expansion.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 14,
+    "item_id": "vocab-q014",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "まばら corresponds to少なかった in attendance.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 15,
+    "item_id": "vocab-q015",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "どんより means cloudy and dark weather.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 16,
+    "item_id": "vocab-q016",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "丹念に corresponds toじっくりと, not a cursory glance.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 17,
+    "item_id": "vocab-q017",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "はかどる means progress順調に.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 18,
+    "item_id": "vocab-q018",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "見合わせる here means cancel/postpone implementation;中止する is closest. Retain検討, supported by the principal, rather than copy討論/相談 variants.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 19,
+    "item_id": "vocab-q019",
+    "principal_pages": [
+      2
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "やむをえず meansしかたなく.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 20,
+    "item_id": "vocab-q020",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "調達 is correct for資金; methods/qualifications/consciousness do not take this usage.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 21,
+    "item_id": "vocab-q021",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "細心の注意 is the fixed usage; the other three confuse it with anxiety/details.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 22,
+    "item_id": "vocab-q022",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "意地を張る is the correct stubbornness idiom.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 23,
+    "item_id": "vocab-q023",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "めきめき modifies rapid improvement, not changing opinions/feeling/serving food.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 24,
+    "item_id": "vocab-q024",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "目先の利益 is the immediate profit contrasted with future interests.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 25,
+    "item_id": "vocab-q025",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "見落とす correctly means miss an important message; disregard/helping/looking down are deliberate wrong senses. Repair option2 endingいた but preserve its wrong lexical choice and key4.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 26,
+    "item_id": "vocab-q026",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "The90th anniversary is an occasionを機に. Other particles describe limits/startings/indifference, not this trigger.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 27,
+    "item_id": "vocab-q027",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "The passive stem受け入れられ plus emphaticはしない fitsに and the negative consequence.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 28,
+    "item_id": "vocab-q028",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "いっさい with使用していない means none at all.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 29,
+    "item_id": "vocab-q029",
+    "principal_pages": [
+      3
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "身が引き締まる思い is the speaker’s feeling.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 30,
+    "item_id": "vocab-q030",
+    "principal_pages": [
+      3,
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "The seller apologizes humbly withおわび申し上げます; request/honorific forms reverse roles.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 31,
+    "item_id": "vocab-q031",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "困るじゃないか is direct reproach supported by the ensuing mistake complaint.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 32,
+    "item_id": "vocab-q032",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "となりつつある expresses an ongoing change into a criterion.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 33,
+    "item_id": "vocab-q033",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "Passive刺されでもしたら expresses a feared hypothetical eventuality.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 34,
+    "item_id": "vocab-q034",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "自慢するほどのことではない is the modest disclaimer.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 35,
+    "item_id": "vocab-q035",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "The explicit alternative to continuing warnings is言うべきではないのでしょうか, not another positive recommendation.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 36,
+    "item_id": "vocab-q036",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "3-2-4-1: 私があるのも監督あっての; third fragment監督 gives key4.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 37,
+    "item_id": "vocab-q037",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "3-4-1-2: からには責任感の強い彼の性格からして; key1.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 38,
+    "item_id": "vocab-q038",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "2-4-1-3: 冗談だってことくらいわかるだろうに;って=という and concessiveに. Correct the explanatory order; key1.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 39,
+    "item_id": "vocab-q039",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "2-4-3-1: より人気と知名度によるところが; key3.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 40,
+    "item_id": "vocab-q040",
+    "principal_pages": [
+      4
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "1-4-2-3: 水やりを忘れさえしなければ; key2.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 41,
+    "item_id": "vocab-q041",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "通う人もいるほどだ completes the escalating demand example.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 42,
+    "item_id": "vocab-q042",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "健全なのだろうか introduces the criticism of a single exclusive yardstick.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 43,
+    "item_id": "vocab-q043",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "とはいえ contrasts permissible evaluation with excessive competition.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 44,
+    "item_id": "vocab-q044",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "それにつまずいてしまった refers to those who failed in communication competition.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 45,
+    "item_id": "vocab-q045",
+    "principal_pages": [
+      5
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "してしまうだけである completes the definite social-shrinkage consequence.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 46,
+    "item_id": "reading-q001",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Creating one’s own課題 while learning through failures is the stated first prerequisite; solving assigned tasks is explicitly contrasted.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 47,
+    "item_id": "reading-q002",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "International section moves inDecember, ahead of headquarters inJanuary. The notice announces its new details; key2. Recipient spelling remains unresolved but does not alter this relation.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 48,
+    "item_id": "reading-q003",
+    "principal_pages": [
+      6
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Different generations assume their own formative cloud shape is timeless; key3 preserves both parts. Underline onlyすれ違い.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 49,
+    "item_id": "reading-q004",
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "Required data literacy detects bias; removing shadows, transmitting blindly or selective manipulation contradict the passage. は andが versions remain viable, so retain the witnessed currentは.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 50,
+    "item_id": "reading-q005",
+    "principal_pages": [
+      7
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "主体性 means finding a personal target and method, even by linking already visited points. Option4 wrongly requires never-entered places; local commentarykey4 conflicts with the passage. Key3 matches the compact/expanded/external keys.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 51,
+    "item_id": "reading-q006",
+    "principal_pages": [
+      7,
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Geographic blanks refers to unvisited places, not exhaustion of creative routes.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 52,
+    "item_id": "reading-q007",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Like artists, adventurers need creative self-expression, not merely permission or attention.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 53,
+    "item_id": "reading-q008",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Import reliance, global supply limits and growing Asian demand threaten future food availability. No current emergency is asserted.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 54,
+    "item_id": "reading-q009",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Institutionalization enables government-led implementation with some compulsion.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 55,
+    "item_id": "reading-q010",
+    "principal_pages": [
+      8
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Prepare the system now but leave it inactive in ordinary times; routine production remains free.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 56,
+    "item_id": "reading-q011",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Durable large timbers are difficult to use and buildings are also lost to disasters. Wood is not inherently short-lived.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 57,
+    "item_id": "reading-q012",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Rebuilding broadly similar buildings retains the appearance although size/layout may change. Option2全く is too absolute; key1 follows the paragraph and the compared keys, contrary to one commentarykey2.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 58,
+    "item_id": "reading-q013",
+    "principal_pages": [
+      9
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "Replanting aids the environment and renewing buildings passes on craft skills.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 59,
+    "item_id": "reading-q014",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Behaviorism studies invisible animal mind/consciousness through observable actions.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 60,
+    "item_id": "reading-q015",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Reward a glance, then wait for the next spontaneous step toward the lever; no physical moving or pointing is described.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 61,
+    "item_id": "reading-q016",
+    "principal_pages": [
+      10
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "そのとき is the felt grasp of the monkey’s mind during the feeding-message process.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 62,
+    "item_id": "reading-q017",
+    "principal_pages": [
+      10,
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "Successful training needs that felt understanding, which the author learned through personal experience beyond the textbook.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 63,
+    "item_id": "reading-q018",
+    "principal_pages": [
+      11
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Both A and B identify unreduced household waste; illegal dumping is B’s predicted risk only.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 64,
+    "item_id": "reading-q019",
+    "principal_pages": [
+      11,
+      12
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "A expects charges to change attitudes; B opposes premature implementation without solving dumping and awareness problems.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 65,
+    "item_id": "reading-q020",
+    "principal_pages": [
+      12,
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "A proposes municipal charging; B also requires producers/consumers to rethink convenience.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 66,
+    "item_id": "reading-q021",
+    "principal_pages": [
+      12,
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "A short relationship contains little other information; repeated mistakes dominate it most strongly, giving option4.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 67,
+    "item_id": "reading-q022",
+    "principal_pages": [
+      12,
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 3,
+    "key_changed": false,
+    "answer_reasoning": "True self-presentation means the usual behavior, not an exceptional1% mood.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 68,
+    "item_id": "reading-q023",
+    "principal_pages": [
+      12,
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "New acquaintances can judge the whole person from a very small information sample.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 69,
+    "item_id": "reading-q024",
+    "principal_pages": [
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 1,
+    "key_changed": false,
+    "answer_reasoning": "Aim to communicate one’s actualメディア力 accurately; exaggeration, indifference or tactical silence miss the argument.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 70,
+    "item_id": "reading-q025",
+    "principal_pages": [
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 2,
+    "key_changed": false,
+    "answer_reasoning": "Onlyワン meets degree-year, eligible subject, marks and no-other-scholarship requirements; the others fail one or more.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  },
+  {
+    "number": 71,
+    "item_id": "reading-q026",
+    "principal_pages": [
+      13
+    ],
+    "all_four_options_reviewed": true,
+    "key": 4,
+    "key_changed": false,
+    "answer_reasoning": "Apply through the graduate-school office. Research-plan format is free, planned progression is allowed and the recommendation comes from the current graduate supervisor.",
+    "basis": "Full current item, selected principal and alternate pages; key cross-check principal18 and expanded25; independent task reasoning."
+  }
+]

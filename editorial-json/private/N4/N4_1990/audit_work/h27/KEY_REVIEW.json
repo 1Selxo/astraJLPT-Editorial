@@ -1,0 +1,842 @@
+{
+  "at": "2026-10-28T06:23:21.081958+00:00",
+  "keys": [
+    {
+      "item_id": "vocab-q001",
+      "key": 4,
+      "selected_option": "だいがく",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 4,
+      "selected_option": "はっぴゃくにん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 1,
+      "selected_option": "がいこくじん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 2,
+      "selected_option": "はは",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 1,
+      "selected_option": "ろくせんえん",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 4,
+      "selected_option": "ながい",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 3,
+      "selected_option": "かい",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 2,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 2,
+      "selected_option": "あおい",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 4,
+      "selected_option": "うわぎ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "selected_option": "おんなのこ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 2,
+      "selected_option": "なつやすみ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 3,
+      "selected_option": "しちじ",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 2,
+      "selected_option": "にし",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 1,
+      "selected_option": "そら",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 1,
+      "selected_option": "あかく",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 3,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 4,
+      "selected_option": "ホテル",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 2,
+      "selected_option": "レストラン",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 3,
+      "selected_option": "高い",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 3,
+      "selected_option": {
+        "html": "<img alt=\"原本の選択肢字形 3\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD0AAAA4AQAAAABm1M33AAAA+klEQVR4nHWRQU7DMBBFf0wkZ9VErFggKLdgR47AcSqECEuOwU1IEQegN0hgwdaVWEyryh/NOI6oEF7YT/5/PDOegrC1c+kEjuDZiKQnKXpzl6WbP+Yiw0uOQpeiuOgnqRkAlEC8uk03B1xPUrtPUSPHKRfqJH2gejToUepDpGes1cMKxbdKscHTg3kutvfaE2WFk+FSwCCoQy0OG+9DJXB4haDcA9ZVxMrxzMrvXVxqWmkROuoSjCTXCp/8Cugo7hy7Zu592Rs0/r21wqTbqllj5y50M9DeDd5+f52ZfTZXk0TNcfS9VpvCQVMpSA4f8nTmEZwqFP8P9wfXboapNo3K8wAAAABJRU5ErkJggg==\"/>"
+      },
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 1,
+      "selected_option": "月",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 2,
+      "selected_option": {
+        "html": "<img alt=\"原本の選択肢字形 2\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAA1AQAAAAA4lsVQAAAA/UlEQVR4nF1RMU7EMBAcr04kFUl5BVLyBEpEc+El8AxEg/kJT/GJB9wTuEBzZULlO5kM8npB6LawR96dnR2vIzS2Um7gP6BXRKaGZBBAoqVc+i325yysjMXKWKhxtBrWvQLmQ77Br8Ly1iEB7pkMINBl+gp+2ZaGu2VTGl4vf1qDgQRtREZiU0TvLBUD9qY+9TrdzOOgLwL1Q46cy6jvfiqs8GouLpu3knKP2ZgA7W1WFRBdrWDp162CNJj3ibEx7zFLCGZMTwo+MN7nP2PFauoYhGvW9QGQpT+1FydA0nB4cByAkS+krwI+Y0XuXZAr3AAt4HRxdLY4d7YCjR+Swn3xd1d4SgAAAABJRU5ErkJggg==\"/>"
+      },
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 4,
+      "selected_option": {
+        "html": "<img alt=\"原本の選択肢字形 4\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA2AQAAAACzHMe5AAABDUlEQVR4nG2QMU7DQBBF3w4WdhdKOpsbUEYUxEeipGPFBXwFTgKWiIS7XMFJLjDITZAcDxpvgoSUbfZrZ//8eROM+XxLuuGfWCfRMiXRUSbxANGVtS+99abCfRt4qxEKdtuY7McKf7mmZRXBzJoPM3VRmrkLq05Z0zl05JgBB1Pvr0I9RE+TrMvqXEGE2zyl59Z8qv9pgeD2JbhbLuLczMrT13dBsWGmfxKO4e9Pvtj3YAdWzd47Z4+124Srd2Lv9mG08stLOp5c2Q+OIfSbuaMvqvKZhMiOAmQLdF7T0g4sZnZyHxtdmY3BVAq3WoSpNJsoVbzt61LJQgv1tEk4VYhnrucZxzQtExYX2X8B5Tt8eMlgkoEAAAAASUVORK5CYII=\"/>"
+      },
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 4,
+      "selected_option": "新しい",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 1,
+      "selected_option": "持って",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 2,
+      "selected_option": "来て",
+      "reason": "Contextual reading or standard orthography; actual source choices inspected and separate fallible37written key compared; vocab-q022draft correction documented before canonical creation.",
+      "source_page": 4,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 1,
+      "selected_option": "ほそい",
+      "reason": "A tree that is not thick is thin:ほそい.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 2,
+      "selected_option": "でんわ",
+      "reason": "The collocation is電話をかける, making a telephone call.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 2,
+      "selected_option": "は",
+      "reason": "Teeth are brushed after eating.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 1,
+      "selected_option": "にかい",
+      "reason": "A classroom location uses the floor counter二階.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 4,
+      "selected_option": "はたち",
+      "reason": "Age this year is二十歳,はたち; the other alternatives are dates.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 3,
+      "selected_option": "とおい",
+      "reason": "Distance from the station is described by遠い.",
+      "source_page": 5,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 4,
+      "selected_option": "セーター",
+      "reason": "着る takes a sweater among these clothing objects.",
+      "source_page": 6,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 4,
+      "selected_option": "ついて",
+      "reason": "A room light being on is電気がついている.",
+      "source_page": 6,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 1,
+      "selected_option": "ピアノ",
+      "reason": "The piano is an instrument played with弾く.",
+      "source_page": 6,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 3,
+      "selected_option": "したい",
+      "reason": "The future action andがmark the desired activity:勉強がしたい.",
+      "source_page": 6,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 3,
+      "selected_option": "やまださんの おにいさんは いしゃです。",
+      "reason": "あに refers to the speaker’s older brother,おにいさん in the paraphrase.",
+      "source_page": 7,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 4,
+      "selected_option": "この へやは きれいでは ありませんね。",
+      "reason": "Dirty corresponds to not clean.",
+      "source_page": 7,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 3,
+      "selected_option": "わたしは きょう じどうしゃで きました。",
+      "reason": "くるま here corresponds to自動車.",
+      "source_page": 8,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "selected_option": "やまださんは いま シャツや ハンカチなどを あらって います。",
+      "reason": "Laundry is washing shirts,handkerchiefs and other clothes.",
+      "source_page": 8,
+      "item_weight": null
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 4,
+      "selected_option": "やまださんは いまから ごはんを たべます。",
+      "reason": "いただきます is said before eating.",
+      "source_page": 8,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 2,
+      "selected_option": "と",
+      "reason": "A companion is markedと beforeいっしょに.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 1,
+      "selected_option": "を",
+      "reason": "The vehicle left is markedを with降りる.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 3,
+      "selected_option": "に",
+      "reason": "The recipient of a telephone call is markedに.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 2,
+      "selected_option": "が",
+      "reason": "The desired object is markedが withほしい.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 4,
+      "selected_option": "に",
+      "reason": "The time of waking is markedに.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 1,
+      "selected_option": "を",
+      "reason": "The object drunk is markedを.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 3,
+      "selected_option": "へ",
+      "reason": "Destination takesへ.",
+      "source_page": 24,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 3,
+      "selected_option": "で",
+      "reason": "Illness as the cause of absence takesで.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 2,
+      "selected_option": "に",
+      "reason": "Verb stem plusに expresses the purpose of going.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 4,
+      "selected_option": "の",
+      "reason": "日本語の勉強 links the subject and study noun.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 4,
+      "selected_option": "も",
+      "reason": "だれも with a negative means nobody.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 1,
+      "selected_option": "が",
+      "reason": "The interrogative subject is markedが.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 3,
+      "selected_option": "まで",
+      "reason": "から…まで marks the journey endpoints.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 1,
+      "selected_option": "ぐらい",
+      "reason": "Approximate quantity usesぐらい.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "selected_option": "に",
+      "reason": "The location of a person withいる takesに.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 4,
+      "selected_option": "しか",
+      "reason": "しか with negative expresses only one hour.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 2,
+      "selected_option": "か",
+      "reason": "An embedded question usesか.",
+      "source_page": 25,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 3,
+      "selected_option": "よんで",
+      "reason": "てから expresses the sequence after reading.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 4,
+      "selected_option": "ねる",
+      "reason": "Dictionary form precedesまえに.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 1,
+      "selected_option": "あります",
+      "reason": "飾ってある describes flowers deliberately arranged.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 2,
+      "selected_option": "もって",
+      "reason": "持って来る uses the te-formもって.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 2,
+      "selected_option": "さむくなかったです",
+      "reason": "The correct past negative of寒い is寒くなかったです; retain the malformed distractors.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 4,
+      "selected_option": "やすくて",
+      "reason": "Connecting an i-adjective requires安くて.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 3,
+      "selected_option": "しずかで",
+      "reason": "Connecting a na-adjective uses静かで.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 4,
+      "selected_option": "きれいに",
+      "reason": "A change into a na-adjective state usesに.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 4,
+      "selected_option": "きき",
+      "reason": "ながら attaches to the verb stem聞き.",
+      "source_page": 26,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 1,
+      "selected_option": "のみませんでした",
+      "reason": "なにも and yesterday require the polite past negative.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 3,
+      "selected_option": "かいた",
+      "reason": "The past relative clause昨日書いた modifies作文.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 1,
+      "selected_option": "だす",
+      "reason": "A future relative clause uses dictionary form出す.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 3,
+      "selected_option": "いません",
+      "reason": "しか requires the negative ofついている.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 2,
+      "selected_option": "おしえた",
+      "reason": "たあとで marks after teaching.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 1,
+      "selected_option": "行かないで",
+      "reason": "Without going anywhere uses行かないで.",
+      "source_page": 27,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 2,
+      "selected_option": "どこ",
+      "reason": "どこの国 asks which country.",
+      "source_page": 28,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "selected_option": "どの",
+      "reason": "どの directly modifies人.",
+      "source_page": 28,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 3,
+      "selected_option": "どう",
+      "reason": "どう asks for the evaluation answered by delicious.",
+      "source_page": 28,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "selected_option": "どのくらい",
+      "reason": "どのくらい asks duration.",
+      "source_page": 28,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 3,
+      "selected_option": "なん",
+      "reason": "なん asks what the object is.",
+      "source_page": 28,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 1,
+      "selected_option": "「いいえ、おとこの せんせいだけでは ありません。」",
+      "reason": "The negative answer says they are not exclusively male teachers.",
+      "source_page": 29,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 2,
+      "selected_option": "「いいえ、まだ きいていません。」",
+      "reason": "No,not yet heard answers the completed-action question.",
+      "source_page": 29,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 1,
+      "selected_option": "「わたしのです。」",
+      "reason": "The question asks ownership,answered mine.",
+      "source_page": 29,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 3,
+      "selected_option": "「はい、そうです。」",
+      "reason": "はい、そうです confirms the proposed ownership.",
+      "source_page": 29,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 4,
+      "selected_option": "「はい、見ましょう。」",
+      "reason": "見ましょう accepts the invitation.",
+      "source_page": 30,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 3,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 bag-3\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "The final successful location is on the television,choice3; the handwritten circle is ignored as evidence.",
+      "source_page": 31,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 4,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 shelf-4\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "Choice4 points to the second book from the right on the highest shelf; the handwritten circle is not authority.",
+      "source_page": 32,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 4,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 illness-4\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "Today he is ill and sleeping indoors in bed,choice4; ignore the handwritten circle.",
+      "source_page": 32,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 2,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 clock-2\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "Actual2:45 plus five minutes fast gives2:50; choice2 has the minute hand at10.",
+      "source_page": 32,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 board-2\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "The written word remains on the board,choice2; choice1 shows ongoing writing and3/4 depict a car drawing.",
+      "source_page": 33,
+      "item_weight": null
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 1,
+      "selected_option": {
+        "html": "<img alt=\"原本の図の選択肢 shop-1\" src=\"data:image/png;base64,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\"/>"
+      },
+      "reason": "The customer is currently in a greengrocer and is directed to the flower shop opposite,choice1.",
+      "source_page": 33,
+      "item_weight": null
+    }
+  ],
+  "complete_printed_lists": {
+    "page": 37,
+    "keys": {
+      "vocab": [
+        4,
+        4,
+        1,
+        2,
+        1,
+        4,
+        3,
+        2,
+        4,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1,
+        4,
+        2,
+        3,
+        3,
+        1,
+        2,
+        4,
+        4,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        4,
+        3,
+        4,
+        4,
+        1,
+        3,
+        3,
+        4,
+        3,
+        1,
+        4
+      ],
+      "reading": [
+        2,
+        1,
+        3,
+        2,
+        4,
+        1,
+        3,
+        3,
+        2,
+        4,
+        4,
+        1,
+        3,
+        1,
+        2,
+        4,
+        2,
+        3,
+        4,
+        1,
+        2,
+        2,
+        4,
+        3,
+        4,
+        4,
+        1,
+        3,
+        1,
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        4,
+        3,
+        1,
+        2,
+        1,
+        3,
+        4,
+        3,
+        4,
+        4,
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  "all88final_reasoned_keys_agree": true,
+  "draft_reconciliation": {
+    "path": "preprocess/N4/N4_1990/audit_work/h27/WRITTEN_KEY_COMPARISON.json",
+    "bytes": 4848,
+    "mtime_ns": 1793167702139394000,
+    "sha256": "97aa05c3ab9d04efb1f0e23a79c8935b3f4cc5989a34d552013f3a4f72cdcead"
+  },
+  "independent_corroboration_claimed": false,
+  "unknown_keys": 0,
+  "provisional_task_fields": 0,
+  "unknown_item_weights": 88,
+  "verified_weighted_score_available": false,
+  "weight_research": {
+    "path": "preprocess/N4/N4_1990/audit_work/h27/WEIGHT_RESEARCH.json",
+    "bytes": 1764,
+    "mtime_ns": 1793168248678354600,
+    "sha256": "d36995fceb8af125c90e029acc130873ce84c4f30d60c551e6d020a891e7f784"
+  }
+}

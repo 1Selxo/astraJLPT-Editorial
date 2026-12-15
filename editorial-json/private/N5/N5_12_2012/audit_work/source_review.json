@@ -1,0 +1,179 @@
+{
+  "pdf_reviews": {
+    "0": {
+      "contact_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "full_pages": [
+        1,
+        2,
+        7,
+        14,
+        15
+      ]
+    },
+    "2": {
+      "contact_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "full_pages": [
+        6
+      ]
+    },
+    "3": {
+      "contact_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "full_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "4": {
+      "contact_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "full_pages": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12
+      ]
+    },
+    "5": {
+      "contact_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "full_pages": [
+        1,
+        10,
+        11
+      ]
+    }
+  },
+  "other_full_reviews": {
+    "1": "All67written questions/268choices/67optional explanations and6contexts; all answer positions",
+    "17": "Entire party notice image, including class-food merged cells and footer",
+    "18": "Entire missing-printed-page6 screenshot; documents a gap, supplies no original content"
+  },
+  "exclusions": "Listening pages, audio and images6–16 excluded. Contact sheets establish page coverage/navigation, not a claim of full text review. Explanation5page12 rendered but not needed or claimed fully reviewed.",
+  "optional_explanation_note": "Source3physical19 Chinese STAR21 gloss has 周三和周四 despite Japanese 水曜日と土曜日; editorial explanation already correctly has 周三和周六. Record privately; secondary Chinese commentary is separate from printed exam-content departures and score.",
+  "layout_preview": "Seven standalone content renders inspected; final table cells explicitly bordered; no clipping. No UI, build, site or source alteration."
+}

@@ -1,0 +1,28 @@
+{
+  "unit": "N1_07_2014",
+  "principal_source_index": 13,
+  "principal_sha256": "72128e9805a801dc86ba03a43c7648cc2b2685a8750fc70c7380630d6a05f37c",
+  "full_visual_pages": "2-14",
+  "printed_pages": "1-13",
+  "additional_inspection": "Cover1; full written key17; listening boundaries15-16.",
+  "comparison": "All70 stems,280 choices,13 headings,13 contexts, five STAR solutions and available example compared with baseline and final. Full alternate9 written2-13, Word written paragraphs/table/media, complete structured alignment and targeted20/22 actual pages supplied material variants.",
+  "current_departures": 17,
+  "meaningful_departures": "Two instruction particle/construction repairs; retained Q3 distractor, Q16/Q23option2 targets, Q24/Q29 spelling; cloze消費; recovered example second step and answer sheet; two ISO target extents; inherited普遍 andQ54なる; conjectural freedom/travel particles; right-page card frame; numbered table references.",
+  "refuted_leads": [
+    "Principal Q54 question actually printsある, despite prior claimなる; its own passage printsなる.",
+    "Principal entrepreneur passage actually prints普通的, despite inherited普遍 and false source-equality claims.",
+    "Principal Q53 underline ends beforeなのは; body first target was missing only from editorial.",
+    "Source20 right-page instruction names an unrelated hospital; it is not a valid card-frame witness.",
+    "Principal cover claims31pages, not33.",
+    "Principal CPJ identity clause already containsお持ちの方; no invented missingの departure.",
+    "Principal Q23option1 target is present and Q18includesに; no false missing aid.",
+    "Principal happiness note1 already ends with its printed glossary text; no added unprinted punctuation.",
+    "Source9 complete example reverses labels2/3 in its assembly; principal correctly labels1-3-2-4."
+  ],
+  "excluded_differences": [
+    "Decorative cover/logos/frames",
+    "Equivalent width, linework and harmless reflow",
+    "Editorial explanations, IDs, archive weights and immutable import metadata"
+  ],
+  "remaining_output_gap": null
+}

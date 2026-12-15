@@ -1,0 +1,278 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2011-07\\N3-2011-07-真题.pdf",
+    "sha256": "464b36563554554c70d4d35a2a78e6cc80e533ca03b59f3311e43bdf58972c24",
+    "aliases": [],
+    "tier": 2,
+    "inspection_scope": "All-page contact survey; STAR physical5 inspected full size (worked example absent). Expanded body lineage; do not claim all pages fully read.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2011-07\\N3-2011-07-答案.pdf",
+    "sha256": "9cbc086ac6ead9840ac4cf3b2ff20183980301bc097dbb6e3c9e56e9ed5efdae",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "All-page contact survey for inventory only; duplicate commentary/listening lineage. Not independent answer authority.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\2011-07_N3.json",
+    "sha256": "4ef0ae0d8c44e3f2b637c7275d9f23b848af9c00b8eca292867e9da716686aa5",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Focused written native JSON comparison, includingTVabsence, email andSTAR18; V13choice misalignment rejected. Listening excluded.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2011\\Đáp án+Scrip N3 7-2011.pdf",
+    "sha256": "d6a1dc84a6dc5c83b8e76f6936da2ed0bd78e10d94f2e65d586a572cc6b4f6bd",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Full written commentary physical1–8 and written top9 visually read; listening9bottom–13 excluded. Key14 surveyed; final all74key verification uses source17p14 and issuer key.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 7-2011\\Đề N3 7-2011.pdf",
+    "sha256": "a628e1dcebbe08da48f8f2c26a6d9654c4cb80a22d258fa39a746649157951fb",
+    "aliases": [],
+    "tier": 1,
+    "inspection_scope": "Selected principal: full written physical2–9 and written top10 visually read twice. Cover1 identity survey; listening10bottom–11 and advert12 excluded. No ruby in written content.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\N3_07_2011_listening.html",
+    "sha256": "a6867bdc8041efbc1e82502c35304746035f7f4cc2eaf66756ee929c9d78d16c",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\reading\\N3_07_2011_reading.html",
+    "sha256": "73e2ebcd15df1fce4d8c4aed391c5a0a39144646dca4b49bbcac08e60376f070",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Focused native archived cloze/email spans read via BeautifulSoup. Full farewell payment text and太田 confirmed. Not full-archive review; not principal.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\vocab\\N3_07_2011_vocab.html",
+    "sha256": "03fc6f0b2f10bc569d1665dd847daa2b929dc0de3ab06776d3e47badaae4c359",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Focused archived vocabulary spans inspected; not full-archive review.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2011\\2011.07\\2011年07月N3真题.pdf",
+    "sha256": "fd353b82c89f24d84afb09b4f4defc701e4b0af23319c6920e7709ec02e528fc",
+    "aliases": [],
+    "tier": 2,
+    "inspection_scope": "Full compact written physical2–10 visually read. It omits workedexample and some passage material. No ruby. Key13 not claimed full-read.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2011\\2011.07\\答案解析和听力原文\\2011年07月N3听力原文.pdf",
+    "sha256": "09fa3d9a90fd49c02d448c6adb724c900b84657fc9ec1ee6c6784e8eb75df9c4",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2011\\2011.07\\答案解析和听力原文\\2011年07月N3答案解析.pdf",
+    "sha256": "5efc565d947e5c7c0635dcab7b4a672f6d55e98c73b9417684e6aa77a1ef6a25",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "All-page contact survey; written pages rendered but complete reading not claimed. Redundant with fully read source3 commentary.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2011\\2011.07\\答案解析和听力原文\\2011年07月听力译文.pdf",
+    "sha256": "d58dc25fb65b47d96205c6fdfd3ab53a429b9bc45a9655d6323c41fcf017ba03",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2011\\2011.07\\答案解析和听力原文\\2011年07月阅读译文.pdf",
+    "sha256": "1080981ae7751472a7d250369139649461beea22447f525b5b6881a14b138e73",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Chinese translation physical1–2 fully read: rush-hour condition, memo and full farewell payment text plus太田. Not an independent Japanese original.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3分数计算说明.xls",
+    "sha256": "41ca46105be02fb10a68f4089462f70bd9c587299feaf8782250c093ba5a13c3",
+    "aliases": [
+      "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\N3分数计算说明.xls",
+      "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\N3分数计算说明.xls"
+    ],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3答题卡.pdf",
+    "sha256": "bfbc89f3a6c67b5f2f96269af6c8bed60b47ef86f3aa26d37e08bc61f769dc4a",
+    "aliases": [
+      "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\N3答题卡.pdf",
+      "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\N3答题卡.pdf"
+    ],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2011年7月\\【1】2011年07月N3 真题.pdf",
+    "sha256": "bf7dcc12b4dedd64b286de041ec29e905bd718d3c7193ccd494aaf08e8c6d1f3",
+    "aliases": [],
+    "tier": 2,
+    "inspection_scope": "All-page contact survey only. Compact body with overlays; no added independence.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2011年7月\\【1】2011年07月N3答案解析+听力原文.pdf",
+    "sha256": "778256ddd3f31166b24c5d695cf015ebe555993343414b538603494f69ef07d6",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "All-page contact survey only; shared commentary/listening lineage.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2011年7月\\【2】2011年07月N3 真题.pdf",
+    "sha256": "6b693ba839dfd829b10bc645ca518e71bce6e5158ac5b42efd667132d4551d29",
+    "aliases": [],
+    "tier": 2,
+    "inspection_scope": "All-page contact survey, then full physical5 STARabsence,7 memo/email,11 completeguide,14 writtenkey inspected. Email fullpaymentand太田 confirmed.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2011年7月\\【2】2011年07月N3答案解析+听力原文_.pdf",
+    "sha256": "39094f56300705ff5e80e73f84d85b432f64156f218dbcabb6e8c9e6644354cd",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "All-page contact survey only; shared commentary lineage.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_l-p1-q01-img01.jpg",
+    "sha256": "77c22f6fa05973d6674c1dde0393c7ceac3220b1811f3e48c45b7c6d455034a8",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_l-p4-q01-img01.jpg",
+    "sha256": "720942b6374a253d74ce5122288e18dff7bfe252e8086ecd2a31e650f36c9435",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_l-p4-q02-img01.jpg",
+    "sha256": "d06d412a5f44cf5dd50a1c58daccbebd2fc811a47d34d08da106df7ab9cea938",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_l-p4-q03-img01.jpg",
+    "sha256": "8f0a588e74e097417eab82b7a3ecbcc845e2fe893899844a99dc1848018b7e7f",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_l-p4-q04-img01.jpg",
+    "sha256": "ae75a87801b855ee80d9be9f7da79d9ae4c514dee127edfbe1fb09d6b962de0b",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\munjaJLPT\\N3\\2011-07_N3\\images\\2011-07_N3_s12-q01-img01.jpg",
+    "sha256": "d390bd137836f710910ef1e20e87b881ad0e96242c8fca4c26226bffefdeb7f9",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Full guide image inspected. Sharesパス/スケートの日 defects; confirms三日前. Shared layout/wording does not establish independent custody.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201107N31.png",
+    "sha256": "a4c660595f12a88206b4eafcc92fa3d9f3b30ea20901798b35709d5f5d62a42f",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201107N32.png",
+    "sha256": "45680159ac3f989cb44484b5f822161068ee84504ff453b6adbd83db0a46a80c",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 27,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201107N33.png",
+    "sha256": "52e8e7b58cbc034e39b93d5613f5678ca8f9070dc84fb4404933a8ff8574465c",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 28,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201107N34.png",
+    "sha256": "921f828a286be024d85f4777955528b6fbcaa223cc7d359a27753d1881e39635",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  },
+  {
+    "source_index": 29,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201107N35.png",
+    "sha256": "0ca4159f1717f711961cf1a4ba0d1df7166d582a050eac2f0ac8f40f175be143",
+    "aliases": [],
+    "tier": "unranked",
+    "inspection_scope": "Excluded from written-content evidence: listening/audio/script/image or ancillary score/blank-answer-sheet material.",
+    "lineage_note": "Aliases, matched reprints and distributor overlays are not independent witnesses; custody remains unestablished."
+  }
+]

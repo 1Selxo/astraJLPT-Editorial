@@ -1,0 +1,3277 @@
+[
+  {
+    "historical_sequence": 31,
+    "raw_sha256": "32018c71ae72fedc8f825117cc7bb0240536b382c9d08ebca1954b270a555d71",
+    "review_complete": true,
+    "current_disposition": "Retain historic 雤→雨 glyph repair, visibly confirmed in vocabulary choice33.2; raw historical record is preserved unchanged."
+  },
+  {
+    "historical_sequence": 7155,
+    "raw_sha256": "0b193c9d2e7baef590af976fa73bf970c2e573fe99addf83a33a4c747676f884",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-001",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-001",
+      "locator": "Problem 4 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-s04"
+      ],
+      "review_complete": true,
+      "current_disposition": "Prior heading restoration retained for range/kana/number; command選び reversed to locally corroboratedえらび. Final spatial右 preserved against principal下.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-009"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7156,
+    "raw_sha256": "e06a9b82237bcdc60aced75ed1e8edd192642b8112d2b7e6e8a1907b4eaf86ab",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-002",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-002",
+      "locator": "Problem 5 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-s05"
+      ],
+      "review_complete": true,
+      "current_disposition": "Prior heading restoration retained for range/kana/number; command選び reversed to locally corroboratedえらび. Final spatial右 preserved against principal下.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-010"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7157,
+    "raw_sha256": "9422dc1ad196a4570274527f37a8152882a16c7f0354006a2e80e4bc2592d151",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-003",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-003",
+      "locator": "Problem 6 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-s06"
+      ],
+      "review_complete": true,
+      "current_disposition": "Prior heading restoration retained for range/kana/number; command選び reversed to locally corroboratedえらび. Final spatial右 preserved against principal下.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-011"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7158,
+    "raw_sha256": "2752252f387123ab0183b29c4487b5f7585205baf70380e197f7ebfb6a175f4c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-004",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-004",
+      "locator": "Problem 7 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-s07"
+      ],
+      "review_complete": true,
+      "current_disposition": "Prior heading restoration retained for range/kana/number; command選び reversed to locally corroboratedえらび. Final spatial右 preserved against principal下.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-012"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-020"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7159,
+    "raw_sha256": "7d166d1983cf4833ae57ead8d5203d3fb609df2a2cbdea21ec3180081a6db0b8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-005",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-005",
+      "locator": "Q24 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q024"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7160,
+    "raw_sha256": "25fbc559ff514751d777fe3d6d80a7c5b22b8146ac9eaa7698ca0dd4aa22a470",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-006",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-006",
+      "locator": "Q25 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-016",
+        "N3_12_2011-AUD-017",
+        "N3_12_2011-AUD-018",
+        "N3_12_2011-AUD-019"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7161,
+    "raw_sha256": "bbe86979659df6888e8abac96c677f73c587608fc00371e7fd832ef4e0534fbe",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-007",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-007",
+      "locator": "Q26 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-020",
+        "N3_12_2011-AUD-021",
+        "N3_12_2011-AUD-022",
+        "N3_12_2011-AUD-023"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7162,
+    "raw_sha256": "d6b13b504b6a4118ccf761fdf650acd0a95acfdfa8a8f5c7045043c33d47b2a9",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-008",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-008",
+      "locator": "Q27 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-024",
+        "N3_12_2011-AUD-025",
+        "N3_12_2011-AUD-026",
+        "N3_12_2011-AUD-027"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7163,
+    "raw_sha256": "c4a36567c187b103e68bdfaeb2648251d8a9321506099d0dd272cdd542c69358",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-009",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-009",
+      "locator": "Q28 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-028",
+        "N3_12_2011-AUD-029",
+        "N3_12_2011-AUD-030",
+        "N3_12_2011-AUD-031"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7164,
+    "raw_sha256": "bb5aab63b21ec6ca9b01e1d4ff9e726c8fff6c03e0fe4f97da9ff430c26f9c63",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-010",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-010",
+      "locator": "Q29 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-032",
+        "N3_12_2011-AUD-033",
+        "N3_12_2011-AUD-034",
+        "N3_12_2011-AUD-035"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7165,
+    "raw_sha256": "19d3e166c6f81a2bfae959b182b97fc17d4d4e76732a95fe6607596f53688d2c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-011",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-011",
+      "locator": "Q30 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q030"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7166,
+    "raw_sha256": "59834120e79bc294c19a92aa83a087b04c24428d17588fde4b0bc3eb53c28136",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-012",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-012",
+      "locator": "Q31 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-036",
+        "N3_12_2011-AUD-037",
+        "N3_12_2011-AUD-038",
+        "N3_12_2011-AUD-039",
+        "N3_12_2011-AUD-056"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7167,
+    "raw_sha256": "03121b1664eaae495cb9d9a6ad8d680cd9bf57d0e1e113b44e0219a07502b4ef",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-013",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-013",
+      "locator": "Q32 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-040",
+        "N3_12_2011-AUD-041",
+        "N3_12_2011-AUD-042",
+        "N3_12_2011-AUD-043"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7168,
+    "raw_sha256": "1880d3f60771ad82b6fa7f4f4d2b56efbe7a317b1663f80fcd8e00fccc1d5dab",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-014",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-014",
+      "locator": "Q33 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-044",
+        "N3_12_2011-AUD-045",
+        "N3_12_2011-AUD-046",
+        "N3_12_2011-AUD-047"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7169,
+    "raw_sha256": "83fffe9064f67d0c07a437dbc67937a0bc7ebe3feab16a16f4bc49ccfa0d79fd",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-015",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-015",
+      "locator": "Q34 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q034"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7170,
+    "raw_sha256": "3f10005a01c64eab1ec135f5479a208bfde186e77bb5511ae514b45941d889c7",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-016",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-016",
+      "locator": "Q35 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q035"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7171,
+    "raw_sha256": "a96ebee3b4b4f93602f17f1f58dab4a5201d3d4d136799f93ec1bc010dd9300c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-017",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-017",
+      "locator": "Q36 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7172,
+    "raw_sha256": "157068f1caee2ea94fcf759ecad325a0888c1a0f8b64b21235133e53c65afb53",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-018",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-018",
+      "locator": "Q37 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q037"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7173,
+    "raw_sha256": "55ec3572fc7b46476c0635a463fedbb70076a4e6f51a00419547e86ad98e5d64",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-019",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-019",
+      "locator": "Q38 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q038"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7174,
+    "raw_sha256": "1e2f10d6a65e61d6a9bec22bd954b50219f7e40ed7cf6cbcb6bcca4e4b3a158a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-020",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-020",
+      "locator": "Q39 number",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7175,
+    "raw_sha256": "4156c978494dffd36190cbe8cc1943ab422c554020f0e688c46b77d144a55cf5",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-021",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-021",
+      "locator": "memo item 1",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7176,
+    "raw_sha256": "23ae4fed1e1747714d0073b8b627b73b9097f07ced906c1dc599eecc8652697c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-022",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-022",
+      "locator": "memo clips",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7177,
+    "raw_sha256": "7313da8c4994071189c20a44cfc50104e4ceb7015ac17be5ecdac41c641be4ad",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-023",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-023",
+      "locator": "memo pens",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7178,
+    "raw_sha256": "e8e1a3e80987edfeca03d7a7a8643e12f03f7260e57059a3e0e542abc2ef057d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-024",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-024",
+      "locator": "memo staples",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7179,
+    "raw_sha256": "e4240180dab86f6d34a4c90436f3112e43b7cb7657f92b035da11a78fc05f0a9",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-025",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-025",
+      "locator": "memo item 2",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7180,
+    "raw_sha256": "a361ef8a6107eabecfcd931a276e81960dfd6bb18297592dd253bcecfe455d31",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-026",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-026",
+      "locator": "memo sheets",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7181,
+    "raw_sha256": "4a2a93fa3fdda173e9439c241396603967d25dcea4c9618cb52b941677fbf786",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-027",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-027",
+      "locator": "memo item 3",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7182,
+    "raw_sha256": "0b6339ed05110fcfdc83faf9e8d768268ee1d6bdb070137db4be3274f9b64f2e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-028",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-028",
+      "locator": "memo item 4",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7183,
+    "raw_sha256": "e2058b3c0d1f35b9bf73d679b813ec01069c86d04b550fb0e1dc6347c2adb70d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-029",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-029",
+      "locator": "memo 見に",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep all memo details and meaningful line breaks; now restore correspondence frame/signature. No grammar polishing ofコピー line.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-070"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7184,
+    "raw_sha256": "9efbc64cb448dbee0b84fbeb8584edd027f220fbfb8dd41b91ebb190e7f1be34",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-030",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-030",
+      "locator": "politician passage",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b005"
+      ],
+      "review_complete": true,
+      "current_disposition": "Initial学生が is an inherited inference, not literal question-source testimony; public unresolved case now states alternatives.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b005-student-particle"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-012"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7185,
+    "raw_sha256": "23016da907cc31e69a964e227b7174cfa937e809b911468c45696f6bfedd797f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-031",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-031",
+      "locator": "fish survey spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b006"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep source statistics and age order. Sentence stop is inferred, delete malformed comparisonは provisionally; exact shorter underline restored.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-071"
+      ],
+      "public_case_ids": [
+        "N3_12_2011-reading-b006-survey-comparison"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-013",
+        "N3_12_2011-PD-014"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7186,
+    "raw_sha256": "67fd373263ab67a8efdb0a95c3c8a55d44e2a8d96280f3898de951e4cab695c6",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-032",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-032",
+      "locator": "fish survey punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b006"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep source statistics and age order. Sentence stop is inferred, delete malformed comparisonは provisionally; exact shorter underline restored.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-071"
+      ],
+      "public_case_ids": [
+        "N3_12_2011-reading-b006-survey-comparison"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-013",
+        "N3_12_2011-PD-014"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7187,
+    "raw_sha256": "af9a7e38c6f3accfc2fcb479392ad93cb050ed42a31643c408425a13a98c198f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-033",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-033",
+      "locator": "fish ages",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b006"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep source statistics and age order. Sentence stop is inferred, delete malformed comparisonは provisionally; exact shorter underline restored.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-071"
+      ],
+      "public_case_ids": [
+        "N3_12_2011-reading-b006-survey-comparison"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-013",
+        "N3_12_2011-PD-014"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7188,
+    "raw_sha256": "b47d6ab792b7165a0ff4d4a656cf04579071a26312b70b8a5ad6a6f7135bdede",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-034",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-034",
+      "locator": "cherry elapsed years",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b007"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep20年 and inferred元気になって; selected passage missesに and its first body underline, both departures recorded.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-015",
+        "N3_12_2011-PD-016"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7189,
+    "raw_sha256": "0ee73e6e2769cbeb31e2f3be05b8f4963f58958d19f0c5d1738d8d0565bb5795",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-035",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-035",
+      "locator": "cherry conclusion",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b007"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep20年 and inferred元気になって; selected passage missesに and its first body underline, both departures recorded.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-015",
+        "N3_12_2011-PD-016"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7190,
+    "raw_sha256": "fba6b5e1a83a0dcc81ec88fe70a32a4aff3d13fd244cfbe3c39a002089805a8b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-036",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-036",
+      "locator": "jogging day span",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7191,
+    "raw_sha256": "9e1d58139bb8a519e3a8dd4e00011921b1cc1d23d2c860419bef7725b3a05919",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-037",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-037",
+      "locator": "jogging sentence break",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7192,
+    "raw_sha256": "ea38ea7ff0794b41dfa53cb09c3e4421f7ce9767f08453bea4d9127ba9ebaf7d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-038",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-038",
+      "locator": "jogging enjoyment",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7193,
+    "raw_sha256": "a4b90e73434477180ac0eed56eae384c39982a1915d56837ca79945ce9ac505e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-039",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-039",
+      "locator": "jogging example spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7194,
+    "raw_sha256": "55b5c415ead03c2c5cc11e19d4500fb5719565811ab59d55791dcee685d20609",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-040",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-040",
+      "locator": "jogging goal result",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7195,
+    "raw_sha256": "b926bfcb5bdc2a60ba597bd15e7e9514a1e2ab4a473e39a1d858d56e13b593f8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-041",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-041",
+      "locator": "jogging first month spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7196,
+    "raw_sha256": "65f1385c49875d86480ac7835f0b7a207a82546c853bc6787069aeefafe31411",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-042",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-042",
+      "locator": "jogging later months spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep correct distance/time figures and paragraph content. 高くしていくこと corroborated by printed analysis35. 走れたら remains publicly uncertain versus repeated走られたら; sentence-boundary inference is disclosed.",
+      "current_edit_ids": [],
+      "public_case_ids": [
+        "N3_12_2011-reading-b008-potential-verb"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-017",
+        "N3_12_2011-PD-018",
+        "N3_12_2011-PD-019"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7197,
+    "raw_sha256": "ebe452ba9ac84888a3a54c8390f98ca316e01a424374917885c987ae7c402bd2",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-043",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-043",
+      "locator": "guide subtitle",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b009"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain honorific potentialになれます; restore actual printed first-bullet stop. Full image table/200円 footnote now readable HTML.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-072"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-021"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7198,
+    "raw_sha256": "a3355e1c0b842f5dad90e138a8223dec7eabf30c5b60f0996f550bb3fbcb813f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-044",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-044",
+      "locator": "guide first bullet",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-b009"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain honorific potentialになれます; restore actual printed first-bullet stop. Full image table/200円 footnote now readable HTML.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-072"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-021"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7199,
+    "raw_sha256": "59dbe7189ded3520c476077326b501e22a5ba6c293e508d03e2bee5488a3fe24",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-045",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-045",
+      "locator": "Q38 prompt spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q038"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7200,
+    "raw_sha256": "fd208506994da54d3e14dd19f2703049e9dd8cea8a0524046ac63d1c00d0cea9",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-046",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-046",
+      "locator": "QS25 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-016",
+        "N3_12_2011-AUD-017",
+        "N3_12_2011-AUD-018",
+        "N3_12_2011-AUD-019"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7201,
+    "raw_sha256": "771ae4ed184ebab3dd7af253a47628860d2fcbe7fb64d61f4f0caff73070e203",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-047",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-047",
+      "locator": "QS25 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-016",
+        "N3_12_2011-AUD-017",
+        "N3_12_2011-AUD-018",
+        "N3_12_2011-AUD-019"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7202,
+    "raw_sha256": "a1905bbf8d448148d14feb9769302e0196384997839cc86ec0ed46b440b2bf3b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-048",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-048",
+      "locator": "QS25 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-016",
+        "N3_12_2011-AUD-017",
+        "N3_12_2011-AUD-018",
+        "N3_12_2011-AUD-019"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7203,
+    "raw_sha256": "4ff77a80c6acc7342373118e753a1f1e0382f216bfe3134abb3f3e561663400c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-049",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-049",
+      "locator": "QS25 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-016",
+        "N3_12_2011-AUD-017",
+        "N3_12_2011-AUD-018",
+        "N3_12_2011-AUD-019"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7204,
+    "raw_sha256": "013d98386cfb6712c2adf93fe52f42bde9b985cbdd40e8e90a302d91247057ec",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-050",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-050",
+      "locator": "QS26 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-020",
+        "N3_12_2011-AUD-021",
+        "N3_12_2011-AUD-022",
+        "N3_12_2011-AUD-023"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7205,
+    "raw_sha256": "8fcac80d53acb4bb46a7bea9a2d924793f9a6be79f97ba19a5fece4d5a90c690",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-051",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-051",
+      "locator": "QS26 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-020",
+        "N3_12_2011-AUD-021",
+        "N3_12_2011-AUD-022",
+        "N3_12_2011-AUD-023"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7206,
+    "raw_sha256": "bdc68fd7e36a561f09b0a78b7bb55b97be2fe19a3e0e0919cf54a6fc2cd2cc12",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-052",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-052",
+      "locator": "QS26 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-020",
+        "N3_12_2011-AUD-021",
+        "N3_12_2011-AUD-022",
+        "N3_12_2011-AUD-023"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7207,
+    "raw_sha256": "042e5e9052783aeed9f6c0970dc4d030c71e8e5d48bd154f23c3350b7d68ea98",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-053",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-053",
+      "locator": "QS26 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-020",
+        "N3_12_2011-AUD-021",
+        "N3_12_2011-AUD-022",
+        "N3_12_2011-AUD-023"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7208,
+    "raw_sha256": "3e8c99f62528906cf7fd6e78e62cbf6b7e082718ae8b72f2b67321362c694ed2",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-054",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-054",
+      "locator": "QS27 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-024",
+        "N3_12_2011-AUD-025",
+        "N3_12_2011-AUD-026",
+        "N3_12_2011-AUD-027"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7209,
+    "raw_sha256": "7d5014a26ed1a7da4900eed70606ba803a57cdfe13e8d8d206a4b1467cd8be99",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-055",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-055",
+      "locator": "QS27 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-024",
+        "N3_12_2011-AUD-025",
+        "N3_12_2011-AUD-026",
+        "N3_12_2011-AUD-027"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7210,
+    "raw_sha256": "5d0e3186fafcce7cd25897ac7ff47875ed7f273ae8a77a1e45c6d4b6326a348e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-056",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-056",
+      "locator": "QS27 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-024",
+        "N3_12_2011-AUD-025",
+        "N3_12_2011-AUD-026",
+        "N3_12_2011-AUD-027"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7211,
+    "raw_sha256": "da0dc90411381785082ef9f5d28790ad7f9f90c3af25874dc3d7109d88f62bd9",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-057",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-057",
+      "locator": "QS27 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-024",
+        "N3_12_2011-AUD-025",
+        "N3_12_2011-AUD-026",
+        "N3_12_2011-AUD-027"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7212,
+    "raw_sha256": "206705bb2bf773a530fd3aa31cfcc572f2224eb5c09c3a3df8e766b09c5b053b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-058",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-058",
+      "locator": "QS28 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-028",
+        "N3_12_2011-AUD-029",
+        "N3_12_2011-AUD-030",
+        "N3_12_2011-AUD-031"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7213,
+    "raw_sha256": "f4d5b082c45f798ab28ce642a3dcb16360d2e516413e06682dc4660d5b0e31d1",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-059",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-059",
+      "locator": "QS28 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-028",
+        "N3_12_2011-AUD-029",
+        "N3_12_2011-AUD-030",
+        "N3_12_2011-AUD-031"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7214,
+    "raw_sha256": "9216f0ec61c44866bfbe7e9c322bcbc5eced839976172bd02d89101185155365",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-060",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-060",
+      "locator": "QS28 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-028",
+        "N3_12_2011-AUD-029",
+        "N3_12_2011-AUD-030",
+        "N3_12_2011-AUD-031"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7215,
+    "raw_sha256": "a8bc0d83f2dc61113a1dc5aa498030a1689908007cd0d6f7e47506b22c198016",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-061",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-061",
+      "locator": "QS28 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-028",
+        "N3_12_2011-AUD-029",
+        "N3_12_2011-AUD-030",
+        "N3_12_2011-AUD-031"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7216,
+    "raw_sha256": "a6e42fa05421cfd60a3ead08075a841482f39c6d9cbd71b6b87658bfb149b6fe",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-062",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-062",
+      "locator": "QS29 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-032",
+        "N3_12_2011-AUD-033",
+        "N3_12_2011-AUD-034",
+        "N3_12_2011-AUD-035"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7217,
+    "raw_sha256": "ccd4ab490c22c7f63d16611ad1ac6a590cae4cb97f6f2b8feef3e606b993b4d7",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-063",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-063",
+      "locator": "QS29 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-032",
+        "N3_12_2011-AUD-033",
+        "N3_12_2011-AUD-034",
+        "N3_12_2011-AUD-035"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7218,
+    "raw_sha256": "0ba712a6539dfb9d119bd1f6b9d86b38ceb8cfc29e5ec188e070cb81fa0b9748",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-064",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-064",
+      "locator": "QS29 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-032",
+        "N3_12_2011-AUD-033",
+        "N3_12_2011-AUD-034",
+        "N3_12_2011-AUD-035"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7219,
+    "raw_sha256": "78d9f9255d5905eb524dd8b02c5694eea4b3eef35b19a820c29a989c6d0e35d7",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-065",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-065",
+      "locator": "QS29 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-032",
+        "N3_12_2011-AUD-033",
+        "N3_12_2011-AUD-034",
+        "N3_12_2011-AUD-035"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7220,
+    "raw_sha256": "a436abdabba10fb08a374d547b29e76cbdb6adc5edb06ebb47376447e9cb4b62",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-066",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-066",
+      "locator": "QS31 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-036",
+        "N3_12_2011-AUD-037",
+        "N3_12_2011-AUD-038",
+        "N3_12_2011-AUD-039",
+        "N3_12_2011-AUD-056"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7221,
+    "raw_sha256": "cdb90e7dd1a66d1faafa7f3e97667f9cc981353fadd70efbed497d3e05bb3a85",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-067",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-067",
+      "locator": "QS31 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-036",
+        "N3_12_2011-AUD-037",
+        "N3_12_2011-AUD-038",
+        "N3_12_2011-AUD-039",
+        "N3_12_2011-AUD-056"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7222,
+    "raw_sha256": "b873ec2c8ca298c86941986de23a35dd9e7b8c8dedfa2aec45b5f030715fd2ae",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-068",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-068",
+      "locator": "QS31 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-036",
+        "N3_12_2011-AUD-037",
+        "N3_12_2011-AUD-038",
+        "N3_12_2011-AUD-039",
+        "N3_12_2011-AUD-056"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7223,
+    "raw_sha256": "0bec67e22530797873f535475a7cafb049e6f58336be404f44a72154310b25b3",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-069",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-069",
+      "locator": "QS31 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-036",
+        "N3_12_2011-AUD-037",
+        "N3_12_2011-AUD-038",
+        "N3_12_2011-AUD-039",
+        "N3_12_2011-AUD-056"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7224,
+    "raw_sha256": "d4f079432be40666842a928b70184f0e653f7e00e2f6be5905971b1367c99376",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-070",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-070",
+      "locator": "QS32 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-040",
+        "N3_12_2011-AUD-041",
+        "N3_12_2011-AUD-042",
+        "N3_12_2011-AUD-043"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7225,
+    "raw_sha256": "89d48b2fe849ea4b683c5aff49d92af4fbdf1b2e163944b6c236088df6285b28",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-071",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-071",
+      "locator": "QS32 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-040",
+        "N3_12_2011-AUD-041",
+        "N3_12_2011-AUD-042",
+        "N3_12_2011-AUD-043"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7226,
+    "raw_sha256": "f8856dd28bb944be230d9cbba7d7a4babf4b8df7be07630cc8c007d6d2ed9900",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-072",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-072",
+      "locator": "QS32 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-040",
+        "N3_12_2011-AUD-041",
+        "N3_12_2011-AUD-042",
+        "N3_12_2011-AUD-043"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7227,
+    "raw_sha256": "de2b0de02712abd2afada35cdb8949a905e2bc6198757199b35b16169a77fe63",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-073",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-073",
+      "locator": "QS32 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-040",
+        "N3_12_2011-AUD-041",
+        "N3_12_2011-AUD-042",
+        "N3_12_2011-AUD-043"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7228,
+    "raw_sha256": "fb48ee91b51f46ccaf7d93eddce50e4fff9dd19eefba7a6a9031520d25aedcf8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-074",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-074",
+      "locator": "QS33 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-044",
+        "N3_12_2011-AUD-045",
+        "N3_12_2011-AUD-046",
+        "N3_12_2011-AUD-047"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7229,
+    "raw_sha256": "a301a1e6eaba2a76a942d048eb71edf78cd010d2aed2c9104081e47b17440c6f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-075",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-075",
+      "locator": "QS33 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-044",
+        "N3_12_2011-AUD-045",
+        "N3_12_2011-AUD-046",
+        "N3_12_2011-AUD-047"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7230,
+    "raw_sha256": "4c167971d53e7ce305a7b1e272b3eda204cb7de88fa1da399d8a5138d88844aa",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-076",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-076",
+      "locator": "QS33 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-044",
+        "N3_12_2011-AUD-045",
+        "N3_12_2011-AUD-046",
+        "N3_12_2011-AUD-047"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7231,
+    "raw_sha256": "b1bc29c9c9dfd2d24f679fd49b40478ad1530cfbc530260ba6af73caa89b5c0b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-077",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-077",
+      "locator": "QS33 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-044",
+        "N3_12_2011-AUD-045",
+        "N3_12_2011-AUD-046",
+        "N3_12_2011-AUD-047"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7232,
+    "raw_sha256": "cc64dc90f17d89afe67d2a9d1d93e6d5faaccd5e21073632810d782ef8fc9a8c",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-078",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-078",
+      "locator": "QS35 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q035"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep unpunctuated noun-phrase choice4 in Q35/Q37 as printed in selected booklet; do not copy isolated stops from another layout.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7233,
+    "raw_sha256": "867da6eaf3ab8f8459f3b91bba11e5a1f61d884b88a5e8bffbbc16e577e2d4c8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-079",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-079",
+      "locator": "QS36 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7234,
+    "raw_sha256": "083189d94d6d42ef9bee8320f9347ecdcfeea1802dbeed84f1f4145b0b14255f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-080",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-080",
+      "locator": "QS36 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7235,
+    "raw_sha256": "cb2d512a6bac938562975edc8db00dc9c03626a94680da6f1ff362213e96e811",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-081",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-081",
+      "locator": "QS36 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7236,
+    "raw_sha256": "2dc01b249a04db0ae257d85f999d9406f44512429780926ab9a0e7861fbbe552",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-082",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-082",
+      "locator": "QS36 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7237,
+    "raw_sha256": "07c05500951638c128c54454a8e2a4609b14d163d7413eb31b00abd7d819cd0a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-083",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-083",
+      "locator": "QS37 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q037"
+      ],
+      "review_complete": true,
+      "current_disposition": "Keep unpunctuated noun-phrase choice4 in Q35/Q37 as printed in selected booklet; do not copy isolated stops from another layout.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7238,
+    "raw_sha256": "124ee43ee73590fe05e0413b2455818f01de9bad12956c59d5cde2177cc3bc02",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-084",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-084",
+      "locator": "QS39 choice 1 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7239,
+    "raw_sha256": "3565afe68e8f9f8f78267d9287a3621ef150f55eb820cba49746ef5519ff38fc",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-085",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-085",
+      "locator": "QS39 choice 2 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7240,
+    "raw_sha256": "38d8d1fbae4b317bc4063768a4f71f48f146b267f5f94f7fed7828d22e920830",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-086",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-086",
+      "locator": "QS39 choice 3 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7241,
+    "raw_sha256": "2ec4c73734e280d0a291d0e6c17bf304a7142c308fee9cfee0d6492bb1bec258",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-087",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-087",
+      "locator": "QS39 choice 4 punctuation",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reverse old blanket deletion: restore this exact option’s terminal stop printed in principal; compact layout systematically omits it.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7242,
+    "raw_sha256": "2595657c932b537fb57dab12fa47cf9ad9cae59bc812dcc1f5d902693dbc2a23",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-088",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-088",
+      "locator": "Q36 choice 2 spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q036"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-048",
+        "N3_12_2011-AUD-049",
+        "N3_12_2011-AUD-050",
+        "N3_12_2011-AUD-051"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7243,
+    "raw_sha256": "2d39cd8ed95f107077c28898786638a9b409100b114b8cf298764337cf66fd42",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-089",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-089",
+      "locator": "Q39 choice 4 spacing",
+      "prior_status": "accepted",
+      "targets": [
+        "reading-q039"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-052",
+        "N3_12_2011-AUD-053",
+        "N3_12_2011-AUD-054",
+        "N3_12_2011-AUD-055"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7244,
+    "raw_sha256": "6c83b5d81f7d8434e3c52d0d27ff9ed8122800e025aaf496a6bfec51f13a65ae",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-R-090",
+    "current_review": {
+      "candidate_id": "2011-12-N3-R-090",
+      "locator": "reading line breaks",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain real line breaks; current rich content preserves meaningful paragraphs and correspondence structure.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7245,
+    "raw_sha256": "723bdabb8fa0805453032d96354f1086a871f0ef1e353821e44477f5c97495c1",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-001",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-001",
+      "locator": "Problem 1 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-s01"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reassess old headings against actual selected pages:ことば/よい in first two andえらび commands restored. Keep inheritedつぎの in Problem5 as valid attested variant.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-001"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7246,
+    "raw_sha256": "d23be3ecb4566ac7084538137c9800ad07ee77e51b903e5a1d850014ee5b6756",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-002",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-002",
+      "locator": "Problem 2 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-s02"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reassess old headings against actual selected pages:ことば/よい in first two andえらび commands restored. Keep inheritedつぎの in Problem5 as valid attested variant.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-002"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7247,
+    "raw_sha256": "3cca8226fb16e3b1bec0454e0958751d0caa80c37b66e723e3cbfbb093066551",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-003",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-003",
+      "locator": "Problem 3 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-s03"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reassess old headings against actual selected pages:ことば/よい in first two andえらび commands restored. Keep inheritedつぎの in Problem5 as valid attested variant.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-003"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7248,
+    "raw_sha256": "6f1d70e1fcdd111ffd579453305fc8ef39d2f333aa550fa3f492cb02b9124b73",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-004",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-004",
+      "locator": "Problem 4 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-s04"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reassess old headings against actual selected pages:ことば/よい in first two andえらび commands restored. Keep inheritedつぎの in Problem5 as valid attested variant.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-004"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7249,
+    "raw_sha256": "e7e59c140746ac5b829d9de7d57f9284992642e2253a67c1e771e4fd6dcc7b2d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-005",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-005",
+      "locator": "Problem 5 instruction",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-s05"
+      ],
+      "review_complete": true,
+      "current_disposition": "Reassess old headings against actual selected pages:ことば/よい in first two andえらび commands restored. Keep inheritedつぎの in Problem5 as valid attested variant.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-005"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-001"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7250,
+    "raw_sha256": "7bec10c03b03ef8823619e3c69e0d74b0f9610edcc2019c06fdb324157cb6485",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-006",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-006",
+      "locator": "Q11 choice 3",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q011"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain removal of swallowed next-choice marker; four option identities independently visible.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7251,
+    "raw_sha256": "2f2a5651955af7de7ec89715a2a4c096fe6afc2ee2721360a053b4ddeb43e1ea",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-007",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-007",
+      "locator": "Q30 choice 3",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q030"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain removal of swallowed next-choice marker; four option identities independently visible.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7252,
+    "raw_sha256": "cc325d3d0bf8f6dfd02b8849b6dd9eb212ff180dbc3774e6477d9d1227fda4a4",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-008",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-008",
+      "locator": "Q2 prompt",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q002"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain final。supported by expanded/compact/structured copies; selected omission is now explicitly recorded.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-002"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7253,
+    "raw_sha256": "51172c5849211c465d5f2cb702fc6f29f6abf9ad82e6368fd959fe13d1406d16",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-009",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-009",
+      "locator": "Q11 prompt",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q011"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain勉強しました as printed; missingし was archival damage.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7254,
+    "raw_sha256": "90e43851baeeae462faecfa8244a23f57355f5c21a469fc0c53222a0536bdb69",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-010",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-010",
+      "locator": "Q23 prompt",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q023"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7255,
+    "raw_sha256": "68d6cf1016208ed4c5100529d0a5433972d00772e7cfe19ab7b6aa890211b3ad",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-011",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-011",
+      "locator": "Q1 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q001"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7256,
+    "raw_sha256": "5cea16ee7732bf75ad9f85d5062ef1ff413cefa070cb8793bfc68b9d2d081d7a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-012",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-012",
+      "locator": "Q2 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q002"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-002"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7257,
+    "raw_sha256": "78fe162d9629ffe678ce14a60d7d16370464f4d558cd027a29f614d9c6373ed3",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-013",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-013",
+      "locator": "Q3 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q003"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7258,
+    "raw_sha256": "200d577bd4861e90c1c8de28bb2506afe8ef12d4fec70e2c3eee8f0b00565259",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-014",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-014",
+      "locator": "Q4 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q004"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7259,
+    "raw_sha256": "9db3e0220387bf2d4938e1f7bdc979943b1838b6baedb9d4045fbd17ce73c904",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-015",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-015",
+      "locator": "Q5 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q005"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7260,
+    "raw_sha256": "dbe6718213ec97f8311d74a32c79ab7e1dc6ca8546ab39a61bfea08016062693",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-016",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-016",
+      "locator": "Q6 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q006"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7261,
+    "raw_sha256": "6b2ce0bc37b7ab8603cb6efdcd752512eeb2164561b8ebe50b8d859debc3443e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-017",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-017",
+      "locator": "Q7 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q007"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7262,
+    "raw_sha256": "7f1e3265b6167138092d5f08c9e9d99103848d25f2f6b337d3991968746706be",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-018",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-018",
+      "locator": "Q8 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q008"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7263,
+    "raw_sha256": "cdc0b97a3461540995104ac0af0ebbd233ad214277837a19a609960270fe153d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-019",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-019",
+      "locator": "Q9 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q009"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7264,
+    "raw_sha256": "452bd0d2b0b4fa93a4a3cb68f2129a2ed2402b8f84c28d1e18383a7f88cae2aa",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-020",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-020",
+      "locator": "Q10 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q010"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7265,
+    "raw_sha256": "3e1bc6769c222feb3859227231bfa96e55174f2a8bf08c69546a09d993b44a06",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-021",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-021",
+      "locator": "Q11 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q011"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7266,
+    "raw_sha256": "74b0d1621e0645b215a8b5242fae29a07a5b0d0af2d58adca2cb834257b30d64",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-022",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-022",
+      "locator": "Q12 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q012"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7267,
+    "raw_sha256": "9ef8047fde8d77671fe73c06368015fc8128b470dfd683e9d9e4fcebab272b1d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-023",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-023",
+      "locator": "Q13 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q013"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7268,
+    "raw_sha256": "9e148128a813fae8d29a71796f928b279690996515e7525b752e017a8ffcca54",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-024",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-024",
+      "locator": "Q14 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q014"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7269,
+    "raw_sha256": "0c7af62b6ac8db7411a78a82c974e8af2988cf9ac458383d6d5a98c7bee7ab5a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-025",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-025",
+      "locator": "Q15 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q015"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7270,
+    "raw_sha256": "9ee45da7398b4e1b83997dbddf486e66db3cd75225c496542a523999d28d7eb7",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-026",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-026",
+      "locator": "Q16 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q016"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7271,
+    "raw_sha256": "de7cb0743e76fb85e896522e4f9ec9205ccae7421a902eaca3281c9138aa21d1",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-027",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-027",
+      "locator": "Q17 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q017"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7272,
+    "raw_sha256": "d32e2ecc42560d547976c20c7db6cedaed9074b1b1c87d9584a256cd2e0b6a57",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-028",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-028",
+      "locator": "Q18 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q018"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7273,
+    "raw_sha256": "4da12d5ecba207dff774383140c42a8a516a7305e2ad9abe50e5537da3f5be9e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-029",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-029",
+      "locator": "Q19 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q019"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7274,
+    "raw_sha256": "d04e4e7272096ab0ee74d591b47e7efb0381cfd0018abba2b7be8d5ad5705d0f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-030",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-030",
+      "locator": "Q20 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q020"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7275,
+    "raw_sha256": "c7a0e9d8117cdad7917aeeff6100b2668238d01d0c0ed5111e8f9c461eb7574b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-031",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-031",
+      "locator": "Q21 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q021"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7276,
+    "raw_sha256": "0d18116045fe5dd26fdf3c13168d3841fc39cdf917894180a66eb5bd387f553f",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-032",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-032",
+      "locator": "Q22 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q022"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7277,
+    "raw_sha256": "23e6fc54f034d73bf2df425389ea502cfe55e2c19bb13e75acf7b9a15b434bbc",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-033",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-033",
+      "locator": "Q23 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q023"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7278,
+    "raw_sha256": "765b3adc32dcfcd239900ab1a063e97f4406e384f375cc6f238cdd8060eeae6d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-034",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-034",
+      "locator": "Q24 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q024"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7279,
+    "raw_sha256": "71de3ce0030a4240a014d39630546aecb5d22b98438deba6e5b572fb8923226a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-035",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-035",
+      "locator": "Q25 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q025"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7280,
+    "raw_sha256": "a352eab76a9d209eda37f5ed48c70fafab543b2c292cc93ae18650d4b771514a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-036",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-036",
+      "locator": "Q26 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q026"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7281,
+    "raw_sha256": "9be53246c76d09d73030bbb34762dcd02a4b4a415563b3f64bb76e5133ef0e6e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-037",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-037",
+      "locator": "Q27 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q027"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7282,
+    "raw_sha256": "5ef12dd56fe07d97ec55f678401711495579b2ef5e3ece5135e6a2f1e867a2e8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-038",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-038",
+      "locator": "Q28 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q028"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7283,
+    "raw_sha256": "e9137d8cc2ec2f72bf910136b06d30ff7bb38798cb5eacb7a85a219e1e0f8a82",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-039",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-039",
+      "locator": "Q29 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q029"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7284,
+    "raw_sha256": "1dc5644a75ad29ff9396e1331286efef29255edb331477532f3da48cfe38df89",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-040",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-040",
+      "locator": "Q30 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q030"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7285,
+    "raw_sha256": "22afd2c81f8c483737c9788f65417a1e36cdbbc32623c7986dae936d1451d4dd",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-041",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-041",
+      "locator": "Q31 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q031"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-013"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7286,
+    "raw_sha256": "b54b7919284f72d7a1d3dcdc0ce1b2e074a956371898b75f331cbe33098ea424",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-042",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-042",
+      "locator": "Q32 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q032"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7287,
+    "raw_sha256": "ef7108929b91cd05aa504d624bdfff93ece354e91a249b1436c114498c81d1c4",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-043",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-043",
+      "locator": "Q33 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q033"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-015"
+      ],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7288,
+    "raw_sha256": "7a4d9c5453d16c91a7ad4f970f83d789686f543882e070644e844e26361bd80b",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-044",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-044",
+      "locator": "Q34 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q034"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [
+        "N3_12_2011-AUD-014"
+      ],
+      "public_case_ids": [
+        "N3_12_2011-vocab-q034-target-boundaries"
+      ],
+      "principal_difference_ids": [
+        "N3_12_2011-PD-003"
+      ]
+    }
+  },
+  {
+    "historical_sequence": 7289,
+    "raw_sha256": "d0e9b397dcc462d882fa7c71bb7e9ed351b672734858f15d1d6a4b8663a16903",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-045",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-045",
+      "locator": "Q35 number",
+      "prior_status": "accepted",
+      "targets": [
+        "vocab-q035"
+      ],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7290,
+    "raw_sha256": "8e6f49ca7747b33b745dbcb2c0df93ffc069cdb89dac4ae27fe7b080f35dc957",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-046",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-046",
+      "locator": "choice spacing 2)おって",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7291,
+    "raw_sha256": "3d997bc493efde72a64a25c8e24255f081e8bfbeaf120d5a88cd32dde476f418",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-047",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-047",
+      "locator": "choice spacing 3)わって",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7292,
+    "raw_sha256": "1a6eea6dec98a0cf48a2d9a3cff0febc23528f877ce6ba2f879eb1a9610d1978",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-048",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-048",
+      "locator": "choice spacing 2)じょうほ",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7293,
+    "raw_sha256": "f5912cbdecde9cfc240939545ecb44be8e8832230de15a08ab69a9fa2cf46d1a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-049",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-049",
+      "locator": "choice spacing 4)じゅうほ",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7294,
+    "raw_sha256": "85d9aee67967e4a393299e44b2e418eef7d2c26a474a21814f8a9c9381ff9c73",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-050",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-050",
+      "locator": "choice spacing 3)借金",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7295,
+    "raw_sha256": "0b0070d1656a483f1a4c258846b7f32211c3c40e1f2379e4daaf8dd6bca0e795",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-051",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-051",
+      "locator": "choice spacing 2)上下",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7296,
+    "raw_sha256": "dc73eb18799e535386267c443145bf175e66496efd5c5a73906c13981c3e53c4",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-052",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-052",
+      "locator": "choice spacing 1)しっかり",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7297,
+    "raw_sha256": "838a69b9f03f176244524ecead407de69430a9c340cdc749c83e75f53a9a0ec9",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-053",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-053",
+      "locator": "choice spacing 3)前の年",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7298,
+    "raw_sha256": "a0ecd284586f0d648718e91399437e5110a69dff24d1ae47537d067eed53c4dd",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-054",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-054",
+      "locator": "choice spacing 4)次の年",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7299,
+    "raw_sha256": "5f24520d25a73e51c836452b6c65e03dd3738473a6f63cdb642bfb81a6943654",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-055",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-055",
+      "locator": "choice spacing 1)半年前にタバコを",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7300,
+    "raw_sha256": "b9281e5b55b248d4d70d2124c5bca0486968431370e6d3f345f830f8da529523",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-056",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-056",
+      "locator": "choice spacing 2)彼は働いた会社を",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7301,
+    "raw_sha256": "f84a5d7625fbde4605215b192f3e390d1bdaf2d8ef4a1f83b648d40f62ae084d",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-057",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-057",
+      "locator": "choice spacing 3)どんなに大変でも、医師になるとい",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7302,
+    "raw_sha256": "293bd34f896efc8ac4b19933f1e95ba872589e4d68103c2736a619db8681bf2e",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-058",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-058",
+      "locator": "choice spacing 4)ほかに約束があったので、パーティ",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7303,
+    "raw_sha256": "586973b9d4b452b67fbea43e43b0ff10b3b0e24fdd4d6c47fc56b7f65b7157e5",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-059",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-059",
+      "locator": "choice spacing 3)今回の旅行は荷物が少ないので、ス",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7304,
+    "raw_sha256": "4ce0c9f73bca7081ab79d0de75e89901486a8ed1eee88eb7c1c527986829a1c8",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-060",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-060",
+      "locator": "choice spacing 4)あの人はその日の",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7305,
+    "raw_sha256": "b186c703a5c511a37de15df16e5a015d15f14413031f67f3a3bb6595fe7f960a",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-061",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-061",
+      "locator": "choice spacing 1)わたしの大学では、毎年大勢の留学",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7306,
+    "raw_sha256": "a14a07a8d848eee53af7bd5ac0f8cde4df9def603f1ac14671e37a8c9a291431",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-062",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-062",
+      "locator": "choice spacing 2)入口でパンフレットを",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  },
+  {
+    "historical_sequence": 7307,
+    "raw_sha256": "fa27c9e8345d1aa502777fef16670fc7a78a0a860f91525803bba3076fbf5ee2",
+    "review_complete": true,
+    "candidate_id": "2011-12-N3-V-063",
+    "current_review": {
+      "candidate_id": "2011-12-N3-V-063",
+      "locator": "choice spacing 4)仕事が残っているけど、",
+      "prior_status": "accepted",
+      "targets": [],
+      "review_complete": true,
+      "current_disposition": "Retain harmless numbering/spacing/width normalization with all words, quantities and option identities preserved.",
+      "current_edit_ids": [],
+      "public_case_ids": [],
+      "principal_difference_ids": []
+    }
+  }
+]

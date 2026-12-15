@@ -1,0 +1,1220 @@
+[
+  {
+    "item_id": "vocab-s01",
+    "kind": "heading",
+    "principal_physical_pages": [
+      3
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-001"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-s01-heading"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q001",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "水 is みず; the request is for water.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "学校 is がっこう, with gemination and long final vowel.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "安い is やすい, describing low price.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "少ない is すくない; retain the distinct adjective-reading distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q005",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "六万円 is ろくまんえん; no geminated consonant before 万.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "左 is ひだり, the direction indicated.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "三本 is さんぼん, with the voiced counter after 三.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "先月 is せんげつ, last month.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "山 is やま in the mountain-name question. Correct only the optional Chinese typo 名字时什么 to 名字是什么.",
+    "edit_ids": [
+      "N5_12_2012-AUD-051"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "九つ is ここのつ, the native counting form.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "お金 is おかね; the other noun readings do not fit.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "飲んで is のんで; optional dictionary-form gloss is corrected from のみ to のむ.",
+    "edit_ids": [
+      "N5_12_2012-AUD-052"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s02",
+    "kind": "heading",
+    "principal_physical_pages": [
+      3,
+      4
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-002"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "たかい is 高い; malformed okurigana in alternatives is a deliberate distinction.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "えいご is 英語; preserve other kanji combinations as distractors.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "kind": "question",
+    "principal_physical_pages": [
+      3
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "やすみ is 休み; distinguish it from 体.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "うまれました is 生まれました. Provisionally restore れ in wrong-kanji distractor 主まれました without making it correct; compact/structured 主まてました remains public.",
+    "edit_ids": [
+      "N5_12_2012-AUD-038"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-q016-options-0"
+    ],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "あめ is 雨. Retain witnessed 降っています against principal ぶって います; voice error is clear, historical kana/kanji form remains unsettled.",
+    "edit_ids": [],
+    "case_ids": [
+      "N5_12_2012-vocab-q017-stem"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-003"
+    ]
+  },
+  {
+    "item_id": "vocab-q018",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "あいだ is 間; 問 is an intentional wrong-kanji distractor.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "きたがわ is 北がわ, the north side.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q020",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "わいしゃつ is ワイシャツ; distinguish ワ/ウ and ツ/ソ. Retain witnessed sentence stop missing in principal.",
+    "edit_ids": [],
+    "case_ids": [
+      "N5_12_2012-vocab-q020-stem"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-004"
+    ]
+  },
+  {
+    "item_id": "vocab-s03",
+    "kind": "heading",
+    "principal_physical_pages": [
+      4
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-003"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-s03-heading"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q021",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Magazines take the volume counter さつ; three magazines is 三さつ.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q022",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The light-filled room is あかるい; the other adjective meanings do not describe its brightness.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q023",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The hospital is とおい, explaining the bus journey.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "A とけい is needed to know the time.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "A bag is おいて on the chair; the alternatives do not express placing it there.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "One わたる the road at the signal; keep the transitive crossing construction.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The train でます from Tokyo at nine; retain witnessed terminal stop absent from principal.",
+    "edit_ids": [],
+    "case_ids": [
+      "N5_12_2012-vocab-q027-stem"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-005"
+    ]
+  },
+  {
+    "item_id": "vocab-q028",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Use エアコン in the hot summer, rather than the other household items.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Parents and the speaker form a three-person かぞく.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "kind": "question",
+    "principal_physical_pages": [
+      4
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The request is to come なかに はいって through the door.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s04",
+    "kind": "heading",
+    "principal_physical_pages": [
+      5
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-004"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q031",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ごはんをつくる corresponds to りょうりをする. Target underline ends before 。; restore only option4’s witnessed stop.",
+    "edit_ids": [
+      "N5_12_2012-AUD-039",
+      "N5_12_2012-AUD-044"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-q031-options-3"
+    ],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "さんぽ means walking, あるく. Restore stops only in options2 and4; principal option3 has none.",
+    "edit_ids": [
+      "N5_12_2012-AUD-040",
+      "N5_12_2012-AUD-045",
+      "N5_12_2012-AUD-046"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-q032-options-1",
+      "N5_12_2012-vocab-q032-options-3"
+    ],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "どうぶつ includes いぬ and ねこ. Restore all four specifically visible option stops.",
+    "edit_ids": [
+      "N5_12_2012-AUD-041",
+      "N5_12_2012-AUD-047",
+      "N5_12_2012-AUD-048",
+      "N5_12_2012-AUD-049",
+      "N5_12_2012-AUD-050"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-q033-options-0",
+      "N5_12_2012-vocab-q033-options-1",
+      "N5_12_2012-vocab-q033-options-2",
+      "N5_12_2012-vocab-q033-options-3"
+    ],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "そぼ means おばあさん, grandmother. Keep all four already-present stops.",
+    "edit_ids": [
+      "N5_12_2012-AUD-042"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q035",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "まずい means おいしくない, bad tasting. Preserve full sentence target and all existing option stops.",
+    "edit_ids": [
+      "N5_12_2012-AUD-043"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s05",
+    "kind": "heading",
+    "principal_physical_pages": [
+      5,
+      6,
+      7
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-005"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q036",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "A銀行の西川 uses の to link affiliation and name.",
+    "edit_ids": [
+      "N5_12_2012-AUD-011"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "kind": "question",
+    "principal_physical_pages": [
+      5
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "私に marks the recipient of flowers given by another person.",
+    "edit_ids": [
+      "N5_12_2012-AUD-012"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q038",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "スカートは introduces the topic contrasted in the sentence.",
+    "edit_ids": [
+      "N5_12_2012-AUD-013"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q039",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "風が is the subject of the strong-wind predicate.",
+    "edit_ids": [
+      "N5_12_2012-AUD-014"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q040",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ぐらい approximates a duration; ごろ is for a point in time.",
+    "edit_ids": [
+      "N5_12_2012-AUD-015"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q041",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "では marks the classroom as action location, with は. Principal key2 には is wrong; compact key and explanation and structured key support retained1.",
+    "edit_ids": [
+      "N5_12_2012-AUD-016"
+    ],
+    "case_ids": [],
+    "difference_ids": [
+      "N5_12_2012-PD-007"
+    ]
+  },
+  {
+    "item_id": "vocab-q042",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "だれか invites someone to join. Keep the kana いきませんか/いきたいです against principal 行 forms.",
+    "edit_ids": [
+      "N5_12_2012-AUD-017"
+    ],
+    "case_ids": [
+      "N5_12_2012-vocab-q042-stem"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-006"
+    ]
+  },
+  {
+    "item_id": "vocab-q043",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "すぐに means going to hospital immediately after work.",
+    "edit_ids": [
+      "N5_12_2012-AUD-018"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "ちょっと待って is the request to wait briefly.",
+    "edit_ids": [
+      "N5_12_2012-AUD-019"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q045",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "じょうずじゃない is the negative nominal-adjective predicate.",
+    "edit_ids": [
+      "N5_12_2012-AUD-020"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q046",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "小さいとき uses the plain adjective directly before とき.",
+    "edit_ids": [
+      "N5_12_2012-AUD-021"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q047",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "好きなの nominalizes the preferred item; retain the nominal-adjective の construction.",
+    "edit_ids": [
+      "N5_12_2012-AUD-022"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q048",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "どなた asks politely for the caller’s identity.",
+    "edit_ids": [
+      "N5_12_2012-AUD-023"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q049",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "どうして asks the reason; the reply explains that the bus is cheaper.",
+    "edit_ids": [
+      "N5_12_2012-AUD-024"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q050",
+    "kind": "question",
+    "principal_physical_pages": [
+      6
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "帰ってからします means doing homework after returning home.",
+    "edit_ids": [
+      "N5_12_2012-AUD-025"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q051",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "しおラーメンにしてください requests the selected ramen.",
+    "edit_ids": [
+      "N5_12_2012-AUD-026"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s06",
+    "kind": "heading",
+    "principal_physical_pages": [
+      7
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-006"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q052",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR order4-2-1-3: 朝ごはんの前に, before breakfast; third-slot option1 前. Preserve fragments and restore printed17 and star linework.",
+    "edit_ids": [
+      "N5_12_2012-AUD-027"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q053",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR order2-4-3-1: 雨でしたが今日は晴れ, contrasting rain before with today’s clear weather; third-slot option3 今日は. Restore printed18 and preserve fragment boundaries.",
+    "edit_ids": [
+      "N5_12_2012-AUD-028"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q054",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR order1-3-2-4: 近くて大きい家に住みたい, linking nearby and large to the house the speaker wishes to live in; third-slot option2 家に. Restore printed19 and four-slot structure.",
+    "edit_ids": [
+      "N5_12_2012-AUD-029"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q055",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR order3-2-1-4: 読んだ本はおもしろかった, the book read was interesting; third-slot option1 は. Restore printed20 and star underline.",
+    "edit_ids": [
+      "N5_12_2012-AUD-030"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q056",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "STAR order3-2-4-1: れんしゅうしていますから来てください, third-slot option4. Japanese says Wednesday and Saturday. Editorial Chinese correctly says 周三和周六; principal optional gloss incorrectly says 周三和周四. Preserve the correct editorial explanation, separate from exam-content departure accounting.",
+    "edit_ids": [
+      "N5_12_2012-AUD-031"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-s07",
+    "kind": "heading",
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-007"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-b057",
+    "kind": "passage",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Both student essays read fully: introductions, two framed paragraphs groups, labels(1)/(2), five underlined blanks22–26, Wind Town/Minami Station, habitual shopping and daily park cleaning/sakura plans preserved. Native frames restore relation between each author and text.",
+    "edit_ids": [
+      "N5_12_2012-AUD-053"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q057",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "南駅は大きい uses the topic は before the adjective.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q058",
+    "kind": "question",
+    "principal_physical_pages": [
+      7
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "いつも買い物をしている describes a habitual activity.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q059",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "買い物をしませんか is the invitation, supported by いっしょに.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q060",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "だから expresses that daily cleaning causes the park to be clean.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "vocab-q061",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "見に行きたい expresses the writer’s wish to go and see the cherry blossoms.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s01",
+    "kind": "heading",
+    "principal_physical_pages": [
+      8
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-008"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b001",
+    "kind": "passage",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full university description verified: university buildings, library/cafeteria, station access and adjacent large park; no text or format correction needed.",
+    "edit_ids": [],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The park is beside the university. Library and cafeteria are inside; the station location does not satisfy the question.",
+    "edit_ids": [
+      "N5_12_2012-AUD-032"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b003",
+    "kind": "passage",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full email frame and right sender restored. Wednesday morning105 for DVD, afternoon103; A-class audience and 山田 preserved.",
+    "edit_ids": [
+      "N5_12_2012-AUD-054"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Morning DVD class is in105; afternoon class returns to103. Option4 preserves that sequence.",
+    "edit_ids": [
+      "N5_12_2012-AUD-033"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b005",
+    "kind": "passage",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full memo frame restored, preserving company introduction, Emi/Takagi/Ali distinction and right sender 大西. Principal and compact append 山田; retain the structured witness with explicit public signature uncertainty.",
+    "edit_ids": [
+      "N5_12_2012-AUD-055"
+    ],
+    "case_ids": [
+      "N5_12_2012-reading-b005-content"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-008"
+    ]
+  },
+  {
+    "item_id": "reading-q003",
+    "kind": "question",
+    "principal_physical_pages": [
+      8
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "Emi and Takagi’s tickets are on Emi’s desk; Ali’s will be handed over separately. Sender-name uncertainty does not alter ticket recipients.",
+    "edit_ids": [
+      "N5_12_2012-AUD-034"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s02",
+    "kind": "heading",
+    "principal_physical_pages": [
+      9
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-009"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b007",
+    "kind": "passage",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Full framed thank-you letter restored including missing closing ラジャ. Preserve introductory addressee, swimming, Japanese cooking, quoted praise with stop, photographs, next Monday and existing word-boundary spacing.",
+    "edit_ids": [
+      "N5_12_2012-AUD-056"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The writer swam and cooked/eat Japanese food. The text does not say attending school, teaching native cuisine, or teaching rice-ball making.",
+    "edit_ids": [
+      "N5_12_2012-AUD-035"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "The letter expresses thanks for the previous week. Current writing with photographs and coming school term frame that gratitude.",
+    "edit_ids": [
+      "N5_12_2012-AUD-036"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-s03",
+    "kind": "heading",
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "comparison": "Full task wording/number, target linework and original booklet position checked. Two wording variants retained with public cases; missing STAR demonstration separately disclosed.",
+    "edit_ids": [
+      "N5_12_2012-AUD-010"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  },
+  {
+    "item_id": "reading-b010",
+    "kind": "table",
+    "principal_physical_pages": [
+      10
+    ],
+    "all_options_compared": false,
+    "meaningful_formatting_compared": true,
+    "comparison": "Entire image transcribed to native table: April20 Friday17–19, school room302/third-floor largest room,300yen food, shared snack cell for A/B and fruit for C, drinks bought by school, introductions/talking/singing and school footer. Keep inherited image footer without 山田 with public uncertainty. Explicit cell borders added after render showed HTML border attribute alone did not display in the preview.",
+    "edit_ids": [
+      "N5_12_2012-AUD-057",
+      "N5_12_2012-AUD-058"
+    ],
+    "case_ids": [
+      "N5_12_2012-reading-b010-content"
+    ],
+    "difference_ids": [
+      "N5_12_2012-PD-009"
+    ]
+  },
+  {
+    "item_id": "reading-q006",
+    "kind": "question",
+    "principal_physical_pages": [
+      9
+    ],
+    "all_options_compared": true,
+    "meaningful_formatting_compared": true,
+    "comparison": "C-class students bring fruit worth about300yen. They do not bring cash as a fee, snacks assigned to A/B, or drinks supplied by school.",
+    "edit_ids": [
+      "N5_12_2012-AUD-037"
+    ],
+    "case_ids": [],
+    "difference_ids": []
+  }
+]

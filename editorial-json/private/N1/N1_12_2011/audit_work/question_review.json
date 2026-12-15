@@ -1,0 +1,1618 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "printed_question": 1,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 1,
+    "key_basis": "鈍って is にぶって",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q002",
+    "printed_question": 2,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "漠然 is ばくぜん",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q003",
+    "printed_question": 3,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "閲覧 is えつらん",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q004",
+    "printed_question": 4,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "釈明 is しゃくめい",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-001"
+    ]
+  },
+  {
+    "item_id": "vocab-q005",
+    "printed_question": 5,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "合併 is がっぺい",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q006",
+    "printed_question": 6,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "兆し is きざし",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q007",
+    "printed_question": 7,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 1,
+    "key_basis": "猛反対 is the fixed compound",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q008",
+    "printed_question": 8,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 2,
+    "key_basis": "A winter climb in light clothes is 無謀",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q009",
+    "printed_question": 9,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "An exceptionally satisfying creation is 会心の出来",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q010",
+    "printed_question": 10,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "A critical nuance is ニュアンス",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q011",
+    "printed_question": 11,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "Two routes run in parallel: 並行",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q012",
+    "printed_question": 12,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 4,
+    "key_basis": "A passage excerpt is 抜粋",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q013",
+    "printed_question": 13,
+    "principal_physical_pages": [
+      2
+    ],
+    "key": 3,
+    "key_basis": "Paper inventory is ストック",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q014",
+    "printed_question": 14,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 2,
+    "key_basis": "ありきたり means 平凡な",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-001"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q015",
+    "printed_question": 15,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 4,
+    "key_basis": "歴然としている means はっきりしている",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q016",
+    "printed_question": 16,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 3,
+    "key_basis": "極力 means できる限り",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q017",
+    "printed_question": 17,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 2,
+    "key_basis": "落胆した means がっかりした",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q018",
+    "printed_question": 18,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 1,
+    "key_basis": "あっけない is unexpectedly disappointing/short",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q019",
+    "printed_question": 19,
+    "principal_physical_pages": [
+      2,
+      3
+    ],
+    "key": 1,
+    "key_basis": "コントラスト means 対比; third-choice suffix unresolved",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [
+      "N1_12_2011-vocab-q019-distractor-suffix"
+    ],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-002"
+    ]
+  },
+  {
+    "item_id": "vocab-q020",
+    "printed_question": 20,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "とっくに correctly describes an already-completed departure",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-003"
+    ]
+  },
+  {
+    "item_id": "vocab-q021",
+    "printed_question": 21,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 1,
+    "key_basis": "まちまち describes family members’ differing dinner times",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-002"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-004"
+    ]
+  },
+  {
+    "item_id": "vocab-q022",
+    "printed_question": 22,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "ゆとり describes spare financial capacity",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-005"
+    ]
+  },
+  {
+    "item_id": "vocab-q023",
+    "printed_question": 23,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "配布 fits handing out samples",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q024",
+    "printed_question": 24,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "質素 fits living without unnecessary purchases",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q025",
+    "printed_question": 25,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "見失う fits losing sight of a friend",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-003",
+      "N1_12_2011-AUD-004",
+      "N1_12_2011-AUD-005"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q026",
+    "printed_question": 26,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 1,
+    "key_basis": "Raising fares in response to fuel prices: を受けて; fourth distractor provisional",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-006"
+    ],
+    "public_case_ids": [
+      "N1_12_2011-vocab-q026-distractor-connective"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q027",
+    "printed_question": 27,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "ことと致します is the deciding formula",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q028",
+    "printed_question": 28,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "Its ease is the reason for popularity: ゆえに",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q029",
+    "printed_question": 29,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "Two and a half hours is an approximate extent: といったところ",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q030",
+    "printed_question": 30,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 4,
+    "key_basis": "Distinctive service: ならではの; selective 老舗 reading provisional",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-007"
+    ],
+    "public_case_ids": [
+      "N1_12_2011-vocab-q030-selective-ruby"
+    ],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-006"
+    ]
+  },
+  {
+    "item_id": "vocab-q031",
+    "printed_question": 31,
+    "principal_physical_pages": [
+      3
+    ],
+    "key": 2,
+    "key_basis": "Mild reservation: 気がしないでもないが",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q032",
+    "printed_question": 32,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "Not spending weeks abroad: 行くわけじゃあるまいし",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q033",
+    "printed_question": 33,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "Polite request to hear the winner’s feelings: お聞かせ願えますか",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q034",
+    "printed_question": 34,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "Some itching is tolerable: くらいはいいとしても; first two distractors retain disputed は",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [
+      "N1_12_2011-vocab-q034-distractor-1-topic",
+      "N1_12_2011-vocab-q034-distractor-2-topic"
+    ],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-007",
+      "N1_12_2011-PD-008"
+    ]
+  },
+  {
+    "item_id": "vocab-q035",
+    "printed_question": 35,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "Relocation is hard to accept: 受け入れがたい",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-009"
+    ]
+  },
+  {
+    "item_id": "vocab-q036",
+    "printed_question": 36,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 2,
+    "key_basis": "STAR sequence 3–4–2–1; star is おいしい",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-039"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q037",
+    "printed_question": 37,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "STAR sequence 4–2–1–3; star is 授業に取り組む",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-040"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-010"
+    ]
+  },
+  {
+    "item_id": "vocab-q038",
+    "printed_question": 38,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 4,
+    "key_basis": "STAR sequence 3–1–4–2; star is 預けてくればいい",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-041"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-011"
+    ]
+  },
+  {
+    "item_id": "vocab-q039",
+    "printed_question": 39,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 3,
+    "key_basis": "STAR sequence 2–4–3–1; star is のない, with provisional 増税を",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-008",
+      "N1_12_2011-AUD-009",
+      "N1_12_2011-AUD-042"
+    ],
+    "public_case_ids": [
+      "N1_12_2011-vocab-q039-object-particle"
+    ],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q040",
+    "printed_question": 40,
+    "principal_physical_pages": [
+      4
+    ],
+    "key": 1,
+    "key_basis": "STAR sequence 2–4–1–3; star is が",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-043"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q041",
+    "printed_question": 41,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 1,
+    "key_basis": "Borrowed the record from the addressee: 君から",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q042",
+    "printed_question": 42,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 2,
+    "key_basis": "Contrast lending and borrowing: 一方",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q043",
+    "printed_question": 43,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 2,
+    "key_basis": "The money still lent to the friend: 貸したままなのは",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q044",
+    "printed_question": 44,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 4,
+    "key_basis": "No meeting since Kobe: あれ以来",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "vocab-q045",
+    "printed_question": 45,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 3,
+    "key_basis": "Suggest resuming their conversation: しましょうか",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q001",
+    "printed_question": 46,
+    "principal_physical_pages": [
+      5
+    ],
+    "key": 3,
+    "key_basis": "Good intuition uses accumulated memory to judge new information",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q002",
+    "printed_question": 47,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 1,
+    "key_basis": "Email announces partial shipment and requests the receipt",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q003",
+    "printed_question": 48,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 2,
+    "key_basis": "Experts specialize in the problems drawing media attention",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-010"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q004",
+    "printed_question": 49,
+    "principal_physical_pages": [
+      6
+    ],
+    "key": 4,
+    "key_basis": "People cannot live alone, yet adapting to society is difficult",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q005",
+    "printed_question": 50,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 3,
+    "key_basis": "The mistaken assumption was that experienced adults lack strong interest in art history",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-011",
+      "N1_12_2011-AUD-016"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q006",
+    "printed_question": 51,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 2,
+    "key_basis": "Initial guess: rediscovering unappreciated student-day joy",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-017"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q007",
+    "printed_question": 52,
+    "principal_physical_pages": [
+      7
+    ],
+    "key": 2,
+    "key_basis": "Art is understood through lived experience",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-018",
+      "N1_12_2011-AUD-020",
+      "N1_12_2011-AUD-021",
+      "N1_12_2011-AUD-022",
+      "N1_12_2011-AUD-023"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q008",
+    "printed_question": 53,
+    "principal_physical_pages": [
+      7,
+      8
+    ],
+    "key": 3,
+    "key_basis": "Carbon-dioxide pest treatment of acquired traditional paper books",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-024"
+    ]
+  },
+  {
+    "item_id": "reading-q009",
+    "printed_question": 54,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 1,
+    "key_basis": "Books and dust bring pests and mould from outside",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-044"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-025",
+      "N1_12_2011-PD-026",
+      "N1_12_2011-PD-027",
+      "N1_12_2011-PD-028"
+    ]
+  },
+  {
+    "item_id": "reading-q010",
+    "printed_question": 55,
+    "principal_physical_pages": [
+      8
+    ],
+    "key": 2,
+    "key_basis": "Shift from treating affected books individually to treating incoming books",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-012"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-029"
+    ]
+  },
+  {
+    "item_id": "reading-q011",
+    "printed_question": 56,
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "key": 1,
+    "key_basis": "混沌 is a vague, still-unformed intended meaning",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q012",
+    "printed_question": 57,
+    "principal_physical_pages": [
+      8,
+      9
+    ],
+    "key": 4,
+    "key_basis": "Writing organizes thought so others can understand it",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q013",
+    "printed_question": 58,
+    "principal_physical_pages": [
+      9
+    ],
+    "key": 3,
+    "key_basis": "Writing expresses more than intended and reveals the self",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-024",
+      "N1_12_2011-AUD-025",
+      "N1_12_2011-AUD-026",
+      "N1_12_2011-AUD-027"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q014",
+    "printed_question": 59,
+    "principal_physical_pages": [
+      9,
+      10
+    ],
+    "key": 1,
+    "key_basis": "Science examines part of present phenomena objectively",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-034"
+    ]
+  },
+  {
+    "item_id": "reading-q015",
+    "printed_question": 60,
+    "principal_physical_pages": [
+      10
+    ],
+    "key": 4,
+    "key_basis": "The tendency is finer specialization",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-013"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q016",
+    "printed_question": 61,
+    "principal_physical_pages": [
+      10
+    ],
+    "key": 1,
+    "key_basis": "Science prioritizes objective factual confirmation",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-035",
+      "N1_12_2011-PD-036",
+      "N1_12_2011-PD-037",
+      "N1_12_2011-PD-038"
+    ]
+  },
+  {
+    "item_id": "reading-q017",
+    "printed_question": 62,
+    "principal_physical_pages": [
+      10
+    ],
+    "key": 1,
+    "key_basis": "Philosophy addresses fundamentals of human living",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-039",
+      "N1_12_2011-PD-040",
+      "N1_12_2011-PD-041",
+      "N1_12_2011-PD-042"
+    ]
+  },
+  {
+    "item_id": "reading-q018",
+    "printed_question": 63,
+    "principal_physical_pages": [
+      10,
+      11
+    ],
+    "key": 2,
+    "key_basis": "A emphasizes the first acquisition; B requires ownership to understand",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q019",
+    "printed_question": 64,
+    "principal_physical_pages": [
+      11
+    ],
+    "key": 3,
+    "key_basis": "Value depends on the buyer’s own standard",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-014",
+      "N1_12_2011-AUD-019"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-043",
+      "N1_12_2011-PD-044",
+      "N1_12_2011-PD-045"
+    ]
+  },
+  {
+    "item_id": "reading-q020",
+    "printed_question": 65,
+    "principal_physical_pages": [
+      11
+    ],
+    "key": 4,
+    "key_basis": "Sparrows avoid people when rearing young, so swallows exploit busy eaves",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q021",
+    "printed_question": 66,
+    "principal_physical_pages": [
+      11
+    ],
+    "key": 4,
+    "key_basis": "Urban insects/food have diminished",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q022",
+    "printed_question": 67,
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "key": 2,
+    "key_basis": "Animals inhabit cities if essential conditions are met",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-028",
+      "N1_12_2011-AUD-029",
+      "N1_12_2011-AUD-030",
+      "N1_12_2011-AUD-031",
+      "N1_12_2011-AUD-061"
+    ],
+    "public_case_ids": [
+      "N1_12_2011-reading-q022-selective-emphasis"
+    ],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-051"
+    ]
+  },
+  {
+    "item_id": "reading-q023",
+    "printed_question": 68,
+    "principal_physical_pages": [
+      11,
+      12
+    ],
+    "key": 3,
+    "key_basis": "Respect each species’ essential conditions",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-032",
+      "N1_12_2011-AUD-033",
+      "N1_12_2011-AUD-034",
+      "N1_12_2011-AUD-035"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": []
+  },
+  {
+    "item_id": "reading-q024",
+    "printed_question": 69,
+    "principal_physical_pages": [
+      12,
+      13
+    ],
+    "key": 4,
+    "key_basis": "川村 is old enough and has the required illustration for the special theme",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-037"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-053"
+    ]
+  },
+  {
+    "item_id": "reading-q025",
+    "printed_question": 70,
+    "principal_physical_pages": [
+      12,
+      13
+    ],
+    "key": 3,
+    "key_basis": "Development entry requires a video, not the physical prototype at application",
+    "reviewed_fields": [
+      "complete stem",
+      "four ordered options",
+      "key and context fit",
+      "selective reading aids",
+      "underline endpoints and references",
+      "punctuation",
+      "optional explanation where present"
+    ],
+    "edit_ids": [
+      "N1_12_2011-AUD-015"
+    ],
+    "public_case_ids": [],
+    "principal_difference_ids": [
+      "N1_12_2011-PD-054"
+    ]
+  }
+]

@@ -9,7 +9,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2021.restored.pdf",
-      "release_sha256": "2f7bcbf0d818893f4c42080ae6e8ac651d85e38704a78c6845ccd24a8fb2e42a",
+      "release_sha256": "27d9ed977265a1653cacb56cf5eb6e90a62a02ed68012a14caf2d6a1d183f497",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -23,7 +23,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_07_2022.restored.pdf",
-      "release_sha256": "5262d13940abc9086a84f997b2f95f6598cd349bb5e13016cb95c2e3f9ecfbdd",
+      "release_sha256": "5a751bcc7ab7804a6dce537733eeaddff87db4ae0fd50d1aaa4364a01f071646",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -37,7 +37,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2023.restored.pdf",
-      "release_sha256": "ca5a7f88a74d92e19606be22e8f06552b1e92a3b92d970fed8c6f9c3f9ec6451",
+      "release_sha256": "11e76da1573fa16c895923413a4dbe4b4ced290ce7bfec68e3d43835d26e6ea2",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -51,7 +51,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_07_2024.restored.pdf",
-      "release_sha256": "9185f72068eee5b2a724ac66deceb1f71cbe27e3063b255528a37b5f61b7f5c4",
+      "release_sha256": "7340fa1d65b27ef9bdc6d97a8f456d7d0159b1d9b9b693cd5383c693c8c72db6",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -65,7 +65,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_07_2025.base.pdf",
-      "release_sha256": "21d82c8d406688bfa406a62108b8d57d45d1919eadd342ad339a4875fcb6fbea",
+      "release_sha256": "a5c918db31b52e9ee83aff38196d9ba2744a1eb33814a7e697b917e061731b68",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -79,7 +79,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2026.restored.pdf",
-      "release_sha256": "2acc7dfd8bfc22ba7af9396f087bcb22ed426422dabe8fd834931a0dbe05b462",
+      "release_sha256": "4b0779e91c752dfbfc5f890d51084666ee360559f598dedec9714c36274d1f9a",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -93,7 +93,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2020.restored.pdf",
-      "release_sha256": "cd03bd9d3e371621b696e0feb6432264143e34427cec87598d8bd25b48be0f67",
+      "release_sha256": "1b10b5fd24b70330a98afa28ff259ef03360dfd49f73dedad0df34f4b5d2ec71",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -107,7 +107,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2021.restored.pdf",
-      "release_sha256": "e6f6adc95887fff6a9cdb365075a949aa8929b2909f4d3628582300fca72fdda",
+      "release_sha256": "f5c897f043dfb8586a16f7e2c8c1827e12b5532cb4cabfcd7e9dca8583ac3728",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -121,7 +121,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2022.restored.pdf",
-      "release_sha256": "8cccf4274600f943c6a6ab92bb1fb887755c1b69104c2dc243a28478b44d684e",
+      "release_sha256": "c5a5f328db89d4320ad131c3fb7464ea1247f13f10105e690ffebb506f432d77",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -135,7 +135,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_12_2023.base.pdf",
-      "release_sha256": "4bc05e8597b6026c8c71422d980f8da735f09d620c34b44273454074ee7dee5a",
+      "release_sha256": "05eb72c34f05f6612f9a8ed2e6cb24233946cb3147149cfd1cc729ffcc90be55",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -149,7 +149,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2024.restored.pdf",
-      "release_sha256": "af60760391354e11c1e0dea5ac6ebbc6193c43faf6d3556873a82dd04c7d5ab5",
+      "release_sha256": "4360826a5bcef0df3a9711294e79dc946377a46dccd6f8c5ae855d0c55f1c8a1",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -163,7 +163,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_12_2025.base.pdf",
-      "release_sha256": "7f57fed9d759d81dae03c9e5fafcba0c6908337bb4affb7f57635225109f521a",
+      "release_sha256": "1c17ff3732a61a8fea5febee54b35ce54d41a9faa13774ca4c426827caee9a64",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -177,7 +177,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2021.restored.pdf",
-      "release_sha256": "fd61595860531a3559c50b8a6104b64a97fcdf796ae7ab0d2ee29181f4036374",
+      "release_sha256": "31ea50e323654962135f3db7eb3095ecd332c24deb1a1322761aa2fdda81ad33",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -191,7 +191,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2022.restored.pdf",
-      "release_sha256": "7d86a9cb03406d75466259ff50c4dbfa7daa754fcd0d813ca844a53df37b30d4",
+      "release_sha256": "ceeb4f1a31ddd22c366712157f66a542aa8e6e94f5e3ba1d3382d7dfa34c2252",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -205,7 +205,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2023.restored.pdf",
-      "release_sha256": "f25825509631f72495255b538502003d5a211f441f978b6f8a918c0d87113d6f",
+      "release_sha256": "a1749f2f2a1cf84ae2f7c599f8c892cddf245f84f03a84ff1122912d3f0169a3",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -219,7 +219,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2024.restored.pdf",
-      "release_sha256": "5d0e3be36f4f03f0ae17f39cd2e8313a8fbbdc6d5b6a2169519c636de571a4d5",
+      "release_sha256": "9cf7f82d64375a3905bf7db2ab82c1fcb0a7e0be1f2d2f4dbc73d4500b196e1d",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -233,7 +233,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_07_2025.base.pdf",
-      "release_sha256": "96426d40ab25284da7caf6e1410026f072ce22c94e2877a161466da875afbad5",
+      "release_sha256": "a4fcd797e4a242e6c078592f95c5c830584d5572200e00b6aa9f71ed9e94e6a1",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -247,7 +247,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2026.restored.pdf",
-      "release_sha256": "004f8853dc274f8dfe8e5166b72340a6eeacd2232cd4ef5339ae2fe8ccf208a8",
+      "release_sha256": "636cb559700f67a92b45185d1c5f1b054455933723d3dd36e3a94a50b94cc3ad",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -261,7 +261,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2020.restored.pdf",
-      "release_sha256": "3ff654a868d1aa58e4b0ce653f0845ff43d8e3bf647f6a92d5542847c254925a",
+      "release_sha256": "d3ffb18643d52154e51d78e394eaa8f29f8f83cfcd154a418bdadf7fef27683a",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -275,7 +275,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2021.restored.pdf",
-      "release_sha256": "1d5e871094747be92eae08e1814a53e5414ce89b0fdda0dbdb20e9b56ae57d11",
+      "release_sha256": "988c17ea7b2d9bc1f5d0f4653f6f96144a201cee0c1aef58bb72d652287ab4af",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -289,7 +289,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2022.restored.pdf",
-      "release_sha256": "a3ad5b1eaeb49c48002e14bec510e5495a58988234d8ad59da30d4ad2e9b8f9e",
+      "release_sha256": "66d16e236319014eff301c87416e46fb1162b3aeb43bf1edcd316ca78efea96b",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -303,7 +303,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_12_2023.base.pdf",
-      "release_sha256": "620e97d096a51b10b97ef5547beb6fe956a4001021a2df2695d79bb191a1a11e",
+      "release_sha256": "c65a3553dfd507d3a253f168a41e2efef98680ea668baae3b5300b8bdc12f5d4",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -317,7 +317,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_12_2024.base.pdf",
-      "release_sha256": "c8a30d5c4e17aa2a7b3d388446ab50b622668d7e6f917ec06df0dcf30d857b6b",
+      "release_sha256": "254fad48a8efd30fda918b3f024d9aaff7e93fda14162511cca26f2585b895a9",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -331,7 +331,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_12_2025.base.pdf",
-      "release_sha256": "d50ee8f7a689b6cb2e13f35a2acea5e70476b135a14f5d203dfbb25f90866888",
+      "release_sha256": "1f46b67d2d133009925855d0bbb02f8c324a7c2fc0c9db5e51369753a9b0ef5a",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {
@@ -345,7 +345,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2021.restored.pdf",
-      "release_sha256": "17f345227f8a99aa7f352b6d4262384cf5a138b24afd62cd6f03fbdde247ff99",
+      "release_sha256": "ff432453f4a811d9a90caa47cfdec5e3892b03e3b0de15bed9789c50d792cdc0",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -359,7 +359,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2022.restored.pdf",
-      "release_sha256": "bdd3aa3de10c79192ede16270bd983bf81055c6910b9e59e9a3204563bbb63cb",
+      "release_sha256": "e05ee074da6403d0b1688276fd9e9dfb51dc34c1530e74112e930ce8fdb32e74",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -387,7 +387,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2024.restored.pdf",
-      "release_sha256": "c490f75a699414618bff8f1d160e565e02b9e9374afcaf363d25a992f1e51bbe",
+      "release_sha256": "5197b3ce6b4dbbe44484bec8d88b5472716740d34c86fffa4ad7a34ae7ef6282",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -429,7 +429,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2020.restored.pdf",
-      "release_sha256": "e7c76c9ecffab0e9b419ceb60155fe8069aebd9e2e100c3af59250e612166a8e",
+      "release_sha256": "4945831d1313f13153ef179468ad79d58b63faa15e45d672b927a4b35ce2f820",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -443,7 +443,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2021.restored.pdf",
-      "release_sha256": "d56765e5aefec8b0f4ca724f72580f00012185d58785e396108ecfaa31a7cab1",
+      "release_sha256": "8223413be023264ac37a7917eb7b2e46c069d680b9805444c5197b17b4774d6a",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -457,7 +457,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2022.restored.pdf",
-      "release_sha256": "091d948db188da2ec81ba675f421b757bb6a4132fe9ea8b6b16592a9a87af5fa",
+      "release_sha256": "ddb7bb447e0ea257e271e53b768f7df7f524bf6bc1d970171c4733dd2be7109f",
       "generation": "modern-2010",
       "public_level": "N3",
       "sitting": {
@@ -513,7 +513,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N4_07_2021.restored.pdf",
-      "release_sha256": "783d506df2e76709507580cbcf650dd29102456fc62f07825cc038126d6d8970",
+      "release_sha256": "600861b74f6e1cb9c8a441548983941ab76b793975aefc7bb1e7f3f515030afc",
       "generation": "modern-2010",
       "public_level": "N4",
       "sitting": {
@@ -527,7 +527,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N4_07_2023.restored.pdf",
-      "release_sha256": "8079fe8c0f09d51af3759d1a437f7ad909b92a0a675dc9fe3da0a9d78f994d5b",
+      "release_sha256": "662e141dd8a5ae471431fbbf6f0d3a483e384cb43499a70dcf09bd1d55d19330",
       "generation": "modern-2010",
       "public_level": "N4",
       "sitting": {
@@ -541,7 +541,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N4_07_2024.restored.pdf",
-      "release_sha256": "7255f539ae665ae570904290f48a02ee4cf699649b651df5cafd286c31270ea0",
+      "release_sha256": "e69fd92485db102e71aa9cd70baef63e05efb2f31f13b2ee1035fb640819ba77",
       "generation": "modern-2010",
       "public_level": "N4",
       "sitting": {
@@ -637,7 +637,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N5_07_2024.restored.pdf",
-      "release_sha256": "00ba9094885eed4e431644c821049fd632a8b418065cab638a9b9ec505db2f0b",
+      "release_sha256": "ae37a95327fbec18187b627b44112feb3900da95161a138956629cd479148e3b",
       "generation": "modern-2010",
       "public_level": "N5",
       "sitting": {
@@ -651,7 +651,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N5_07_2025.base.pdf",
-      "release_sha256": "96edb333996a476761bcc7fb3825dd5674c0e9513f8f280cd9498fd9c2f130c0",
+      "release_sha256": "04e7a8bff4e9c37f07554c4f80433a386e872d1fa030f22b2323dac3a743d62e",
       "generation": "modern-2010",
       "public_level": "N5",
       "sitting": {
@@ -665,7 +665,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N5_12_2021.restored.pdf",
-      "release_sha256": "ec5a8ad4f6cc2783e058b9cd64a9f9eac48fa265816d09137700a6a2421e6550",
+      "release_sha256": "dd69591c4e71c53da70c6e75f95370e708d06fe8298e7cb2572912316f0f7126",
       "generation": "modern-2010",
       "public_level": "N5",
       "sitting": {
@@ -799,7 +799,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2010.restored.pdf",
-      "release_sha256": "27ff27bb580f40de911fa194402f1262f0d58cd0879e566d8962561375e42489",
+      "release_sha256": "5af030fd5b9ea6bed69d3b41fef207db27ddbfefe9ba68b22667b7bf84e811c8",
       "content_kind": "calendar"
     },
     {
@@ -809,8 +809,8 @@
       "sitting": null,
       "status": "included",
       "edition": "base",
-      "release_pdf": "output/N1_set_2011_2012.restored.pdf",
-      "release_sha256": "87513420b03b11d18ea15457ef76f103950c48c2cd6151ab374d219e10ab18ab",
+      "release_pdf": "output/N1_set_2011_2012.workbook.pdf",
+      "release_sha256": "709b0c6ecf52538f5a2755d28af8a65218817eb18159b0bd2391d327cfbf3b95",
       "content_kind": "practice_set",
       "legacy_unit": "N1_07_2011",
       "legacy_sitting": {
@@ -849,7 +849,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_07_2012.restored.pdf",
-      "release_sha256": "c5835d5172a718f3b3946c9b15ca62ea151138f580a475c7a078d7c1a90bd97d",
+      "release_sha256": "ba4b7e03a09b2a652677503c3a6ee830fb9d8c4ac769a5b70b5d6f7d9186801d",
       "content_kind": "calendar"
     },
     {
@@ -863,7 +863,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2013.restored.pdf",
-      "release_sha256": "17817a2e3d35f8cd837740b191b90bf6746d5e358329ddc7edee3bae8c2096c2",
+      "release_sha256": "f398afbc86df9653f94e0fddd13b192d0a72c4ba7f8f600a05b16ff6a98fb285",
       "content_kind": "calendar"
     },
     {
@@ -905,7 +905,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2016.restored.pdf",
-      "release_sha256": "42175bfe1c315c1caa79908cd134a7bebc04258cdae5ea3fced542fe4bb96881",
+      "release_sha256": "a29f96307caa765d7d3fcf906d0234d70c42a0e2c2694fdf168e4d681f7b987c",
       "content_kind": "calendar"
     },
     {
@@ -919,7 +919,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2017.restored.pdf",
-      "release_sha256": "1e106a04f3919170d5ad5b5cfe032e734b1618c9dd25d0109a4acb1d7d5d7dd0",
+      "release_sha256": "774f9a28ef32995261d12582d5f00bbab80bf616595db4aaa6135ab16527c51e",
       "content_kind": "calendar"
     },
     {
@@ -933,7 +933,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2018.restored.pdf",
-      "release_sha256": "b9f64041a143de79eb7cb2aeb8954b32e6583ac4e4d2b1ed0424d48c43c66cc3",
+      "release_sha256": "54f6f3c9668f6225bd5e737c5b93567bf6f941a2c366f177371d23cae160165e",
       "content_kind": "calendar"
     },
     {
@@ -947,7 +947,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_07_2019.restored.pdf",
-      "release_sha256": "ec750a0ca31438b9636dd9a3025da25345f1d320a4202c3faba4ceed57a7cacd",
+      "release_sha256": "430cdaa8ef23df083fe5b6417d7cf04e0a23197b93e345ac51d684a9bd2acfd8",
       "content_kind": "calendar"
     },
     {
@@ -961,7 +961,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_12_2010.restored.pdf",
-      "release_sha256": "c69a2c2de5f538d5d051066fea4eea817a1c5c8edd6d5332a7c7a89520a1d0bf",
+      "release_sha256": "4bfd8d8973c53fe632d7f12f595ca06bbfeec88118af76cad739a84f748fbb4c",
       "content_kind": "calendar"
     },
     {
@@ -975,7 +975,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2011.restored.pdf",
-      "release_sha256": "21b52b13baf82e1b1973e32dd7ad6878eefb589dc715f5c40962c60717d7a7fe",
+      "release_sha256": "a20299b0170b9fa8f6ac2902215a85f030140de16df7ef5fa85a06c101a6826f",
       "content_kind": "calendar"
     },
     {
@@ -989,7 +989,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2012.restored.pdf",
-      "release_sha256": "a447f84bbeedba5701de3f9f407c61b0cda1f8ed9d86997d400153d1d1bdbb42",
+      "release_sha256": "4c2e217a661651f4fc0f52b970fc4d0dafe166c30b6db53124fce2c51784202b",
       "content_kind": "calendar"
     },
     {
@@ -1003,7 +1003,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2013.restored.pdf",
-      "release_sha256": "0f8eb68fca0be1af842f4c2a407141a7cfea7dfa808f29045053ba89ff2b8a21",
+      "release_sha256": "8486faabaae1285a84ecc5d66f6971839ed495137d8e444d1185c026d2764afb",
       "content_kind": "calendar"
     },
     {
@@ -1017,7 +1017,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2014.restored.pdf",
-      "release_sha256": "7bbba454c9ee6be6b643f9d9a12b9252f3020671023ba129d3a7bcf50ad84d7b",
+      "release_sha256": "6c6365cc5f7863fafe01077d9612f4c11f8b52cd1c2cb9c2fc1f9b6bfa03dca3",
       "content_kind": "calendar"
     },
     {
@@ -1031,7 +1031,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2015.restored.pdf",
-      "release_sha256": "210af28162edb07bf5b22552c076583ef4aa2dbf97cf17c31897c14d185f6b03",
+      "release_sha256": "536164010af25710fde36a6d9e209a8f72f4b5064f16de5b3a96d32dbfef07d7",
       "content_kind": "calendar"
     },
     {
@@ -1042,7 +1042,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_2018.workbook.pdf",
-      "release_sha256": "1228c7eff0271f2cd4eaa4dd11a7ede7aaea35e4a2663d9b9b35482498e49c4d",
+      "release_sha256": "b1d866bb8b0ec913736ee83b290b019e2b1ad387d6c7e63ca3471135ab88c5e6",
       "content_kind": "workbook",
       "legacy_sitting": {
         "year": 2016,
@@ -1067,7 +1067,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_12_2017.restored.pdf",
-      "release_sha256": "4793ad65bdd2e16bc94a88059b95ae2961fa6f74a540ad8f783615227d5119fc",
+      "release_sha256": "59f0655b3915f0fa3e0003983c3d9b3c252f54f058d047da2b1130252084fd8a",
       "content_kind": "calendar"
     },
     {
@@ -1081,7 +1081,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2018.restored.pdf",
-      "release_sha256": "28a96c45a20110323b6bd959c228f36e187b26f5c2c2051e3b2bf96cec1fbed3",
+      "release_sha256": "d164af620afba186c6f5f3211fd376682943986f2cfed298b9c2d860b6e033cd",
       "content_kind": "calendar"
     },
     {
@@ -1095,7 +1095,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2019.restored.pdf",
-      "release_sha256": "abcec3e104321ab4d5958861def9b279894b6378a8fb22d146c023472a7184a5",
+      "release_sha256": "9238c9d8582d7754c89a258acc73bdece22c51a020fe5c64ccd81097fb3db0c2",
       "content_kind": "calendar"
     },
     {
@@ -1109,7 +1109,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_07_2010.restored.pdf",
-      "release_sha256": "a2766e1321e43a432dbc21b35971427e01c7c1361fa98252324a4460a53895a8",
+      "release_sha256": "4420453c103462841f981d3270f2cac4bbf570ecb2e4508f1ccc695eef05d235",
       "content_kind": "calendar"
     },
     {
@@ -1159,7 +1159,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2013.restored.pdf",
-      "release_sha256": "2538faec7ee114b38aacbce45684704cbf62252c3d5080b8c56cd6680182df82",
+      "release_sha256": "01f5e27e70570b16681c03e15321ac77ee3fe00e809a0585a411119450a9e2a5",
       "content_kind": "calendar"
     },
     {
@@ -1173,7 +1173,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2014.restored.pdf",
-      "release_sha256": "d297c66b2acf813ff85925ffd392ad61d740278469dd1aea1ee4be01daad992c",
+      "release_sha256": "6883e8c10225f04099760bf5c58bca21a117dd7a9d4a65f7231d375fd9eaa740",
       "content_kind": "calendar"
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2015.restored.pdf",
-      "release_sha256": "29d61bca7b14b009b0dbde11ebc66f11d0be02aec03f3b2df8aa4daebe16ea79",
+      "release_sha256": "0c1957fe755af6e053f97ad468339d08ade95fb3462a64bcc2cee20d6b617d35",
       "content_kind": "calendar"
     },
     {
@@ -1201,7 +1201,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2016.restored.pdf",
-      "release_sha256": "b0dd01e4b2ef0fa6981ff5a4aa98acac91f47883b3d035e90415f91da7c4e761",
+      "release_sha256": "4d05b3ec9c9a90422fa89cc6beeeda9c1698ba1f4b978b931da04fa44609fd0f",
       "content_kind": "calendar"
     },
     {
@@ -1215,7 +1215,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_07_2017.restored.pdf",
-      "release_sha256": "ad6ffef9198e8c065aa196a6f2652657e773413283dcfe6eec9e04c05cf27bdb",
+      "release_sha256": "cb74db87a2b8081dc332ed8d72cb24600f5f7b62c5e79f2fd6f0167e9e4ed963",
       "content_kind": "calendar"
     },
     {
@@ -1229,7 +1229,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_07_2018.base.pdf",
-      "release_sha256": "0eda0baa3d4b44c3c49e6569f28dce76741df5c03df01e9b43a2127bceb73561",
+      "release_sha256": "36138a44aef478476cfe1fb8639a3379ba8d9548102a84539c513c4e06ebb278",
       "content_kind": "calendar"
     },
     {
@@ -1243,7 +1243,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_07_2019.restored.pdf",
-      "release_sha256": "0f4010ab0aeed2466393eb48ecdd874f5a69cda75632a50cffeb550e55dde9bf",
+      "release_sha256": "51c834264f028ba9b21024e498ba55c8953a63aa03222a058f887af8991edcc6",
       "content_kind": "calendar"
     },
     {
@@ -1257,7 +1257,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_12_2010.restored.pdf",
-      "release_sha256": "02bd9bd9423ef841063a3c418dafa8efd0f5b18a4396f2f6ea2f05e30013677c",
+      "release_sha256": "8516aacd02cec879b0c1e7bf5a3b84faca43d5ae2e352ec3a2881acfe9bd2f32",
       "content_kind": "calendar"
     },
     {
@@ -1285,7 +1285,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2012.restored.pdf",
-      "release_sha256": "6617c095540d057b4b97f6c2f05fb9394fcc291c6e3583f7502c676fb97c941f",
+      "release_sha256": "91759f4fc4ebad6e9bdbb2b84fd1322b1bfb09baf33de00347599db7b18a0388",
       "content_kind": "calendar"
     },
     {
@@ -1299,7 +1299,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2013.restored.pdf",
-      "release_sha256": "25c7c2c8259b5de4c5420a947c04993cf0a3f53225c1b19cf1176e473fba6d21",
+      "release_sha256": "a5caad6aa4ebcc5c5e4d4ab94bf64740102bac0b0530f727de8a16222b8d6ce7",
       "content_kind": "calendar"
     },
     {
@@ -1313,7 +1313,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2014.restored.pdf",
-      "release_sha256": "42eca8d46f119afb278a78b50c6d09b3fb9b7d53e3de1998e274b8dc5040f485",
+      "release_sha256": "d6fe7ff370ebf858802abdec68566ad8d272f1381c41e910fd30405da5e704ee",
       "content_kind": "calendar"
     },
     {
@@ -1327,7 +1327,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2015.restored.pdf",
-      "release_sha256": "d55c33ed46312e2deb1cf16399e0b9be7e36c64e619f6456fa5d2b7beadb6a66",
+      "release_sha256": "81238569571fc94e7859f03adcf196d78afb20a7f001edac30623ad9ca2d40e7",
       "content_kind": "calendar"
     },
     {
@@ -1338,7 +1338,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_2018.workbook.pdf",
-      "release_sha256": "d58a8eee48507172a9fe256d6d626c96b2851e1453da706d21a8dbe1097681d4",
+      "release_sha256": "b505bf5d3eacabbf95d15bde7dd02cc0710149329819e5a21cf3e083f75345b2",
       "content_kind": "workbook",
       "legacy_sitting": {
         "year": 2016,
@@ -1363,7 +1363,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_12_2017.restored.pdf",
-      "release_sha256": "91605d9516492dbd3bd55f90dd91195fe34f7a0f9be326d1b2eaa0e4a09e2b3f",
+      "release_sha256": "00dee1ada90748481d8d549894872a5dd1b14e6218ba9dfe55c1b2f95a7c9e04",
       "content_kind": "calendar"
     },
     {
@@ -1377,7 +1377,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2018.restored.pdf",
-      "release_sha256": "3ca91e4665fcccd1bcb9fe575932eefa7b12fdab0068077cec27a702dc2f1d8c",
+      "release_sha256": "bc93e3794ada98cf172dadd4063964545c26d01a97026d18e142cb34f8a733a5",
       "content_kind": "calendar"
     },
     {
@@ -1391,7 +1391,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2019.restored.pdf",
-      "release_sha256": "5ca961f84dee0ff71a1e5d7385e85f8e88ac1c8964d6094d2fc3262c9a4bb328",
+      "release_sha256": "5470401469bb837308b4fbdac25470df5073652b19a18f466c1dd3ae03666154",
       "content_kind": "calendar"
     },
     {
@@ -1405,7 +1405,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2010.restored.pdf",
-      "release_sha256": "c134505a8ef7f4ab3f458cfca679acf9d116c13b0bf249b2a31bfe73583bce89",
+      "release_sha256": "58b90c5a9a4914fe90d9b859ddfa41fabe26c05b598b93d76aed365af1ec886d",
       "content_kind": "calendar"
     },
     {
@@ -1415,8 +1415,8 @@
       "sitting": null,
       "status": "included",
       "edition": "base",
-      "release_pdf": "output/N3_set_2011_2012.restored.pdf",
-      "release_sha256": "fa71187775017c5c3af6b8b383a7765c664b5b5ae96eb605346fa1f210e37fe8",
+      "release_pdf": "output/N3_set_2011_2012.workbook.pdf",
+      "release_sha256": "267f6a505347c876ecb8f65f9df1b41ead0dab3682442c008550f53084d148c0",
       "content_kind": "practice_set",
       "legacy_unit": "N3_07_2011",
       "legacy_sitting": {
@@ -1455,7 +1455,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2012.restored.pdf",
-      "release_sha256": "5f5167daac84d20570d280637f84f83178747d4f6df9da7e1e400b0a6c564685",
+      "release_sha256": "c4242f58a84004ddaf7791c09d0ac0b40774bae6248a0023b5bb176f4ca150ae",
       "content_kind": "calendar"
     },
     {
@@ -1469,7 +1469,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2013.restored.pdf",
-      "release_sha256": "465daabfe1e383444727c8a1923d4a2fb3bf80e4b7a5c5cbcb1d15d5fc4b5f1d",
+      "release_sha256": "94d0f03630ce2e02aa1e5d97a60a5279e5dccdf1dad9f4c999dccd49706a39a0",
       "content_kind": "calendar"
     },
     {
@@ -1483,7 +1483,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2014.restored.pdf",
-      "release_sha256": "762bb1fa987e0a8de95a9279acd453c4cb960123e165c5254db4069fdd731916",
+      "release_sha256": "29d3d1e6dd3b367599e9eee44648eeeb894422c0cec6cc91a292f6d847596429",
       "content_kind": "calendar"
     },
     {
@@ -1497,7 +1497,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2015.restored.pdf",
-      "release_sha256": "5ba55a81ccc48a6a65ec492097e8787e15f8349bdc92e724f46b288cae6a8c6e",
+      "release_sha256": "773fcd833190dfe4d5982df3289b166acb255ff878fc03d586e3a94a05fecf7e",
       "content_kind": "calendar"
     },
     {
@@ -1511,7 +1511,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2016.restored.pdf",
-      "release_sha256": "eb1520e0af49cae6a0a0bfa5033d341bd3ebe67f4f589dc94abd51bb349925a7",
+      "release_sha256": "efe88d04f9054186c29e80cdec39ceb14c404a1832e4984b9831ea0bff4b7d5f",
       "content_kind": "calendar"
     },
     {
@@ -1525,7 +1525,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2017.restored.pdf",
-      "release_sha256": "bda86e946a419aae39623eb93090e710a3437b555b2e3ac19e1a6557843b62d0",
+      "release_sha256": "c490d4b43de7fe6e2aac149e8cc5746682bbc5234c1df11483d1c725ccd726f2",
       "content_kind": "calendar"
     },
     {
@@ -1539,7 +1539,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2018.restored.pdf",
-      "release_sha256": "1c1d08b9a74f2df4ea7a51065258a2b1fc2fc73c0f8a75750d164a237a043d23",
+      "release_sha256": "d6df7d6b093dc3d47b284621bf212cf45b0a09d21338f709d1eaf29bbd536cf1",
       "content_kind": "calendar"
     },
     {
@@ -1553,7 +1553,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_07_2019.restored.pdf",
-      "release_sha256": "1f1b0491e025375ccc2d9b6210e9bff7db9e7e39bc64ae7eb79397253e131e36",
+      "release_sha256": "74e432c22c1d6dc01877d5d187819380665b9f58da7b2b613f6775f015e95d49",
       "content_kind": "calendar"
     },
     {
@@ -1579,7 +1579,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2011.restored.pdf",
-      "release_sha256": "0c58037fed41f38ee85ef870f56f311270a2e533fb1017c4856b84d9b6cbbd65",
+      "release_sha256": "4cfdbb904b01da4e02cd6f51caf43387df1df807659917b43c771663e191b288",
       "content_kind": "calendar"
     },
     {
@@ -1593,7 +1593,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2012.restored.pdf",
-      "release_sha256": "74e28031b84b341acdeeda2b2e0965a9f34f41d897ade2725962e81935e1fc08",
+      "release_sha256": "d9f47459f690b164997a944517c012c9dbb38a3158c7ec0f99b821140ca30666",
       "content_kind": "calendar"
     },
     {
@@ -1621,7 +1621,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2014.restored.pdf",
-      "release_sha256": "79b1462b9000d2e66a77de4a23a55f10ac5c737f3c250ee6174b503a689af057",
+      "release_sha256": "9173eb9806e569734bacfdc7b7250e185dcf573e81d0bbaee304ee08df32bf90",
       "content_kind": "calendar"
     },
     {
@@ -1635,7 +1635,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2015.restored.pdf",
-      "release_sha256": "1c178c1192ead8b8937ca274668c8d2550deb8e2b81f79f426a668da0f7e955e",
+      "release_sha256": "cf46c747a2033d6a23a6ec14f195d56df2271ffe40ba4591cefd2e391ebef46d",
       "content_kind": "calendar"
     },
     {
@@ -1646,7 +1646,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N3_2018.workbook.pdf",
-      "release_sha256": "4f75bad9c23ed5eaa201a7c40ee85b2a774d906c3522937910b459ed495661c5",
+      "release_sha256": "aa18be055a5ed5439e5315286a9e880418dd1edb6e9f4ed22315039334cfce0f",
       "content_kind": "workbook",
       "legacy_sitting": {
         "year": 2016,
@@ -1671,7 +1671,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2017.restored.pdf",
-      "release_sha256": "0eed8c618e3666f6dbd4b31a1ee485f1be5968787a0853701d8c0227b310eaf0",
+      "release_sha256": "ffaa3e03d6e7aca0c348db29b61a183c560ab35553aaa80ae489bf085e65dc0d",
       "content_kind": "calendar"
     },
     {
@@ -1685,7 +1685,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N3_12_2018.restored.pdf",
-      "release_sha256": "9d6ac96f2121ba2b863f4b25f3d6b0af6726b0f3a0f8f3e03d05a5ef9c990bfe",
+      "release_sha256": "0d8831163e5321bbc8cf87a14e0346e38f4018c9d11574f53841ad3fc2e2cefe",
       "content_kind": "calendar"
     },
     {
@@ -1713,7 +1713,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N4_07_2010.restored.pdf",
-      "release_sha256": "44745c9332ae1588f95a9ac76654c1652eef360de72d22af9f438aedb06a1fa5",
+      "release_sha256": "724f24cdfc82c35321d8c0e5767f2b991592db71e672f1410e4f6d1832ab24b9",
       "content_kind": "calendar"
     },
     {
@@ -1811,7 +1811,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N4_12_2013.restored.pdf",
-      "release_sha256": "431889d827fd8c2d9ff75047c849a464e4a55ed71c189c595433a55fcd6c0ad7",
+      "release_sha256": "836ef02970525dd41e7f64e3a829e09b7c2049b88733cb5e4e859e796778c505",
       "content_kind": "calendar"
     },
     {
@@ -1834,7 +1834,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N5_2012.workbook.pdf",
-      "release_sha256": "02c4b33ea115667fd178f933ede28bce7b4acd02b402342b1ea4cb7c93d7ca9b",
+      "release_sha256": "4903addd31db518bca49afe63f421b47d804a9fcf0fd00b9a2ed46455eb10d17",
       "content_kind": "workbook",
       "legacy_sitting": {
         "year": 2010,
@@ -3328,7 +3328,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N1_sample_2009.sample.pdf",
-      "release_sha256": "7832b5ebbcb9015a1888c95c12ff28e3a6b7fbaa3c63c249f66b331faa843ec2",
+      "release_sha256": "9c0f875368d72fad3159758ef8d646c9c832865448e4c59003cf05aaca921104",
       "generation": "modern-2010",
       "content_kind": "sample",
       "public_level": "N1",
@@ -3350,7 +3350,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N2_sample_2009.sample.pdf",
-      "release_sha256": "ce38678902d34012f90f665145cca59c549d9c2172088f9c95b9c21f7dd00022",
+      "release_sha256": "e67a3224a499abea293eaf99d39cdab7eea9718fd54207c7cff5975020f7c35a",
       "generation": "modern-2010",
       "content_kind": "sample",
       "public_level": "N2",
@@ -3372,7 +3372,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N3_sample_2009.sample.pdf",
-      "release_sha256": "486c9c89363e6d9af2c090cf26d16a97f9232b2a2cc295c02e371c2919447300",
+      "release_sha256": "85bfef9c37b8921468a4ee1b8e836320f9ea41e1be92c67b6394a1e9ada9aaf9",
       "generation": "modern-2010",
       "content_kind": "sample",
       "public_level": "N3",
@@ -3394,7 +3394,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N4_sample_2009.sample.pdf",
-      "release_sha256": "e26633e406c20ecdc343656977ed6d70dc6901a3bd2b6d8309ae743dc726137d",
+      "release_sha256": "63488860c6239af3b587d9e8f45107e8a40019130f4634f6a199a9524b865315",
       "generation": "modern-2010",
       "content_kind": "sample",
       "public_level": "N4",
@@ -3416,7 +3416,7 @@
       "status": "included",
       "edition": "base",
       "release_pdf": "output/N5_sample_2009.sample.pdf",
-      "release_sha256": "58b346235c20c152a2f7ead86222bd996a53df82344876485dac380cd2ba7edb",
+      "release_sha256": "926f6d20806046688c1dd04783e6bd9f1d9a71d9ade3d93ad9ccaec9b894b45b",
       "generation": "modern-2010",
       "content_kind": "sample",
       "public_level": "N5",
@@ -3438,7 +3438,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N1_12_2026.restored.pdf",
-      "release_sha256": "2ed8ebab5d0bc083d1f933e709516395db29d4364918d2fe4f540536a1703237",
+      "release_sha256": "1957cfddb0e3c10fa13829ee2d6b1ef833c1f56d299962282ea880e48fa6bbed",
       "generation": "modern-2010",
       "public_level": "N1",
       "sitting": {
@@ -3452,7 +3452,7 @@
       "status": "included",
       "edition": "restored",
       "release_pdf": "output/N2_12_2026.restored.pdf",
-      "release_sha256": "f8f052a06f91fb73fa61bfb454dbf1833500b0ace6072091b3d31d81a8b9b8a9",
+      "release_sha256": "5939fc20655c5c5d5d549aa24d615d5f8f8fffb819e1d36827ed8386cc2c3c06",
       "generation": "modern-2010",
       "public_level": "N2",
       "sitting": {

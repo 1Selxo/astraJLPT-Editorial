@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "vocab-q045",
+    "sequence": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "star_position": 2,
+    "key": 1,
+    "assembled_sentence": "45. 優しい子になってほしい。娘の 名前を 「優子」に したのは そういった願いを 込めたからだ。",
+    "explanation_fragments_exact": true
+  },
+  {
+    "item_id": "vocab-q046",
+    "sequence": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "46. 日本で携帯電話が発売されて約20年。いまや携帯電話は生活 に欠かせない 道具 として 定着したといえるのではないか。",
+    "explanation_fragments_exact": true
+  },
+  {
+    "item_id": "vocab-q047",
+    "sequence": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled_sentence": "47. 私は、スケジュール どおりに 仕事を進める には どうすればいいか 常に考えながら作業をしている。",
+    "explanation_fragments_exact": true
+  },
+  {
+    "item_id": "vocab-q048",
+    "sequence": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "48. 筋肉トレーニングを しているとき 今自分がどこを鍛えているのか 意識するのと しないのでは 効果は全く違います。",
+    "explanation_fragments_exact": true
+  },
+  {
+    "item_id": "vocab-q049",
+    "sequence": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "49.「みるく屋」は、A市に 住んでいる人なら 知らない人はいないくらい 有名な お菓子屋さん です。",
+    "explanation_fragments_exact": true
+  },
+  {
+    "item_id": "vocab-b002",
+    "sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "marked_bubble": 2,
+    "identity_provisional": true
+  }
+]

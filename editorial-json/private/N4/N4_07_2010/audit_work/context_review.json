@@ -1,0 +1,51 @@
+[
+  {
+    "item_id": "vocab-b056",
+    "physical_pages": [
+      7
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Cooking composition:introduction outside frame,two paragraphs,underlined21–25;all five answers fit discourse."
+  },
+  {
+    "item_id": "reading-b001",
+    "physical_pages": [
+      8
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Desk note:frame,recipient,right-aligned sender/date;retain01-3333-2323 and after2callbackcondition."
+  },
+  {
+    "item_id": "reading-b003",
+    "physical_pages": [
+      8
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Sick-student email:frame,left-aligned sender,absence and borrowing request;all text preserved."
+  },
+  {
+    "item_id": "reading-b005",
+    "physical_pages": [
+      8,
+      9
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Morning walk:threeparagraphs,alone/occasionalsitting/boughtbread/home dairy/gift apples."
+  },
+  {
+    "item_id": "reading-b008",
+    "physical_pages": [
+      9
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Bookshop essay:frame,title/namealignment,fourparagraphs,threeunderlinedtargets with externalcircles. 初めて/初め remains public;key30=3 preferred."
+  },
+  {
+    "item_id": "reading-b013",
+    "physical_pages": [
+      10
+    ],
+    "complete_text_and_layout_reviewed": true,
+    "disposition": "Cultureclass table:title,subtitle,5rows,4columns;emptyupperleftcell,allfeesanddays;two separatekimono schedules;noimage dependency."
+  }
+]

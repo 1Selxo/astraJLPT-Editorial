@@ -1,0 +1,245 @@
+{
+  "keys": [
+    1,
+    4,
+    1,
+    4,
+    1,
+    2,
+    2,
+    3,
+    4,
+    3,
+    2,
+    3,
+    3,
+    1,
+    1,
+    4,
+    4,
+    3,
+    2,
+    1,
+    3,
+    2,
+    4,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3,
+    2,
+    4,
+    2,
+    2,
+    1,
+    4,
+    2,
+    3,
+    4,
+    2,
+    1,
+    3,
+    1,
+    4,
+    4,
+    2,
+    3,
+    1,
+    3,
+    3,
+    1,
+    2,
+    2,
+    4,
+    1,
+    3,
+    1,
+    2,
+    4,
+    2,
+    4,
+    3,
+    2,
+    3,
+    4,
+    2,
+    1,
+    4,
+    3,
+    1,
+    3,
+    4,
+    4,
+    2,
+    1
+  ],
+  "key_changes": [],
+  "star_sequences": {
+    "14": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "15": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "16": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "17": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "18": [
+      2,
+      4,
+      1,
+      3
+    ]
+  },
+  "star_positions": {
+    "14": 3,
+    "15": 3,
+    "16": 3,
+    "17": 3,
+    "18": 2
+  },
+  "principal_key_pages": [
+    14
+  ],
+  "contrary_keys": "MunjaR18key1 uses a coherent different fragment order;principal/native currentkey4 uses2-4-1-3. HistoricalcommentR5key3 is contradicted by discourse;currentkey1 retained.",
+  "base_choice_changes": [
+    {
+      "item_id": "reading-q018",
+      "field": "/options/2",
+      "before": "と思",
+      "after": "と思う"
+    },
+    {
+      "item_id": "reading-q019",
+      "field": "/options/0",
+      "before": "aところがあるのです",
+      "after": "aところが bあるのです"
+    }
+  ],
+  "base_stem_changes": {
+    "reading-q007": [
+      [
+        "A:",
+        ""
+      ],
+      [
+        "B:",
+        ""
+      ]
+    ],
+    "reading-q009": [
+      [
+        "ある程度日本が",
+        "ある程度日本語が"
+      ]
+    ],
+    "reading-q010": [
+      [
+        "腰の痛めに",
+        "腰の痛みに"
+      ]
+    ],
+    "reading-q011": [
+      [
+        "塩の量が間違えて",
+        "塩の量を間違えて"
+      ],
+      [
+        ")いました。",
+        ")しまいました。"
+      ]
+    ]
+  },
+  "explanation_changes": [
+    "reading-q018 missingう restored"
+  ],
+  "ruby_occurrences": {
+    "vocab-q022/options/0": [
+      [
+        "沿",
+        "そ"
+      ]
+    ],
+    "vocab-q022/options/1": [
+      [
+        "向",
+        "む"
+      ]
+    ],
+    "vocab-q022/options/2": [
+      [
+        "込",
+        "こ"
+      ]
+    ],
+    "vocab-q022/options/3": [
+      [
+        "建",
+        "た"
+      ]
+    ],
+    "vocab-q025/stem": [
+      [
+        "森",
+        "もり"
+      ]
+    ],
+    "vocab-q029/stem": [
+      [
+        "混雑",
+        "こんざつ"
+      ]
+    ],
+    "vocab-q030/stem": [
+      [
+        "単純",
+        "たんじゅん"
+      ]
+    ],
+    "vocab-q031/stem": [
+      [
+        "落",
+        "お"
+      ],
+      [
+        "着",
+        "つ"
+      ]
+    ],
+    "vocab-q031/options/1": [
+      [
+        "棚",
+        "たな"
+      ]
+    ],
+    "vocab-q031/options/2": [
+      [
+        "穴",
+        "あな"
+      ]
+    ],
+    "vocab-q032/options/1": [
+      [
+        "小麦粉",
+        "こむぎこ"
+      ]
+    ]
+  }
+}

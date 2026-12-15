@@ -10,6 +10,8 @@ You can attach your Anki word list and ask which words recur across N2 papers, l
 
 The files identify exam sittings, workbooks, samples, and expanded practice sets. Some papers have gaps. Use `exam.generation`, `exam.historical_level`, and `exam.coverage` to choose the papers that fit your question.
 
+`provenance.collection_class` follows the [accepted release](../pdf-render/contracts/accepted-release.json) for every unit. The ten Workbooks include eight direct editions with `provenance.publication_identity.kind` set to `workbook` and two expanded sets with kind `practice_set`. For those sets, `provenance.publication_identity.contains_publication` identifies the official 2012 workbook. All its scored written questions are included. The extra questions have separate evidence.
+
 Older papers are grouped by the level people are likely to study for. 1級 is in N1, 2級 in N2, 3級 in N4, and 4級 in N5. N3 contains modern material only. Each paper keeps its original unit ID. For example, `N3_2008` is an old 3級 paper in the N4 download. Its source is still under [editorial-json/N3/N3_2008/](../editorial-json/N3/N3_2008/).
 
 ## How to read the files
@@ -29,6 +31,6 @@ python build_ai_ready_json.py
 python build_ai_ready_json.py --check
 ```
 
-The generator reads the per-unit editorials, their installed ruby sidecars, the publication registry, and the current uncertainty index under `editorial-json/`. It embeds the reader’s corrected study illustrations where applicable. It follows the index's entry order within each level and uses the same UTF-8 formatting for all five downloads. Each file has a 20,000,000-byte limit.
+The generator reads the per-unit editorials, their installed ruby sidecars, the publication registry, and the current uncertainty index under `editorial-json/`. It checks the accepted release snapshot in `pdf-render/contracts/` for the public classification. It embeds the reader’s corrected study illustrations where applicable. It follows the index's entry order within each level and uses the same UTF-8 formatting for all five downloads. Each file has a 20,000,000-byte limit.
 
 After editing `editorial-json/`, run the generator and commit any changed exports with the source changes. `--check` compares the installed files byte for byte with a fresh build. For a package release, refresh the changed source and export entries in the [package inventory](../pdf-render/contracts/package-files.json). The full `python verify.py` checks both regeneration and the inventory.

@@ -1,0 +1,353 @@
+{
+  "unit": "N1_12_2026",
+  "editorial_sha256": "ba0882688336c27dbaccf76f06dcb172adadf889f41c2a0640ecee6205df623a",
+  "targets": {
+    "vocab-b001": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      }
+    },
+    "reading-b001": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 161,
+        "end": 176,
+        "projection_sha256": "a6fbd2b50a845a789cf8014c60733c596c1688950e344c98938057878fb7097a",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          12
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b002": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 195,
+        "end": 232,
+        "projection_sha256": "acd3dbbe054ecc70246cfbab284f7a953be9f2a859dca840b249cf27da59ad83",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          12
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b003": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 234,
+        "end": 265,
+        "projection_sha256": "3ca1746ee7203544f8e4090f1d059a420a3df5df04a65b265bd06a09f8b1fd51",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          13
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b004": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 301,
+        "end": 363,
+        "projection_sha256": "e1f785d4c44b4968be4857253e2494696fe92e96b1015007c83da9c5322e8167",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          13
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b005": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 494,
+        "end": 622,
+        "projection_sha256": "af0afc31dc35b1dec575ab3ee3446cec80e4308b5c4a4c08afa855b4e594a402",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          14
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b006": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 647,
+        "end": 756,
+        "projection_sha256": "e70ed9ea1b492f420585765bcf818ba21b028b224c5b23c73b1cc22204a857e0",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          15
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b007": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 614,
+        "end": 732,
+        "projection_sha256": "1c74e6f261823ae437554b3efbb685ce98106f389edc4a8cf1e20969c24be449",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          16
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b008": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 486,
+        "end": 622,
+        "projection_sha256": "a45de07eea956f04a3a4690293aaf6ca586e469b77b4383c99a3735a3fa64338",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          17
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b009": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 1241,
+        "end": 1374,
+        "projection_sha256": "1294d80f77a0a22f13f403a8681f67647c8feaf9bbacac23980bfb5fb2919772",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          18
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b011": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 395,
+        "end": 484,
+        "projection_sha256": "c05e351072aed3c6eaeeb5fffbf8710e9b9508b1b823b18219015ac76ef55eb4",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          20
+        ],
+        "separate_definitions": true
+      }
+    },
+    "reading-b012": {
+      "writing_mode": {
+        "value": "unknown",
+        "basis": "unknown",
+        "evidence": null,
+        "fallback_basis": "same-level layout; the inspected reconstruction is horizontal, historical setting unverified"
+      },
+      "notes": {
+        "start": 1034,
+        "end": 1104,
+        "projection_sha256": "74eaacfed4834c9f7cdb98ccb14fef9267414863008bc29fcfeb000a413b1fe7",
+        "basis": "explicit_editorial_note_labels",
+        "source_pages": [
+          22
+        ],
+        "separate_definitions": true
+      }
+    },
+    "vocab-b002": {}
+  },
+  "render_overrides": {
+    "block_styles": {
+      "reading-b013": {
+        "content_sha256": "8466b32b61a6b20021e2594c932faa2cfd18f57c1aa54ae404fbaf29bef84485",
+        "word_space_em": 0,
+        "paragraph_skip_pt": 2,
+        "frame_padding_pt": 8,
+        "title": {
+          "selector": "leading_region",
+          "line_sizes_pt": [
+            16
+          ],
+          "before_pt": 0,
+          "after_pt": 6,
+          "leading_ratio": 1.3
+        },
+        "contact": {
+          "selector": "last_paragraph",
+          "flow": "preserve",
+          "before_pt": 5,
+          "align": "left"
+        },
+        "frame_rule": {
+          "style": "single",
+          "width_pt": 0.45
+        },
+        "list_indent_em": 1,
+        "line_styles": [
+          {
+            "text": "【基本料金】",
+            "font_family": "heading",
+            "before_pt": 4,
+            "after_pt": 1
+          },
+          {
+            "text": "【追加料金】",
+            "font_family": "heading",
+            "before_pt": 4,
+            "after_pt": 1
+          },
+          {
+            "text": "【申し込みについて】",
+            "font_family": "heading",
+            "before_pt": 4,
+            "after_pt": 1
+          },
+          {
+            "text": "お問い合わせ",
+            "font_family": "heading",
+            "before_pt": 4,
+            "after_pt": 1
+          }
+        ],
+        "typography_family": "notice",
+        "page_flow": "whole_or_continue"
+      }
+    },
+    "table_styles": {
+      "reading-b013": {
+        "0": {
+          "column_weights": [
+            1.1,
+            0.7,
+            0.95,
+            1,
+            1,
+            1,
+            1
+          ],
+          "row_sep_pt": 2,
+          "column_sep_pt": 2,
+          "rules": {
+            "default": {
+              "style": "single",
+              "width_pt": 0.58
+            }
+          },
+          "typography_family": "notice"
+        }
+      }
+    },
+    "inline_cloze_boxes": {
+      "vocab-b001": {
+        "field": "content",
+        "content_sha256": "12bca186dbdeae1898e58fb255dddd40a5eb5142a2319379e5760871d1b7c73e",
+        "markers": [
+          {
+            "token": "[41]",
+            "label": "41",
+            "question_id": "vocab-q041"
+          },
+          {
+            "token": "[42]",
+            "label": "42",
+            "question_id": "vocab-q042"
+          },
+          {
+            "token": "[43]",
+            "label": "43",
+            "question_id": "vocab-q043"
+          },
+          {
+            "token": "[44]",
+            "label": "44",
+            "question_id": "vocab-q044"
+          }
+        ]
+      }
+    },
+    "content_frames": {
+      "vocab-b001": "box",
+      "reading-b010": "none",
+      "reading-b011": "none"
+    },
+    "running_matter": {
+      "booklet_prefixes": {
+        "combined_written": "26 - 2 - I - 言・読"
+      },
+      "page_number": "renderer_booklet",
+      "basis": "inferred_metadata_prefix_generated_page",
+      "evidence": {
+        "authority": "pdf-render/handoff_5_main.md",
+        "components": {
+          "year": "2026",
+          "session": "2",
+          "level": "N1",
+          "booklets": [
+            "combined_written"
+          ]
+        },
+        "comparisons": [
+          "N1_07_2025 physical 2",
+          "N3_12_2023 physical 3 and 16",
+          "N4_12_2025 physical 13",
+          "N5_07_2025 physical 1 and 9"
+        ],
+        "limitation": "Plausible running furniture reconstructed from exam/booklet metadata and observed family conventions. Not a claim that the missing original prefix was observed."
+      }
+    }
+  }
+}

@@ -1,0 +1,1014 @@
+[
+  {
+    "row": 1,
+    "sequence": 156,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 2,
+    "sequence": 157,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 3,
+    "sequence": 158,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 4,
+    "sequence": 247,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 5,
+    "sequence": 389,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 6,
+    "sequence": 390,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 7,
+    "sequence": 391,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 8,
+    "sequence": 392,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 9,
+    "sequence": 393,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 10,
+    "sequence": 509,
+    "format": "legacy_plaintext",
+    "locator": null,
+    "candidate_ids": [],
+    "disposition": "retained_after_review",
+    "reason": "Legacy OCR repairs independently checked in current full context against principal and exact issuer:町は,休める,教える,明子ちゃん,うれしい,削られて,屋外,紙に,咲いて,昔. These remain correct.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 11,
+    "sequence": 7477,
+    "format": "structured",
+    "locator": "Problem 4 instruction",
+    "candidate_ids": [
+      "2011-07-N3-R-001"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 12,
+    "sequence": 7478,
+    "format": "structured",
+    "locator": "Problem 5 instruction",
+    "candidate_ids": [
+      "2011-07-N3-R-002"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 13,
+    "sequence": 7479,
+    "format": "structured",
+    "locator": "Problem 6 instruction",
+    "candidate_ids": [
+      "2011-07-N3-R-003"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 14,
+    "sequence": 7480,
+    "format": "structured",
+    "locator": "Problem 7 instruction",
+    "candidate_ids": [
+      "2011-07-N3-R-004"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 15,
+    "sequence": 7481,
+    "format": "structured",
+    "locator": "Q24 punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-005"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 16,
+    "sequence": 7482,
+    "format": "structured",
+    "locator": "Q25 punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-006"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 17,
+    "sequence": 7483,
+    "format": "structured",
+    "locator": "Q27 punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-007"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 18,
+    "sequence": 7484,
+    "format": "structured",
+    "locator": "Q28 reference and punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-008"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Keep the circled reference outside the underline. Full targetなつかしい思い出 follows exact issuerR5; final punctuation repairs remain.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 19,
+    "sequence": 7485,
+    "format": "structured",
+    "locator": "Q29 reference and punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-009"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Keep the circled reference outside the underline. Full targetなつかしい思い出 follows exact issuerR5; final punctuation repairs remain.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 20,
+    "sequence": 7486,
+    "format": "structured",
+    "locator": "Q30 spacing and particle",
+    "candidate_ids": [
+      "2011-07-N3-R-010"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 21,
+    "sequence": 7487,
+    "format": "structured",
+    "locator": "Q31 punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-011"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 22,
+    "sequence": 7488,
+    "format": "structured",
+    "locator": "Q32 number and punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-012"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 23,
+    "sequence": 7489,
+    "format": "structured",
+    "locator": "passage 1 印刷する時",
+    "candidate_ids": [
+      "2011-07-N3-R-013"
+    ],
+    "disposition": "retained_variant",
+    "reason": "Keep時 andすんだら, both plausible and witnessed. Principal itself has時 and済んだら; issuer hasとき andすんだら. Do not normalize arbitrary kana/kanji spelling.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 24,
+    "sequence": 7490,
+    "format": "structured",
+    "locator": "passage 2 email",
+    "candidate_ids": [
+      "2011-07-N3-R-014"
+    ],
+    "disposition": "superseded",
+    "reason": "Restore the complete gift, venue collection and non-attendee condition. The earlier whole-email replacement deleted attested content. 太田 restored provisionally against issuer大田; see public case.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 25,
+    "sequence": 7491,
+    "format": "structured",
+    "locator": "passage 3 paragraph spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-015"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 26,
+    "sequence": 7492,
+    "format": "structured",
+    "locator": "passage 3 note marker",
+    "candidate_ids": [
+      "2011-07-N3-R-016"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 27,
+    "sequence": 7493,
+    "format": "structured",
+    "locator": "passage 3 チェックアウト",
+    "candidate_ids": [
+      "2011-07-N3-R-017"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 28,
+    "sequence": 7494,
+    "format": "structured",
+    "locator": "passage 3 よく考えた",
+    "candidate_ids": [
+      "2011-07-N3-R-018"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 29,
+    "sequence": 7495,
+    "format": "structured",
+    "locator": "passage 3 note punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-019"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 30,
+    "sequence": 7496,
+    "format": "structured",
+    "locator": "passage 4 sentence spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-020"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 31,
+    "sequence": 7497,
+    "format": "structured",
+    "locator": "passage 5 first sentence spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-021"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 32,
+    "sequence": 7498,
+    "format": "structured",
+    "locator": "passage 5 それ spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-022"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 33,
+    "sequence": 7499,
+    "format": "structured",
+    "locator": "passage 5 ① reference",
+    "candidate_ids": [
+      "2011-07-N3-R-023"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Keep the circled reference outside the underline. Full targetなつかしい思い出 follows exact issuerR5; final punctuation repairs remain.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 34,
+    "sequence": 7500,
+    "format": "structured",
+    "locator": "passage 5 ② reference",
+    "candidate_ids": [
+      "2011-07-N3-R-024"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Keep the circled reference outside the underline. Full targetなつかしい思い出 follows exact issuerR5; final punctuation repairs remain.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 35,
+    "sequence": 7501,
+    "format": "structured",
+    "locator": "passage 6 子ども",
+    "candidate_ids": [
+      "2011-07-N3-R-025"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 36,
+    "sequence": 7502,
+    "format": "structured",
+    "locator": "passage 6 室内 punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-026"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 37,
+    "sequence": 7503,
+    "format": "structured",
+    "locator": "passage 6 note punctuation",
+    "candidate_ids": [
+      "2011-07-N3-R-027"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 38,
+    "sequence": 7504,
+    "format": "structured",
+    "locator": "passage 7 fraction spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-028"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 39,
+    "sequence": 7505,
+    "format": "structured",
+    "locator": "Q25 choice 1",
+    "candidate_ids": [
+      "2011-07-N3-R-029"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 40,
+    "sequence": 7506,
+    "format": "structured",
+    "locator": "Q28 choice 2",
+    "candidate_ids": [
+      "2011-07-N3-R-030"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 41,
+    "sequence": 7507,
+    "format": "structured",
+    "locator": "Q31 choice 2",
+    "candidate_ids": [
+      "2011-07-N3-R-031"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 42,
+    "sequence": 7508,
+    "format": "structured",
+    "locator": "Q34 choice 1 減って",
+    "candidate_ids": [
+      "2011-07-N3-R-032"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 43,
+    "sequence": 7509,
+    "format": "structured",
+    "locator": "Q34 choice 1 お年寄り",
+    "candidate_ids": [
+      "2011-07-N3-R-033"
+    ],
+    "disposition": "retained_supported_repair",
+    "reason": "Retainお年寄り; principalお年し寄り has strayし. Exact issuer matches the repair. Record inherited departure.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 44,
+    "sequence": 7510,
+    "format": "structured",
+    "locator": "Q35 choice 1",
+    "candidate_ids": [
+      "2011-07-N3-R-034"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 45,
+    "sequence": 7511,
+    "format": "structured",
+    "locator": "Q36 choice 2",
+    "candidate_ids": [
+      "2011-07-N3-R-035"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 46,
+    "sequence": 7512,
+    "format": "structured",
+    "locator": "Q36 choice 3",
+    "candidate_ids": [
+      "2011-07-N3-R-036"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 47,
+    "sequence": 7513,
+    "format": "structured",
+    "locator": "guide title",
+    "candidate_ids": [
+      "2011-07-N3-R-037"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 48,
+    "sequence": 7514,
+    "format": "structured",
+    "locator": "guide ski heading",
+    "candidate_ids": [
+      "2011-07-N3-R-038"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreスキー旅行他, printed in local principal and exact issuer guide; removing他 dropped scope.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 49,
+    "sequence": 7515,
+    "format": "structured",
+    "locator": "guide fee heading",
+    "candidate_ids": [
+      "2011-07-N3-R-039"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 50,
+    "sequence": 7516,
+    "format": "structured",
+    "locator": "guide Friday dates spaced",
+    "candidate_ids": [
+      "2011-07-N3-R-040"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 51,
+    "sequence": 7517,
+    "format": "structured",
+    "locator": "guide Sunday date",
+    "candidate_ids": [
+      "2011-07-N3-R-041"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 52,
+    "sequence": 7518,
+    "format": "structured",
+    "locator": "guide Saturday date",
+    "candidate_ids": [
+      "2011-07-N3-R-042"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 53,
+    "sequence": 7519,
+    "format": "structured",
+    "locator": "guide final Friday date",
+    "candidate_ids": [
+      "2011-07-N3-R-043"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 54,
+    "sequence": 7520,
+    "format": "structured",
+    "locator": "guide row 2 bullet",
+    "candidate_ids": [
+      "2011-07-N3-R-044"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 55,
+    "sequence": 7521,
+    "format": "structured",
+    "locator": "guide bus labels",
+    "candidate_ids": [
+      "2011-07-N3-R-045"
+    ],
+    "disposition": "retained_supported_repair",
+    "reason": "Retain busバス and direct-payment三日前 corrections. Principal deviations are explicitly recorded; guide image and exact issuer verify them.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 56,
+    "sequence": 7522,
+    "format": "structured",
+    "locator": "guide row 3 first bullet",
+    "candidate_ids": [
+      "2011-07-N3-R-046"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 57,
+    "sequence": 7523,
+    "format": "structured",
+    "locator": "guide parenthetical note",
+    "candidate_ids": [
+      "2011-07-N3-R-047"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 58,
+    "sequence": 7524,
+    "format": "structured",
+    "locator": "guide application spacing",
+    "candidate_ids": [
+      "2011-07-N3-R-048"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 59,
+    "sequence": 7525,
+    "format": "structured",
+    "locator": "guide direct-payment bullet",
+    "candidate_ids": [
+      "2011-07-N3-R-049"
+    ],
+    "disposition": "retained_supported_repair",
+    "reason": "Retain busバス and direct-payment三日前 corrections. Principal deviations are explicitly recorded; guide image and exact issuer verify them.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 60,
+    "sequence": 7526,
+    "format": "structured",
+    "locator": "invalid closing break tags",
+    "candidate_ids": [
+      "2011-07-N3-R-050"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 61,
+    "sequence": 7527,
+    "format": "structured",
+    "locator": "Q34 choice 3 and Q37 choice 1 お年寄り",
+    "candidate_ids": [
+      "2011-07-N3-R-112"
+    ],
+    "disposition": "retained_supported_repair",
+    "reason": "Retainお年寄り; principalお年し寄り has strayし. Exact issuer matches the repair. Record inherited departure.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 62,
+    "sequence": 7528,
+    "format": "structured",
+    "locator": "Problem 1 instruction",
+    "candidate_ids": [
+      "2011-07-N3-V-001"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 63,
+    "sequence": 7529,
+    "format": "structured",
+    "locator": "Problem 2 instruction",
+    "candidate_ids": [
+      "2011-07-N3-V-002"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 64,
+    "sequence": 7530,
+    "format": "structured",
+    "locator": "Problem 3 instruction",
+    "candidate_ids": [
+      "2011-07-N3-V-003"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 65,
+    "sequence": 7531,
+    "format": "structured",
+    "locator": "Problem 4 instruction",
+    "candidate_ids": [
+      "2011-07-N3-V-004"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 66,
+    "sequence": 7532,
+    "format": "structured",
+    "locator": "Problem 5 instruction",
+    "candidate_ids": [
+      "2011-07-N3-V-005"
+    ],
+    "disposition": "superseded",
+    "reason": "Restoreえらびなさい and vocabularyことば from actual N3 task instructions. Earlier conversion to選びなさい/言葉 was unsupported; other independently correct text, such as旅行社, remains.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 67,
+    "sequence": 7533,
+    "format": "structured",
+    "locator": "Q5 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-006"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Restore the printed readings as semantic ruby, not inline parenthetical text. Keep independently supported東京 and complete blank punctuation.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 68,
+    "sequence": 7534,
+    "format": "structured",
+    "locator": "Q7 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-007"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Restore the printed readings as semantic ruby, not inline parenthetical text. Keep independently supported東京 and complete blank punctuation.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 69,
+    "sequence": 7535,
+    "format": "structured",
+    "locator": "Q10 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-008"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Restore the printed readings as semantic ruby, not inline parenthetical text. Keep independently supported東京 and complete blank punctuation.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 70,
+    "sequence": 7536,
+    "format": "structured",
+    "locator": "Q15 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-009"
+    ],
+    "disposition": "partly_superseded",
+    "reason": "Restore the printed readings as semantic ruby, not inline parenthetical text. Keep independently supported東京 and complete blank punctuation.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 71,
+    "sequence": 7537,
+    "format": "structured",
+    "locator": "Q16 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-010"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 72,
+    "sequence": 7538,
+    "format": "structured",
+    "locator": "Q17 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-011"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 73,
+    "sequence": 7539,
+    "format": "structured",
+    "locator": "Q18 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-012"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 74,
+    "sequence": 7540,
+    "format": "structured",
+    "locator": "Q19 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-013"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 75,
+    "sequence": 7541,
+    "format": "structured",
+    "locator": "Q20 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-014"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 76,
+    "sequence": 7542,
+    "format": "structured",
+    "locator": "Q21 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-015"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 77,
+    "sequence": 7543,
+    "format": "structured",
+    "locator": "Q22 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-016"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 78,
+    "sequence": 7544,
+    "format": "structured",
+    "locator": "Q23 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-017"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 79,
+    "sequence": 7545,
+    "format": "structured",
+    "locator": "Q24 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-018"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 80,
+    "sequence": 7546,
+    "format": "structured",
+    "locator": "Q25 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-019"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 81,
+    "sequence": 7547,
+    "format": "structured",
+    "locator": "Q29 prompt",
+    "candidate_ids": [
+      "2011-07-N3-V-020"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 82,
+    "sequence": 7548,
+    "format": "structured",
+    "locator": "Q7 choice 3",
+    "candidate_ids": [
+      "2011-07-N3-V-021"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 83,
+    "sequence": 7549,
+    "format": "structured",
+    "locator": "Q9 choice 3",
+    "candidate_ids": [
+      "2011-07-N3-V-022"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 84,
+    "sequence": 7550,
+    "format": "structured",
+    "locator": "Q16 choice 3",
+    "candidate_ids": [
+      "2011-07-N3-V-023"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 85,
+    "sequence": 7551,
+    "format": "structured",
+    "locator": "Q31 choice 1",
+    "candidate_ids": [
+      "2011-07-N3-V-024"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  },
+  {
+    "row": 86,
+    "sequence": 7552,
+    "format": "structured",
+    "locator": "Q34 choice 2",
+    "candidate_ids": [
+      "2011-07-N3-V-025"
+    ],
+    "disposition": "retained_after_review",
+    "reason": "Checked the complete item/context and compared the actual witnesses; ordinary spelling, kana, particle, punctuation, blank or layout repair remains supported. No accepted label was treated as authority.",
+    "historical_bytes": "Preserved verbatim; new ledger records supersede decisions without rewriting history."
+  }
+]

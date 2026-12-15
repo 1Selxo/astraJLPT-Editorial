@@ -1,0 +1,85 @@
+[
+  {
+    "item_id": "reading-q014",
+    "option_sequence": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "star_position": 2,
+    "key": 2,
+    "assembled_sentence": "実家にある冷蔵庫は30年も 使っている 古いもので いつ壊れてもおかしくない のに、 親は「まだ買い替えない」と言っている。",
+    "explanation_exact_word_match": true,
+    "principal_slot_dispute": true
+  },
+  {
+    "item_id": "reading-q015",
+    "option_sequence": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "あと半年で 終わる 予定だった 駅ビルの建設工事が 遅れているそうだ。",
+    "explanation_exact_word_match": true,
+    "principal_slot_dispute": true
+  },
+  {
+    "item_id": "reading-q016",
+    "option_sequence": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled_sentence": "プレゼントをするときは、贈る相手の ことを 考えながら どれにするか 選ぶ 時間も楽しい。",
+    "explanation_exact_word_match": true,
+    "principal_slot_dispute": false
+  },
+  {
+    "item_id": "reading-q017",
+    "option_sequence": [
+      4,
+      3,
+      1,
+      2
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "このパソコン教室にはさまざまなコースがあります。基礎コースは、パソコンの基本的な使い方に 慣れるための コースなので 初めて習う方にぴったりです。",
+    "explanation_exact_word_match": true,
+    "principal_slot_dispute": false
+  },
+  {
+    "item_id": "reading-q018",
+    "option_sequence": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "エアコンから 出た 冷たい空気が 部屋の下の方に行くのは どうして かというと、冷たい空気は暖かい空気より重いからだ。",
+    "explanation_exact_word_match": true,
+    "principal_slot_dispute": false
+  },
+  {
+    "item_id": "reading-b001",
+    "option_sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "solved_row_and_marked_bubble_agree": true,
+    "example_identity_provisional": true
+  }
+]

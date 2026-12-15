@@ -1,0 +1,2759 @@
+[
+  {
+    "history_row": 1,
+    "source_sequence": 22,
+    "source_line": 28,
+    "format": "legacy_plaintext",
+    "listening_excluded": true,
+    "related_candidates": [],
+    "audit_disposition": "excluded_listening",
+    "rationale": "Outside written scope; bytes preserved.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 2,
+    "source_sequence": 23,
+    "source_line": 29,
+    "format": "legacy_plaintext",
+    "listening_excluded": true,
+    "related_candidates": [],
+    "audit_disposition": "excluded_listening",
+    "rationale": "Outside written scope; bytes preserved.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 3,
+    "source_sequence": 344,
+    "source_line": 390,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 4,
+    "source_sequence": 345,
+    "source_line": 391,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 5,
+    "source_sequence": 562,
+    "source_line": 624,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 6,
+    "source_sequence": 590,
+    "source_line": 653,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 7,
+    "source_sequence": 591,
+    "source_line": 654,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 8,
+    "source_sequence": 592,
+    "source_line": 655,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 9,
+    "source_sequence": 593,
+    "source_line": 656,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 10,
+    "source_sequence": 594,
+    "source_line": 657,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 11,
+    "source_sequence": 595,
+    "source_line": 658,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 12,
+    "source_sequence": 596,
+    "source_line": 659,
+    "format": "legacy_plaintext",
+    "listening_excluded": false,
+    "related_candidates": [],
+    "audit_disposition": "reassessed_with_current_complete_item",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": []
+  },
+  {
+    "history_row": 13,
+    "source_sequence": 7553,
+    "source_line": 9096,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-001"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 14,
+    "source_sequence": 7554,
+    "source_line": 9097,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-002"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 15,
+    "source_sequence": 7555,
+    "source_line": 9098,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-003"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Restore the omitted1・2・3・4 clause using the alternate same task and O1."
+    ]
+  },
+  {
+    "history_row": 16,
+    "source_sequence": 7556,
+    "source_line": 9099,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-004"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 17,
+    "source_sequence": 7557,
+    "source_line": 9100,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-005"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 18,
+    "source_sequence": 7558,
+    "source_line": 9101,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-006"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 19,
+    "source_sequence": 7559,
+    "source_line": 9102,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-007"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 20,
+    "source_sequence": 7560,
+    "source_line": 9103,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-008"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 21,
+    "source_sequence": 7561,
+    "source_line": 9104,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-009"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 22,
+    "source_sequence": 7562,
+    "source_line": 9105,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-010"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 23,
+    "source_sequence": 7563,
+    "source_line": 9106,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-011"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 24,
+    "source_sequence": 7564,
+    "source_line": 9107,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-012"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 25,
+    "source_sequence": 7565,
+    "source_line": 9108,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-013"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 26,
+    "source_sequence": 7566,
+    "source_line": 9109,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-014"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 27,
+    "source_sequence": 7567,
+    "source_line": 9110,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-015"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 28,
+    "source_sequence": 7568,
+    "source_line": 9111,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-016"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 29,
+    "source_sequence": 7569,
+    "source_line": 9112,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-017"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 30,
+    "source_sequence": 7570,
+    "source_line": 9113,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-018"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 31,
+    "source_sequence": 7571,
+    "source_line": 9114,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-019"
+    ],
+    "audit_disposition": "superseded",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Both highest-adventurer and adventurer variants yield to publisher-identified最後の冒険家."
+    ]
+  },
+  {
+    "history_row": 32,
+    "source_sequence": 7572,
+    "source_line": 9115,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-020"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Keep four notes and base wording, restore true ruby forふかん/ほう from the exact external note layout."
+    ]
+  },
+  {
+    "history_row": 33,
+    "source_sequence": 7573,
+    "source_line": 9116,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-021"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 34,
+    "source_sequence": 7574,
+    "source_line": 9117,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-022"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 35,
+    "source_sequence": 7575,
+    "source_line": 9118,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-023"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 36,
+    "source_sequence": 7576,
+    "source_line": 9119,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-024"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 37,
+    "source_sequence": 7577,
+    "source_line": 9120,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-025"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 38,
+    "source_sequence": 7578,
+    "source_line": 9121,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-026"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 39,
+    "source_sequence": 7579,
+    "source_line": 9122,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-027"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 40,
+    "source_sequence": 7580,
+    "source_line": 9123,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-028"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 41,
+    "source_sequence": 7581,
+    "source_line": 9124,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-029"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 42,
+    "source_sequence": 7582,
+    "source_line": 9125,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-030"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 43,
+    "source_sequence": 7583,
+    "source_line": 9126,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-031"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 44,
+    "source_sequence": 7584,
+    "source_line": 9127,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-032"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 45,
+    "source_sequence": 7585,
+    "source_line": 9128,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-033"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 46,
+    "source_sequence": 7586,
+    "source_line": 9129,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-034"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 47,
+    "source_sequence": 7587,
+    "source_line": 9130,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-035"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Publisher verifies日本らしさ宣言; clear principalらしき is a source error."
+    ]
+  },
+  {
+    "history_row": 48,
+    "source_sequence": 7588,
+    "source_line": 9131,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-036"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Keep seven-note wording; convert printed甲斐性 reading to ruby."
+    ]
+  },
+  {
+    "history_row": 49,
+    "source_sequence": 7589,
+    "source_line": 9132,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-037"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 50,
+    "source_sequence": 7590,
+    "source_line": 9133,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-038"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 51,
+    "source_sequence": 7591,
+    "source_line": 9134,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-039"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 52,
+    "source_sequence": 7592,
+    "source_line": 9135,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-040"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 53,
+    "source_sequence": 7593,
+    "source_line": 9136,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-041"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 54,
+    "source_sequence": 7594,
+    "source_line": 9137,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-042"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 55,
+    "source_sequence": 7595,
+    "source_line": 9138,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-043"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 56,
+    "source_sequence": 7596,
+    "source_line": 9139,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-044"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 57,
+    "source_sequence": 7597,
+    "source_line": 9140,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-045"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 58,
+    "source_sequence": 7598,
+    "source_line": 9141,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-046"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 59,
+    "source_sequence": 7599,
+    "source_line": 9142,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-047"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 60,
+    "source_sequence": 7600,
+    "source_line": 9143,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-048"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 61,
+    "source_sequence": 7601,
+    "source_line": 9144,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-049"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 62,
+    "source_sequence": 7602,
+    "source_line": 9145,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-050"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 63,
+    "source_sequence": 7603,
+    "source_line": 9146,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-051"
+    ],
+    "audit_disposition": "partly_reversed",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Retain the corrected definitions; restore their four source-printed terminal full stops."
+    ]
+  },
+  {
+    "history_row": 64,
+    "source_sequence": 7604,
+    "source_line": 9147,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-052"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 65,
+    "source_sequence": 7605,
+    "source_line": 9148,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-053"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 66,
+    "source_sequence": 7606,
+    "source_line": 9149,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-054"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 67,
+    "source_sequence": 7607,
+    "source_line": 9150,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-055"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 68,
+    "source_sequence": 7608,
+    "source_line": 9151,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-056"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 69,
+    "source_sequence": 7609,
+    "source_line": 9152,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-057"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 70,
+    "source_sequence": 7610,
+    "source_line": 9153,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-058"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 71,
+    "source_sequence": 7611,
+    "source_line": 9154,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-059"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 72,
+    "source_sequence": 7612,
+    "source_line": 9155,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-060"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 73,
+    "source_sequence": 7613,
+    "source_line": 9156,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-061"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 74,
+    "source_sequence": 7614,
+    "source_line": 9157,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-062"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 75,
+    "source_sequence": 7615,
+    "source_line": 9158,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-063"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 76,
+    "source_sequence": 7616,
+    "source_line": 9159,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-064"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 77,
+    "source_sequence": 7617,
+    "source_line": 9160,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-065"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 78,
+    "source_sequence": 7618,
+    "source_line": 9161,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-066"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 79,
+    "source_sequence": 7619,
+    "source_line": 9162,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-067"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 80,
+    "source_sequence": 7620,
+    "source_line": 9163,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-068"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 81,
+    "source_sequence": 7621,
+    "source_line": 9164,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-069"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 82,
+    "source_sequence": 7622,
+    "source_line": 9165,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-070"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 83,
+    "source_sequence": 7623,
+    "source_line": 9166,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-071"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 84,
+    "source_sequence": 7624,
+    "source_line": 9167,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-072"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 85,
+    "source_sequence": 7625,
+    "source_line": 9168,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-073"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 86,
+    "source_sequence": 7626,
+    "source_line": 9169,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-074"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 87,
+    "source_sequence": 7627,
+    "source_line": 9170,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-075"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 88,
+    "source_sequence": 7628,
+    "source_line": 9171,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-076"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 89,
+    "source_sequence": 7629,
+    "source_line": 9172,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-077"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 90,
+    "source_sequence": 7630,
+    "source_line": 9173,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-078"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 91,
+    "source_sequence": 7631,
+    "source_line": 9174,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-079"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 92,
+    "source_sequence": 7632,
+    "source_line": 9175,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-080"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 93,
+    "source_sequence": 7633,
+    "source_line": 9176,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-081"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 94,
+    "source_sequence": 7634,
+    "source_line": 9177,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-082"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 95,
+    "source_sequence": 7635,
+    "source_line": 9178,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-083"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 96,
+    "source_sequence": 7636,
+    "source_line": 9179,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-084"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 97,
+    "source_sequence": 7637,
+    "source_line": 9180,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-085"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 98,
+    "source_sequence": 7638,
+    "source_line": 9181,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-086"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 99,
+    "source_sequence": 7639,
+    "source_line": 9182,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-087"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 100,
+    "source_sequence": 7640,
+    "source_line": 9183,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-088"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 101,
+    "source_sequence": 7641,
+    "source_line": 9184,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-089"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 102,
+    "source_sequence": 7642,
+    "source_line": 9185,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-090"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 103,
+    "source_sequence": 7643,
+    "source_line": 9186,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-091"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 104,
+    "source_sequence": 7644,
+    "source_line": 9187,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-092"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 105,
+    "source_sequence": 7645,
+    "source_line": 9188,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-093"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 106,
+    "source_sequence": 7646,
+    "source_line": 9189,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-094"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 107,
+    "source_sequence": 7647,
+    "source_line": 9190,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-095"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 108,
+    "source_sequence": 7648,
+    "source_line": 9191,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-096"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 109,
+    "source_sequence": 7649,
+    "source_line": 9192,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-097"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 110,
+    "source_sequence": 7650,
+    "source_line": 9193,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-098"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 111,
+    "source_sequence": 7651,
+    "source_line": 9194,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-099"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 112,
+    "source_sequence": 7652,
+    "source_line": 9195,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-100"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 113,
+    "source_sequence": 7653,
+    "source_line": 9196,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-101"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 114,
+    "source_sequence": 7654,
+    "source_line": 9197,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-102"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 115,
+    "source_sequence": 7655,
+    "source_line": 9198,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-103"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 116,
+    "source_sequence": 7656,
+    "source_line": 9199,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-104"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 117,
+    "source_sequence": 7657,
+    "source_line": 9200,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-105"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 118,
+    "source_sequence": 7658,
+    "source_line": 9201,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-106"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 119,
+    "source_sequence": 7659,
+    "source_line": 9202,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-107"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 120,
+    "source_sequence": 7660,
+    "source_line": 9203,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-108"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 121,
+    "source_sequence": 7661,
+    "source_line": 9204,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-109"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 122,
+    "source_sequence": 7662,
+    "source_line": 9205,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-110"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 123,
+    "source_sequence": 7663,
+    "source_line": 9206,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-111"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 124,
+    "source_sequence": 7664,
+    "source_line": 9207,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-112"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 125,
+    "source_sequence": 7665,
+    "source_line": 9208,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-113"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 126,
+    "source_sequence": 7666,
+    "source_line": 9209,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-114"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 127,
+    "source_sequence": 7667,
+    "source_line": 9210,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-115"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 128,
+    "source_sequence": 7668,
+    "source_line": 9211,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-116"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 129,
+    "source_sequence": 7669,
+    "source_line": 9212,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-117"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 130,
+    "source_sequence": 7670,
+    "source_line": 9213,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-118"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 131,
+    "source_sequence": 7671,
+    "source_line": 9214,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-119"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 132,
+    "source_sequence": 7672,
+    "source_line": 9215,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-120"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 133,
+    "source_sequence": 7673,
+    "source_line": 9216,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-121"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 134,
+    "source_sequence": 7674,
+    "source_line": 9217,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-122"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 135,
+    "source_sequence": 7675,
+    "source_line": 9218,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-123"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 136,
+    "source_sequence": 7676,
+    "source_line": 9219,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-124"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 137,
+    "source_sequence": 7677,
+    "source_line": 9220,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-125"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 138,
+    "source_sequence": 7678,
+    "source_line": 9221,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-126"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 139,
+    "source_sequence": 7679,
+    "source_line": 9222,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-127"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 140,
+    "source_sequence": 7680,
+    "source_line": 9223,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-128"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 141,
+    "source_sequence": 7681,
+    "source_line": 9224,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-129"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 142,
+    "source_sequence": 7682,
+    "source_line": 9225,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-130"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 143,
+    "source_sequence": 7683,
+    "source_line": 9226,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-131"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 144,
+    "source_sequence": 7684,
+    "source_line": 9227,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-132"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 145,
+    "source_sequence": 7685,
+    "source_line": 9228,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-R-133"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 146,
+    "source_sequence": 7686,
+    "source_line": 9232,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-001"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 147,
+    "source_sequence": 7687,
+    "source_line": 9233,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-002"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 148,
+    "source_sequence": 7688,
+    "source_line": 9234,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-003"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 149,
+    "source_sequence": 7689,
+    "source_line": 9235,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-004"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 150,
+    "source_sequence": 7690,
+    "source_line": 9236,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-005"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 151,
+    "source_sequence": 7691,
+    "source_line": 9237,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-006"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 152,
+    "source_sequence": 7692,
+    "source_line": 9238,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-007"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 153,
+    "source_sequence": 7693,
+    "source_line": 9239,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-008"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 154,
+    "source_sequence": 7694,
+    "source_line": 9240,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-009"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 155,
+    "source_sequence": 7695,
+    "source_line": 9241,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-010"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 156,
+    "source_sequence": 7696,
+    "source_line": 9242,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-011"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 157,
+    "source_sequence": 7697,
+    "source_line": 9243,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-012"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Restoreいた; lexical見落として remains an intentional wrong distractor, key4 unchanged."
+    ]
+  },
+  {
+    "history_row": 158,
+    "source_sequence": 7698,
+    "source_line": 9244,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-013"
+    ],
+    "audit_disposition": "reversed",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Same option2 ending in encoded form; current schema has only one option field."
+    ]
+  },
+  {
+    "history_row": 159,
+    "source_sequence": 7699,
+    "source_line": 9245,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-014"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 160,
+    "source_sequence": 7700,
+    "source_line": 9246,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-015"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 161,
+    "source_sequence": 7701,
+    "source_line": 9247,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-016"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 162,
+    "source_sequence": 7702,
+    "source_line": 9248,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-017"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 163,
+    "source_sequence": 7703,
+    "source_line": 9249,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-018"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 164,
+    "source_sequence": 7704,
+    "source_line": 9250,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-019"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 165,
+    "source_sequence": 7705,
+    "source_line": 9251,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-020"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 166,
+    "source_sequence": 7706,
+    "source_line": 9252,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-021"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 167,
+    "source_sequence": 7707,
+    "source_line": 9253,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-022"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 168,
+    "source_sequence": 7708,
+    "source_line": 9254,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-023"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 169,
+    "source_sequence": 7709,
+    "source_line": 9255,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-024"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 170,
+    "source_sequence": 7710,
+    "source_line": 9256,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-025"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 171,
+    "source_sequence": 7711,
+    "source_line": 9257,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-026"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 172,
+    "source_sequence": 7712,
+    "source_line": 9258,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-027"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Keep correct41–45 range and recover numbered blank boxes."
+    ]
+  },
+  {
+    "history_row": 173,
+    "source_sequence": 7713,
+    "source_line": 9259,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-028"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 174,
+    "source_sequence": 7714,
+    "source_line": 9260,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-029"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 175,
+    "source_sequence": 7715,
+    "source_line": 9261,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-030"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 176,
+    "source_sequence": 7716,
+    "source_line": 9262,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-031"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 177,
+    "source_sequence": 7717,
+    "source_line": 9263,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-032"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 178,
+    "source_sequence": 7718,
+    "source_line": 9264,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-033"
+    ],
+    "audit_disposition": "retained_with_corrected_testimony",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Retain萱野 identity; enlarged principal actually prints菅, contrary to the earlier literal source claim."
+    ]
+  },
+  {
+    "history_row": 179,
+    "source_sequence": 7719,
+    "source_line": 9265,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-034"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 180,
+    "source_sequence": 7720,
+    "source_line": 9266,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-035"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 181,
+    "source_sequence": 7721,
+    "source_line": 9267,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-036"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 182,
+    "source_sequence": 7722,
+    "source_line": 9271,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-037"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 183,
+    "source_sequence": 7723,
+    "source_line": 9272,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-038"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 184,
+    "source_sequence": 7724,
+    "source_line": 9273,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-039"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 185,
+    "source_sequence": 7725,
+    "source_line": 9274,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-040"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 186,
+    "source_sequence": 7726,
+    "source_line": 9275,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-041"
+    ],
+    "audit_disposition": "retained_or_equivalent",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Independent complete-item review retains the underlying repair or an equivalent v2 representation. New exact field edits separately refine ruby/layout; historical acceptance is not evidence authority."
+    ]
+  },
+  {
+    "history_row": 187,
+    "source_sequence": 7727,
+    "source_line": 9276,
+    "format": "structured",
+    "listening_excluded": false,
+    "related_candidates": [
+      "2010-12-N1-V-042"
+    ],
+    "audit_disposition": "refined",
+    "rationale": "Original record preserved exactly. Current content was compared independently; candidate-linked reversals/refinements supersede earlier conclusions without rewriting history.",
+    "current_decisions": [
+      "Keep instruction spacing; use a single printed underlined star."
+    ]
+  }
+]

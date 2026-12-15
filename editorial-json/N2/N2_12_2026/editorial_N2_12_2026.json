@@ -1400,7 +1400,7 @@
       }
     },
     "content_frames": {
-      "vocab-b001": "none",
+      "vocab-b001": "box",
       "reading-b010": "none",
       "reading-b011": "none"
     },

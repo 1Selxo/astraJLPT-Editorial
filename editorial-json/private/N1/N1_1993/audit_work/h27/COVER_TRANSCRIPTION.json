@@ -1,0 +1,226 @@
+{
+  "at": "2026-10-27T19:21:44.726916+00:00",
+  "status": "both_covers_directly_read",
+  "source": {
+    "path": "src/CodexDownloads/UserApprovedReferenceScans/505593162-JLPT-Japanese-Language-Proficiency-Test-1-2-kyuu-1993.pdf",
+    "bytes": 14539393,
+    "mtime_ns": 1792745757044479500,
+    "sha256": "fdd0d022acc4a1fffd3f9e5785b4a32d3d5a58d28c3d9c2bdeb9f65b10f5fe43",
+    "tier": "unranked",
+    "aliases": [],
+    "vision": "",
+    "paddle": "",
+    "role": "written_evidence",
+    "pages": 82,
+    "native_text_first_written": [
+      0,
+      0
+    ]
+  },
+  "covers": [
+    {
+      "booklet_id": "vocabulary",
+      "section_ids": [
+        "vocab-s01",
+        "vocab-s02",
+        "vocab-s03",
+        "vocab-s04",
+        "vocab-s05",
+        "vocab-s06"
+      ],
+      "insert_before_section_id": "vocab-s01",
+      "cover": {
+        "unit": "N1_1993",
+        "historical_level": "1級",
+        "booklet_id": "vocabulary",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L1",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/505593162-JLPT-Japanese-Language-Proficiency-Test-1-2-kyuu-1993.pdf",
+          "source_sha256": "fdd0d022acc4a1fffd3f9e5785b4a32d3d5a58d28c3d9c2bdeb9f65b10f5fe43",
+          "physical_pages": [
+            3
+          ],
+          "reference_id": "1993_L1_L2",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Complete directly read cover; original running furniture/scan artifacts excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1993",
+          "level_number": 1,
+          "title": "文字・語彙",
+          "score": 100,
+          "minutes": 45,
+          "source_body_pages": 9,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "文字・語彙"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            },
+            "registration_english": "Examinee Registration No.",
+            "name_english": "Name"
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の欄に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で9ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "booklet_id": "reading_grammar",
+      "section_ids": [
+        "reading-s01",
+        "reading-s02",
+        "reading-s03",
+        "reading-s04",
+        "reading-s05",
+        "reading-s06"
+      ],
+      "insert_before_section_id": "reading-s01",
+      "cover": {
+        "unit": "N1_1993",
+        "historical_level": "1級",
+        "booklet_id": "reading_grammar",
+        "status": "source_transcribed",
+        "style_id": "four_instruction_L1",
+        "source": {
+          "source_path": "src/CodexDownloads/UserApprovedReferenceScans/505593162-JLPT-Japanese-Language-Proficiency-Test-1-2-kyuu-1993.pdf",
+          "source_sha256": "fdd0d022acc4a1fffd3f9e5785b4a32d3d5a58d28c3d9c2bdeb9f65b10f5fe43",
+          "physical_pages": [
+            24
+          ],
+          "reference_id": "1993_L1_L2",
+          "approval_registry_sha256": "c0fc4d24494a9569dd539d237018014213045d6224ae9035fa282ab610be0384",
+          "subject": "written_booklet_cover",
+          "historical_claim": false,
+          "region": "Complete directly read cover; original running furniture/scan artifacts excluded."
+        },
+        "printed": {
+          "family": "four_instruction",
+          "year_text": "1993",
+          "level_number": 1,
+          "title": "読解・文法",
+          "score": 200,
+          "minutes": 90,
+          "source_body_pages": 16,
+          "notice_heading_observed": true,
+          "english_booklet_title": null,
+          "labels": {
+            "upper_right": {
+              "html": "問題用紙"
+            },
+            "level_unit": {
+              "html": "級"
+            },
+            "title": {
+              "html": "読解・文法"
+            },
+            "score_unit": {
+              "html": "点"
+            },
+            "minute_unit": {
+              "html": "分"
+            },
+            "notice": {
+              "html": "注意"
+            },
+            "registration": {
+              "html": "受験番号"
+            },
+            "name": {
+              "html": "名前"
+            },
+            "registration_english": "Examinee Registration No.",
+            "name_english": "Name"
+          },
+          "instructions": [
+            {
+              "number": 1,
+              "japanese": {
+                "html": "試験開始の合図があるまで、この問題用紙を開けないでください。"
+              },
+              "english": null
+            },
+            {
+              "number": 2,
+              "japanese": {
+                "html": "この問題用紙を持ち帰ることはできません。"
+              },
+              "english": null
+            },
+            {
+              "number": 3,
+              "japanese": {
+                "html": "受験番号と名前を下の欄に、解答用紙と同じようにはっきりと書いてください。"
+              },
+              "english": null
+            },
+            {
+              "number": 4,
+              "japanese": {
+                "html": "この問題用紙は、全部で16ページあります。"
+              },
+              "english": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "registration_digit_cells": 7,
+  "source_ruby": 0,
+  "english_instructions": 0,
+  "findings": "Both1993/1級covers have four Japanese instructions; instruction3uses解答用紙. Vocabulary100/45minutes/9pages; reading200/90minutes/16pages. Printed cover maxima do not establish item weights. English registration No. and Name labels retained. Cell/label geometry remains a formal control."
+}

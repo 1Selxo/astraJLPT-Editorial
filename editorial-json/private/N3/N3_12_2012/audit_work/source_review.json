@@ -1,0 +1,254 @@
+[
+  {
+    "source_index": 0,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2012-12\\N3-2012-12-真题.pdf",
+    "sha256": "535c0c7b421c2102008c29fbdac5dd8fd8dc30665f8ede49abe4dd8e9d593e4b",
+    "review": "Spacious paper: contacts all13pages and full physical4/5/11 inspected. Grammar8 bare blank/comma and humble option4; STAR15 quoted full stop; malformed B『 in14; recycling footer drops last phone digit9. Written content2–11, listening starts at11bottom and continues12–13. Not a complete second full-resolution review; selected pages only."
+  },
+  {
+    "source_index": 1,
+    "path": "src\\JLPT N1-N5, Past papers\\N3\\N3-2012-12\\N3-2012-12-答案.pdf",
+    "sha256": "527b716328f2474c27063547d740e268aba4045335fd7611ae76b232a2b07a75",
+    "review": "Complete written key on physical1 read: all74entries match. Remaining explanatory/listening pages not claimed fully reviewed."
+  },
+  {
+    "source_index": 2,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\2012-12_N3.json",
+    "sha256": "199008a2ffa22596c6745fd41b0eaa1e4100fce867ab73cb0a4943a32d23e7b4",
+    "review": "Native structured written sections inspected/aligned across all74questions/296choices/keys; all nine context entries read, including the linked brochure image35. Supplies restored email introduction/signature, closing quote13 and humble option8.4. Broader train-passage underline and Chinese 铁 in notice are not imported."
+  },
+  {
+    "source_index": 3,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 12-2012\\Đáp án+Scrip N3 12-2012.pdf",
+    "sha256": "812cb567515f881894eb723326ad41853e8f0e04aae158f6c6524a9e57f970b2",
+    "review": "Physical1 full render read for initial vocabulary explanation; physical14 generated but not used as testimony. Supplementary answer/script file does not establish original question wording."
+  },
+  {
+    "source_index": 4,
+    "path": "src\\Yuuki Bui\\Đề thi N3 các năm Yuuki Bùi\\N3 12-2012\\Đề N3 12-2012.pdf",
+    "sha256": "bacbc5bb97e3500a95f280252e6a19b784221b364e2eb2a1cbbe1d9e7e7cbed5",
+    "review": "SELECTED PRINCIPAL: cover1 and all written physical2–9 (printed1–8) fully read, with enlarged reference targets and final full-page recheck. Complete74questions,296choices,12operative headings,nine contexts and one STAR example. Listening10–11 and advertising12 excluded. No visible ruby on these written pages."
+  },
+  {
+    "source_index": 5,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\N3_12_2012_listening.html",
+    "sha256": "d99a51c5da9ed7a95ca2657b2852f37a49232b09030866308698ac1b3f60625d",
+    "review": "Archived listening HTML excluded before written candidate review."
+  },
+  {
+    "source_index": 6,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\reading\\N3_12_2012_reading.html",
+    "sha256": "f54a01d146ba9e4e2e65c3b3f4a87bb5ee6c6a08247e1717ceb77152bea33fd7",
+    "review": "Native archived reading HTML focused on grammar8/13–18, final instruction, reading37 fourth distractor and recycling notice. Corrupt travel-company heading is not adopted; archive is not the principal."
+  },
+  {
+    "source_index": 7,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\vocab\\N3_12_2012_vocab.html",
+    "sha256": "3ee03acf516b5d509e9e3fe040b094498d459c05dc6300361971332e33b125fe",
+    "review": "Archived vocabulary HTML extracted as supplementary lead; earlier candidate/historical comparisons reread. No claim that the native file was fully independently read; complete principal and distinct8 supply the full question comparison."
+  },
+  {
+    "source_index": 8,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.12\\2012年12月N3真题.pdf",
+    "sha256": "960998904ebf114c9b8b9cfa84730a08175a9c51ccb8f860c8924dd2dcb0778e",
+    "review": "Materially distinct dense paper: all written physical2–10 and complete key13 read at full resolution. Cover100-minute written duration and contacts for listening11–12 inspected. No STAR example, no email intro/signature and no ski/vegetable glossary; many option stops omitted. Some bold reference targets replace underlining. Full primary comparison does not imply independent acquisition."
+  },
+  {
+    "source_index": 9,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.12\\答案解析和听力原文\\2012年12月N3听力原文.pdf",
+    "sha256": "d72de98574413b64a48eafeafe291ecec62af3e7b6b93f01120e75548bd85f2a",
+    "review": "Listening PDF excluded."
+  },
+  {
+    "source_index": 10,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.12\\答案解析和听力原文\\2012年12月N3听力译文.pdf",
+    "sha256": "075af89d427858794f6d8c951399203a752c8ca82bf4958330a5617736b71155",
+    "review": "Listening translation PDF and alias excluded."
+  },
+  {
+    "source_index": 11,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.12\\答案解析和听力原文\\2012年12月N3答案解析.pdf",
+    "sha256": "64b1271d3389fc05e1aabf4b8f92adc48c926dc24eedcb883f845f20ddc780e2",
+    "review": "Answer/interpretation supplement inventoried; native extraction mostly page overlays. Not claimed fully read or used as original wording evidence."
+  },
+  {
+    "source_index": 12,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\2012\\2012.12\\答案解析和听力原文\\2012年12月N3阅读译文.pdf",
+    "sha256": "ddd07016a511d2584864f7eb7245391b42252afb050dd8fb21c729e25716bc1d",
+    "review": "Reading translation supplement and alias inventoried; not used as literal Japanese question authority."
+  },
+  {
+    "source_index": 13,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3分数计算说明.xls",
+    "sha256": "41ca46105be02fb10a68f4089462f70bd9c587299feaf8782250c093ba5a13c3",
+    "review": "Generic score-calculation workbook and aliases excluded."
+  },
+  {
+    "source_index": 14,
+    "path": "src\\日语JLPT历年真题\\N3真题（2010-2026.07）\\N3答题卡.pdf",
+    "sha256": "bfbc89f3a6c67b5f2f96269af6c8bed60b47ef86f3aa26d37e08bc61f769dc4a",
+    "review": "Generic answer card and aliases excluded; not this sitting’s mapped key."
+  },
+  {
+    "source_index": 15,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年12月\\【1】2012年12月N3 真题.pdf",
+    "sha256": "147ca46c3f76b3f6a931fb6463cffc26d116be4a958dd31abae5e8fe1aad8b18",
+    "review": "Contacts physical1–13 reviewed: same body/layout family as8, different packaging/key layout. Not a separate independent textual vote."
+  },
+  {
+    "source_index": 16,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年12月\\【1】2012年12月N3答案解析+听力原文.pdf",
+    "sha256": "b05f350cd138afac21422e34a6ad06ca211ba407cf2c79f75d21073e2c7d9396",
+    "review": "Answer/listening supplement inventoried; not claimed fully read or independent."
+  },
+  {
+    "source_index": 17,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年12月\\【2】2012年12月N3 真题.pdf",
+    "sha256": "d44d51093aab101922edac16a62505da9b97292df5476d48b1ef134f121b4993",
+    "review": "Contacts physical1–12 reviewed, same spacious-body family as0; full key14 read and all74entries checked. The contact13 file exists but is not needed for literal testimony."
+  },
+  {
+    "source_index": 18,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道一\\日语N3真题\\2010年-2020年\\2012年12月\\【2】2012年12月N3答案解析+听力原文.pdf",
+    "sha256": "97387022e2f2a6582122bb5c866477b762cc93e076cdd54cb5ec7391ae1cba42",
+    "review": "Focused physical5 grammar8 explanation inspected in prior review. Native CJK mapping is garbled and not quoted as literal source text; no whole-file reading claim."
+  },
+  {
+    "source_index": 19,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\2012.12 n3 听力原文2.pdf",
+    "sha256": "53cbeeffeca64be91c5a823373ed7c33fc46990ecffb1fac091fe7084274519b",
+    "review": "Listening PDF excluded."
+  },
+  {
+    "source_index": 20,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\2012年12月 N3听力原文.doc",
+    "sha256": "85905b69ef46787db8d4ff2e56708420150262ae2c42861188b6d3b8a93ae5eb",
+    "review": "Listening translation PDF excluded."
+  },
+  {
+    "source_index": 21,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\2012年12月 N3真题.doc",
+    "sha256": "ad89b33ca7438c89f80f244becbed9a090e80b191505ac9a35cf26b84685b47f",
+    "review": "Legacy question DOC extracted read-only from CFB streams. All grammar1–23 and reading24–39 text, headings and non-image contexts read; vocabulary sampled only. Embedded email/notice images are not claimed recovered from text. Same broken8syntax; humble option4; quoted greeting full stop; unrelated travel heading."
+  },
+  {
+    "source_index": 22,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\2012年12月 N3真题答案.doc",
+    "sha256": "4257d97385d440d0c3f13939beb69c6f7bf993f8b56e612556f2657f41412d02",
+    "review": "Legacy answer DOC extracted read-only from CFB. Complete74written-key table read and matched; later listening keys excluded."
+  },
+  {
+    "source_index": 23,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3词汇（前3题）.pdf",
+    "sha256": "677c30038180bbe147a3f1e2f6b9e22205795d34cab2f17635f7a7d9add136c9",
+    "review": "Vocabulary explanation first three tasks inventoried/native extracted; not a necessary independent resolver after full question and key checks; no complete reading claim."
+  },
+  {
+    "source_index": 24,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3词汇（第4、5题）.pdf",
+    "sha256": "7a6bb7b2f1a0be868677fb7afa1054095bf2afe3cc3bca38845b0597a134bde0",
+    "review": "Vocabulary explanation last two tasks inventoried/native extracted; not used as sole literal question authority."
+  },
+  {
+    "source_index": 25,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3语法解析（第2题）.pdf",
+    "sha256": "6773565ed2b25f4a7c64bd1d10593229b528c08c041e0eee292f021c70e9a8cc",
+    "review": "Complete two-page native STAR explanation read. All five sequences1324/2431/4231/3412/2143 and third-slot answers2/3/3/1/4 checked."
+  },
+  {
+    "source_index": 26,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3语法解析（第3题）.pdf",
+    "sha256": "c9089f2d21a842d432bc110e0cba6f779441068f6a4a80325acbcabe0c61c78d",
+    "review": "Complete two-page cloze explanation read; answers4/2/4/3/1 and discourse reasoning checked."
+  },
+  {
+    "source_index": 27,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3语法（第1题）.pdf",
+    "sha256": "3fc1ebafb3c9e8b9152e153314bad7c753819edff4927960a9520a4497bf59c4",
+    "review": "All six native grammar explanation pages read. Grammar8 key3 on physical3, humble distractor explanation on4; bare connector remains unrecovered. These notes explain intended honorific roles without proving original stem form."
+  },
+  {
+    "source_index": 28,
+    "path": "src\\日语JLPT真题1992～2025.12（及时转存，避免丢失）\\渠道二\\N3历年真题\\2012.12\\真题解析\\2012年12月N3阅读解析（全）.pdf",
+    "sha256": "49483597391674774d40324ba674400b8d10e513a14bdbaa3ffff689b0d7b10c",
+    "review": "All six native reading explanation pages read. Header incorrectly labels July; content is December. Question24 printed answer3 conflicts with prose2; question26 printed2 is correct but prose calls its description1; question38 Chinese prompt drops the negative while key2/reason exclude used cookware. All reconciled against actual options and three printed key tables."
+  },
+  {
+    "source_index": 29,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p1-q01-img01.jpg",
+    "sha256": "512d108c6c14a66268cde418bbed799d1f8668a57f1b910687c22977f7c9806c",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 30,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p1-q05-img01.jpg",
+    "sha256": "39fe9a65f24333aead1daab5e1712cbb6a79513cc6fbfad4479d89a0d5db874c",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 31,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p4-q01-img01.jpg",
+    "sha256": "12d8687ae09791d71daa0eb86d7e708af214b729eb20f2b30afe6465f9e6ec8e",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 32,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p4-q02-img01.jpg",
+    "sha256": "5b2d457dc4a66f94588f0313dab585dec57bb584f2b941e8348bd3390195a8a2",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 33,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p4-q03-img01.jpg",
+    "sha256": "d356ef353d0411fb10ff1b2b86b81278b78c97ac59e85f7eab522a8c7f8e3fbc",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 34,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_l-p4-q04-img01.jpg",
+    "sha256": "712c4b402dec2211af5ce902eb8a43cd043316578fa7e0726517681ca01f56f2",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 35,
+    "path": "src\\munjaJLPT\\N3\\2012-12_N3\\images\\2012-12_N3_s12-q01-img01.jpg",
+    "sha256": "99b3513b88e162a389770e7fb918cdf971fc4e4ac9b9176364005581a434e38d",
+    "review": "Whole structured-copy recycling advertisement JPEG viewed and compared, including phone6789, all conditions and title exclamation mark."
+  },
+  {
+    "source_index": 36,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N31.png",
+    "sha256": "e93d54ab8b5770c919f509fe74978b0abd6c20a5471574dab7a1664aad86b353",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 37,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N32.png",
+    "sha256": "f5fb5c3f1ab012ed8a6d7956af2272131d4b2df24cac8457b9f2c024202afd6e",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 38,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N33.png",
+    "sha256": "b5ad0f988a0a8089a8b2da7ded56c398f025c3d82f662b04fdeb452996402b8d",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 39,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N34.png",
+    "sha256": "a46c42c95a1c0b6ea59fa42a194f3cb8fc1108cd242e0fbb93ee23dd6b77fc9b",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 40,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N35.png",
+    "sha256": "ee2b839ac5181a628a6e004896461da28b0c307510300bc45d357b8ff177fe1a",
+    "review": "Listening image excluded from written reconstruction."
+  },
+  {
+    "source_index": 41,
+    "path": "src\\zzClassic_ArchiveOnly De Thi Tieng Nhat\\dethitiengnhat_N3\\listening\\listening_images\\201212N36.png",
+    "sha256": "885f9bc9f959ac6051d733889b26de99f69dd7cdf06bc6c1b3e3ce2b39d94cf0",
+    "review": "Listening image excluded from written reconstruction."
+  }
+]

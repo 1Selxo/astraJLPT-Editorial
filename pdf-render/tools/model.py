@@ -142,7 +142,9 @@ def compose(unit,mode='auto',component='written',variant='regular'):
  model['public_output']=identity(unit,info,mode)
  if model['public_output']['class']=='workbook':
   expected=model['public_output']['publication']
-  if model.get('publication',{}).get('kind')!='workbook' or model['publication'].get('year')!=expected['year']:
+  publication=model.get('publication',{})
+  if (publication.get('id')!=expected['publication_id'] or publication.get('sitting') is not None
+      or any(publication.get(k)!=expected[k] for k in ('kind','year','title'))):
    raise ValueError('Workbook cover identity differs from the publication registry')
  from instruction_selectors import resolve as resolve_selectors
  resolve_selectors(model)

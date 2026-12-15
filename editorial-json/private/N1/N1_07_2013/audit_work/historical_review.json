@@ -1,0 +1,844 @@
+[
+  {
+    "row": 1,
+    "original_sequence": 35,
+    "locator": "",
+    "targets": [
+      "reading-b005"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: ゕッシュ → アッシュ. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 2,
+    "original_sequence": 36,
+    "locator": "",
+    "targets": [
+      "reading-b005",
+      "reading-b006",
+      "reading-b010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 尐 → 少. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html",
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "row": 3,
+    "original_sequence": 204,
+    "locator": "",
+    "targets": [
+      "vocab-q021",
+      "vocab-q023",
+      "vocab-q026",
+      "vocab-q040"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 尐 → 少. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 4,
+    "original_sequence": 316,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 若苦向け → 若者向け. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 5,
+    "original_sequence": 317,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: この丁率さ → この丁寧さ. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 6,
+    "original_sequence": 318,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 店内に客で混雑 → 店内が客で混雑. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 7,
+    "original_sequence": 319,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 道路もショッピングカート → 通路もショッピングカート. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 8,
+    "original_sequence": 320,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: カードを止めて商品 → カートを止めて商品. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 9,
+    "original_sequence": 321,
+    "locator": "",
+    "targets": [
+      "reading-b009"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: というのだから、需きた → というのだから、驚きだ. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b009-content-html"
+    ]
+  },
+  {
+    "row": 10,
+    "original_sequence": 322,
+    "locator": "",
+    "targets": [
+      "reading-q019"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 商品のデザ ン性 → 商品のデザイン性. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q019-options-0"
+    ]
+  },
+  {
+    "row": 11,
+    "original_sequence": 433,
+    "locator": "",
+    "targets": [
+      "vocab-q023"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 生活スタ ル → 生活スタイル. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 12,
+    "original_sequence": 5943,
+    "locator": "Problem 8 instruction",
+    "targets": [
+      "reading-s01"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 問題8 次の(1 から(,4 の文章 → 問題8 次の(1)から(4)の文章. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 13,
+    "original_sequence": 5944,
+    "locator": "passage 1 quotation",
+    "targets": [
+      "reading-b001"
+    ],
+    "current_assessment": "Retain comma afterそれとも as a witnessed Word/compact variant. Historical rationale correctly says principalno comma but its resultingtextkept one; newPDmakes this explicit.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b001-content"
+    ]
+  },
+  {
+    "row": 14,
+    "original_sequence": 5945,
+    "locator": "passage 1 citation title",
+    "targets": [
+      "reading-b001"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 「AERA MooK」 → 『AERA Mook』. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b001-content"
+    ]
+  },
+  {
+    "row": 15,
+    "original_sequence": 5946,
+    "locator": "passage 1 note marker",
+    "targets": [
+      "reading-b001"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: だが、趨勢(注)としては → だが、(注) 趨勢としては. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b001-content"
+    ]
+  },
+  {
+    "row": 16,
+    "original_sequence": 5947,
+    "locator": "passage 2 particle",
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 社会め進む方向 → 社会の進む方向. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b002-content"
+    ]
+  },
+  {
+    "row": 17,
+    "original_sequence": 5948,
+    "locator": "passage 2 note 1 position",
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 私たちの行く(注1) 手を → 私たちの(注1) 行く手を. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b002-content"
+    ]
+  },
+  {
+    "row": 18,
+    "original_sequence": 5949,
+    "locator": "passage 2 note 2 position",
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 一条(注2) の光 → (注2) 一条の光. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b002-content"
+    ]
+  },
+  {
+    "row": 19,
+    "original_sequence": 5950,
+    "locator": "passage 2 citation",
+    "targets": [
+      "reading-b002"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: (高山博『歴史学未来へのまなざし――中世シチリゕからグローバル・ヒストリーヘ』による) → (高山博『歴史学　未来へのまなざし―中世シチリアからグローバル・ヒストリーへ』による). Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b002-content"
+    ]
+  },
+  {
+    "row": 20,
+    "original_sequence": 5951,
+    "locator": "passage 3 opening",
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 昔もいまも、才覚といのは一定のXX → 昔も今も、才覚というのは一定の軌道. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b003-content"
+    ]
+  },
+  {
+    "row": 21,
+    "original_sequence": 5952,
+    "locator": "passage 3 stray quote",
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: そんな例外的な「能力が備わっていたら → そんな例外的な能力が備わっていたら. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b003-content"
+    ]
+  },
+  {
+    "row": 22,
+    "original_sequence": 5953,
+    "locator": "passage 3 献身",
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 社員の労働と訳身 → 社員の労働と献身. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b003-content"
+    ]
+  },
+  {
+    "row": 23,
+    "original_sequence": 5954,
+    "locator": "passage 3 citation",
+    "targets": [
+      "reading-b003"
+    ],
+    "current_assessment": "Fullprincipal/Wordimagecitation retained; alternate compact/retypedtitles remainuncertain, not independently authenticated.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b003-content"
+    ]
+  },
+  {
+    "row": 24,
+    "original_sequence": 5955,
+    "locator": "passage 4 note 1 position",
+    "targets": [
+      "reading-b004"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: しっかと(注1) 絶望し → (注1) しっかと絶望し. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b004-content"
+    ]
+  },
+  {
+    "row": 25,
+    "original_sequence": 5956,
+    "locator": "passage 4 note 2 position",
+    "targets": [
+      "reading-b004"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 希望に転化(注2) して → 希望に(注2) 転化して. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b004-content"
+    ]
+  },
+  {
+    "row": 26,
+    "original_sequence": 5957,
+    "locator": "Problem 9 instruction",
+    "targets": [
+      "reading-s02"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 問題9 次の(1 から(3) の文章 → 問題9 次の(1)から(3)の文章. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 27,
+    "original_sequence": 5958,
+    "locator": "passage 6 note 1 position",
+    "targets": [
+      "reading-b006"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: か。素読(注1) など → か。(注1) 素読など. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "row": 28,
+    "original_sequence": 5959,
+    "locator": "passage 6 note 2 position",
+    "targets": [
+      "reading-b006"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 強制的、修養(注2) 的なもの → 強制的、(注2) 修養的なもの. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "row": 29,
+    "original_sequence": 5960,
+    "locator": "passage 6 note 3 position",
+    "targets": [
+      "reading-b006"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 教育メソッド(注3) であった → 教育(注3) メソッドであった. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "row": 30,
+    "original_sequence": 5961,
+    "locator": "media OCR",
+    "targets": [
+      "reading-b006",
+      "reading-q009",
+      "reading-q010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: メデゖゕ → メディア. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b006-content-html"
+    ]
+  },
+  {
+    "row": 31,
+    "original_sequence": 5962,
+    "locator": "Q58 answer key",
+    "targets": [
+      "reading-q013"
+    ],
+    "current_assessment": "Keep Q58key3; directpassage andprincipal17key3confirm. Allcurrent70keys preserved.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q013-stem"
+    ]
+  },
+  {
+    "row": 32,
+    "original_sequence": 5963,
+    "locator": "passage 8 particle",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 自然石かつみかさなって → 自然石がつみかさなって. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 33,
+    "original_sequence": 5964,
+    "locator": "passage 8 note 1 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: ある部分はたちどころ(注2) に、べつの部分 → ある部分は(注1) たちどころに、べつの部分. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 34,
+    "original_sequence": 5965,
+    "locator": "passage 8 note 2 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: Aなる(注2) 害虫 → (注2) Aなる害虫. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 35,
+    "original_sequence": 5966,
+    "locator": "passage 8 note 3 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: なりふり(注3) かまわず → (注3) なりふりかまわず. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 36,
+    "original_sequence": 5967,
+    "locator": "passage 8 つっぱしった",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 方向へっっぱしった → 方向へつっぱしった. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 37,
+    "original_sequence": 5968,
+    "locator": "passage 8 note 4 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 皮相(注4) 的見解 → (注4) 皮相的見解. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 38,
+    "original_sequence": 5969,
+    "locator": "passage 8 note 5 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: かく(注5)ならざる → (注5) かくならざる. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 39,
+    "original_sequence": 5970,
+    "locator": "passage 8 note 6 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 必然性がやど(注6)されていた → 必然性が(注6) やどされていた. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 40,
+    "original_sequence": 5971,
+    "locator": "passage 8 note 7 position",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: として棲息(注7)していた → として(注7) 棲息していた. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 41,
+    "original_sequence": 5972,
+    "locator": "passage 8 citation",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: (レ チェル・カーソン著・青樹簗一訳『沈黙の春』一筑波常治の｢解説｣による) → (レイチェル・カーソン著・青樹簗一訳『沈黙の春』筑波常治の「解説」による). Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 42,
+    "original_sequence": 5973,
+    "locator": "passage 8 wave-dash note",
+    "targets": [
+      "reading-b008"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: (注2) ~なる:ここでは、~という → (注2) ～なる:ここでは、～という. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b008-content-html"
+    ]
+  },
+  {
+    "row": 43,
+    "original_sequence": 5974,
+    "locator": "Q59 prompt letters",
+    "targets": [
+      "reading-q014"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: をAB C Dを用いて → をABCDを用いて. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 44,
+    "original_sequence": 5975,
+    "locator": "Q60 choice 3",
+    "targets": [
+      "reading-q015"
+    ],
+    "current_assessment": "KeepQ60option3質の進化 with public有用性/実用性/無効性 rivals; key4doesnot authenticate wrongchoice.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q015-options-2"
+    ]
+  },
+  {
+    "row": 45,
+    "original_sequence": 5976,
+    "locator": "Q61 choice 3",
+    "targets": [
+      "reading-q016"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 産業が発展しはしめたころ → 産業が発展しはじめたころ. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 46,
+    "original_sequence": 5977,
+    "locator": "Q62 choice 1",
+    "targets": [
+      "reading-q017"
+    ],
+    "current_assessment": "KeepQ62option1industrialization with publicdistinctdistractors; reject literalduplicatedprompt.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q017-options-0"
+    ]
+  },
+  {
+    "row": 47,
+    "original_sequence": 5978,
+    "locator": "Problem 11 instruction",
+    "targets": [
+      "reading-s04"
+    ],
+    "current_assessment": "Keep principalProblem11文章/nocomma; laterretype意見文/commaandincorrect2*3score are disclosed.",
+    "public_case_ids": [
+      "N1_07_2013-reading-s04-heading"
+    ]
+  },
+  {
+    "row": 48,
+    "original_sequence": 5979,
+    "locator": "Q64 choice 1",
+    "targets": [
+      "reading-q019"
+    ],
+    "current_assessment": "KeepQ64option1withpublicshorter購入の効率rival; oldduplicatedprompt rejected.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q019-options-0"
+    ]
+  },
+  {
+    "row": 49,
+    "original_sequence": 5980,
+    "locator": "passage 10 note 1 position",
+    "targets": [
+      "reading-b010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 歯(注1) の浮くような → (注1) 歯の浮くような. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "row": 50,
+    "original_sequence": 5981,
+    "locator": "passage 10 quote and note 2",
+    "targets": [
+      "reading-b010"
+    ],
+    "current_assessment": "Note2complete-wordanchor is supported; bracketclaim is false: principalprints［対話］. Retainedcornerbrackets nowcase+PD.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "row": 51,
+    "original_sequence": 5982,
+    "locator": "passage 10 note 3 position",
+    "targets": [
+      "reading-b010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 不分明(注3) なところ → (注3) 不分明なところ. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "row": 52,
+    "original_sequence": 5983,
+    "locator": "passage 10 note 4 position",
+    "targets": [
+      "reading-b010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: いわん(注4) や共感 → (注4) いわんや共感. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "row": 53,
+    "original_sequence": 5984,
+    "locator": "passage 10 リアル",
+    "targets": [
+      "reading-b010"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: リゕル → リアル. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b010-content-html"
+    ]
+  },
+  {
+    "row": 54,
+    "original_sequence": 5985,
+    "locator": "Q67 choices アドバイス",
+    "targets": [
+      "reading-q022"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: ゕドバ ス → アドバイス. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 55,
+    "original_sequence": 5986,
+    "locator": "Q68 choice 2 ending",
+    "targets": [
+      "reading-q023"
+    ],
+    "current_assessment": "Keep見守るwithoutよ provisionally; the laterretype repeatsよ, validbutunusualanswerstyle. Publiccase distinguisheshistoricaluncertaintyfromstylisticpreference.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q023-options-1"
+    ]
+  },
+  {
+    "row": 56,
+    "original_sequence": 5987,
+    "locator": "Problem 13 instruction",
+    "targets": [
+      "reading-s06"
+    ],
+    "current_assessment": "Keepprincipalつぎは;compact下のページはandWord/structured右のページはarepublic.",
+    "public_case_ids": [
+      "N1_07_2013-reading-s06-heading"
+    ]
+  },
+  {
+    "row": 57,
+    "original_sequence": 5988,
+    "locator": "Q70 name",
+    "targets": [
+      "reading-q025"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 70. アッさんは → 70. アンさんは. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 58,
+    "original_sequence": 5989,
+    "locator": "health-check notice",
+    "targets": [
+      "reading-b011"
+    ],
+    "current_assessment": "Keepallnoticecontent; newframe/issuerunderlineadded. Image⑧andlaterretypedduplicatemarkers rejected.",
+    "public_case_ids": [
+      "N1_07_2013-reading-b011-content-html"
+    ]
+  },
+  {
+    "row": 59,
+    "original_sequence": 5990,
+    "locator": "Q22 choice 4 quotation marks",
+    "targets": [
+      "vocab-q022"
+    ],
+    "current_assessment": "Historicalprincipalcornerbracketclaimfalse: prints［］. Current「」retainedascase+PD; targetspan repairedseparately.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q022-options-1-html",
+      "N1_07_2013-vocab-q022-options-3-html"
+    ]
+  },
+  {
+    "row": 60,
+    "original_sequence": 5991,
+    "locator": "Q23 choice 4 particle",
+    "targets": [
+      "vocab-q023"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 食品ばなるべく → 食品はなるべく. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": []
+  },
+  {
+    "row": 61,
+    "original_sequence": 5992,
+    "locator": "cloze title note 1 position",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Retainprincipalpreposednote;compactpostposednote isrealalternative.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 62,
+    "original_sequence": 5993,
+    "locator": "cloze note 2 position",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Retainprincipalpreposednote;compactpostposednote isrealalternative.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 63,
+    "original_sequence": 5994,
+    "locator": "cloze slot 41 punctuation",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 【41】その銀杏 → 【41】、その銀杏. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 64,
+    "original_sequence": 5995,
+    "locator": "cloze slot 43 punctuation",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 【43】裏山から → 【43】。裏山から. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 65,
+    "original_sequence": 5996,
+    "locator": "cloze 庫裡",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Keepprincipal庫裡/twonotes;compact庫裏withnote3isprinted, notinvented.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 66,
+    "original_sequence": 5997,
+    "locator": "cloze ひらりと",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Historicalclaimprincipalprintsひらりとfalse: itprintsひらと. Retaincompact-supportedひらりと, withstructuredひらひらと rival; currentPDrecordsdeparture.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 67,
+    "original_sequence": 5998,
+    "locator": "cloze ざわざわ",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Historicalclaimprincipalprintsざわざわfalse: itreadsさわさわ. Retaincompactざわざわwithcase+PD; bothsoundwordspossible.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 68,
+    "original_sequence": 5999,
+    "locator": "cloze ending and citation",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Retain the surviving repair after whole-field review: 今年の落葉は【45】<br><br> → 今年の落葉は【45】。<br><br><div style=\"text-align:right\">(日本文藝家協会編『新茶とアカシア』による)</div>. Principal pixels and full Japanese context support the retained reading; material field-level rivals, where present, are separately public.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 69,
+    "original_sequence": 6000,
+    "locator": "cloze notes 1 and 2",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Do notcallcompactglossesunrelated: allthreenotesarevisiblyprinted. Retainprincipaltwo-noteeditionwithcase.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 70,
+    "original_sequence": 6001,
+    "locator": "cloze spurious note 3",
+    "targets": [
+      "vocab-b001"
+    ],
+    "current_assessment": "Do notcallnote3invented: compactprints庫裏definition. Editionuncertaintypublic.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-b001-content-html"
+    ]
+  },
+  {
+    "row": 71,
+    "original_sequence": 6002,
+    "locator": "Q44 choice 2",
+    "targets": [
+      "vocab-q044"
+    ],
+    "current_assessment": "Keepそういえばwithgenuineかわりに/かえってwrong-choice rivals. Correctkey4doesnotsettlethem.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q044-options-0",
+      "N1_07_2013-vocab-q044-options-1"
+    ]
+  }
+]

@@ -1,0 +1,2185 @@
+{
+  "unit": "N1_2002",
+  "item_evidence": {
+    "vocab-b001": {
+      "physical_pages": [
+        326
+      ],
+      "question_ids": [
+        "vocab-q001",
+        "vocab-q002",
+        "vocab-q003",
+        "vocab-q004"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q001": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q002": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q003": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q004": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b002": {
+      "physical_pages": [
+        326
+      ],
+      "question_ids": [
+        "vocab-q005",
+        "vocab-q006",
+        "vocab-q007"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q005": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q006": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q007": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b003": {
+      "physical_pages": [
+        326
+      ],
+      "question_ids": [
+        "vocab-q008",
+        "vocab-q009",
+        "vocab-q010",
+        "vocab-q011"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q008": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q009": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q010": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q011": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b004": {
+      "physical_pages": [
+        326
+      ],
+      "question_ids": [
+        "vocab-q012",
+        "vocab-q013",
+        "vocab-q014",
+        "vocab-q015"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q012": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q013": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q014": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q015": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q016": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q017": {
+      "physical_pages": [
+        326
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q018": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q019": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q020": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b005": {
+      "physical_pages": [
+        327
+      ],
+      "question_ids": [
+        "vocab-q021",
+        "vocab-q022",
+        "vocab-q023",
+        "vocab-q024"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q021": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q022": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q023": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q024": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b006": {
+      "physical_pages": [
+        327
+      ],
+      "question_ids": [
+        "vocab-q025",
+        "vocab-q026",
+        "vocab-q027",
+        "vocab-q028"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q025": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q026": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q027": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q028": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b007": {
+      "physical_pages": [
+        327
+      ],
+      "question_ids": [
+        "vocab-q029",
+        "vocab-q030",
+        "vocab-q031"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q029": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q030": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q031": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-b008": {
+      "physical_pages": [
+        327
+      ],
+      "question_ids": [
+        "vocab-q032",
+        "vocab-q033",
+        "vocab-q034",
+        "vocab-q035"
+      ],
+      "kind": "shared_target_sentence"
+    },
+    "vocab-q032": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q033": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q034": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q035": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q036": {
+      "physical_pages": [
+        327
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q037": {
+      "physical_pages": [
+        327,
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q038": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q039": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q040": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q041": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q042": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q043": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q044": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q045": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q046": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q047": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q048": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q049": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q050": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q051": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q052": {
+      "physical_pages": [
+        328
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q053": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q054": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q055": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q056": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q057": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q058": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q059": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q060": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q061": {
+      "physical_pages": [
+        329
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q062": {
+      "physical_pages": [
+        329,
+        330
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q063": {
+      "physical_pages": [
+        330
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q064": {
+      "physical_pages": [
+        330
+      ],
+      "kind": "scored_question"
+    },
+    "vocab-q065": {
+      "physical_pages": [
+        330
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b001": {
+      "physical_pages": [
+        333
+      ],
+      "question_ids": [
+        "reading-q001",
+        "reading-q002",
+        "reading-q003",
+        "reading-q004",
+        "reading-q005",
+        "reading-q006",
+        "reading-q007"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q001": {
+      "physical_pages": [
+        333,
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q002": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q003": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q004": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q005": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q006": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q007": {
+      "physical_pages": [
+        334
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b002": {
+      "physical_pages": [
+        334,
+        335
+      ],
+      "question_ids": [
+        "reading-q008",
+        "reading-q009",
+        "reading-q010",
+        "reading-q011"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q008": {
+      "physical_pages": [
+        335
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q009": {
+      "physical_pages": [
+        335
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q010": {
+      "physical_pages": [
+        335
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q011": {
+      "physical_pages": [
+        335
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b003": {
+      "physical_pages": [
+        335,
+        336
+      ],
+      "question_ids": [
+        "reading-q012",
+        "reading-q013",
+        "reading-q014",
+        "reading-q015"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q012": {
+      "physical_pages": [
+        336
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q013": {
+      "physical_pages": [
+        336
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q014": {
+      "physical_pages": [
+        336
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q015": {
+      "physical_pages": [
+        336
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b004": {
+      "physical_pages": [
+        336
+      ],
+      "question_ids": [
+        "reading-q016",
+        "reading-q017",
+        "reading-q018"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q016": {
+      "physical_pages": [
+        337
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q017": {
+      "physical_pages": [
+        337
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q018": {
+      "physical_pages": [
+        337
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b005": {
+      "physical_pages": [
+        337
+      ],
+      "question_ids": [
+        "reading-q019",
+        "reading-q020"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q019": {
+      "physical_pages": [
+        337
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q020": {
+      "physical_pages": [
+        337
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b006": {
+      "physical_pages": [
+        338
+      ],
+      "question_ids": [
+        "reading-q021"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q021": {
+      "physical_pages": [
+        338
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b007": {
+      "physical_pages": [
+        338
+      ],
+      "question_ids": [
+        "reading-q022"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q022": {
+      "physical_pages": [
+        338
+      ],
+      "kind": "scored_question"
+    },
+    "reading-b008": {
+      "physical_pages": [
+        338
+      ],
+      "question_ids": [
+        "reading-q023"
+      ],
+      "kind": "required_context"
+    },
+    "reading-q023": {
+      "physical_pages": [
+        338,
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q024": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q025": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q026": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q027": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q028": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q029": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q030": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q031": {
+      "physical_pages": [
+        339
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q032": {
+      "physical_pages": [
+        339,
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q033": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q034": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q035": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q036": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q037": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q038": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q039": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q040": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q041": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q042": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q043": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q044": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q045": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q046": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q047": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q048": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q049": {
+      "physical_pages": [
+        340
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q050": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q051": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q052": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q053": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q054": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q055": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q056": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q057": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q058": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    },
+    "reading-q059": {
+      "physical_pages": [
+        341
+      ],
+      "kind": "scored_question"
+    }
+  },
+  "answer_reasoning": [
+    {
+      "item_id": "vocab-q001",
+      "key": 1,
+      "reason": "企業 is read きぎょう in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q002",
+      "key": 3,
+      "reason": "既婚者 is read きこんしゃ in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q003",
+      "key": 4,
+      "reason": "赴任 is read ふにん in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q004",
+      "key": 1,
+      "reason": "拒否 is read きょひ in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q005",
+      "key": 4,
+      "reason": "欠陥 is read けっかん in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q006",
+      "key": 3,
+      "reason": "厳しい is read きびしい in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q007",
+      "key": 4,
+      "reason": "措置 is read そち in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q008",
+      "key": 1,
+      "reason": "丘 is read おか in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q009",
+      "key": 2,
+      "reason": "別荘 is read べっそう in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q010",
+      "key": 3,
+      "reason": "海峡 is read かいきょう in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q011",
+      "key": 2,
+      "reason": "眺める is read ながめる in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q012",
+      "key": 3,
+      "reason": "介護 is read かいご in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q013",
+      "key": 3,
+      "reason": "施設 is read しせつ in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q014",
+      "key": 1,
+      "reason": "奉仕 is read ほうし in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q015",
+      "key": 2,
+      "reason": "奨励 is read しょうれい in this context; the other phonetic forms do not read the target.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q016",
+      "key": 2,
+      "reason": "要請 and 養成 share ようせい.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q017",
+      "key": 3,
+      "reason": "政策 and 製作 share せいさく.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q018",
+      "key": 2,
+      "reason": "福祉 and 副詞 share ふくし.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q019",
+      "key": 4,
+      "reason": "保障 and 補償 share ほしょう.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q020",
+      "key": 4,
+      "reason": "賢明 and 懸命 share けんめい.",
+      "key_source_pages": [
+        341
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q021",
+      "key": 2,
+      "reason": "The contextual spelling is 繊維; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q022",
+      "key": 2,
+      "reason": "The contextual spelling is 摩擦; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q023",
+      "key": 4,
+      "reason": "The contextual spelling is 探検; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q024",
+      "key": 3,
+      "reason": "The contextual spelling is 耐える; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q025",
+      "key": 2,
+      "reason": "The contextual spelling is 幼稚園; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q026",
+      "key": 3,
+      "reason": "The contextual spelling is 芽; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q027",
+      "key": 1,
+      "reason": "The contextual spelling is 無邪気; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q028",
+      "key": 4,
+      "reason": "The contextual spelling is 歓声; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q029",
+      "key": 2,
+      "reason": "The contextual spelling is 山岳; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q030",
+      "key": 3,
+      "reason": "The contextual spelling is 隔てて; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q031",
+      "key": 4,
+      "reason": "The contextual spelling is 紛争; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q032",
+      "key": 2,
+      "reason": "The contextual spelling is 収穫; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q033",
+      "key": 1,
+      "reason": "The contextual spelling is 肥料; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q034",
+      "key": 3,
+      "reason": "The contextual spelling is 濫用; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q035",
+      "key": 1,
+      "reason": "The contextual spelling is 昆虫; visually distinct wrong characters are preserved rather than normalized to valid words.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q036",
+      "key": 1,
+      "reason": "提携 and 提出 share 提; 訂正/法廷/丁寧 differ. Option4 particle issue is separately reviewed.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q037",
+      "key": 2,
+      "reason": "刑罰 and 刑事 share 刑; 掲載/軽率/休憩 differ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q038",
+      "key": 4,
+      "reason": "万人 and 万能 share 万; 晩年/看板/留守番 differ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q039",
+      "key": 1,
+      "reason": "適応 and 快適 share 適; 水滴/指摘/匹敵 differ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q040",
+      "key": 3,
+      "reason": "不振 and 振動 share 振; 審査/紳士/慎重 differ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q041",
+      "key": 1,
+      "reason": "Growing a beard is ひげを生やす.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q042",
+      "key": 4,
+      "reason": "A normative view of correct language use is 規範的.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q043",
+      "key": 1,
+      "reason": "使い方を誤る means to use incorrectly; the transitive object excludes the other verbs.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q044",
+      "key": 2,
+      "reason": "Shoes have a サイズ; body build belongs to people.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q045",
+      "key": 3,
+      "reason": "Repeated calls occur 頻繁に.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q046",
+      "key": 2,
+      "reason": "Receiving support is reassuring: 心強い.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q047",
+      "key": 4,
+      "reason": "A connected series of crimes is 一連の.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q048",
+      "key": 2,
+      "reason": "Social isolation is 孤立; retain principal passive されて, unlike comparator して.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q049",
+      "key": 1,
+      "reason": "An exaggerated bandage for a small injury is 大げさ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q050",
+      "key": 4,
+      "reason": "City temptations are 誘惑.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q051",
+      "key": 1,
+      "reason": "Deliberately acting despite expected defeat is あえて.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q052",
+      "key": 3,
+      "reason": "Suppressing progression is 抑制する.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q053",
+      "key": 4,
+      "reason": "Permission/agreement by parents is 同意; preserve historical question condition without applying present law.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q054",
+      "key": 3,
+      "reason": "Memories revive: よみがえる.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q055",
+      "key": 1,
+      "reason": "Exhaustion after consecutive sleepless nights is ふらふら.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q056",
+      "key": 3,
+      "reason": "Being put to effective use matches ability being used well, rather than lifespan, survival of tradition or livelihood.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q057",
+      "key": 2,
+      "reason": "Limited experience and a short elapsed time share temporal shallowness.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q058",
+      "key": 4,
+      "reason": "Suitability for a cover matches suitability for service work. Preserve the principal underline endpoint むいたら in option2.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q059",
+      "key": 1,
+      "reason": "Calendar year matches option1; the other uses mean age.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q060",
+      "key": 3,
+      "reason": "The future is intended, as in an uncertain future of the work; priority, previous meeting and spatial distance differ.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q061",
+      "key": 1,
+      "reason": "どうやら marks a tentative inference in option1; the competing sentences require different adverbial forms.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q062",
+      "key": 3,
+      "reason": "Not only walking but even standing is difficult: correct negative escalating use.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q063",
+      "key": 4,
+      "reason": "不満がある is the appropriate construction; preserve the deliberate misuse in distractors.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q064",
+      "key": 2,
+      "reason": "Gas poisoning is ガス中毒; the other contexts/constructions misuse the noun.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "vocab-q065",
+      "key": 4,
+      "reason": "An appearance at first sight contrasted with reality is the intended use of 一見.",
+      "key_source_pages": [
+        342
+      ],
+      "basis": "Complete item reasoning checked against collection table and individual/DOC written key image33; explanations mapped by content when their printed numbers drift."
+    },
+    {
+      "item_id": "reading-q001",
+      "key": 3,
+      "reason": "The opening says children are pressed to express themselves, rather than taught the difficulty of communication.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q002",
+      "key": 4,
+      "reason": "The immediately following sentence defines the difficulty as one’s words not reaching another person.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q003",
+      "key": 2,
+      "reason": "The love-letter analogy begins from failure of mutual understanding, not romance or technique.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q004",
+      "key": 4,
+      "reason": "The preceding clause describes unification of values under national goals.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q005",
+      "key": 3,
+      "reason": "Diverse individual decisions require coexistence of different values rather than selecting a superior value or leader.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q006",
+      "key": 1,
+      "reason": "転換を図ろう indicates a transition being pursued, not completed or common unchanged values.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q007",
+      "key": 1,
+      "reason": "The final paragraph requires a painful memory of difference and failed understanding, not repeated speech drills.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q008",
+      "key": 2,
+      "reason": "The second paragraph expressly defines buying as immediate purchase when interested.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q009",
+      "key": 1,
+      "reason": "Recognizing a dull book develops judgment; finishing it is expressly unnecessary.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q010",
+      "key": 3,
+      "reason": "The immediate antecedent is a book initially abandoned but later found interesting; rereading classics follows separately.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q011",
+      "key": 3,
+      "reason": "The overall argument begins with buying and keeping books available, permitting later reading and rediscovery.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q012",
+      "key": 1,
+      "reason": "The explicit opening appeal is to enjoy intellectual discovery; qualifications and achievement are contrasting practical concerns. Option3 wording is separately repaired from 卒業 to 学業.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q013",
+      "key": 4,
+      "reason": "The writer qualifies the preceding criticism: nevertheless students are not neglecting study.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q014",
+      "key": 3,
+      "reason": "The immediate antecedent is pressure to finish practical short-term goals.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q015",
+      "key": 2,
+      "reason": "Credits, further education and employment are the explicitly identified practical goals.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q016",
+      "key": 1,
+      "reason": "The following sentence gives fixed social status and roles as the reason, within the historical passage’s account.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q017",
+      "key": 4,
+      "reason": "The passage attributes limited intrafamily thanks to collective family life; the other choices reverse its claims.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q018",
+      "key": 2,
+      "reason": "The final paragraph describes increased family thanks as a change accompanying altered relationships.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q019",
+      "key": 4,
+      "reason": "The reported mistake is placing mail into the library return box, stated at the beginning.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q020",
+      "key": 2,
+      "reason": "Grey triggered a postal-box association because newer postal boxes were grey.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q021",
+      "key": 4,
+      "reason": "The contrast is between pleasure without instrumental purpose and exhausting purpose-directed activity. Individual/DOC Chinese49 wrongly foregrounds enjoyment; all keys, Japanese text and collection351 support4.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q022",
+      "key": 3,
+      "reason": "The conclusion endorses coordinating others as a needed household skill, alongside individual technique.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q023",
+      "key": 4,
+      "reason": "Choice4 matches all eight percentages and both sex/time labels. Choices1–3 misassign rows; preserve exact source bars and do not synthesize unprinted numeric endpoints.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q024",
+      "key": 4,
+      "reason": "Regardless of whether attending: いかんによらず.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q025",
+      "key": 2,
+      "reason": "失礼きわまりない modifies 態度; preserve principal 我慢できなかった over comparator 我慢ならなかった.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q026",
+      "key": 1,
+      "reason": "この一週間というもの denotes the whole recent period.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q027",
+      "key": 3,
+      "reason": "人口が変化する supplies the appropriate intransitive predicate and future expectation.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q028",
+      "key": 3,
+      "reason": "Dictionary-form verb plus なり expresses immediate succession.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q029",
+      "key": 4,
+      "reason": "分からないでもない concedes partial understanding.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q030",
+      "key": 2,
+      "reason": "He persisted undeterred by opposition: をものともせず.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q031",
+      "key": 1,
+      "reason": "たが最後 warns of an irrevocable consequence once the words are spoken.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q032",
+      "key": 2,
+      "reason": "一匹たりとも with a negative excludes even one kitten.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q033",
+      "key": 3,
+      "reason": "If it is for money: とあれば.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q034",
+      "key": 1,
+      "reason": "Volitional 言おうと forms concessive regardless of what anyone says.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q035",
+      "key": 3,
+      "reason": "The speaker experienced hardship in the past: つらい思いをした.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q036",
+      "key": 4,
+      "reason": "こそ悪いが concedes bad language while contrasting a kind character.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q037",
+      "key": 4,
+      "reason": "どんなに辛くとも means however hard things were.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q038",
+      "key": 2,
+      "reason": "A counterfactual past condition matches だろうに; preserve principal どんなことをしてでも助けた.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q039",
+      "key": 1,
+      "reason": "借金までして emphasizes going so far as borrowing to obtain the painting.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q040",
+      "key": 3,
+      "reason": "The passive and double negative warn burglary cannot be ruled out.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q041",
+      "key": 1,
+      "reason": "Repeated 食べては眠り describes the alternating cycle; each option supplies the two blanks in sequence.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q042",
+      "key": 2,
+      "reason": "恐れるにたりない means not worth fearing.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q043",
+      "key": 4,
+      "reason": "七つの学部に分かれている uses destination/category に with the intransitive verb. Principal option1 visually reads が分けて, not OCR’s missing が.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q044",
+      "key": 3,
+      "reason": "といったところだ characterizes it as no more than a pastime.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q045",
+      "key": 1,
+      "reason": "驚くにはあたらない means there is no need for great surprise.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q046",
+      "key": 4,
+      "reason": "感動させずにはおかない predicts an inevitable emotional effect on viewers; 物 is separately repaired to 者.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q047",
+      "key": 2,
+      "reason": "もう少しで…ところだった expresses an avoided near miss.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q048",
+      "key": 1,
+      "reason": "The people were forced to move: 引越しを余儀なくされた.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q049",
+      "key": 4,
+      "reason": "をおいてほかにはない singles out this location as the only choice.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q050",
+      "key": 3,
+      "reason": "さすが…だけのことはある recognizes skills expected from the former occupation.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q051",
+      "key": 2,
+      "reason": "ことはない denies any need to give up after one failure.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q052",
+      "key": 2,
+      "reason": "まるで…と言わんばかりだった describes the unspoken impression. Explanation354 misstates the polarity of option3; retain the source option and correct key2.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q053",
+      "key": 4,
+      "reason": "というものだ gives the speaker’s judgment that this is selfishness.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q054",
+      "key": 1,
+      "reason": "言わないまでも concedes review is necessary even if cancellation is not asserted.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q055",
+      "key": 4,
+      "reason": "にひきかえ contrasts the two salaries.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q056",
+      "key": 2,
+      "reason": "Volitional-passive されようものなら warns of the predictable adverse consequence.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q057",
+      "key": 1,
+      "reason": "もさることながら acknowledges the parents’ hope before prioritizing the son’s own wishes.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q058",
+      "key": 3,
+      "reason": "立場にあって describes the father’s situation as the responsible person.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    },
+    {
+      "item_id": "reading-q059",
+      "key": 3,
+      "reason": "彼女のことだから infers the action from her known character.",
+      "key_source_pages": [
+        343
+      ],
+      "basis": "Reasoning checked against collection written key343 and explanations348–355, and individual/DOC written key34. Translation disagreements do not override the Japanese task."
+    }
+  ],
+  "question_order": {
+    "vocab": [
+      "vocab-q001",
+      "vocab-q002",
+      "vocab-q003",
+      "vocab-q004",
+      "vocab-q005",
+      "vocab-q006",
+      "vocab-q007",
+      "vocab-q008",
+      "vocab-q009",
+      "vocab-q010",
+      "vocab-q011",
+      "vocab-q012",
+      "vocab-q013",
+      "vocab-q014",
+      "vocab-q015",
+      "vocab-q016",
+      "vocab-q017",
+      "vocab-q018",
+      "vocab-q019",
+      "vocab-q020",
+      "vocab-q021",
+      "vocab-q022",
+      "vocab-q023",
+      "vocab-q024",
+      "vocab-q025",
+      "vocab-q026",
+      "vocab-q027",
+      "vocab-q028",
+      "vocab-q029",
+      "vocab-q030",
+      "vocab-q031",
+      "vocab-q032",
+      "vocab-q033",
+      "vocab-q034",
+      "vocab-q035",
+      "vocab-q036",
+      "vocab-q037",
+      "vocab-q038",
+      "vocab-q039",
+      "vocab-q040",
+      "vocab-q041",
+      "vocab-q042",
+      "vocab-q043",
+      "vocab-q044",
+      "vocab-q045",
+      "vocab-q046",
+      "vocab-q047",
+      "vocab-q048",
+      "vocab-q049",
+      "vocab-q050",
+      "vocab-q051",
+      "vocab-q052",
+      "vocab-q053",
+      "vocab-q054",
+      "vocab-q055",
+      "vocab-q056",
+      "vocab-q057",
+      "vocab-q058",
+      "vocab-q059",
+      "vocab-q060",
+      "vocab-q061",
+      "vocab-q062",
+      "vocab-q063",
+      "vocab-q064",
+      "vocab-q065"
+    ],
+    "reading": [
+      "reading-q001",
+      "reading-q002",
+      "reading-q003",
+      "reading-q004",
+      "reading-q005",
+      "reading-q006",
+      "reading-q007",
+      "reading-q008",
+      "reading-q009",
+      "reading-q010",
+      "reading-q011",
+      "reading-q012",
+      "reading-q013",
+      "reading-q014",
+      "reading-q015",
+      "reading-q016",
+      "reading-q017",
+      "reading-q018",
+      "reading-q019",
+      "reading-q020",
+      "reading-q021",
+      "reading-q022",
+      "reading-q023",
+      "reading-q024",
+      "reading-q025",
+      "reading-q026",
+      "reading-q027",
+      "reading-q028",
+      "reading-q029",
+      "reading-q030",
+      "reading-q031",
+      "reading-q032",
+      "reading-q033",
+      "reading-q034",
+      "reading-q035",
+      "reading-q036",
+      "reading-q037",
+      "reading-q038",
+      "reading-q039",
+      "reading-q040",
+      "reading-q041",
+      "reading-q042",
+      "reading-q043",
+      "reading-q044",
+      "reading-q045",
+      "reading-q046",
+      "reading-q047",
+      "reading-q048",
+      "reading-q049",
+      "reading-q050",
+      "reading-q051",
+      "reading-q052",
+      "reading-q053",
+      "reading-q054",
+      "reading-q055",
+      "reading-q056",
+      "reading-q057",
+      "reading-q058",
+      "reading-q059"
+    ]
+  }
+}

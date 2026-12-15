@@ -1,0 +1,1276 @@
+{
+  "format": "handoff17_working_reading_review_v1",
+  "unit": "N1_07_2009",
+  "status": "final_literal_review_complete",
+  "headings": [
+    "問題Ⅰ　次の文章を読んで、後の問いに答えなさい。答えは、1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅱ　次の（1）から（3）の文章を読んで、それぞれの問いに対する答えとして最も適当なものを1・2・3・4から一つ選びなさい。",
+    "問題Ⅲ　次の（1）から（5）の文章を読んで、それぞれの問いに対する答えとして最も適当なものを1・2・3・4から一つ選びなさい。"
+  ],
+  "contexts": [
+    {
+      "id": "reading-b001",
+      "section_number": 1,
+      "question_start": 1,
+      "question_end": 7,
+      "content": {
+        "html": "<p>（次の文章は、「ぼく」と「<ruby>明子<rt>あきこ</rt></ruby>」の夫婦と二人の子どもについてのものである。）</p><p>ぼくたち、とりわけ明子は、親に似すぎている娘の<u data-reference-label=\"①\">そういう傾向</u>をなんとか<span data-note-label=\"（注1）\">食いとめ</span>逆転すべく、必死だった。だれでもいい、友だちが欲しい。こういう切実な思いは、弟の方の充実した遊びの世界の興奮を一方で<span data-note-label=\"（注2）\"><ruby>目<rt>ま</rt></ruby>のあたり</span>にしている親にしてみれば、実現不可能であるはずのないことに思える。が、よその子を親がよびに行くのも、娘をつれて友だちを探しにいくのも不自然だ。親にできることは、<u data-reference-label=\"②\">祈る思い</u>で周辺の子どもたちに気を配ることしかなかった。</p><p>外で遊ぶこと、友だちと遊ぶことをなにより喜ぶ親をもてば、子どもははじめは親を安心させようとして、期待に沿うように努力しはじめる。そして、<ruby>彩子<rt>あやこ</rt></ruby>と近づきになった子どもたちは、親の祈りにもとづく感謝や解放感を敏感に<ruby>察知<rt>さっち</rt></ruby>していった。家の内外に、子どもが集まりはじめた。娘はようやく、孤立が無意識のうちに自ら招いたものにすぎず、自分次第でどうにでも打開できるものだ、ということに気づいていった。その点では、ぼくたちは彩子の勘のよさ、<span data-note-label=\"（注3）\"><ruby>感受性<rt>かんじゅせい</rt></ruby></span>の鋭さに感謝した。</p><p>けっして社交的とはいえないまでも、彼女が遊びのたのしさを知り、すすんで友だちのところにたずねていくようになったころ、<u data-reference-label=\"③\">ちょっとした事件</u>が起こった。</p><p>夏のある日、明子が彩子と<ruby>核<rt>かく</rt></ruby>におもしろがって<span data-note-label=\"（注4）\"><ruby>怪談<rt>かいだん</rt></ruby></span>を話してやった。ごく短い簡単な話だったが、幼い二人は本当にこわがり、かつ喜んだ。母の口まねで自分で言ってみて、次の瞬間「わあっ、こわい！」と耳をふさぐ遊びにまで発展し、友だちにも<span data-note-label=\"（注5）\"><ruby>吹聴<rt>ふいちょう</rt></ruby></span>したらしいのだ。「またやって、またやって」としきりに<span data-note-label=\"（注6）\">リクエスト</span>され、日時まできめられてしまった。むろん、明子はごく気楽に受け合い、すぐ忘れてしまったのだが、その約束した当日、子どものはりきり方が異常だった。夕方になると、「おばちゃん、何時から？」と聞きに来るよその子の<ruby>上<rt>うわ</rt></ruby>ずった声で、ぼくたちは事態の<u data-reference-label=\"④\">意外な進展</u>に気がついたのである。「ごはん食べたらすぐ来るから、わたしが来るまで絶対はじめないでよ」と念を押す子もいた。<u data-reference-label=\"⑤\">怪談大会</u>がはじまったのは七時をすぎていた。</p><p>部屋を暗くし、十二、三人の子どもを相手にシーツをかぶって明子は<span data-note-label=\"（注7）\"><ruby>熱演<rt>ねつえん</rt></ruby></span>した。</p><p>「もういい、おばちゃんやめて！」という女の子、「ウソにきまってらあ」と<span data-note-label=\"（注8）\">ムキ</span>になって強がる子、泣き出す<span data-note-label=\"（注9）\"><ruby>寸前<rt>すんぜん</rt></ruby></span>で辛うじてがんばっている子。それらの<ruby>熱気<rt>ねっき</rt></ruby>が部屋に<ruby>充満<rt>じゅうまん</rt></ruby>した。ふつうの人には事件とはいえないことだけれど、わが家にとっては、実際、記念すべき事件だった、とぼくはいまでも思っている。なぜなら、この夜がわが家に子どもたちが不特定のつながりのまま押し寄せた最初の経験であり、以後、<u data-reference-label=\"⑥\">この事態がほぼ日常化していく</u>のだから。</p><p class=\"citation\">（斎藤次郎『子どもを見直す』による）</p><p class=\"footnote\">（注1）食いとめる：悪化しないようにする</p><p class=\"footnote\">（注2）<ruby>目<rt>ま</rt></ruby>のあたりにする：目の前で直接見る</p><p class=\"footnote\">（注3）<ruby>感受性<rt>かんじゅせい</rt></ruby>：物事を敏感に感じ取る力</p><p class=\"footnote\">（注4）<ruby>怪談<rt>かいだん</rt></ruby>：幽霊や鬼などが出てくる怖い話</p><p class=\"footnote\">（注5）<ruby>吹聴<rt>ふいちょう</rt></ruby>する：言って広める</p><p class=\"footnote\">（注6）リクエストする：注文する</p><p class=\"footnote\">（注7）<ruby>熱演<rt>ねつえん</rt></ruby>する：熱心に演技などをする</p><p class=\"footnote\">（注8）ムキになる：意地を張る</p><p class=\"footnote\">（注9）<ruby>寸前<rt>すんぜん</rt></ruby>：直前</p>"
+      },
+      "physical_pages": [
+        59,
+        60
+      ]
+    },
+    {
+      "id": "reading-b002",
+      "section_number": 2,
+      "question_start": 8,
+      "question_end": 11,
+      "content": {
+        "html": "<p>（1）模倣であれ、<ruby>後追<rt>あとお</rt></ruby>いであれ、技術開発は企業を活性化し、発展と成長の<span data-note-label=\"（注1）\"><ruby>原動力<rt>げんどうりょく</rt></ruby></span>となる。<ruby>戦後<rt>せんご</rt></ruby>の企業発展の歴史を見ると、模倣から始まった技術は、やがて完成度を高め、企業を大きく成長へと導いた。その過程で、世の中になかった技術の開発があれば、その企業は一流の企業として市場から尊敬を集めた。</p><p>しかし新技術や新製品は、すぐさま模倣され、やがて市場での<span data-note-label=\"（注2）\">シェア</span>争いが始まり、価格競争になる。成功した企業は規模拡大に突き進み、関心は<span data-note-label=\"（注3）\"><ruby>自社<rt>じしゃ</rt></ruby></span>の<ruby>時価<rt>じか</rt></ruby>総額に移ってくる。そして、収益につながらない研究部門や工場を<ruby>軽視<rt>けいし</rt></ruby>し、経営効率を求め規模拡大の<span data-note-label=\"（注4）\"><ruby>路線<rt>ろせん</rt></ruby></span>をひた走るようになり、<u data-reference-label=\"①\">これ</u>と引き換えに、徐々にではあるが未来への夢とロマンが失われていく。</p><p>これは真の<span data-note-label=\"（注5）\">オリジナリティー</span>を持たない企業やそれを失った企業の<u data-reference-label=\"②\">避けられない宿命</u>である。市場の需要拡大が止まり、自社の成長が止まると、内部は停滞ムードに覆われ、輝きを失い、業績は<ruby>低迷<rt>ていめい</rt></ruby>を始める。いかなる企業にも例外はない。</p><p>企業経営における夢とロマンは、新技術の開発、管理技術の向上、新しいビジネスモデルの構築などを通じてしか生まれてこない。経営効率は企業評価の基準ではあるが、それを<ruby>追求<rt>ついきゅう</rt></ruby>した結果、夢とロマンを見失い、業績の低迷が始まるとは皮肉なことである。</p><p>（中略）</p><p>今、我々に最も欠けているもの、それは（　③　）、大きな夢と心<ruby>躍<rt>おど</rt></ruby>るロマンである。</p><p class=\"citation\">（「経済気象台」朝日新聞2007年12月29日付朝刊による）</p><p class=\"footnote\">（注1）<ruby>原動力<rt>げんどうりょく</rt></ruby>：動かす力</p><p class=\"footnote\">（注2）シェア：市場で占める割合</p><p class=\"footnote\">（注3）<ruby>自社<rt>じしゃ</rt></ruby>の<ruby>時価<rt>じか</rt></ruby>総額：会社が発行した全ての株式の、その時その時での価格</p><p class=\"footnote\">（注4）<ruby>路線<rt>ろせん</rt></ruby>をひた走る：その方針をあくまで進める</p><p class=\"footnote\">（注5）オリジナリティー：独創性</p>"
+      },
+      "physical_pages": [
+        62
+      ]
+    },
+    {
+      "id": "reading-b003",
+      "section_number": 2,
+      "question_start": 12,
+      "question_end": 15,
+      "content": {
+        "html": "<p>（2）好き嫌いを言葉で説明するのは難しい。人に会ったら「なんとなく好きなタイプ」とか「<span data-note-label=\"（注1）\">いけ好かない</span><ruby>奴<rt>やつ</rt></ruby>」といった感情が自然に生まれる。どこかに理由はあるのだろうが、うまく言葉にできない。</p><p>「どうして私のことを好きなの」と尋ね合う恋人たちは、この意味で<u data-reference-label=\"①\"><ruby>滑稽<rt>こっけい</rt></ruby>である</u>。「優しいから」「しっかり者だから」と明朗な答えを返したとしても、「優しくて、しっかり者ならば誰でもよいのか」と問われれば、言葉に<span data-note-label=\"（注2）\"><ruby>窮<rt>きゅう</rt></ruby></span>する。<span data-note-label=\"（注3）\"><ruby>好悪<rt>こうお</rt></ruby></span>の理由を言語化することは<ruby>叶<rt>かな</rt></ruby>わぬ試みなのだ。</p><p>では、言葉を話せない<ruby>乳児<rt>にゅうじ</rt></ruby>は「いい人」と「悪い人」を区別できるだろうか。イェール大学のハムリン博士の実験が、この疑問に<ruby>明快<rt>めいかい</rt></ruby>な答えを与えている。</p><p>生後6カ月の乳児に、<span data-note-label=\"（注4）\"><ruby>円盤<rt>えんばん</rt></ruby></span>に二つの目が描かれたかわいい<span data-note-label=\"（注5）\">キャラクター</span>「クライム君」を見せる。クライム君は斜面を登ろうと努力している。ここで新キャラクターAとBが登場する。Aはクライム君を背後から押して登るのを手伝ってくれる。Bは坂上から押し下げて<ruby>邪魔<rt>じゃま</rt></ruby>をする。すると乳児はAを長く眺めたり、あるいはAに手を伸ばしたりするようになる。BよりもAが好きなのだ。</p><p>たとえば三歳児はまだ「<span data-note-label=\"（注6）\">かくれんぼう</span>」ができない。ただ<ruby>瞼<rt>まぶた</rt></ruby>を閉じて待っている。自分から見えなければ、<span data-note-label=\"（注7）\"><ruby>鬼役<rt>おにやく</rt></ruby></span>からも見えないと考えているわけだ。一般に、他人の立場で状況を把握できるのは4歳以降だといわれる。一方、いい人かどうか判断するのは6カ月齢の脳で可能なわけだから、<u data-reference-label=\"②\">「他者評価」</u>はずいぶんと原始的行為だと言える。私たちの社会コミュニケーションも、<ruby>明示<rt>めいじ</rt></ruby>的理性とは異なる非言語的直感が意外なほど支配しているに違いない。</p><p class=\"citation\">（池谷裕二「あすへの話題」日本経済新聞2007年12月5日付夕刊による）</p><p class=\"footnote\">（注1） いけ好かない：好きになれない</p><p class=\"footnote\">（注2） <ruby>窮<rt>きゅう</rt></ruby>する：困る</p><p class=\"footnote\">（注3） <ruby>好悪<rt>こうお</rt></ruby>：好き嫌い</p><p class=\"footnote\">（注4） <ruby>円盤<rt>えんばん</rt></ruby>：丸い形をした平たいもの</p><p class=\"footnote\">（注5） キャラクター：ここでは、登場人物</p><p class=\"footnote\">（注6） かくれんぼう：隠れた子どもを探して見つける遊び</p><p class=\"footnote\">（注7） <ruby>鬼役<rt>おにやく</rt></ruby>：かくれんぼうで隠れた子どもを見つけてつかまえる子どもの役</p>"
+      },
+      "physical_pages": [
+        63
+      ]
+    },
+    {
+      "id": "reading-b004",
+      "section_number": 2,
+      "question_start": 16,
+      "question_end": 19,
+      "content": {
+        "html": "<p>（3）<ruby>街中<rt>まちなか</rt></ruby>や乗り物の中での<span data-note-label=\"（注1）\">アナウンス</span>は、必要な情報以外は聞き流してしまうことが多い。</p><p>先日ある私鉄電車に乗っていて、耳に残る<u data-reference-label=\"①\">アナウンス</u>を聞いた。もうじき終点というとき、車掌らしき男性の声で「本日も日が沈み、寒くなってまいりました、皆様お気をつけてお降りくださいませ。すてきな週末を過ごされますよう、お祈り申し上げております」と確かこのような言葉だった。車中の人々は、一瞬<span data-note-label=\"（注2）\">聞き耳をたて</span>たり、顔を見合わせ<span data-note-label=\"（注3）\">クスリ</span>と笑ったり、それぞれ反応は違ったが、なんとなく和やかな雰囲気になって降りていった。</p><p>飛行機や新幹線などでは聞いたかもしれないが、この私鉄でこのようなアナウンスを聞いたのは初めてだ。ゆっくり考えつつ言っているような<span data-note-label=\"（注4）\"><ruby>口調<rt>くちょう</rt></ruby></span>だったので、たぶん個人的なサービス精神で言ってみたのではないかと思う。それとも、私が知らないだけで、<ruby>日没<rt>にちぼつ</rt></ruby>時にはそういう<u data-reference-label=\"②\">決まり</u>になっているのかもしれないが、<span data-note-label=\"（注5）\">マニュアル</span>を<span data-note-label=\"（注6）\"><ruby>棒読<rt>ぼうよ</rt></ruby>み</span>しているアナウンスが多い中で、たまに<span data-note-label=\"（注7）\"><ruby>機転<rt>きてん</rt></ruby></span>をきかせた言葉にふれると、それだけで新鮮に思い、人間味を感じてしまうから不思議だ。とはいえ感じ方もいろいろなので、よけいな情報を聞きたくない人もいるだろう。口調や、タイミング、時間帯などによってうるさく感じる場合もあるかもしれないので、<u data-reference-label=\"③\">そこは難しいところだ</u>が、乗り物などの場合、動かしている者と乗っている者、お互いに人間なのだと意識できるという意味では事故抑制にもつながるかもしれない。</p><p>印刷された年賀状でも、たったひと言<span data-note-label=\"（注8）\"><ruby>直筆<rt>じきひつ</rt></ruby></span>の言葉が添えてあるだけで、親しみを感じられるように、マニュアル化された言葉の中にもほんのわずか、自分の言葉が含まれていると人間味を感じることができるのだと思わせられる出来事だった。</p><p class=\"citation\">（神田茜「断」産経新聞2007年11月17日付朝刊による）</p><p class=\"footnote\">（注1） アナウンス：ここでは、車内放送</p><p class=\"footnote\">（注2）聞き耳をたてる：注意して聞く</p><p class=\"footnote\">（注3） クスリと笑う：軽く笑う</p><p class=\"footnote\">（注4） <ruby>口調<rt>くちょう</rt></ruby>：話し方、話す様子</p><p class=\"footnote\">（注5） マニュアル：やり方を説明したもの</p><p class=\"footnote\">（注6） <ruby>棒読<rt>ぼうよ</rt></ruby>み：単調な読み方</p><p class=\"footnote\">（注7） <ruby>機転<rt>きてん</rt></ruby>をきかせる：工夫して上手に対応する</p><p class=\"footnote\">（注8） <ruby>直筆<rt>じきひつ</rt></ruby>：その人の手で書いたもの</p>"
+      },
+      "physical_pages": [
+        64,
+        65
+      ]
+    },
+    {
+      "id": "reading-b005",
+      "section_number": 3,
+      "question_start": 20,
+      "question_end": 20,
+      "content": {
+        "html": "<p>（1）環境問題は深刻である。また、生命科学の研究は、われわれが理解し納得できるスピードを超えて速く進んでいる。科学によって引き起こされた、あるいは引き起こされるかもしれない問題は、科学の力を借りて解決されなくてはいけないことはいうまでもないが、また、科学の力だけでは解決されるものでもない。解決には科学者だけではなく、科学を専門としない人の<span data-note-label=\"（注1）\"><ruby>参画<rt>さんかく</rt></ruby></span>も必要である。「社会のなかの、社会のための科学」という認識に基づいた科学を専門とする人の行動が必要とされている。一方、市民の側も、専門家に任せず、科学的<span data-note-label=\"（注2）\"><ruby>素養<rt>そよう</rt></ruby></span>に基づき、自ら、適切な判断や選択をする必要がある。</p><p class=\"citation\">（黒田鈴子『科学を育む』による）</p><p class=\"footnote\">（注1）<ruby>参画<rt>さんかく</rt></ruby>：加わること</p><p class=\"footnote\">（注2）<ruby>素養<rt>そよう</rt></ruby>：学んで身につけたこと</p>"
+      },
+      "physical_pages": [
+        65,
+        66
+      ]
+    },
+    {
+      "id": "reading-b006",
+      "section_number": 3,
+      "question_start": 21,
+      "question_end": 21,
+      "content": {
+        "html": "<p>（2）我々は何にでも意味を見つけたがります。どんなものでも意味がなくては落ち着きません。意味とは、<span data-note-label=\"（注1）\">とりもなおさず</span>、わからないものをわかるようにする働きがある。目の前に<span data-note-label=\"（注2）\"><ruby>得体<rt>えたい</rt></ruby></span>の知れないモノを突き出されると、われわれの心は<span data-note-label=\"（注3）\"><ruby>当惑<rt>とうわく</rt></ruby></span>します。必ず「それ、何？」と聞きます。あるいは思わず手を伸ばして触ろうとします。触って何かわかろうとするのです。あるいは、それほど<ruby>素直<rt>すなお</rt></ruby>でない人は、心の動揺を隠して、<span data-note-label=\"（注4）\">知ったふり</span>をしつつ、心の中では必死になって、それが何かを知ろうと手掛かりを求めます。意味が分からないままではわれわれの心は落ち着きません。それが<u>生物としての自然な傾向</u>なのです。</p><p class=\"citation\">（山鳥重『「わかる」とはどういうことか―認識の脳科学』による）</p><p class=\"footnote\">（注1）とりもなおさず：すなわち</p><p class=\"footnote\">（注2）<ruby>得体<rt>えたい</rt></ruby>の知れない：それが何であるか全く分からない</p><p class=\"footnote\">（注3）<ruby>当惑<rt>とうわく</rt></ruby>する：困る</p><p class=\"footnote\">（注4）知ったふりをする：知らないのに知っているふりをする</p>"
+      },
+      "physical_pages": [
+        66
+      ]
+    },
+    {
+      "id": "reading-b007",
+      "section_number": 3,
+      "question_start": 22,
+      "question_end": 22,
+      "content": {
+        "html": "<p>（3）人が何に価値を見いだすかは、その人が自分で決めるものである。他人に言われて、規則で決まっているから、はやっているからとかという「外にある権威」に従うのではなく、何が自分にとって価値があるかは、自分の「内にある権威」に従って、つまり、独自の体験と論理と直感によって決めるものだ。その意味で、<u>価値を<span data-note-label=\"（注）\"><ruby>認知<rt>にんち</rt></ruby></span>する源は「閉じて」いる</u>。</p><p class=\"citation\">（金子郁容『ボランティア　もうひとつの情報社会』による）</p><p class=\"footnote\">（注）認知する：ここでは、認識する、認める</p>"
+      },
+      "physical_pages": [
+        66
+      ]
+    },
+    {
+      "id": "reading-b008",
+      "section_number": 3,
+      "question_start": 23,
+      "question_end": 23,
+      "content": {
+        "html": "<p>（4）足・手・口を動かすというのは、大まかな<span data-note-label=\"（注）\"><ruby>括<rt>くく</rt></ruby></span>りで言えば、脳の運動系と呼ばれる機能を使うことです。</p><p>活性化させたいのは思考系なのに、なぜ運動系の機能を使うのかと思われるかもしれませんが、その理由は、次のように考えると納得されやすいでしょう。</p><p>私はここに、多くの現代人が脳に関してもっとも誤解している点があるような気がしますが、人間の脳は、思考系がそれだけで存在しているわけではありません。人間に至る生物の進化の過程や、赤ちゃんが人間らしい高度な思考力を獲得していく過程を考えてみても分かる通り、思考系以前に感情系や運動系などの機能があります。</p><p>（中略）その前段階の機能を十分に動かしておくことが、じつは、その日の思考系を活性化させるのにも有効な手段になります。</p><p class=\"citation\">（築山節『脳が冴える15の習慣　記憶・集中・思考力を高める』による）</p><p class=\"footnote\">（注）大まかな<ruby>括<rt>くく</rt></ruby>りで言えば：おおざっぱにまとめると</p>"
+      },
+      "physical_pages": [
+        67
+      ]
+    },
+    {
+      "id": "reading-b009",
+      "section_number": 3,
+      "question_start": 24,
+      "question_end": 24,
+      "content": {
+        "html": "<p>（5）下のグラフは、小学校の5年生から中学校の3年生までの子どもたちを対象に、よく遊ぶ友だちの種類について、学年別に複数回答で答えてもらった結果をまとめたものである。</p><p>学年別、よく遊ぶ友だちの種類（複数回答）</p><table><caption>表19　よく遊ぶ友達の種類の構成割合　（%）</caption><thead><tr><th rowspan=\"2\"></th><th>平成8年</th><th colspan=\"8\">平成13年</th></tr><tr><th>総数</th><th>総数</th><th>男</th><th>女</th><th>小学5年</th><th>小学6年</th><th>中学1年</th><th>中学2年</th><th>中学3年</th></tr></thead><tbody><tr><th>総数</th><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td><td>100.0</td></tr><tr><th>同じクラスの子</th><td>63.5</td><td>62.6</td><td>63.2</td><td>62.0</td><td>76.5</td><td>78.2</td><td>56.6</td><td>46.8</td><td>58.6</td></tr><tr><th>違うクラスの子</th><td>41.8</td><td>41.2</td><td>41.8</td><td>40.6</td><td>40.0</td><td>41.5</td><td>39.9</td><td>36.4</td><td>48.2</td></tr><tr><th>違う学年の子</th><td>13.3</td><td>11.6</td><td>13.7</td><td>9.5</td><td>28.0</td><td>16.6</td><td>5.3</td><td>6.4</td><td>4.8</td></tr><tr><th>家の近所の子</th><td>23.1</td><td>18.5</td><td>20.1</td><td>16.9</td><td>34.0</td><td>28.8</td><td>14.5</td><td>12.4</td><td>6.4</td></tr><tr><th>塾やけいこ事で一緒の子</th><td>9.6</td><td>8.0</td><td>7.1</td><td>8.8</td><td>6.5</td><td>9.6</td><td>9.6</td><td>4.8</td><td>9.2</td></tr><tr><th>クラブや部活で一緒の子</th><td>39.3</td><td>31.6</td><td>30.2</td><td>33.0</td><td>13.5</td><td>16.2</td><td>46.1</td><td>48.0</td><td>30.9</td></tr><tr><th>前の学校や幼稚園で一緒だった子</th><td>9.5</td><td>7.3</td><td>8.5</td><td>6.2</td><td>3.0</td><td>3.1</td><td>16.2</td><td>8.4</td><td>5.6</td></tr><tr><th>その他</th><td>5.5</td><td>4.7</td><td>4.0</td><td>5.3</td><td>3.5</td><td>3.1</td><td>6.1</td><td>5.6</td><td>4.4</td></tr><tr><th>特に決まっていない</th><td>16.0</td><td>16.6</td><td>16.3</td><td>16.9</td><td>10.0</td><td>8.3</td><td>18.4</td><td>22.4</td><td>22.1</td></tr></tbody></table><p class=\"citation\">（グラフは厚生労働省「平成13年度児童環境調査結果の概要（平成13年11月10日現在）」＜http://www.mhlw.go.jp/houdou/2003/01/h0129-2c.html＞2009.1.25取得による）</p>"
+      },
+      "physical_pages": [
+        67
+      ],
+      "table_literal": [
+        [
+          "総数",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0",
+          "100.0"
+        ],
+        [
+          "同じクラスの子",
+          "63.5",
+          "62.6",
+          "63.2",
+          "62.0",
+          "76.5",
+          "78.2",
+          "56.6",
+          "46.8",
+          "58.6"
+        ],
+        [
+          "違うクラスの子",
+          "41.8",
+          "41.2",
+          "41.8",
+          "40.6",
+          "40.0",
+          "41.5",
+          "39.9",
+          "36.4",
+          "48.2"
+        ],
+        [
+          "違う学年の子",
+          "13.3",
+          "11.6",
+          "13.7",
+          "9.5",
+          "28.0",
+          "16.6",
+          "5.3",
+          "6.4",
+          "4.8"
+        ],
+        [
+          "家の近所の子",
+          "23.1",
+          "18.5",
+          "20.1",
+          "16.9",
+          "34.0",
+          "28.8",
+          "14.5",
+          "12.4",
+          "6.4"
+        ],
+        [
+          "塾やけいこ事で一緒の子",
+          "9.6",
+          "8.0",
+          "7.1",
+          "8.8",
+          "6.5",
+          "9.6",
+          "9.6",
+          "4.8",
+          "9.2"
+        ],
+        [
+          "クラブや部活で一緒の子",
+          "39.3",
+          "31.6",
+          "30.2",
+          "33.0",
+          "13.5",
+          "16.2",
+          "46.1",
+          "48.0",
+          "30.9"
+        ],
+        [
+          "前の学校や幼稚園で一緒だった子",
+          "9.5",
+          "7.3",
+          "8.5",
+          "6.2",
+          "3.0",
+          "3.1",
+          "16.2",
+          "8.4",
+          "5.6"
+        ],
+        [
+          "その他",
+          "5.5",
+          "4.7",
+          "4.0",
+          "5.3",
+          "3.5",
+          "3.1",
+          "6.1",
+          "5.6",
+          "4.4"
+        ],
+        [
+          "特に決まっていない",
+          "16.0",
+          "16.6",
+          "16.3",
+          "16.9",
+          "10.0",
+          "8.3",
+          "18.4",
+          "22.4",
+          "22.1"
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "reading-q001",
+      "number": 1,
+      "stem": {
+        "html": "①「<u>そういう傾向</u>」とはどのような傾向と考えられるか。"
+      },
+      "options": [
+        "感受性が鋭すぎて、仲良くできる友だちが限られてしまう傾向",
+        "他人に気を遣い、友だちが増えるような工夫をあれこれ考える傾向",
+        "社交的に振る舞えず、自ら友だちを作ろうとすることができない傾向",
+        "友だちがいないことで解放感を抱いて、好きなように振る舞う傾向"
+      ],
+      "key": 3,
+      "physical_pages": [
+        60
+      ],
+      "local_label": "問1",
+      "native_doc_paragraph": 254,
+      "independent_key_reason": "The daughter avoids initiating social contact; the following paragraphs describe overcoming this self-created isolation.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q002",
+      "number": 2,
+      "stem": {
+        "html": "②「<u>祈る思い</u>」とは、どのような思いのことか。"
+      },
+      "options": [
+        "娘に早く友だちができてほしい",
+        "親に期待をしすぎないでほしい",
+        "遊んであげるから感謝してほしい",
+        "遊びの世界の興奮をわかってほしい"
+      ],
+      "key": 1,
+      "physical_pages": [
+        60
+      ],
+      "local_label": "問2",
+      "native_doc_paragraph": 259,
+      "independent_key_reason": "The parents hope she will acquire friends without directly bringing or choosing them for her.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q003",
+      "number": 3,
+      "stem": "彩子がその周りの変化を表す順序として、適切なものはどれか。",
+      "options": [
+        {
+          "html": "親が呼んできた周辺の子どもと彩子が遊ぶ<br/>　↓<br/>彩子が友だちと遊ぶのは実現不可能だと感じる<br/>　↓<br/>彩子が孤立を深める"
+        },
+        {
+          "html": "親が周辺の子どもに彩子の友だちになってくれるよう気を配る<br/>　↓<br/>友だちが彩子の思いを感じ取る<br/>　↓<br/>彩子が社交的に振る舞うようになる"
+        },
+        {
+          "html": "彩子が親に弟の遊ぶ姿を見せられる<br/>　↓<br/>彩子が弟の充実した世界をうらやむようになる<br/>　↓<br/>彩子が本当の遊びの楽しさを知る"
+        },
+        {
+          "html": "彩子が親を気にして友だちを作って遊ぶように努力する<br/>　↓<br/>友だちが彩子の家に集まるようになる<br/>　↓<br/>彩子が自分から友だちと遊ぶようになる"
+        }
+      ],
+      "key": 4,
+      "physical_pages": [
+        60,
+        61
+      ],
+      "local_label": "問3",
+      "native_doc_paragraph": 264,
+      "independent_key_reason": "Sequence4 follows parental expectations, friends visiting, and her independent wish to play. The alternatives invent forced exposure, discouragement or the wrong origin of friends’ awareness.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q004",
+      "number": 4,
+      "stem": {
+        "html": "③「<u>ちょっとした事件</u>」とは、どのような出来事であったか。"
+      },
+      "options": [
+        {
+          "html": "娘が家族に<ruby>怪談<rt>かいだん</rt></ruby>話をしたことで、それを聞きに弟の友だちが怖がりながらも興奮して家にやって来た。"
+        },
+        "娘が母親のまねをして友だちに怪談話をしたところ、娘は嫌われてしまい友達の中で孤立していった。",
+        "妻が自分の子どもに怪談話をしたのを契機に、それを聞きに子どもの友だちも家に集まって大いに盛り上がった。",
+        "筆者が家族や近所の子どもたちに怪談話をしてやったら、子どもたちが怖がり泣き出して大騒ぎになってしまった。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        61
+      ],
+      "local_label": "問4",
+      "native_doc_paragraph": 269,
+      "independent_key_reason": "The mother first tells her children stories; their reports lead to a lively gathering of friends at home.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q005",
+      "number": 5,
+      "stem": {
+        "html": "④「<u>意外な進展</u>」とあるが、なぜ意外だったのか。"
+      },
+      "options": [
+        "大人から聞いた怪談話を、子どもたちはそれよりうまく友だちに話して聞かせていたから",
+        "怪談話を近所の子どもたちにしてあげたら、子どもたちは予想外にがんばって聞いていたから",
+        "自分の子どもたちに怪談話を聞かせると、子どもたちは楽しむどころではなく怖がっていたから",
+        "軽い気持ちで怪談話を引き受けたのだが、聞きに来る子どもたちはそれ以上に期待していたから"
+      ],
+      "key": 4,
+      "physical_pages": [
+        61
+      ],
+      "local_label": "問5",
+      "native_doc_paragraph": 274,
+      "independent_key_reason": "The mother agrees casually and forgets, whereas the children set a time and show intense anticipation.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q006",
+      "number": 6,
+      "stem": {
+        "html": "⑤「<u>怪談大会</u>」は、どういうものだったか。"
+      },
+      "options": [
+        {
+          "html": "<ruby>明子<rt>あきこ</rt></ruby>が<ruby>彩子<rt>あやこ</rt></ruby>と友だちを招いて、自宅で開いた。"
+        },
+        "明子が子どもたちの頼みを受けて、自宅で行った。",
+        "彩子が母のまねをして、友だちに怪談話を聞かせた。",
+        "彩子が計画を立てて、友だちをたくさん呼んだ。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        61
+      ],
+      "local_label": "問6",
+      "native_doc_paragraph": 279,
+      "independent_key_reason": "The children request the event and the mother performs at home; it is not an invitation initiated by her or a performance by the daughter.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q007",
+      "number": 7,
+      "stem": {
+        "html": "⑥「<u>この事態がほぼ日常化していく</u>」とあるが、それは日常的にどうなることと考えられるか。"
+      },
+      "options": [
+        "筆者夫婦の思い以上に、子どもの友だちがいつもこの家に集まってくるようになること",
+        "筆者の妻が子どもの友だち作りのために始めた怪談大会を、何度も開くようになること",
+        "娘を孤立させないように、子どもの友だちを筆者夫婦の家に招いて遊ばせるようになること",
+        "筆者夫婦が抱く期待にこたえるために、子どもの友だちがこの家に来て娘と遊ぶようになること"
+      ],
+      "key": 1,
+      "physical_pages": [
+        61
+      ],
+      "local_label": "問7",
+      "native_doc_paragraph": 284,
+      "independent_key_reason": "An open-ended group of children first comes spontaneously; repeated spontaneous visits become usual, beyond parental expectations.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q008",
+      "number": 8,
+      "stem": {
+        "html": "①「<u>これ</u>」とは、何をさすか。"
+      },
+      "options": [
+        "経営効率のために求められる企業の規模拡大",
+        "成功した企業が関心を寄せる自社の時価総額",
+        "技術開発のために欠かせない管理技術の向上",
+        "市場での企業間のシェア争いによる価格競争"
+      ],
+      "key": 1,
+      "physical_pages": [
+        62
+      ],
+      "local_label": "問1",
+      "native_doc_paragraph": 301,
+      "independent_key_reason": "これ refers to pursuing business scale and efficiency immediately preceding the reference.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q009",
+      "number": 9,
+      "stem": {
+        "html": "②「<u>避けられない宿命</u>」とは、どのようなことか。"
+      },
+      "options": [
+        "自社の業績が停滞して未来への展望を持てなくなり、価格競争にのみ関心が向くこと",
+        "経営効率第一と考え未来への夢とロマンを見失ったため、企業として成長しなくなること",
+        "完成度の高い独自の技術を持つ企業が、その技術を他社から後追いされてシェアを奪われること",
+        "市場での需要拡大が止まったために、自社のオリジナリティーを捨てなければならなくなること"
+      ],
+      "key": 2,
+      "physical_pages": [
+        62
+      ],
+      "local_label": "問2",
+      "native_doc_paragraph": 306,
+      "independent_key_reason": "Losing originality and future vision in pursuit of efficiency leads to stagnation, as the next sentences explain.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q010",
+      "number": 10,
+      "stem": "（③）に入る適切なものはどれか。",
+      "options": [
+        {
+          "html": "金（カネ）と言う<ruby>原動力<rt>げんどうりょく</rt></ruby>で活性化する"
+        },
+        "金（カネ）と言う確実な利益を得られない",
+        "金（カネ）と言う価値基準では評価できない",
+        "金（カネ）と言うはっきりした結果をもたらす"
+      ],
+      "key": 3,
+      "physical_pages": [
+        62,
+        63
+      ],
+      "local_label": "問3",
+      "native_doc_paragraph": 311,
+      "independent_key_reason": "Dreams and romance are contrasted with monetary evaluation, supporting option3.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q011",
+      "number": 11,
+      "stem": "筆者によると、企業経営で重要なことは何か。",
+      "options": [
+        "未来への展望を持ち、企業の独創性を失わないで経営を進めること",
+        "停滞ムードを破り、他社の模倣や後追いでシェア拡大を進めること",
+        {
+          "html": "世間からの企業評価を高めるために、経営効率の<ruby>追求<rt>ついきゅう</rt></ruby>を進めること"
+        },
+        {
+          "html": "業績の<ruby>低迷<rt>ていめい</rt></ruby>に動揺せず、夢やロマンのために需要拡大を進めること"
+        }
+      ],
+      "key": 1,
+      "physical_pages": [
+        63
+      ],
+      "local_label": "問4",
+      "native_doc_paragraph": 316,
+      "independent_key_reason": "New technology and original business ideas support future vision. The other answers prioritize the criticized efficiency/scale goals.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q012",
+      "number": 12,
+      "stem": {
+        "html": "①「<u><ruby>滑稽<rt>こっけい</rt></ruby>である</u>」とあるが、なぜ滑稽なのか。"
+      },
+      "options": [
+        "感情を表す言葉はさほど豊富ではないから",
+        "好き嫌いの感情は非論理的なものであるから",
+        "明快に説明しても聞く人はそう感じないから",
+        "説明しているうちに感情的になってしまうから"
+      ],
+      "key": 2,
+      "physical_pages": [
+        63,
+        64
+      ],
+      "local_label": "問1",
+      "native_doc_paragraph": 332,
+      "independent_key_reason": "The passage says affection cannot adequately be verbalized; it is not grounded in a fully logical explanation.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q013",
+      "number": 13,
+      "stem": "ハムリン博士の実験で、どのようなことが分かったのか。",
+      "options": [
+        {
+          "html": "生後6カ月の<ruby>乳児<rt>にゅうじ</rt></ruby>は、困っている人を見ると助けようとする。"
+        },
+        "生後6カ月の乳児は、新しいキャラクターを好む傾向がある。",
+        "生後6カ月の乳児は、いい人と悪い人を見分けることができる。",
+        "生後6カ月の乳児は、動くものを見つめたり触ろうとしたりする。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        64
+      ],
+      "local_label": "問2",
+      "native_doc_paragraph": 337,
+      "independent_key_reason": "Infants prefer the helper over the obstructing character, supporting early discrimination between good and bad people.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q014",
+      "number": 14,
+      "stem": {
+        "html": "②「<u>他者評価</u>」の説明として正しいものはどれか。"
+      },
+      "options": [
+        {
+          "html": "その人への<ruby>好悪<rt>こうお</rt></ruby>を直感的に感じとること"
+        },
+        "他人が自分をどう見ているか察すること",
+        "他人の立場から状況を把握し判断すること",
+        "直接見えなくてもその人の存在に気づくこと"
+      ],
+      "key": 1,
+      "physical_pages": [
+        64
+      ],
+      "local_label": "問3",
+      "native_doc_paragraph": 342,
+      "independent_key_reason": "The infant evaluation is an intuitive liking/disliking, distinct from mature perspective-taking.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q015",
+      "number": 15,
+      "stem": "本文の内容に合っているのはどれか。",
+      "options": [
+        "大人は明示的理性によるコミュニケーションが支配的だが、4歳以降の子どもは意外なほどそうではない。",
+        "3歳児は自分の気持ちを言葉で相手に伝えることはできないが、4歳以降になるとできるようになってくる。",
+        "人間のコミュニケーションは直感により行われているところがあり、好き嫌いの判断は6カ月の乳児でも可能である。",
+        "人間は、生後6カ月ではまだまだ原始的なコミュニケーションしかできず、大人と同じように好悪を言葉で説明できるのは4歳以降だ。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        64
+      ],
+      "local_label": "問4",
+      "native_doc_paragraph": 347,
+      "independent_key_reason": "The author contrasts explicit reason with intuitive nonverbal assessment and identifies it even in six-month-old infants.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q016",
+      "number": 16,
+      "stem": {
+        "html": "この①「<u>アナウンス</u>」が筆者の耳に残ったのはなぜか。"
+      },
+      "options": [
+        "内容がおかしかったから",
+        "適切な情報が得られたから",
+        "言葉遣いが丁寧だったから",
+        "情緒的な味わいがあったから"
+      ],
+      "key": 4,
+      "physical_pages": [
+        65
+      ],
+      "local_label": "問1",
+      "native_doc_paragraph": 364,
+      "independent_key_reason": "The remembered announcement has personal warmth and emotional flavor, rather than merely clearer or politer information. DOCkey3 is too narrow.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q017",
+      "number": 17,
+      "stem": {
+        "html": "②「<u>決まり</u>」とはどのような<u>決まり</u>のことか。"
+      },
+      "options": [
+        "その時間になると、筆者が聞いたのと同じアナウンスをする。",
+        "どんな客にもわかるように、明確にアナウンスの言葉を発音する。",
+        "決まった時間に、普段のマニュアルをいっそう丁寧にゆっくり読む。",
+        "サービス精神を発揮して、客を喜ばせることを必ずアナウンスする。"
+      ],
+      "key": 1,
+      "physical_pages": [
+        65
+      ],
+      "local_label": "問2",
+      "native_doc_paragraph": 369,
+      "independent_key_reason": "The possible rule is whether the same personal-sounding words are required at sunset.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q018",
+      "number": 18,
+      "stem": {
+        "html": "③「<u>そこは難しいところだ</u>」とあるが、何が難しいのか。"
+      },
+      "options": [
+        "いいタイミングで的確な情報をアナウンスすること",
+        "状況に応じ内容や言い方を判断してアナウンスすること",
+        "乗客に好感を持たれるような口調でアナウンスすること",
+        "聞きたくない人もいるだろうと想像してアナウンスすること"
+      ],
+      "key": 2,
+      "physical_pages": [
+        65
+      ],
+      "local_label": "問3",
+      "native_doc_paragraph": 375,
+      "independent_key_reason": "The possible annoyance depends on tone, timing and situation, so adapting content and delivery is the difficulty. DOCkey3 ignores that context.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q019",
+      "number": 19,
+      "stem": "本文の内容に合っているのはどれか。",
+      "options": [
+        "アナウンスでは、乗客に直接語りかける言葉を使わない限り、情報が正確に伝わりづらい。",
+        "マニュアル通りのアナウンスだけでなく、自分の言葉を付け加えれば、乗客にその温かさが伝わる。",
+        "車掌はマニュアル化されたアナウンスに自分の言葉を足すことで、乗客の安全を確保するべきである。",
+        "自分の言葉が入っていなければ、どんなによくできたアナウンスのマニュアルも効果が発揮されない。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        65
+      ],
+      "local_label": "問4",
+      "native_doc_paragraph": 380,
+      "independent_key_reason": "The closing comparison to handwritten greetings argues that personal words add warmth to a formulaic announcement.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q020",
+      "number": 20,
+      "stem": "筆者の考えに沿うものはどれか。",
+      "options": [
+        "市民が専門的な科学の知識を身に付けられるように、科学者が手助けしなければならない。",
+        "科学者のみならず、市民も科学の専門的知識を身につけ科学の専門家とならなければならない。",
+        "科学的素養を持たない市民でも適切な判断や選択ができるように、科学者が配慮しなければならない。",
+        "専門家だけで問題を解決しようとせず、市民もその科学の素養によって解決を目指さなければならない。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        66
+      ],
+      "local_label": "【問い】",
+      "native_doc_paragraph": 391,
+      "independent_key_reason": "The passage explicitly requires citizens to participate using scientific literacy, rather than leave all decisions to experts.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q021",
+      "number": 21,
+      "stem": {
+        "html": "筆者の言う「<u>生物としての自然な傾向</u>」とは次のどれか。"
+      },
+      "options": [
+        "手掛かりを求めて素直になる。",
+        "得体の知れないものに必死になる。",
+        "ものごとを理解し心を安定させる。",
+        "知ったふりをしていることを隠す。"
+      ],
+      "key": 3,
+      "physical_pages": [
+        66
+      ],
+      "local_label": "【問い】",
+      "native_doc_paragraph": 402,
+      "independent_key_reason": "Understanding stabilizes an unsettled mind; the other choices mistake a means or a concealment strategy for the natural tendency.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q022",
+      "number": 22,
+      "stem": {
+        "html": "「<u>価値を<ruby>認知<rt>にんち</rt></ruby>する源は「閉じて」いる</u>」とあるが、どんな意味か。"
+      },
+      "options": [
+        "その人自身が認めることは、その人以外にとっても価値がある。",
+        "何に価値があるかという判断基準は、その人だけが持つものである。",
+        "価値があると他人が思うことは、自分の価値観によっても肯定される。",
+        "体験、論理、直感の源は、その人が価値を見いだせるものの中にある。"
+      ],
+      "key": 2,
+      "physical_pages": [
+        67
+      ],
+      "local_label": "【問い】",
+      "native_doc_paragraph": 411,
+      "independent_key_reason": "The source of value judgment is within the individual’s own experiences, logic and intuition, as option2 states.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q023",
+      "number": 23,
+      "stem": "筆者の言う、脳についての正しい理解はどれか。",
+      "options": [
+        "生物の進化の過程を見ていくためには、脳の運動系の機能が重要である。",
+        "運動系の活性化のためには、脳の高度な思考系の機能を獲得すべきである。",
+        "脳をよりよく発達させるためには、思考系の機能の活性化が不可欠である。",
+        "脳の思考系の活性化のためには、運動系の機能を働かせておくことも必要である。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        67
+      ],
+      "local_label": "【問い】",
+      "native_doc_paragraph": 420,
+      "independent_key_reason": "Earlier motor/emotional functions support activation of higher thought; option4 follows this relation in the correct direction.",
+      "review_status": "principal_literal_and_DOC_compared"
+    },
+    {
+      "id": "reading-q024",
+      "number": 24,
+      "stem": "このグラフから言えることは次のどれか。",
+      "options": [
+        "学年が上がるにつれて、同じクラスの子と遊ぶという回答の割合が減り、違うクラスの子と遊ぶと答えた子が増える。同様に、年齢とともに、違う学年の子と遊ぶという回答と、家の近所の子と遊ぶという回答が少なくなっていき、クラブの友だちと遊ぶという子が増加していく。塾やけいこ事関係の友だちと遊ぶ子どもの割合はかなり低い。",
+        "学年が低いと同じクラスの子と遊ぶ割合が高く、近所の子と遊ぶという回答がそれに続くが、学年が上がるとそれが逆になる。加えて中学生はクラブの友だちと遊ぶ子どもが増える傾向が見られクラスを越えたつき合いが中学生になると多くなるものと思われる。また、中学1年は前の学校の友だちと遊ぶ子どもが目立って多い。",
+        "小学生は同じクラスの子と遊ぶ子どもの割合が最も高く、続いて違うクラスの子、家の近所の子という順になっている。中学生は、同じクラスの子が1位であるのは同じだが、次がクラブの友だち、違うクラスの子、家の近所の子という順である。また、中学生は前の学校の友だちと遊ぶ子も多く、友だち関係の広がりを感じさせる。",
+        "小学生は同じクラスの子と遊ぶ子どもの割合が最も高いが、中学生はクラブの友だちと遊ぶ子も多くなる。加えて小学生は違う学年の子と遊ぶ割合が中学生よりも高いが、それは小学生は家の近所の子と遊ぶという回答が多いことと関係がありそうだ。また、中学生は、よく遊ぶ子が特に決まっていないという回答が目立って多くなる。"
+      ],
+      "key": 4,
+      "physical_pages": [
+        68
+      ],
+      "local_label": "【問い】",
+      "native_doc_paragraph": 540,
+      "independent_key_reason": "Option4 reports more club friendships in middle school, more cross-grade/neighborhood friendships in elementary school, and more unspecified playmates in middle school. Option1 falsely requires monotonic change; option2 falsely ranks neighborhood second; option3 falsely makes same-class first for every middle-school grade.",
+      "review_status": "principal_literal_and_DOC_compared"
+    }
+  ],
+  "source_reconciliation": [
+    {
+      "paragraph": 239,
+      "DOC_fragment": "なんとか、",
+      "principal_fragment": "なんとか"
+    },
+    {
+      "paragraph": 240,
+      "DOC_fragment": "察知していった、",
+      "principal_fragment": "察知していった。"
+    },
+    {
+      "paragraph": 242,
+      "DOC_fragment": "話してやった、",
+      "principal_fragment": "話してやった。"
+    },
+    {
+      "paragraph": 242,
+      "DOC_fragment": "らしいのだ、",
+      "principal_fragment": "らしいのだ。"
+    },
+    {
+      "paragraph": 242,
+      "DOC_fragment": "タ方になると。",
+      "principal_fragment": "夕方になると、"
+    },
+    {
+      "paragraph": 242,
+      "DOC_fragment": "聞きにくる",
+      "principal_fragment": "聞きに来る"
+    },
+    {
+      "paragraph": 242,
+      "DOC_fragment": "のである、 ",
+      "principal_fragment": "のである。"
+    },
+    {
+      "paragraph": 243,
+      "DOC_fragment": "思っている、",
+      "principal_fragment": "思っている。"
+    },
+    {
+      "paragraph": 243,
+      "DOC_fragment": "この事態が日常化",
+      "principal_fragment": "この事態がほぼ日常化"
+    },
+    {
+      "paragraph": 244,
+      "DOC_fragment": "斉藤",
+      "principal_fragment": "斎藤"
+    },
+    {
+      "paragraph": 246,
+      "DOC_fragment": "面接",
+      "principal_fragment": "直接"
+    },
+    {
+      "paragraph": 247,
+      "DOC_fragment": "感し",
+      "principal_fragment": "感じ"
+    },
+    {
+      "paragraph": 290,
+      "DOC_fragment": "高め。",
+      "principal_fragment": "高め、"
+    },
+    {
+      "paragraph": 292,
+      "DOC_fragment": "宿命である、市場に",
+      "principal_fragment": "宿命である。市場の"
+    },
+    {
+      "paragraph": 292,
+      "DOC_fragment": "例外はない、",
+      "principal_fragment": "例外はない。"
+    },
+    {
+      "paragraph": 294,
+      "DOC_fragment": "（③ ）",
+      "principal_fragment": "（　③　）"
+    },
+    {
+      "paragraph": 295,
+      "DOC_fragment": "13月",
+      "principal_fragment": "12月"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "(2)",
+      "principal_fragment": "（2）"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "何となく",
+      "principal_fragment": "なんとなく"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "恋人達",
+      "principal_fragment": "恋人たち"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "可愛い",
+      "principal_fragment": "かわいい"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "A とB",
+      "principal_fragment": "AとB"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "A は",
+      "principal_fragment": "Aは"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "A を",
+      "principal_fragment": "Aを"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "A に",
+      "principal_fragment": "Aに"
+    },
+    {
+      "paragraph": 322,
+      "DOC_fragment": "押ばしたり",
+      "principal_fragment": "伸ばしたり"
+    },
+    {
+      "paragraph": 323,
+      "DOC_fragment": "持っている",
+      "principal_fragment": "待っている"
+    },
+    {
+      "paragraph": 323,
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "paragraph": 323,
+      "DOC_fragment": "私達",
+      "principal_fragment": "私たち"
+    },
+    {
+      "paragraph": 324,
+      "DOC_fragment": "15月",
+      "principal_fragment": "12月"
+    },
+    {
+      "paragraph": 330,
+      "DOC_fragment": "子供",
+      "principal_fragment": "子ども"
+    },
+    {
+      "paragraph": 331,
+      "DOC_fragment": "子供",
+      "principal_fragment": "子ども"
+    },
+    {
+      "paragraph": 353,
+      "DOC_fragment": "(3) ",
+      "principal_fragment": "（3）"
+    },
+    {
+      "paragraph": 353,
+      "DOC_fragment": "中で",
+      "principal_fragment": "中での"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "聞いて。",
+      "principal_fragment": "聞いた。"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "本日も沈み",
+      "principal_fragment": "本日も日が沈み"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "、確か",
+      "principal_fragment": "確か"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "そう言う",
+      "principal_fragment": "そういう"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "マニュアル（注6）",
+      "principal_fragment": "マニュアルを（注6）"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "乗っているもの",
+      "principal_fragment": "乗っている者"
+    },
+    {
+      "paragraph": 354,
+      "DOC_fragment": "何となく",
+      "principal_fragment": "なんとなく"
+    },
+    {
+      "paragraph": 358,
+      "DOC_fragment": "くすり",
+      "principal_fragment": "クスリ"
+    },
+    {
+      "paragraph": 387,
+      "DOC_fragment": "〔1〕",
+      "principal_fragment": "（1）"
+    },
+    {
+      "paragraph": 387,
+      "DOC_fragment": "深刻である、",
+      "principal_fragment": "深刻である。"
+    },
+    {
+      "paragraph": 387,
+      "DOC_fragment": "進んでいる、",
+      "principal_fragment": "進んでいる。"
+    },
+    {
+      "paragraph": 387,
+      "DOC_fragment": "科学看",
+      "principal_fragment": "科学者"
+    },
+    {
+      "paragraph": 387,
+      "DOC_fragment": "参加",
+      "principal_fragment": "参画"
+    },
+    {
+      "paragraph": 388,
+      "DOC_fragment": "〔",
+      "principal_fragment": "（"
+    },
+    {
+      "paragraph": 388,
+      "DOC_fragment": "〕",
+      "principal_fragment": "）"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "〔2〕",
+      "principal_fragment": "（2）"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "がります、",
+      "principal_fragment": "がります。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "着きません、",
+      "principal_fragment": "着きません。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "がある、",
+      "principal_fragment": "がある。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "当惑します、",
+      "principal_fragment": "当惑します。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "とします、",
+      "principal_fragment": "とします。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "するのです、",
+      "principal_fragment": "するのです。"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "知ったぶり",
+      "principal_fragment": "知ったふり"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "意味がわからない",
+      "principal_fragment": "意味が分からない"
+    },
+    {
+      "paragraph": 396,
+      "DOC_fragment": "なのです、",
+      "principal_fragment": "なのです。"
+    },
+    {
+      "paragraph": 397,
+      "DOC_fragment": "か一認識",
+      "principal_fragment": "か―認識"
+    },
+    {
+      "paragraph": 399,
+      "DOC_fragment": "しれない",
+      "principal_fragment": "知れない"
+    },
+    {
+      "paragraph": 399,
+      "DOC_fragment": "わからない",
+      "principal_fragment": "分からない"
+    },
+    {
+      "paragraph": 401,
+      "DOC_fragment": "知ったかぶり",
+      "principal_fragment": "知ったふり"
+    },
+    {
+      "paragraph": 408,
+      "DOC_fragment": "〔3〕",
+      "principal_fragment": "（3）"
+    },
+    {
+      "paragraph": 408,
+      "DOC_fragment": "ものだ、その",
+      "principal_fragment": "ものだ。その"
+    },
+    {
+      "paragraph": 409,
+      "DOC_fragment": "（金子郁容『ボランティアモウーつの情報社会」による）",
+      "principal_fragment": "（金子郁容『ボランティア　もうひとつの情報社会』による）"
+    },
+    {
+      "paragraph": 416,
+      "DOC_fragment": "足手口",
+      "principal_fragment": "足・手・口"
+    },
+    {
+      "paragraph": 417,
+      "DOC_fragment": "かも知れません",
+      "principal_fragment": "かもしれません"
+    },
+    {
+      "paragraph": 417,
+      "DOC_fragment": "過程や。",
+      "principal_fragment": "過程や、"
+    },
+    {
+      "paragraph": 417,
+      "DOC_fragment": "実は、",
+      "principal_fragment": "じつは、"
+    },
+    {
+      "paragraph": 418,
+      "DOC_fragment": "15の習慣記憶?集中?思考力",
+      "principal_fragment": "15の習慣　記憶・集中・思考力"
+    },
+    {
+      "paragraph": 425,
+      "DOC_fragment": "〔5〕",
+      "principal_fragment": "（5）"
+    },
+    {
+      "question": 3,
+      "field": "options/3",
+      "DOC_fragment": "目分",
+      "principal_fragment": "自分"
+    },
+    {
+      "question": 5,
+      "field": "options/3",
+      "DOC_fragment": "怪韻",
+      "principal_fragment": "怪談"
+    },
+    {
+      "question": 11,
+      "field": "options/1",
+      "DOC_fragment": "確り",
+      "principal_fragment": "破り"
+    },
+    {
+      "question": 13,
+      "field": "stem",
+      "DOC_fragment": "ハ__________ムリン",
+      "principal_fragment": "ハムリン"
+    },
+    {
+      "question": 13,
+      "field": "options/0",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 13,
+      "field": "options/1",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 13,
+      "field": "options/2",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 13,
+      "field": "options/3",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 14,
+      "field": "options/0",
+      "DOC_fragment": "直観的に感じ取るから",
+      "principal_fragment": "直感的に感じとること"
+    },
+    {
+      "question": 15,
+      "field": "options/0",
+      "DOC_fragment": "子供",
+      "principal_fragment": "子ども"
+    },
+    {
+      "question": 15,
+      "field": "options/2",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 15,
+      "field": "options/3",
+      "DOC_fragment": "6ヵ月",
+      "principal_fragment": "6カ月"
+    },
+    {
+      "question": 17,
+      "field": "options/1",
+      "DOC_fragment": "分かる",
+      "principal_fragment": "わかる"
+    },
+    {
+      "question": 20,
+      "field": "options/0",
+      "DOC_fragment": "身に付けらける",
+      "principal_fragment": "身に付けられる"
+    },
+    {
+      "question": 20,
+      "field": "options/0",
+      "DOC_fragment": "科学省",
+      "principal_fragment": "科学者"
+    },
+    {
+      "question": 20,
+      "field": "options/1",
+      "DOC_fragment": "ならない、",
+      "principal_fragment": "ならない。"
+    },
+    {
+      "question": 21,
+      "field": "options/1",
+      "DOC_fragment": "になる、",
+      "principal_fragment": "になる。"
+    },
+    {
+      "question": 21,
+      "field": "options/3",
+      "DOC_fragment": "知ったかぶり",
+      "principal_fragment": "知ったふり"
+    },
+    {
+      "question": 22,
+      "field": "stem",
+      "DOC_fragment": "『閉じて』",
+      "principal_fragment": "「閉じて」"
+    },
+    {
+      "question": 22,
+      "field": "options/2",
+      "DOC_fragment": "される、",
+      "principal_fragment": "される。"
+    },
+    {
+      "question": 24,
+      "field": "options/0",
+      "DOC_fragment": "友達",
+      "principal_fragment": "友だち"
+    },
+    {
+      "question": 24,
+      "field": "options/1",
+      "DOC_fragment": "埴える",
+      "principal_fragment": "増える"
+    },
+    {
+      "question": 24,
+      "field": "options/1",
+      "DOC_fragment": "友だも",
+      "principal_fragment": "友だち"
+    },
+    {
+      "question": 24,
+      "field": "options/2",
+      "DOC_fragment": "である、",
+      "principal_fragment": "である。"
+    },
+    {
+      "question": 24,
+      "field": "options/3",
+      "DOC_fragment": "多くなる、",
+      "principal_fragment": "多くなる。"
+    }
+  ],
+  "reviewed_at": "2026-10-23T03:03:43.899147+00:00"
+}

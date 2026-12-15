@@ -1,0 +1,23 @@
+{
+  "unit": "N1_12_2014",
+  "principal_source_index": 13,
+  "principal_sha256": "5077006bc1ff561e89baa697e516e50fe3cda22743faf33ad9444c713b31d733",
+  "full_visual_pages": "2-14",
+  "additional_visual_scope": "Cover1; written answer grid17; listening transition15.",
+  "comparison": "All70stems,280choices,13headings,12contexts,example and meaningful formatting compared with the frozen and staged reconstruction. Four vocabulary target endpoints, three usage-target corrections, paired reading targets, all glossary anchors and notice ruby were individually adjudicated. Two schedule tables and the complete worked example are preserved in meaningful HTML.",
+  "meaningful_inherited_departures": "All17public rows include inherited underline endpoints, blank/task label, note anchors, notice apology, life reference quote endpoints, book-reference markup, career heading and schedule defects.",
+  "refuted_leads": [
+    "Q8 already has printed ものだ in baseline and principal; no change/case.",
+    "Q34 closing quote is present in principal.",
+    "Problem10 circled④ represents option4 and is equivalent label typography, not a missing answer.",
+    "Source24 has November20Monday; current/principal Thursday is retained.",
+    "Analysis16/19 render pixels are not identical; contact-layout similarity does not prove complete identity."
+  ],
+  "exclusions": [
+    "Listening content",
+    "Ads, watermarks, cover furniture and decorative frames",
+    "Equivalent width, option-label circle styling, underscore length and harmless reflow",
+    "Editorial Vietnamese solution labels and import metadata"
+  ],
+  "remaining_coverage_gap": null
+}

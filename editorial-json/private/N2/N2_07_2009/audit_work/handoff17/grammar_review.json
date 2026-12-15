@@ -1,0 +1,635 @@
+{
+  "status": "final_literal_review_complete",
+  "unit": "N2_07_2009",
+  "headings": [
+    "問題Ⅳ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅴ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。",
+    "問題Ⅵ　次の文の＿＿＿＿にはどんな言葉を入れたらよいか。1・2・3・4から最も適当なものを一つ選びなさい。"
+  ],
+  "questions": [
+    {
+      "id": "reading-q026",
+      "number": 26,
+      "physical_pages": [
+        61
+      ],
+      "stem": "会議での決定に＿＿＿＿、来月から新製品の生産を開始することになった。",
+      "options": [
+        "かけては",
+        "かぎって",
+        "したがい",
+        "したら"
+      ],
+      "key": 3,
+      "independent_key_reason": "したがい connects the production decision to compliance with the meeting resolution."
+    },
+    {
+      "id": "reading-q027",
+      "number": 27,
+      "physical_pages": [
+        61
+      ],
+      "stem": "私たちのサークルは、ゴルフの経験の有無を＿＿＿＿、だれでも入れます。",
+      "options": [
+        "ぬいて",
+        "めぐって",
+        "かまわず",
+        "とわず"
+      ],
+      "key": 4,
+      "independent_key_reason": "有無をとわず permits membership irrespective of experience; をかまわず is not the governing construction."
+    },
+    {
+      "id": "reading-q028",
+      "number": 28,
+      "physical_pages": [
+        61
+      ],
+      "stem": "締め切り直前になってテーマを変える＿＿＿＿、いい論文は書けないだろう。",
+      "options": [
+        "ならでは",
+        "ままでは",
+        "ようでは",
+        "ものでは"
+      ],
+      "key": 3,
+      "independent_key_reason": "ようでは introduces an adverse hypothetical condition that prevents a good thesis."
+    },
+    {
+      "id": "reading-q029",
+      "number": 29,
+      "physical_pages": [
+        61
+      ],
+      "stem": "来月の演奏会＿＿＿＿、毎日バイオリンの練習を続けている。",
+      "options": [
+        "にとって",
+        "に向けて",
+        "のあげく",
+        "の末に"
+      ],
+      "key": 2,
+      "independent_key_reason": "に向けて marks the concert as the goal of continued practice."
+    },
+    {
+      "id": "reading-q030",
+      "number": 30,
+      "physical_pages": [
+        61
+      ],
+      "stem": "平凡な私＿＿＿＿、彼女はあらゆる才能に恵まれているように思える。",
+      "options": [
+        "からみると",
+        "からには",
+        "につけても",
+        "について"
+      ],
+      "key": 1,
+      "independent_key_reason": "からみると identifies the ordinary speaker as the viewpoint holder."
+    },
+    {
+      "id": "reading-q031",
+      "number": 31,
+      "physical_pages": [
+        61
+      ],
+      "stem": "旅行のプランは、お客様のご希望＿＿＿＿変更できます。",
+      "options": [
+        "のことで",
+        "といって",
+        "を前にして",
+        "に応じて"
+      ],
+      "key": 4,
+      "independent_key_reason": "に応じて allows changes according to the customer’s wishes."
+    },
+    {
+      "id": "reading-q032",
+      "number": 32,
+      "physical_pages": [
+        61
+      ],
+      "stem": "あいさつする予定の市長がまだ到着して＿＿＿＿開会式が遅れそうだ。",
+      "options": [
+        "いるわりに",
+        "いないわりに",
+        "おらず",
+        "おり"
+      ],
+      "key": 3,
+      "independent_key_reason": "まだ到着しておらず gives the nonarrival as the reason for the delay."
+    },
+    {
+      "id": "reading-q033",
+      "number": 33,
+      "physical_pages": [
+        61
+      ],
+      "stem": "この仕事は楽だし、給料もいいし、通勤時間が長いこと＿＿＿＿文句ない。",
+      "options": [
+        "をのぞいては",
+        "にしては",
+        "からいって",
+        "のくせに"
+      ],
+      "key": 1,
+      "independent_key_reason": "をのぞいては excludes the long commute from the otherwise favorable assessment."
+    },
+    {
+      "id": "reading-q034",
+      "number": 34,
+      "physical_pages": [
+        61
+      ],
+      "stem": "壁の汚れが気になって、上からペンキを＿＿＿＿、かえって汚くなってしまった。",
+      "options": [
+        "塗っただけあって",
+        "塗ったら",
+        "塗るところ",
+        "塗るうえで"
+      ],
+      "key": 2,
+      "independent_key_reason": "塗ったら introduces the attempted remedy followed by the unexpected worsening."
+    },
+    {
+      "id": "reading-q035",
+      "number": 35,
+      "physical_pages": [
+        61
+      ],
+      "stem": "娘があまりに楽しみにしていた＿＿＿＿、遊園地に行けなくなったことをすぐには言い出せなかった。",
+      "options": [
+        "ものの",
+        "ものなら",
+        "ものでも",
+        "ものだから"
+      ],
+      "key": 4,
+      "independent_key_reason": "ものだから gives the daughter’s anticipation as the reason for reluctance to tell her."
+    },
+    {
+      "id": "reading-q036",
+      "number": 36,
+      "physical_pages": [
+        61
+      ],
+      "stem": "三時間待った＿＿＿＿、雨がやみ、美しい景色を見ることができた。",
+      "options": [
+        "かいがあって",
+        "ほどでなくても",
+        "ばかりに",
+        "かぎりでは"
+      ],
+      "key": 1,
+      "independent_key_reason": "かいがあって expresses the positive reward of waiting three hours."
+    },
+    {
+      "id": "reading-q037",
+      "number": 37,
+      "physical_pages": [
+        61
+      ],
+      "stem": "たとえ不合格＿＿＿＿君の今までの努力はむだではないよ。",
+      "options": [
+        "だったら",
+        "だとしても",
+        "であるなら",
+        "でないことには"
+      ],
+      "key": 2,
+      "independent_key_reason": "たとえ…だとしても supplies the concessive hypothetical condition."
+    },
+    {
+      "id": "reading-q038",
+      "number": 38,
+      "physical_pages": [
+        61
+      ],
+      "stem": "農業技術が発達する＿＿＿＿、人々の暮らしは豊かになっていった。",
+      "options": [
+        "からといって",
+        "にあたって",
+        "とおりに",
+        "につれて"
+      ],
+      "key": 4,
+      "independent_key_reason": "につれて expresses coordinated change in agricultural technique and living conditions."
+    },
+    {
+      "id": "reading-q039",
+      "number": 39,
+      "physical_pages": [
+        61,
+        62
+      ],
+      "stem": "エネルギーの問題がこれほど深刻になった＿＿＿＿、世界各国が協力して、ただちに対策を立てるべきだ。",
+      "options": [
+        "からして",
+        "だけあって",
+        "以上",
+        "一方"
+      ],
+      "key": 3,
+      "independent_key_reason": "以上 gives the established severity as grounds for the obligation to cooperate."
+    },
+    {
+      "id": "reading-q040",
+      "number": 40,
+      "physical_pages": [
+        62
+      ],
+      "stem": "資料をコピーしたいんですが、コピー機＿＿＿＿よろしいですか。",
+      "options": [
+        "使わせてくださっても",
+        "使わせていただいても",
+        "使ってあげても",
+        "使ってくれても"
+      ],
+      "key": 2,
+      "independent_key_reason": "使わせていただいてもよろしいですか politely asks permission for the speaker’s use."
+    },
+    {
+      "id": "reading-q041",
+      "number": 41,
+      "physical_pages": [
+        62
+      ],
+      "stem": "大企業の社長という地位を＿＿＿＿、私にはやりたいことがある。",
+      "options": [
+        "捨ててでも",
+        "捨ててばかり",
+        "捨てるって",
+        "捨てるまでも"
+      ],
+      "key": 1,
+      "independent_key_reason": "捨ててでも expresses willingness to sacrifice the prestigious position."
+    },
+    {
+      "id": "reading-q042",
+      "number": 42,
+      "physical_pages": [
+        62
+      ],
+      "stem": "駅から家までバスに乗らずに歩くのは、節約＿＿＿＿健康のためだ。",
+      "options": [
+        "だけで",
+        "という",
+        "にもかかわらず",
+        "どころか"
+      ],
+      "key": 4,
+      "independent_key_reason": "どころか advances beyond mere economy to health; the other complements do not fit."
+    },
+    {
+      "id": "reading-q043",
+      "number": 43,
+      "physical_pages": [
+        62
+      ],
+      "stem": "外国で生活を＿＿＿＿はじめて自分の国の良さがわかった。",
+      "options": [
+        "して",
+        "する",
+        "した",
+        "しない"
+      ],
+      "key": 1,
+      "independent_key_reason": "してはじめて expresses discovery only after living abroad."
+    },
+    {
+      "id": "reading-q044",
+      "number": 44,
+      "physical_pages": [
+        62
+      ],
+      "stem": "事務所のかぎを＿＿＿＿とたんに、中で電話が鳴り始めた。",
+      "options": [
+        "しめて",
+        "しめる",
+        "しめた",
+        "しめよう"
+      ],
+      "key": 3,
+      "independent_key_reason": "しめたとたんに requires the past form and marks immediate occurrence."
+    },
+    {
+      "id": "reading-q045",
+      "number": 45,
+      "physical_pages": [
+        62
+      ],
+      "stem": "地方では人口が＿＿＿＿に対して、都市部では人口が急激に増えている。",
+      "options": [
+        "減った",
+        "減る",
+        "減ってる",
+        "減っている"
+      ],
+      "key": 4,
+      "independent_key_reason": "Printed key4 intends ongoing decrease contrasted with increase. Literal option4 lacks the required の before に対して; source1 supplies 減っているの. Repair must be explicit before grading."
+    },
+    {
+      "id": "reading-q046",
+      "number": 46,
+      "physical_pages": [
+        62
+      ],
+      "stem": "合計がこんなに大きい数字になるなんて、だれかが計算を＿＿＿＿。",
+      "options": [
+        "間違えるにかぎる",
+        "間違えるわけにはいかない",
+        "間違えたものがある",
+        "間違えたにちがいない"
+      ],
+      "key": 4,
+      "independent_key_reason": "間違えたにちがいない expresses a strong inference from the unexpectedly large total."
+    },
+    {
+      "id": "reading-q047",
+      "number": 47,
+      "physical_pages": [
+        62
+      ],
+      "stem": "環境問題への関心が高くなり、車ではなく電車を利用する人が＿＿＿＿。",
+      "options": [
+        "増えつつある",
+        "増えてばかりいる",
+        "増えかねる",
+        "増えようと思う"
+      ],
+      "key": 1,
+      "independent_key_reason": "増えつつある describes the ongoing rise in train use."
+    },
+    {
+      "id": "reading-q048",
+      "number": 48,
+      "physical_pages": [
+        62
+      ],
+      "stem": "幸い友人が冷蔵庫をくれたので、新しいのを＿＿＿＿。",
+      "options": [
+        "買うばかりだった",
+        "買わなくてすんだ",
+        "買うどころではなかった",
+        "買いようもなかった"
+      ],
+      "key": 2,
+      "independent_key_reason": "買わなくてすんだ expresses avoiding the need to buy because a friend supplied one."
+    },
+    {
+      "id": "reading-q049",
+      "number": 49,
+      "physical_pages": [
+        62
+      ],
+      "stem": "今晩、大型の台風がこの地方へ＿＿＿＿。",
+      "options": [
+        "近づかざるを得ません",
+        "近づいてたまりません",
+        "近づくおそれがあります",
+        "近づくままになっています"
+      ],
+      "key": 3,
+      "independent_key_reason": "近づくおそれがあります expresses the unwanted risk of a typhoon approaching."
+    },
+    {
+      "id": "reading-q050",
+      "number": 50,
+      "physical_pages": [
+        62
+      ],
+      "stem": "あしたハイキングに行くかどうかは、お天気＿＿＿＿。",
+      "options": [
+        "次第だ",
+        "向きだ",
+        "のみだ",
+        "ほどだ"
+      ],
+      "key": 1,
+      "independent_key_reason": "次第だ makes the decision depend on the weather."
+    },
+    {
+      "id": "reading-q051",
+      "number": 51,
+      "physical_pages": [
+        62
+      ],
+      "stem": "あの学生は体が弱くて、授業を＿＿＿＿。",
+      "options": [
+        "休んでもみない",
+        "休むわけがない",
+        "休みかけた",
+        "休みがちだ"
+      ],
+      "key": 4,
+      "independent_key_reason": "休みがちだ describes recurrent absence caused by frail health."
+    },
+    {
+      "id": "reading-q052",
+      "number": 52,
+      "physical_pages": [
+        62
+      ],
+      "stem": "怖くて怖くて、大声で叫びたい＿＿＿＿。",
+      "options": [
+        "べきだった",
+        "くらいだった",
+        "とおりだった",
+        "つもりだった"
+      ],
+      "key": 2,
+      "independent_key_reason": "くらいだった expresses the degree of fear, not duty, procedure or intention."
+    },
+    {
+      "id": "reading-q053",
+      "number": 53,
+      "physical_pages": [
+        62
+      ],
+      "stem": "常識のある大人なら、目上の人に対して失礼なことを言う＿＿＿＿。",
+      "options": [
+        "ほどではない",
+        "ことではない",
+        "ものではない",
+        "までではない"
+      ],
+      "key": 3,
+      "independent_key_reason": "ものではない states a general norm against insulting superiors."
+    },
+    {
+      "id": "reading-q054",
+      "number": 54,
+      "physical_pages": [
+        62
+      ],
+      "stem": "そんなに体の具合が悪いなら、無理をしないで＿＿＿＿。",
+      "options": [
+        "休まないほうがいいよ",
+        "休まなければいいよ",
+        "休んだらいいじゃないか",
+        "休んだじゃないか"
+      ],
+      "key": 3,
+      "independent_key_reason": "休んだらいいじゃないか gives advice to rest in response to illness."
+    },
+    {
+      "id": "reading-q055",
+      "number": 55,
+      "physical_pages": [
+        62
+      ],
+      "stem": "お世話になった先生が突然入院されたと聞いて、私は心配で病院に＿＿＿＿。",
+      "options": [
+        "行きそうもなかった",
+        "行かずにはいられなかった",
+        "行くかのようだった",
+        "行くというものだった"
+      ],
+      "key": 2,
+      "independent_key_reason": "行かずにはいられなかった expresses the irresistible wish to visit the hospitalized teacher."
+    },
+    {
+      "id": "reading-q056",
+      "number": 56,
+      "physical_pages": [
+        63
+      ],
+      "stem": {
+        "html": "<p>A「この展覧会、人気があるんだね。これじゃ、入るまでに1時間は並ぶよ。」</p><p>B「そうだね。私たち、もっと早く＿＿＿＿。」</p>"
+      },
+      "options": [
+        "来ればよかったね",
+        "来たらいいのにね",
+        "来たってことだね",
+        "来るほどじゃないね"
+      ],
+      "key": 1,
+      "independent_key_reason": "来ればよかったね expresses regret about the earlier arrival that did not happen."
+    },
+    {
+      "id": "reading-q057",
+      "number": 57,
+      "physical_pages": [
+        63
+      ],
+      "stem": {
+        "html": "<p>A「あんなに大きな怪我をしたんだから、危険なことはもう二度とやらないでしょうね。」</p><p>B「いや、彼だったら＿＿＿＿。」</p>"
+      },
+      "options": [
+        "やらないのも無理はないだろう",
+        "どんどんやればいいのに",
+        "やるのはもっともだ",
+        "またやりかねないよ"
+      ],
+      "key": 4,
+      "independent_key_reason": "またやりかねないよ predicts a possible undesirable repetition despite the injury."
+    },
+    {
+      "id": "reading-q058",
+      "number": 58,
+      "physical_pages": [
+        63
+      ],
+      "stem": "実力のあるチームがいつも勝つ＿＿＿＿。試合はやってみなければ分からないのだ。",
+      "options": [
+        "ということだ",
+        "に決まっている",
+        "とは限らない",
+        "のではないか"
+      ],
+      "key": 3,
+      "independent_key_reason": "とは限らない denies that skill guarantees victory; the next sentence supports uncertainty."
+    },
+    {
+      "id": "reading-q059",
+      "number": 59,
+      "physical_pages": [
+        63
+      ],
+      "stem": "残念ですが、明日のパーティーには参加できません。＿＿＿＿、急に出張することになったんです。",
+      "options": [
+        "といっても",
+        "というのは",
+        "そのために",
+        "それならば"
+      ],
+      "key": 2,
+      "independent_key_reason": "というのは introduces the explanation for being unable to attend."
+    },
+    {
+      "id": "reading-q060",
+      "number": 60,
+      "physical_pages": [
+        63
+      ],
+      "stem": "君が一人で責任を感じる＿＿＿＿。そんなに悩んでいたら体を壊してしまうよ。",
+      "options": [
+        "ことはない",
+        "わけではない",
+        "はずがない",
+        "にちがいない"
+      ],
+      "key": 1,
+      "independent_key_reason": "ことはない reassures the person that bearing sole responsibility is unnecessary."
+    }
+  ],
+  "existing_ruby_groups": 0,
+  "source_reconciliation": [
+    {
+      "item": "reading-q028",
+      "principal": "いい論文は書けない",
+      "source1": "いい論文を書けない",
+      "decision": "Retain principal; topical は versus object を is a plausible wording variant."
+    },
+    {
+      "item": "reading-q033 option1",
+      "principal": "をのぞいては",
+      "source1": "をのぞいて",
+      "decision": "Both grammatical; exact original variant unresolved. Key1 unchanged."
+    },
+    {
+      "item": "reading-q036 option4",
+      "principal": "かぎりでは",
+      "source1": "限りに",
+      "decision": "Both wrong here; do not normalize a deliberate distractor."
+    },
+    {
+      "item": "reading-q039",
+      "principal": "問題が",
+      "source1": "問題は",
+      "decision": "Both possible; retain principal with exact-wording uncertainty."
+    },
+    {
+      "item": "reading-q045 option4",
+      "principal": "減っている",
+      "source1": "減っているの",
+      "decision": "Supported repair required: の nominalizes the clause before contrastive に対して; printed key4 and explanation agree on intended answer."
+    },
+    {
+      "item": "reading-q054 options3/4",
+      "principal": [
+        "休んだらいいじゃないか",
+        "休んだじゃないか"
+      ],
+      "source1": [
+        "休んだらいいしゃないわ",
+        "休んだしゃないか"
+      ],
+      "decision": "Principal preserves standard advice form and internally supported key3; source1 has missing dakuten and final わ in correct option."
+    },
+    {
+      "item": "reading-q058",
+      "principal": "試合はやってみなければ分からない",
+      "source1": "試合はやってみなければならない",
+      "decision": "Principal explains unpredictability and supports key3; source1 obligates playing but also permits key3, so retain with wording uncertainty."
+    },
+    {
+      "item": "minor orthography/punctuation",
+      "principal": "とわず、かぎりでは、怪我、明日、壊す; printed comma pattern",
+      "source1": "問わず、限りに、けが、あした、こわす; several added commas",
+      "decision": "Preserve source2 literal orthography; consequential distractor already tracked separately. Parenthesized readings in source1 q29/30/33 are not principal ruby and are not imported."
+    }
+  ],
+  "visual_basis": "Source2 whole pages61–63 and written keys64/explanations75–78; source1 whole pages18–22 and native text. Summary-only variant claims were corrected against actual source1 text.",
+  "reviewed_at": "2026-10-23T03:48:41.691250+00:00"
+}

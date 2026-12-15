@@ -1,0 +1,678 @@
+[
+  {
+    "item_id": "vocab-q001",
+    "key": 3,
+    "selected_option": "しお",
+    "native_key": 3,
+    "native_identity": "201807N3010101001*01",
+    "reason": "塩 is read しお.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q002",
+    "key": 4,
+    "selected_option": "めいれい",
+    "native_key": 4,
+    "native_identity": "201807N3010101002*02",
+    "reason": "命令 is めいれい.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q003",
+    "key": 1,
+    "selected_option": "こいしい",
+    "native_key": 1,
+    "native_identity": "201807N3010101003*03",
+    "reason": "恋しい is こいしい.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q004",
+    "key": 2,
+    "selected_option": "きかい",
+    "native_key": 2,
+    "native_identity": "201807N3010101004*04",
+    "reason": "機械 is きかい.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q005",
+    "key": 2,
+    "selected_option": "きゅうじつ",
+    "native_key": 2,
+    "native_identity": "201807N3010101005*05",
+    "reason": "休日 is きゅうじつ.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q006",
+    "key": 3,
+    "selected_option": "ぶぶん",
+    "native_key": 3,
+    "native_identity": "201807N3010101006*06",
+    "reason": "部分 is ぶぶん.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q007",
+    "key": 4,
+    "selected_option": "うたがって",
+    "native_key": 4,
+    "native_identity": "201807N3010101007*07",
+    "reason": "疑って is うたがって.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q008",
+    "key": 1,
+    "selected_option": "とくい",
+    "native_key": 1,
+    "native_identity": "201807N3010101008*08",
+    "reason": "得意 is とくい.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q009",
+    "key": 3,
+    "selected_option": "疲れ",
+    "native_key": 3,
+    "native_identity": "201807N3010102009*09",
+    "reason": "Eye fatigue is 疲れ; 疫れ/病れ/痛れ are intentional wrong glyph choices.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q010",
+    "key": 4,
+    "selected_option": "泣かないで",
+    "native_key": 4,
+    "native_identity": "201807N3010102010*10",
+    "reason": "泣かないで correctly spells なかないで; the other kanji are wrong.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q011",
+    "key": 1,
+    "selected_option": "複雑",
+    "native_key": 1,
+    "native_identity": "201807N3010102011*11",
+    "reason": "複雑 spells ふくざつ; visually similar choices remain wrong.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q012",
+    "key": 3,
+    "selected_option": "当たった",
+    "native_key": 3,
+    "native_identity": "201807N3010102012*12",
+    "reason": "A ball hitting the back uses 当たった.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q013",
+    "key": 2,
+    "selected_option": "右折",
+    "native_key": 2,
+    "native_identity": "201807N3010102013*13",
+    "reason": "A right turn is 右折.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q014",
+    "key": 4,
+    "selected_option": "帰宅",
+    "native_key": 4,
+    "native_identity": "201807N3010102014*14",
+    "reason": "Returning home is 帰宅.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q015",
+    "key": 4,
+    "selected_option": "エネルギー",
+    "native_key": 4,
+    "native_identity": "201807N3010104015*15",
+    "reason": "Wind/sun supply エネルギー for electricity.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q016",
+    "key": 1,
+    "selected_option": "想像",
+    "native_key": 1,
+    "native_identity": "201807N3010104016*16",
+    "reason": "Imagining life in twenty years uses 想像.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q017",
+    "key": 3,
+    "selected_option": "待ち合わせて",
+    "native_key": 3,
+    "native_identity": "201807N3010104017*17",
+    "reason": "Meeting a friend by arrangement uses 待ち合わせて.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q018",
+    "key": 3,
+    "selected_option": "制限",
+    "native_key": 3,
+    "native_identity": "201807N3010104018*18",
+    "reason": "A cap of fifty attendees is a 制限.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q019",
+    "key": 1,
+    "selected_option": "意外に",
+    "native_key": 1,
+    "native_identity": "201807N3010104019*19",
+    "reason": "An unexpectedly talkative quiet person is 意外に積極的.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q020",
+    "key": 2,
+    "selected_option": "経営",
+    "native_key": 2,
+    "native_identity": "201807N3010104020*20",
+    "reason": "Operating three supermarkets uses 経営.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q021",
+    "key": 1,
+    "selected_option": "きつく",
+    "native_key": 1,
+    "native_identity": "201807N3010104021*21",
+    "reason": "Weight gain makes trousers きつく.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q022",
+    "key": 4,
+    "selected_option": "あふれそう",
+    "native_key": 4,
+    "native_identity": "201807N3010104022*22",
+    "reason": "A swollen river may あふれそう.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q023",
+    "key": 2,
+    "selected_option": "原料",
+    "native_key": 2,
+    "native_identity": "201807N3010104023*23",
+    "reason": "Milk is the 原料 of butter and cheese.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q024",
+    "key": 2,
+    "selected_option": "しっかり",
+    "native_key": 2,
+    "native_identity": "201807N3010104024*24",
+    "reason": "Firmly holding the child’s hand uses しっかり.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q025",
+    "key": 3,
+    "selected_option": "しぼって",
+    "native_key": 3,
+    "native_identity": "201807N3010104025*25",
+    "reason": "Juice preparation squeezes oranges: しぼって.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q026",
+    "key": 2,
+    "selected_option": "グループで",
+    "native_key": 2,
+    "native_identity": "201807N3010105026*26",
+    "reason": "団体で means グループで.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q027",
+    "key": 4,
+    "selected_option": "話さないで",
+    "native_key": 4,
+    "native_identity": "201807N3010105027*27",
+    "reason": "しゃべらないで means 話さないで.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q028",
+    "key": 2,
+    "selected_option": "つまらなかった",
+    "native_key": 2,
+    "native_identity": "201807N3010105028*28",
+    "reason": "退屈だった means つまらなかった.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q029",
+    "key": 3,
+    "selected_option": "ちょっと",
+    "native_key": 3,
+    "native_identity": "201807N3010105029*29",
+    "reason": "多少 means ちょっと in the noisy-restaurant statement.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q030",
+    "key": 1,
+    "selected_option": "走ってきた",
+    "native_key": 1,
+    "native_identity": "201807N3010105030*30",
+    "reason": "駆けてきた means 走ってきた.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q031",
+    "key": 1,
+    "selected_option": {
+      "html": "東京から京都までの<u>距離</u>は何キロメートルか調べてみた。"
+    },
+    "native_key": 1,
+    "native_identity": "201807N3010106031*31",
+    "reason": "距離 is the measured separation between Tokyo and Kyoto; the other usages confuse length, size or interval.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q032",
+    "key": 3,
+    "selected_option": {
+      "html": "いろいろな国の文化を子どもたちに紹介する<u>活動</u>に参加した。"
+    },
+    "native_key": 3,
+    "native_identity": "201807N3010106032*32",
+    "reason": "活動 properly describes joining work introducing cultures; the other options misuse the activity noun.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q033",
+    "key": 4,
+    "selected_option": {
+      "html": "私の学校はスポーツが<u>盛ん</u>で、みんないろいろなスポーツをしている。"
+    },
+    "native_key": 4,
+    "native_identity": "201807N3010106033*33",
+    "reason": "盛ん describes sports being actively pursued at school.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q034",
+    "key": 2,
+    "selected_option": {
+      "html": "意味のよく似ていることばを<u>区別</u>して覚えるのは難しい。"
+    },
+    "native_key": 2,
+    "native_identity": "201807N3010106034*34",
+    "reason": "区別 means distinguishing similar words, not cutting, choosing or physical separation by rivers.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "vocab-q035",
+    "key": 4,
+    "selected_option": {
+      "html": "妹より後に家を出たが、駅の近くで<u>追いついた</u>。"
+    },
+    "native_key": 4,
+    "native_identity": "201807N3010106035*35",
+    "reason": "追いつく describes catching up to the sister after leaving later.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q001",
+    "key": 4,
+    "selected_option": "を",
+    "native_key": 4,
+    "native_identity": "201807N3010207036*01",
+    "reason": "を marks the period being spent: 夏休みを過ごす.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q002",
+    "key": 1,
+    "selected_option": "に対して",
+    "native_key": 1,
+    "native_identity": "201807N3010207037*02",
+    "reason": "に対して identifies the recipients of the discount service.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q003",
+    "key": 2,
+    "selected_option": "せっかく",
+    "native_key": 2,
+    "native_identity": "201807N3010207038*03",
+    "reason": "せっかく contrasts the effort of early preparation with forgetting the lunch.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q004",
+    "key": 4,
+    "selected_option": "気をつけるだけではなく",
+    "native_key": 4,
+    "native_identity": "201807N3010207039*04",
+    "reason": "だけではなく pairs attention to diet with exercise too.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q005",
+    "key": 2,
+    "selected_option": "習わせようか",
+    "native_key": 2,
+    "native_identity": "201807N3010207040*05",
+    "reason": "習わせようかと思ってる expresses considering allowing the daughter to learn.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q006",
+    "key": 3,
+    "selected_option": "難しいことではない",
+    "native_key": 3,
+    "native_identity": "201807N3010207041*06",
+    "reason": "必ずしも…ではない rejects an absolute judgment; option3 is the direct completion.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q007",
+    "key": 3,
+    "selected_option": "なさいます",
+    "native_key": 3,
+    "native_identity": "201807N3010207042*07",
+    "reason": "なさいます is the respectful form used to ask the customer’s choice.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q008",
+    "key": 2,
+    "selected_option": "コピーさせていただけませんか",
+    "native_key": 2,
+    "native_identity": "201807N3010207043*08",
+    "reason": "させていただけませんか politely asks permission to copy the materials.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q009",
+    "key": 3,
+    "selected_option": "までなら",
+    "native_key": 3,
+    "native_identity": "201807N3010207044*09",
+    "reason": "までなら limits reading to volume3, consistent with not yet reading4.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q010",
+    "key": 1,
+    "selected_option": "行ってみないか",
+    "native_key": 1,
+    "native_identity": "201807N3010207045*10",
+    "reason": "行ってみないか is the invitation reported before と誘われた.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q011",
+    "key": 4,
+    "selected_option": "帰ってしまっていて",
+    "native_key": 4,
+    "native_identity": "201807N3010207046*11",
+    "reason": "帰ってしまっていて explains why Minami was already absent.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q012",
+    "key": 1,
+    "selected_option": "大きくなるのに",
+    "native_key": 1,
+    "native_identity": "201807N3010207047*12",
+    "reason": "大きくなるのに states the process for which twenty years were needed.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q013",
+    "key": 2,
+    "selected_option": "飲まないといけないでしょうか",
+    "native_key": 2,
+    "native_identity": "201807N3010207048*13",
+    "reason": "飲まないといけないでしょうか asks whether taking the medicine is obligatory.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q014",
+    "key": 1,
+    "selected_option": "で",
+    "native_key": 1,
+    "native_identity": "201807N3010208049*14",
+    "reason": "Order3,2,1,4: にとって 人生 で いちばん大切; third slot is option1.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q015",
+    "key": 4,
+    "selected_option": "何度",
+    "native_key": 4,
+    "native_identity": "201807N3010208050*15",
+    "reason": "Order2,3,4,1: 何度も 見たけれど 何度 見ても; third slot is option4.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q016",
+    "key": 3,
+    "selected_option": "せいで",
+    "native_key": 3,
+    "native_identity": "201807N3010208051*16",
+    "reason": "Order2,1,3,4: 大通り側に ある せいで 車の音が; third slot is option3. A fourth-slot star in the book setting is contradicted by principal, full syntax and every written key.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q017",
+    "key": 2,
+    "selected_option": "ほど",
+    "native_key": 2,
+    "native_identity": "201807N3010208052*17",
+    "reason": "Order1,3,2,4: 作る ハンバーグ ほど おいしい; third slot is option2; もの is fixed in stem.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q018",
+    "key": 2,
+    "selected_option": "妻との初めてのデートで",
+    "native_key": 2,
+    "native_identity": "201807N3010208053*18",
+    "reason": "Order4,1,2,3: このレストランで 食事をするたび 妻との初めてのデートで 来たとき; third slot is option2.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q019",
+    "key": 2,
+    "selected_option": "しか",
+    "native_key": 2,
+    "native_identity": "201807N3010209054*19",
+    "reason": "しか combines with ない: the ramen shops often have only chopsticks.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q020",
+    "key": 4,
+    "selected_option": "そこで",
+    "native_key": 4,
+    "native_identity": "201807N3010209055*20",
+    "reason": "そこで introduces the action in response to the shopkeeper’s invitation.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q021",
+    "key": 1,
+    "selected_option": "使うようにしました",
+    "native_key": 1,
+    "native_identity": "201807N3010209056*21",
+    "reason": "使うようにしました describes the writer’s deliberate past daily practice.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q022",
+    "key": 4,
+    "selected_option": "ラーメン屋の",
+    "native_key": 4,
+    "native_identity": "201807N3010209057*22",
+    "reason": "ラーメン屋の refers to the chopsticks subsequently used in the ramen shop.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q023",
+    "key": 3,
+    "selected_option": "箸のおかげです",
+    "native_key": 3,
+    "native_identity": "201807N3010209058*23",
+    "reason": "箸のおかげです attributes the improvement to the purchased chopsticks.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q024",
+    "key": 3,
+    "selected_option": "7月13日から15日の間で、田中先生と会える日があるかどうか",
+    "native_key": 3,
+    "native_identity": "201807N3010310059*24",
+    "reason": "The letter asks which day July13–15 the teacher can meet.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q025",
+    "key": 4,
+    "selected_option": "夫と子供が、物を使った後で初めにあった場所に戻さないから",
+    "native_key": 4,
+    "native_identity": "201807N3010310060*25",
+    "reason": "The family do not put things back after using them; this is the writer’s reason for the mess.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q026",
+    "key": 2,
+    "selected_option": "自分に関係のある数字に単純な数字を足す",
+    "native_key": 2,
+    "native_identity": "201807N3010310061*26",
+    "reason": "The advice adds a simple number to a personally meaningful number, illustrated1025+1111=2136.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q027",
+    "key": 2,
+    "selected_option": "待ち合わせる所を、駅前の喫茶店からオオタ工業の入口前に変えること",
+    "native_key": 2,
+    "native_identity": "201807N3010310062*27",
+    "reason": "The changed meeting place is the factory entrance; the message does not cancel the final check.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q028",
+    "key": 4,
+    "selected_option": "表紙の色",
+    "native_key": 4,
+    "native_identity": "201807N3010311063*28",
+    "reason": "The writer explicitly values the cover colour most.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q029",
+    "key": 2,
+    "selected_option": "いつも身近にあって、自分の気持ちに影響を与えるもの",
+    "native_key": 2,
+    "native_identity": "201807N3010311064*29",
+    "reason": "The diary is frequently seen and influences the writer’s feelings.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q030",
+    "key": 2,
+    "selected_option": "仕事に対する気持ちが少し変わってきたから",
+    "native_key": 2,
+    "native_identity": "201807N3010311065*30",
+    "reason": "At thirty the writer wants to work more calmly, so professional feelings have changed.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q031",
+    "key": 4,
+    "selected_option": "信号が変わったことに「私」が気づいていなかったから",
+    "native_key": 4,
+    "native_identity": "201807N3010311066*31",
+    "reason": "The daughter announces the green light because the mother has not noticed the signal change.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q032",
+    "key": 1,
+    "selected_option": "苦しい時に自分を慰めてくれた思い出の曲",
+    "native_key": 1,
+    "native_identity": "201807N3010311067*32",
+    "reason": "The song comforted the writer during difficult early working years.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q033",
+    "key": 2,
+    "selected_option": "今は「応援歌」を聞く必要のない毎日が過ごせているから",
+    "native_key": 2,
+    "native_identity": "201807N3010311068*33",
+    "reason": "Not needing the encouragement song lately leads the writer to infer present happiness.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q034",
+    "key": 1,
+    "selected_option": "広い場所で野菜や花を育てたかったから",
+    "native_key": 1,
+    "native_identity": "201807N3010312069*34",
+    "reason": "The wider space enables vegetable/flower growing unavailable on the balcony.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q035",
+    "key": 3,
+    "selected_option": "市から借りた土地で、使う人が話し合って一緒に野菜や花を育てていく庭",
+    "native_key": 3,
+    "native_identity": "201807N3010312070*35",
+    "reason": "Citizens lease city land and discuss how to make the garden together.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q036",
+    "key": 4,
+    "selected_option": "いろいろな人と友達になれる点",
+    "native_key": 4,
+    "native_identity": "201807N3010312071*36",
+    "reason": "The garden enables friendships with varied neighbours beyond mere greetings.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q037",
+    "key": 3,
+    "selected_option": "町をもっとよくするための話し合いもできるようになるかもしれない",
+    "native_key": 3,
+    "native_identity": "201807N3010312072*37",
+    "reason": "The writer imagines discussion making their town more liveable.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q038",
+    "key": 1,
+    "selected_option": "セーター240円とコート780円",
+    "native_key": 1,
+    "native_identity": "201807N3010315073*38",
+    "reason": "An existing member during the sale pays60%:400→240 and1300→780; no new membership fee.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  },
+  {
+    "item_id": "reading-q039",
+    "key": 1,
+    "selected_option": "電話で申し込んだ日の翌日以降でなければ、取りに来てもらえないこと",
+    "native_key": 1,
+    "native_identity": "201807N3010315074*39",
+    "reason": "Collection starts the day after a telephone booking; collection is18–22, Saturday is allowed, and delivery dates can be specified.",
+    "printed_key_checked": "2018年07月N3.pdf physical p14; answer companions pdf2 p1 and pdf3 p1"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "unit": "N3_07_2014",
+  "principal_source_index": 4,
+  "principal_sha256": "cf6efd4863890b6b7df5455e123e32f5621aef1c9f0fe2f9802fc092a1f0c1c6",
+  "full_visual_pages": "2-9 plus10upperQ39",
+  "printed_pages": "1-9 written regions",
+  "additional_inspection": "Cover1, complete example4-5; listening10afterQ39-11 and promotion12 excluded.",
+  "comparison": "All74stems,296choices,12operativeheadings,9contexts,5STARsolutions,completeexample compared. Fullalternate8written2-11/key14 and source0targetpages4,7,8,9,10; allquestioncopycontacts; fullDOC20written1-318; all74structured and archive questions; indexedguide27/memo28; supportkey1p1 and analysis22p8.",
+  "current_departures": 28,
+  "excluded_differences": [
+    "Decorative title furniture, borders, house icon and branding",
+    "Equivalentwidth,linework,spacing and harmlesslinewraps",
+    "Editorial explanations,stableIDs,archiveweights and immutableimportmetadata"
+  ],
+  "refuted_leads": [
+    "Principal body健康ドリンク DOES have underline: enlarged actualp7 proves it. Only circle boundary differs.",
+    "Principal vocabularyQ34option2 target isどならなくて, not initial tentativeどならなく.",
+    "Source0Q33option3 really extends throughきた; shorter target remains medium.",
+    "Guide and memo images are fully represented; no omitted numeric cells or memo conditions.",
+    "Source8missing欠inQ10option4 and missingQ13targetline do not override complete principal/current text.",
+    "Structuredclozerange54-58iswrong; retain19-23.",
+    "PrincipalreadingQ29option1reallyprints上手; current苦手 supported by other actualquestiontext and discourse."
+  ],
+  "remaining_output_gap": null,
+  "source_limit": "No authenticated original recovered; multiple question layouts may share secondary ancestry. No external search was needed for the remaining punctuation/formatting disagreements; present web copies would not authenticate historical linework."
+}

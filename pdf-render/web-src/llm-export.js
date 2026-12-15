@@ -51,6 +51,7 @@ globalThis.AstraLlmExport = function(context) {
   $('[data-settings=browser]').insertAdjacentHTML('beforebegin',`<section data-settings="llm">
     ${choices('llm-enabled','LLM','Show an “Export to LLM” button at the bottom of the paper, or in the "Grade now" screen if you use exam mode.',[
       ['yes','enabled','<i class="grade-button sample-button llm-export-button">Export to LLM</i>'],['no','disabled','']])}
+    <div id="llm-settings">
     ${choices('llm-scope','export behavior','use <span class="score-wrong">wrong</span> only to save your tokens. full includes <span class="score-correct">correct</span> and <span class="score-unanswered">unanswered</span> questions.',[
       ['wrong','wrong only','Q3 '+wrong],['full','full','Q1 '+correct+' · Q2 <span class="score-unanswered" title="unanswered">—</span> · Q3 '+wrong]])}
     ${choices('llm-position','insert location','Choose where the prompt appears in the copied text.',[
@@ -58,7 +59,7 @@ globalThis.AstraLlmExport = function(context) {
     <div class="llm-settings-editor"><h3><label for="llm-default-prompt">prompt</label></h3>
     <p class="control-help">Save a starting prompt for all papers. {unit_name} inserts the paper title. Leave the prompt blank to copy JSON only.</p>
     <textarea id="llm-default-prompt" class="llm-prompt" rows="6" autocomplete="off"></textarea>
-    <div class="button-row"><button type="button" id="llm-save">save settings prompt</button><button type="button" id="llm-reset-default">reset website prompt</button><span id="llm-save-error" role="alert" hidden>Could not save this prompt. Check browser storage and try again.</span></div></div></section>`);
+    <div class="button-row"><button type="button" id="llm-save">save settings prompt</button><button type="button" id="llm-reset-default">reset website prompt</button><span id="llm-save-error" role="alert" hidden>Could not save this prompt. Check browser storage and try again.</span></div></div></div></section>`);
   document.body.insertAdjacentHTML('beforeend',`<dialog id="llm-confirm" class="practice-dialog practice-confirm" aria-labelledby="llm-confirm-title" aria-describedby="llm-confirm-text">
     <h2 id="llm-confirm-title">are you sure?</h2><p id="llm-confirm-text"></p>
     <div class="button-row"><button type="button" class="warning-cancel" autofocus>cancel</button>
@@ -164,6 +165,7 @@ globalThis.AstraLlmExport = function(context) {
                               ['llm-scope',prefs().llmScope],['llm-position',prefs().llmPosition]]){
       $('[name='+name+'][value='+value+']').checked=true;
     }
+    $('#llm-settings').hidden=!prefs().llmEnabled;
     if(!paper)return;
     if(prefs().llmEnabled && !exportEnabled)loadSections();
     exportEnabled=prefs().llmEnabled;
@@ -224,18 +226,23 @@ globalThis.AstraLlmExport = function(context) {
 
   async function copy() {
     if(!prefs().llmEnabled)return;
+    syncPaper();
+    // A slow export download can finish after the learner edits the prompt or answers.
+    const {autoGrade:auto,llmScope:scope,llmPosition:position}=prefs();
+    const prompt=expand(paperField.value);
+    const records=auto?answers():reportAnswers();
+    const snapshot=sections?records:Object.fromEntries(
+      Object.entries(records).map(([id,record])=>[id,{...record}])
+    );
     const material=sections || await loadSections();
     if(!prefs().llmEnabled)return;
     if(!material){toast('Could not load this paper’s export text. Try Export to LLM again.',exportButton.closest('dialog'));return;}
-    syncPaper();
-    const auto=prefs().autoGrade;
-    const payload=AstraPractice.exportPaper(paper.unit,title,material,auto?answers():reportAnswers(),auto,prefs().llmScope);
+    const payload=AstraPractice.exportPaper(paper.unit,title,material,snapshot,auto,scope);
     const json=JSON.stringify(payload,null,2);
-    const prompt=expand(paperField.value);
     let text=json;
     if(prompt.trim()){
       const fenced='```json\n'+json+'\n```';
-      text=(prefs().llmPosition==='end'?[fenced,prompt]:[prompt,fenced]).join('\n\n');
+      text=(position==='end'?[fenced,prompt]:[prompt,fenced]).join('\n\n');
     }
     const host=exportButton.closest('dialog')||document.body;
     try{

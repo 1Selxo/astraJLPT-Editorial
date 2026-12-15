@@ -1,0 +1,87 @@
+[
+  {
+    "item_id": "vocab-q036",
+    "source_page": 4,
+    "option_sequence": [
+      4,
+      3,
+      1,
+      2
+    ],
+    "star_position": 3,
+    "key": 1,
+    "assembled_sentence": "36. 社内で発生したシステムトラブルに関し、担当者から、原因を特定する には 詳細な調査をする 必要がある との 報告があった。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q037",
+    "source_page": 4,
+    "option_sequence": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "37. 私がどんな困難に遭っても それに負けることなく サッカーを続けてこられたのは 信頼できる 仲間がいたから にほかならない。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q038",
+    "source_page": 4,
+    "option_sequence": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "38. 10年ぶりに故郷に帰ったら、大規模な再開発が行われていて驚いた。昔の 町の様子しか知らない 私にとっては どこか知らない 町に来たかのような 不思議な感覚だった。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q039",
+    "source_page": 4,
+    "option_sequence": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "star_position": 3,
+    "key": 4,
+    "assembled_sentence": "39. 親友とけんかしたその日は、謝ってきても 許して やる もんか なんて 気持ちもあったけど、次の日には仲直りした。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-q040",
+    "source_page": 4,
+    "option_sequence": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "star_position": 3,
+    "key": 3,
+    "assembled_sentence": "40. 映画『プレゼント』について、監督は、大人の 鑑賞にたえるような アニメ映画を と考えて 作った作品だ と語った。",
+    "explanation_fragment_order_matches": true
+  },
+  {
+    "item_id": "vocab-b002",
+    "source_page": 4,
+    "option_sequence": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "star_position": 3,
+    "key": 2,
+    "assembled_sentence": "あそこでテレビを見ている人は山田さんです。",
+    "solved_row_and_marked_bubble_agree": true,
+    "source_repair": "Principal labels1-2-3-4 transpose the middle fragments; numbered source17 gives1-3-2-4."
+  }
+]

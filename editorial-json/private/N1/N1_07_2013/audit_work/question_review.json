@@ -1,0 +1,704 @@
+[
+  {
+    "id": "vocab-q001",
+    "printed_number": 1,
+    "key": 4,
+    "correct_option": "おろか",
+    "full_item_review": "愚か isおろか; preserve four distinct adjective-reading distractors.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q002",
+    "printed_number": 2,
+    "key": 2,
+    "correct_option": "こうみょう",
+    "full_item_review": "巧妙 isこうみょう, distinct fromこうしょう/きみょう/きしょう.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q003",
+    "printed_number": 3,
+    "key": 4,
+    "correct_option": "いこい",
+    "full_item_review": "憩い isいこい, a place of rest; retainうるおい/つどい/にぎわい.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q004",
+    "printed_number": 4,
+    "key": 3,
+    "correct_option": "じゅよう",
+    "full_item_review": "需要 isじゅよう; long-vowel/voicing distractors remain.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q005",
+    "printed_number": 5,
+    "key": 3,
+    "correct_option": "かんわ",
+    "full_item_review": "緩和 isかんわ; preserve initial-consonant distractors.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q006",
+    "printed_number": 6,
+    "key": 1,
+    "correct_option": "あとち",
+    "full_item_review": "跡地 isあとち, notあとじ/せきち/せきじ.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q007",
+    "printed_number": 7,
+    "key": 3,
+    "correct_option": "立て替えて",
+    "full_item_review": "Advance someone else’s copying fee: 立て替えて; saving, debiting and deducting differ.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q008",
+    "printed_number": 8,
+    "key": 2,
+    "correct_option": "一任",
+    "full_item_review": "Entrust final handling entirely to the president: 一任; distinguish dependence, subordination and contracted outsourcing.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q009",
+    "printed_number": 9,
+    "key": 2,
+    "correct_option": "むしょうに",
+    "full_item_review": "Unaccountable intense craving: むしょうに; the other adverbs describe persistence or obstinacy.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q010",
+    "printed_number": 10,
+    "key": 1,
+    "correct_option": "強硬に",
+    "full_item_review": "Rigid insistence prevents discussion: 強硬に, not courageous/reckless/prudent action.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q011",
+    "printed_number": 11,
+    "key": 3,
+    "correct_option": "荷",
+    "full_item_review": "荷が重い is the idiom for excessive responsibility; no correction of wrong body/job nouns.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q012",
+    "printed_number": 12,
+    "key": 1,
+    "correct_option": "障る",
+    "full_item_review": "お気に障る is to offend; apology and申し上げる support it.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q013",
+    "printed_number": 13,
+    "key": 3,
+    "correct_option": "じめじめ",
+    "full_item_review": "Persistent rain and closed windows make a roomじめじめ; retainしっとり as a distinct distractor.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q014",
+    "printed_number": 14,
+    "key": 2,
+    "correct_option": "これまでの",
+    "full_item_review": "従来の meansこれまでの, not duration or future.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q015",
+    "printed_number": 15,
+    "key": 4,
+    "correct_option": "事前に",
+    "full_item_review": "あらかじめ means事前に, not urgently, collectively or again.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q016",
+    "printed_number": 16,
+    "key": 4,
+    "correct_option": "ほかと比べて特に良かった",
+    "full_item_review": "抜群 describes outstandingly good grades, not their direction of change. Current option4 matches principal; alternate2/3 numbering is public.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q016-item"
+    ]
+  },
+  {
+    "id": "vocab-q017",
+    "printed_number": 17,
+    "key": 2,
+    "correct_option": "支援",
+    "full_item_review": "バックアップ means支援; do not substitute influence, request or instruction.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q018",
+    "printed_number": 18,
+    "key": 1,
+    "correct_option": "とても驚いた",
+    "full_item_review": "仰天した meansとても驚いた; retain other emotional reactions.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q019",
+    "printed_number": 19,
+    "key": 4,
+    "correct_option": "だいたい",
+    "full_item_review": "おおむね meansだいたい, not finally, slightly or immediately.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q020",
+    "printed_number": 20,
+    "key": 2,
+    "correct_option": {
+      "html": "手順を改善したら、業務が<u>円滑</u>に進むようになった。"
+    },
+    "full_item_review": "円滑 fits smooth business operations after procedural improvement; bodily recovery, opening a lid and speaking languages are deliberately inappropriate usages.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q021",
+    "printed_number": 21,
+    "key": 1,
+    "correct_option": {
+      "html": "A社はこの数年、小型パソコン市場において他社より<u>優位</u>に立っている。"
+    },
+    "full_item_review": "優位に立つ describes advantage over competitors. Priority seating and quality-over-productivity require different expressions; preserve wrong usages.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q022",
+    "printed_number": 22,
+    "key": 4,
+    "correct_option": {
+      "html": "父にしかられていたら、母が「わざとやったわけじゃないんだから」と言って<u>かばって</u>くれた。"
+    },
+    "full_item_review": "かばう fits protecting a child from blame. Restore target boundaries provisionally, keep four sentence meanings and key4.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q022-options-1-html",
+      "N1_07_2013-vocab-q022-options-3-html"
+    ]
+  },
+  {
+    "id": "vocab-q023",
+    "printed_number": 23,
+    "key": 1,
+    "correct_option": {
+      "html": "わが社では、仕事の成果だけでなく、勤務態度も<u>加味</u>して社員を評価している。"
+    },
+    "full_item_review": "加味 fits taking work results and attitude into account. Supplementing a speech or literally adding preservatives is not repaired into a different test.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q024",
+    "printed_number": 24,
+    "key": 3,
+    "correct_option": {
+      "html": "会議の開始時間を過ぎているのに、誰も来る<u>気配</u>がない。"
+    },
+    "full_item_review": "気配 fits signs that somebody is coming; appearance, atmosphere and streetscape are intentional wrong usages. Keep printedぱっと, rejectingばっと transcription.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q025",
+    "printed_number": 25,
+    "key": 3,
+    "correct_option": {
+      "html": "実験結果は、理論的な予測に完全に<u>合致</u>していた。"
+    },
+    "full_item_review": "合致 fits experimental results agreeing with predictions. Shoe fit, age-appropriate clothes and a suitable job are deliberately different collocations.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q026",
+    "printed_number": 26,
+    "key": 4,
+    "correct_option": "をもって",
+    "full_item_review": "をもって marks the railway’s final operating date; preserve March31 and named railway.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q027",
+    "printed_number": 27,
+    "key": 2,
+    "correct_option": "だけでも",
+    "full_item_review": "せめて気分だけでも expresses the minimal concession for penguins during the heat; zoo name and ice remain.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q028",
+    "printed_number": 28,
+    "key": 4,
+    "correct_option": "はたして",
+    "full_item_review": "はたして introduces doubt about whether reading has really declined.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q029",
+    "printed_number": 29,
+    "key": 1,
+    "correct_option": "存じます",
+    "full_item_review": "幸いに存じます is the respectful closing. Kana/kanji申し上げます rival is public.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q029-stem"
+    ]
+  },
+  {
+    "id": "vocab-q030",
+    "printed_number": 30,
+    "key": 2,
+    "correct_option": "取っといて",
+    "full_item_review": "捨てないで取っといて asks to keep the documents. Separate speakers without changing the contraction or key2.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q031",
+    "printed_number": 31,
+    "key": 3,
+    "correct_option": "ご覧になった上で",
+    "full_item_review": "ご覧になった上で asks users to apply after reading the terms, with appropriate honorific form.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q032",
+    "printed_number": 32,
+    "key": 4,
+    "correct_option": "夢を夢で",
+    "full_item_review": "夢を夢で終わらせない contrasts dream with realization; punctuation rival is public.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q032-stem"
+    ]
+  },
+  {
+    "id": "vocab-q033",
+    "printed_number": 33,
+    "key": 1,
+    "correct_option": "やるとするか",
+    "full_item_review": "明日やるとするか is the conversational decision. Principal option1 and dialogue turns retained; alternate labels2/3 disclosed.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q033-stem",
+      "N1_07_2013-vocab-q033-item"
+    ]
+  },
+  {
+    "id": "vocab-q034",
+    "printed_number": 34,
+    "key": 2,
+    "correct_option": "思わせてくれた",
+    "full_item_review": "思わせてくれた describes the song inspiring the speaker to love again. Alternate option labeling changes its numeric key to3 in the later retype; current principal key2 retained.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q034-options-3",
+      "N1_07_2013-vocab-q034-item"
+    ]
+  },
+  {
+    "id": "vocab-q035",
+    "printed_number": 35,
+    "key": 3,
+    "correct_option": "にもほどがある",
+    "full_item_review": "猫好きにもほどがある conveys excessive fondness; preserve nested quotation and wrong fragments.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q035-stem"
+    ]
+  },
+  {
+    "id": "vocab-q036",
+    "printed_number": 36,
+    "key": 2,
+    "correct_option": "あの憎らしい",
+    "full_item_review": "4-3-2-1 gives捕まえてごらんというようなあの憎らしい表情がすごくかわいい. Replace the propagated困っている; STAR key2 and five-word explanation remain.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q036-stem"
+    ]
+  },
+  {
+    "id": "vocab-q037",
+    "printed_number": 37,
+    "key": 4,
+    "correct_option": "毎日使っている",
+    "full_item_review": "3-1-4-2 givesなんだか使いにくいと言いながらも毎日使っているところを見ると. Third slot4; later retype2-1-4-3 is the same sentence with relabeled options.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q037-options-0",
+      "N1_07_2013-vocab-q037-item"
+    ]
+  },
+  {
+    "id": "vocab-q038",
+    "printed_number": 38,
+    "key": 1,
+    "correct_option": "よるところが",
+    "full_item_review": "2-4-1-3 givesさることながら俳優の演技力によるところが大きいと. Third slot1; later retype3-4-1-2 maps identical text.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q038-item"
+    ]
+  },
+  {
+    "id": "vocab-q039",
+    "printed_number": 39,
+    "key": 3,
+    "correct_option": "職場まで歩いて",
+    "full_item_review": "1-4-3-2 gives人間からすれば職場まで歩いて数分なんて. Third slot3, with commute duration2hours unchanged.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q040",
+    "printed_number": 40,
+    "key": 1,
+    "correct_option": "少なからぬ",
+    "full_item_review": "3-4-1-2 gives与えた影響は少なからぬものがある. Third slot1; preserve all four separated slots.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q041",
+    "printed_number": 41,
+    "key": 3,
+    "correct_option": "気にかかるといっても",
+    "full_item_review": "気にかかるといっても narrows what the narrator worries about; principal key3, later relabeled key2. Wrong endingが/か remains uncertain.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q041-options-0",
+      "N1_07_2013-vocab-q041-item"
+    ]
+  },
+  {
+    "id": "vocab-q042",
+    "printed_number": 42,
+    "key": 1,
+    "correct_option": "気が揉めるのである",
+    "full_item_review": "気が揉めるのである explains concern about exact leaf-fall timing, not a hypothesis or comparison.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "vocab-q043",
+    "printed_number": 43,
+    "key": 2,
+    "correct_option": "朝だと思って頂きたい",
+    "full_item_review": "朝だと思って頂きたい invites the imagined cold clear morning. Kana spellings and relabeled key3 in the later retype do not change current key2.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q043-options-1",
+      "N1_07_2013-vocab-q043-options-2",
+      "N1_07_2013-vocab-q043-options-3",
+      "N1_07_2013-vocab-q043-item"
+    ]
+  },
+  {
+    "id": "vocab-q044",
+    "printed_number": 44,
+    "key": 4,
+    "correct_option": "すると",
+    "full_item_review": "すると introduces the immediate consequence of sunlight. Wrong alternativesそういえば/かわりに/かえって remain openly disputed.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-vocab-q044-options-0",
+      "N1_07_2013-vocab-q044-options-1"
+    ]
+  },
+  {
+    "id": "vocab-q045",
+    "printed_number": 45,
+    "key": 3,
+    "correct_option": "いつごろになろうか",
+    "full_item_review": "いつごろになろうか asks when this year’s fall will occur, rather than proposing intervention or regretting a past date.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q001",
+    "printed_number": 46,
+    "key": 4,
+    "correct_option": "お互いに自己の一部しか見せあわないようになってきている。",
+    "full_item_review": "The trend is toward showing only part of oneself; the opening romantic ideal is a question, not the author’s final assertion.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q002",
+    "printed_number": 47,
+    "key": 3,
+    "correct_option": "社会の変化を時間の流れのなかに位置づけて、進む道を示すものである。",
+    "full_item_review": "History places changes within time and indicates direction; it is explicitly not memorization or merely recording events.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q002-options-0"
+    ]
+  },
+  {
+    "id": "reading-q003",
+    "printed_number": 48,
+    "key": 4,
+    "correct_option": "他者の支えによって初めて能力をビジネスに活用することができる。",
+    "full_item_review": "Entrepreneurial talent succeeds through employees’ work and dedication; individual self-sufficiency is rejected.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q004",
+    "printed_number": 49,
+    "key": 3,
+    "correct_option": "絶望に立ち向かってゆけばその先に希望がある。",
+    "full_item_review": "Facing and overcoming despair leads to hope, rather than averting one’s eyes.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q005",
+    "printed_number": 50,
+    "key": 1,
+    "correct_option": "最初に与えられた情報が、その後の印象を方向づける。",
+    "full_item_review": "初頭効果 is earlier information directing later interpretation, not necessarily fixing an unchangeable view.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q006",
+    "printed_number": 51,
+    "key": 4,
+    "correct_option": "後で与えられた手がかりが前のものと置き換わるから。",
+    "full_item_review": "The passage explicitly says later information overwrites earlier cues. Retain printed key4; munja and source20/0 say2, but the commentary describes overwriting while misassigning its option number.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q006-options-3",
+      "N1_07_2013-reading-q006-options-0",
+      "N1_07_2013-reading-q006-options-1",
+      "N1_07_2013-reading-q006-options-2"
+    ]
+  },
+  {
+    "id": "reading-q007",
+    "printed_number": 52,
+    "key": 1,
+    "correct_option": "よく知らない人の印象は、与えられる情報の順序と受け手によって変化する。",
+    "full_item_review": "Both cue order and the recipient’s capacity influence impressions; no universal claim about only first or last information is justified.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q008",
+    "printed_number": 53,
+    "key": 4,
+    "correct_option": "人間の成長に不可欠だと自信をもって言えなくなってきていた。",
+    "full_item_review": "The author’s generation had begun losing confidence in reading’s necessity; distinguish the earlier society’s conviction.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q009",
+    "printed_number": 54,
+    "key": 2,
+    "correct_option": "情報を提供する本やすぐに読まれなくなる本が増えた。",
+    "full_item_review": "Information-oriented and short-lived books increased, rather than books that give support or require an eventual film.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q010",
+    "printed_number": 55,
+    "key": 3,
+    "correct_option": "活字文化の衰退後の状況を見通していなかった。",
+    "full_item_review": "Media theory lacked foresight about what follows the decline of print, not simply a prediction of its date.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q011",
+    "printed_number": 56,
+    "key": 4,
+    "correct_option": "本人だけの問題だと思えるから",
+    "full_item_review": "Each person sees shared risks as a personal problem, impeding solidarity. Passage underline includes a final stop; stem quotation legitimately excludes it.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q012",
+    "printed_number": 57,
+    "key": 1,
+    "correct_option": "自分の存在を認めない社会は認めようとしない人",
+    "full_item_review": "The person reciprocally rejects a society that will not acknowledge their existence; retain option1.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q013",
+    "printed_number": 58,
+    "key": 3,
+    "correct_option": "お互いを認め合える人々や自分に役割を与えてくれる社会",
+    "full_item_review": "Others include mutually acknowledging people and a society that gives position/role. Key3, already repaired before entry, is confirmed by passage and printed grid; preserve that history.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q013-stem"
+    ]
+  },
+  {
+    "id": "reading-q014",
+    "printed_number": 59,
+    "key": 2,
+    "correct_option": "BをおそうAを除去した結果、Aに食い殺されていたCやDがBをおそうようになる。",
+    "full_item_review": "Removing A releases C/D from predation, causing them to attack B. All four species-role distractors and reference target remain intact.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q015",
+    "printed_number": 60,
+    "key": 4,
+    "correct_option": "化学薬品の量と質の強大化",
+    "full_item_review": "This refers to chemicals growing in both quantity and potency, not mere development or usefulness. Four wrong-option3 variants do not disturb key4.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q015-options-2"
+    ]
+  },
+  {
+    "id": "reading-q016",
+    "printed_number": 61,
+    "key": 2,
+    "correct_option": "人間が土地を牧場や田畑として使用しはじめたころ",
+    "full_item_review": "The starting point is land use for farming/pasture, not gathering or later industry. Retainはじめた, rejectingはしめた.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q017",
+    "printed_number": 62,
+    "key": 3,
+    "correct_option": "人間が人間に利用価値のない生物群を排除してきたこと",
+    "full_item_review": "Excluding organisms deemed useless upset natural balance; the varied industrialization/construction wrong option is documented without changing key3.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q017-options-0"
+    ]
+  },
+  {
+    "id": "reading-q018",
+    "printed_number": 63,
+    "key": 2,
+    "correct_option": "様々な商品がそろえられていること",
+    "full_item_review": "Both stores offer wide product variety. Crowding, unrestricted service time and direct reflection of requests do not characterize both.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q019",
+    "printed_number": 64,
+    "key": 1,
+    "correct_option": "Aの店は客への対応を重視し、Bの店は客の買い物の効率を重視している。",
+    "full_item_review": "A stresses customer attention and B shopping efficiency. The later shorter購入の効率 phrasing is a valid historical rival, with key1 secure.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q019-options-0"
+    ]
+  },
+  {
+    "id": "reading-q020",
+    "printed_number": 65,
+    "key": 1,
+    "correct_option": "話らしい話はしようとしなかった。",
+    "full_item_review": "The adolescent did not seek substantive conversation, but did not avoid all contact.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q021",
+    "printed_number": 66,
+    "key": 3,
+    "correct_option": "親が自分を気にかけていることを確認できたから",
+    "full_item_review": "A simple greeting confirmed parental attention. 気持は/気持ちは is a spelling rival; key3 is secure.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q021-options-1",
+      "N1_07_2013-reading-q021-stem-html"
+    ]
+  },
+  {
+    "id": "reading-q022",
+    "printed_number": 67,
+    "key": 4,
+    "correct_option": "親が子供にかかわりすぎると、子供は自分の世界をつくりにくくなるから",
+    "full_item_review": "Excessive parental involvement impedes construction of the child’s own world. The short-term benefit mentioned does not overturn the long-term caution.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  },
+  {
+    "id": "reading-q023",
+    "printed_number": 68,
+    "key": 2,
+    "correct_option": "子供との距離を受け入れ、成長を見守る。",
+    "full_item_review": "Parents should accept growing distance and observe development. Current見守る lacks the later retype’sよ; case retains that wording uncertainty.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q023-options-1"
+    ]
+  },
+  {
+    "id": "reading-q024",
+    "printed_number": 69,
+    "key": 1,
+    "correct_option": "電話で、2日前までに予約する。",
+    "full_item_review": "Additional tests require phone booking, at least two days ahead. Four deadline/method combinations are read against the full notice.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": [
+      "N1_07_2013-reading-q024-options-0",
+      "N1_07_2013-reading-q024-options-1",
+      "N1_07_2013-reading-q024-options-2",
+      "N1_07_2013-reading-q024-options-3"
+    ]
+  },
+  {
+    "id": "reading-q025",
+    "printed_number": 70,
+    "key": 2,
+    "correct_option": "予約時に英文の診断書の作成を依頼し、受診当日用紙を渡す。",
+    "full_item_review": "Request English documentation when reserving and bring the designated form on examination day. Payment requirement is excluded by the question; mailing the form is not required.",
+    "decision": "Full stem, all four ordered choices, relevant context and answer mapping reviewed; all original editorial keys retained.",
+    "public_case_ids": []
+  }
+]
