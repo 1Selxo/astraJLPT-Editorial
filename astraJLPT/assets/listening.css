@@ -90,10 +90,11 @@
 }
 .listen-choices b { font: 1em Choice, var(--jp); flex: none; margin-right: 1em }
 .listen-choices label:hover span { border-color: var(--edge-strong) }
+.listen-right { --mark: var(--correct); --mark-fill: var(--correct-cell-fill) }
+.listen-wrong { --mark: var(--wrong); --mark-fill: var(--wrong-cell-fill) }
 .listen-choices input:checked + span {
-  color: var(--accent);
-  border-color: currentColor;
-  background: color-mix(in srgb,var(--accent) 9%,transparent);
+  border-color: var(--mark,var(--neutral));
+  background: var(--mark-fill,var(--neutral-cell-fill));
 }
 .listen-choices input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px }
 .listen-choices.numbers { display: flex; gap: .4em; flex-wrap: wrap }
@@ -117,12 +118,6 @@
 .listen-result:empty { display: none }
 .listen-result,.listen-feedback { font: 14px/1.6 var(--font-ui,system-ui) }
 .listen-feedback { align-self: center; color: var(--mark,var(--muted)) }
-.listen-right { --mark: var(--correct) }
-.listen-wrong { --mark: var(--wrong) }
-.listen-choices:is(.listen-right,.listen-wrong) input:checked + span {
-  color: var(--mark);
-  background: color-mix(in srgb,var(--mark) 9%,transparent);
-}
 @media (max-width: 480px) {
   .reader-subbar .section-nav { padding-inline: 6px }
   .listen-transport { font-size: 12px }

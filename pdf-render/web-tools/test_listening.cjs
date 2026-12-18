@@ -102,21 +102,61 @@ async function check(browser, name, width) {
       bounds.bottom < innerHeight && document.documentElement.scrollWidth <= innerWidth;
   }), name + ' landing');
   const first = page.locator('.listen-choices label').first();
+  const result = page.locator('output.listen-result');
+  const check = page.locator('.listen-check').first();
+  const setMode = mode => page.locator('[name=auto-grade][value=' + mode + ']').evaluate(el => el.click());
   await first.click();
   assert.match(await page.locator('#listen-count').textContent(), /^1 \/ /);
+  assert.ok(await check.isHidden());
+  assert.equal(await page.locator('.listen-feedback:visible').count(),1);
   if (written) assert.equal(await progress(),before);
   await page.reload();
   assert.ok(await first.locator('input').isChecked());
+  assert.equal(await page.locator('.listen-feedback:visible').count(),1);
   if (written) assert.ok(await page.locator('.paper .answer-radio').first().isChecked());
   assert.equal(requests.length,0);
+  if (name === 'papers/N1_12_2025') {
+    // Compare the December 2025 selections with written cells after their color transitions.
+    const colors = selector => page.locator(selector).evaluateAll(async rows => {
+      await Promise.all(rows.flatMap(row => row.getAnimations().map(animation => animation.finished)));
+      return rows.map(row => {
+        const style = getComputedStyle(row);
+        return [style.borderColor, style.backgroundColor];
+      });
+    });
+    await page.evaluate(() => {
+      const questions = document.querySelectorAll('.paper .question:has(.answer-radio)');
+      [true, false].forEach((correct, i) => {
+        const radio = questions[i].querySelector('.answer-radio[data-correct="' + correct + '"]');
+        if (!radio.checked) radio.click();
+      });
+    });
+    const cells = await colors('.paper .answer-radio:checked + .option');
+    const selections = () => colors('#listen-2-2 input:checked + span, #listen-2-3 input:checked + span');
+    await page.locator('#listen-2-2 label').nth(2).click();
+    await page.locator('#listen-2-3 label').first().click();
+    assert.notDeepEqual(cells[0],cells[1]);
+    assert.deepEqual(await selections(),cells);
+    await setMode('hide');
+    const neutral = await selections();
+    assert.deepEqual(neutral[0],neutral[1]);
+    assert.equal(await result.textContent(),'');
+    await page.locator('[data-grade]').first().evaluate(el => el.click());
+    await page.locator('#score-dialog [data-dialog-close]').first().click();
+    assert.deepEqual(await selections(),cells);
+    await page.locator('[data-grade]').first().evaluate(el => el.click());
+    assert.deepEqual(await selections(),neutral);
+    await setMode('show');
+    assert.deepEqual(await selections(),cells);
+    await page.locator('#listen-2-3 label').nth(3).click();
+    assert.deepEqual(await selections(),[cells[0],cells[0]]);
+  }
   if (name === 'papers/N3_07_2026') {
-    const result = page.locator('output.listen-result');
     const tasks = page.locator('#listen-1-1 .listen-self-check');
     assert.ok(await tasks.locator('div').isHidden());
     await tasks.locator('summary').click();
     assert.ok(await tasks.locator('div').isVisible());
     assert.match(await tasks.locator('div').textContent(), /窓を全部閉めて、黒板を消します/);
-    await page.locator('.listen-check').first().click();
     assert.equal(await page.locator('#listen-1-1 .listen-feedback').textContent(), 'Ungraded');
     assert.equal(await page.locator('#listen-1-1 .listen-wrong').count(), 0);
     await page.locator('#listen-1-2 label').nth(1).click();
@@ -124,11 +164,9 @@ async function check(browser, name, width) {
     assert.equal(await progress(), before);
   }
   if (name === 'papers/N1_07_2026') {
-    const check = page.locator('.listen-check').first();
-    const result = page.locator('output.listen-result');
-    await check.click();
     assert.equal(await result.textContent(),'0 / 1 correct');
-    assert.equal(await page.locator('.listen-feedback:visible').count(),1);
+    assert.equal(await page.locator('.listen-wrong .listen-feedback').textContent(),'Incorrect · Try again');
+    await page.locator('[name=auto-spoil][value=yes]').evaluate(el => el.click());
     assert.equal(await page.locator('.listen-wrong .listen-feedback').textContent(),'Incorrect · Answer 3');
     await page.locator('#listen-1-1 label').nth(2).click();
     assert.equal(await result.textContent(),'1 / 1 correct');
@@ -136,6 +174,9 @@ async function check(browser, name, width) {
     await page.locator('#listen-5-2 fieldset').last().locator('label').nth(2).click();
     assert.equal(await result.textContent(),'3 / 3 correct');
     assert.equal(await progress(),before);
+    await setMode('hide');
+    await check.click();
+    assert.equal(await result.textContent(),'3 / 3 correct');
     await page.locator('.listen-check').last().click();
     assert.equal(await page.locator('.listen-feedback:visible').count(),0);
     await page.locator('.listen-check').last().click();
@@ -143,7 +184,18 @@ async function check(browser, name, width) {
     await page.locator('#listen-clear').click();
     assert.equal(await result.textContent(),'');
     assert.ok(await check.isDisabled());
+    await setMode('show');
     assert.equal(await progress(),before);
+  }
+  if (!written) {
+    await setMode('hide');
+    assert.equal(await result.textContent(),'');
+    await check.click();
+    assert.match(await result.textContent(),/\/ 1 correct/);
+    await page.reload();
+    assert.equal(await result.textContent(),'');
+    await setMode('show');
+    assert.match(await result.textContent(),/\/ 1 correct/);
   }
   const question = page.locator('#listen-2-2');
   const start = Number(await question.getAttribute('data-start'))/1000;
@@ -178,7 +230,7 @@ async function check(browser, name, width) {
   const engine = require('playwright')[process.env.ASTRA_ENGINE || 'chromium'];
   const browser = await engine.launch({executablePath:process.env.ASTRA_BROWSER, args:['--disk-cache-size=1']});
   try {
-    for (const [name,width] of [['papers/N1_07_2026',1200],['papers/N2_12_2017',320],
+    for (const [name,width] of [['papers/N1_12_2025',820],['papers/N1_07_2026',1200],['papers/N2_12_2017',320],
                                ['papers/N3_07_2026',375],['papers/N3_07_2010',375],['listening/N1_12_2016',375]]) {
       await check(browser,name,width);
     }

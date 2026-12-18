@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const fields = all('.listen-choices');
   const checks = all('.listen-check');
   const results = all('.listen-result');
-  let checking = false;
+  let revealed = false;
   let item, line, stopAt = Infinity, pending = null, frame, lastSave = 0;
   const start = node => Number(node.dataset.start ?? node.dataset.cue) / 1000;
   const end = node => Number(node.dataset.stop ?? node.dataset.end) / 1000;
@@ -54,8 +54,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const count = choices.filter(c => c.checked).length;
     find('#listen-count').textContent = count + ' / ' + fields.length + ' answered';
     clear.disabled = count === 0;
-    if (count === 0) checking = false;
     if (!checks.length) return;
+    // The written reader sets this for auto-grade, exam mode and "Grade now".
+    const hidden = document.body.dataset.gradesHidden === 'true';
+    if (!hidden || !count) revealed = false;
+    const checking = !hidden || revealed;
+    const showKey = revealed || document.querySelector('[name="auto-spoil"][value="yes"]')?.checked;
     let correct = 0, graded = 0;
     for (const field of fields) {
       const choice = field.querySelector('input:checked');
@@ -67,17 +71,18 @@ document.addEventListener('DOMContentLoaded', () => {
       field.classList.toggle('listen-wrong', Boolean(marked && !right));
       feedback.hidden = !checking || !choice;
       feedback.textContent = feedback.hidden ? '' : !answer ? 'Ungraded' :
-        right ? 'Correct' : 'Incorrect · Answer ' + answer;
+        right ? 'Correct' : showKey ? 'Incorrect · Answer ' + answer : 'Incorrect · Try again';
       if (marked) graded++;
       if (right) correct++;
     }
     for (const button of checks) {
+      button.hidden = !hidden;
       button.disabled = count === 0;
-      button.setAttribute('aria-pressed', String(checking));
-      button.textContent = checking ? 'Hide listening results' : 'Check listening answers';
+      button.setAttribute('aria-pressed', String(revealed));
+      button.textContent = revealed ? 'Hide listening results' : 'Check listening answers';
     }
     for (const result of results) {
-      result.textContent = checking ? correct + ' / ' + graded + ' correct' +
+      result.textContent = checking && count ? correct + ' / ' + graded + ' correct' +
         (count > graded ? ' · ' + (count - graded) + ' ungraded' : '') : '';
     }
   }
@@ -218,10 +223,12 @@ document.addEventListener('DOMContentLoaded', () => {
       save();
     }
   });
+  new MutationObserver(progress).observe(document.body, {
+    attributeFilter: ['data-grades-hidden', 'data-auto-spoil']
+  });
   for (const button of checks) {
-    button.hidden = false;
     button.addEventListener('click', () => {
-      checking = !checking;
+      revealed = !revealed;
       progress();
     });
   }

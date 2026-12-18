@@ -10,7 +10,7 @@ if you're new here, check out the website.
 
 this repo gives you JLPT written components in HTML, PDF and JSON, plus listening practice in the browser. You can practice in your browser which saves your progress, download efficient and nicely typeset PDF, or give the JSON to your LLM agent to ask anything or do whatever you want.
 
-Select **聴解** beside 読解 on supported N1–N3 papers or choose **Listening** on the level page. Play one question at a time or turn on **Continuous**. Open **Transcript** to replay a line. Use **Check listening answers** to score your attempted questions with verified answers. Any item marked **Ungraded** is excluded from the score. Listening progress is saved separately from written answers. The written timer keeps its usual behavior, so pause it if needed.
+Select **聴解** beside 読解 on supported N1–N3 papers or choose **Listening** on the level page. Play one question at a time or turn on **Continuous**. Open **Transcript** to replay a line. Auto-grade marks listening answers immediately in the same colors as written answers. In exam mode, use **Check listening answers** to review just this section or **Grade now** to reveal grades across the paper. Any item marked **Ungraded** is excluded from the score. Listening progress is saved separately from written answers. The written timer keeps its usual behavior, so pause it if needed.
 
 Audio streams directly from [JLPT Choukai audiobook](https://github.com/astraJLPT/JLPT-Choukai-audiobook) and requires an internet connection. The six sessions without matching written papers appear under **Listening only**. See the [listening review](pdf-render/web-src/listening-review.md) for key corrections and the remaining ungraded question.
 
