@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'pdf-render/tools'))
 from public_paths import html_path,site_pdf
 
-ROOTS = ('assets', 'data', 'levels', 'papers', 'reviews', 'sources')
+ROOTS = ('assets', 'data', 'levels', 'listening', 'papers', 'reviews', 'sources')
 EXCLUDED = {'data/size-report.json', 'build-manifest.json'}
 
 

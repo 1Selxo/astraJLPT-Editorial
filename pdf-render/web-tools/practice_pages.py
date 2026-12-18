@@ -253,7 +253,11 @@ def document_navigation(path,markup,*,workbooks_only=False):
                 if unit not in pending:raise ValueError('Duplicate or misplaced workbook: '+unit)
                 pending.remove(unit)
             elif workbooks_only:return match[0]
-            return launch_links(source_row(unit),installed_principals())
+            links = launch_links(source_row(unit),installed_principals())
+            listening = re.search(r'<!-- listening:start -->.*?<!-- listening:end -->', match[0], re.S)
+            if listening:
+                links = links.replace('</a>', '</a>' + listening[0], 1)
+            return links
         markup=re.sub(r'<div class="paper-launch-links"><a [^>]*href="\.\./papers/([^"/]+)\.html".*?</div>',
                       links,markup,flags=re.S)
         if pending:raise ValueError('Missing workbook cards: '+str(sorted(pending)))
