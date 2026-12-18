@@ -1,0 +1,135 @@
+@font-face {
+  font-family: ListeningSupplement;
+  src: url("listening.woff2?v=0dae5164dc03990b") format("woff2");
+  font-display: swap;
+}
+.section-nav a[href="#listening"] { font-family: Heading, Body, serif }
+#listening {
+  scroll-margin-top: var(--listen-top);
+  --jp: Body, ListeningSupplement, serif;
+  --listen-heading: Heading, var(--jp);
+  --listen-top: 0px;
+  --listen-controls: 88px;
+  --listen-gap: calc(2.2em * var(--block-adjust));
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 24px clamp(16px, 5vw, 52px) 64px;
+  border-top: 1px solid var(--edge-soft);
+  font: 14px/1.5 var(--font-ui, system-ui, sans-serif), Body, ListeningSupplement;
+  overflow-wrap: anywhere;
+}
+#listening :is(h2,h3,h4,p,fieldset,legend) { margin: 0; padding: 0 }
+#listening :is(h3,article) { scroll-margin-top: calc(var(--listen-controls) + var(--listen-top) + 16px) }
+.listen-heading,.listen-transport,.listen-timeline,.listen-end,.listen-nav,.listen-review {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.listen-heading { flex-wrap: wrap; margin-bottom: 10px }
+.listen-heading h2 { font: 1.8rem var(--listen-heading) }
+.listen-heading span,.listen-note,#listen-count,.listen-end { color: var(--muted); font-size: 13px }
+#listen-count,.listen-end a { margin-left: auto }
+#listening a:hover,#listening summary:hover,.listen-nav a[aria-current],.section-nav a[href="#listening"][aria-current] { color: var(--accent) }
+#listening .listen-note + .listen-note { margin-top: 5px }
+.listen-player {
+  position: sticky;
+  top: var(--listen-top);
+  z-index: 10;
+  margin-top: 18px;
+  background: var(--bg);
+  padding: 10px 0 6px;
+  border-block: 1px solid var(--edge-soft);
+  font-size: 13px;
+}
+.listen-transport { flex-wrap: wrap; gap: 5px }
+.listen-transport :is(button, select),#listening .listen-play,#listening .listen-check {
+  color: var(--text);
+  background: var(--raised);
+  border: 1px solid var(--edge-strong);
+  border-radius: 5px;
+  padding: 4px 9px;
+  min-height: 32px;
+  cursor: pointer;
+}
+#listening :is(button,select):hover { border-color: var(--accent) }
+#listen-toggle { font-family: var(--font-ui, system-ui), Body; min-width: 6em; color: var(--accent) }
+#listen-replay { display: grid; place-content: center; min-width: 34px }
+#listen-current { font-family: var(--listen-heading); text-decoration: none; margin-inline: 4px auto }
+.listen-transport label { display: flex; align-items: center; gap: 4px; cursor: pointer; min-height: 32px }
+#listening input { accent-color: var(--accent); margin: 0 }
+.listen-timeline { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px }
+#listen-seek { flex: 1; min-width: 0; cursor: pointer; height: 26px }
+#listen-message { color: var(--accent) }
+.listen-nav { justify-content: space-between; font-family: var(--listen-heading); padding-top: 12px }
+.listen-nav a { padding-block: 6px; text-decoration: none }
+#listening h3 { font: calc(var(--point) * 12.5) var(--listen-heading); margin: 2.3em 0 1.1em }
+.listen-item {
+  font: calc(var(--point) * 11.3)/max(1.5em, calc(var(--point) * 23 * var(--line-adjust))) var(--jp);
+  margin: 0 0 var(--listen-gap);
+}
+#listening h4 { display: flex; align-items: center; gap: 1em; margin-bottom: .5em; font: inherit }
+.listen-item h4 span {
+  border: 1px solid currentColor;
+  min-width: 2.2em;
+  line-height: 1.45;
+  font-family: Label, var(--jp);
+  text-align: center;
+}
+.listen-item[aria-current] h4 span { color: var(--accent) }
+#listening .listen-play { font: 13px var(--font-ui,system-ui), Body; background: transparent }
+.listen-item img { display: block; max-width: 100%; height: auto; margin: 1em auto; background: white }
+#listening .listen-choices { border: none; min-width: 0; margin: .25em 0 .45em 1em }
+.listen-choices label { cursor: pointer; display: block; position: relative }
+.listen-choices input { position: absolute; opacity: 0; width: 1px; height: 1px }
+.listen-choices label span {
+  display: flex;
+  padding: .08em .45em;
+  border: 1px solid transparent;
+  min-height: 34px;
+  align-items: baseline;
+}
+.listen-choices b { font: 1em Choice, var(--jp); flex: none; margin-right: 1em }
+.listen-choices label:hover span { border-color: var(--edge-strong) }
+.listen-choices input:checked + span {
+  color: var(--accent);
+  border-color: currentColor;
+  background: color-mix(in srgb,var(--accent) 9%,transparent);
+}
+.listen-choices input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px }
+.listen-choices.numbers { display: flex; gap: .4em; flex-wrap: wrap }
+.numbers label span { min-width: 2.6em; min-height: 40px; justify-content: center; align-items: center; border-color: var(--edge) }
+.numbers b { margin: 0 }
+#listening summary { cursor: pointer; color: var(--muted); font: 13px/2.4 var(--font-ui,system-ui) }
+#listening details div { padding: .4em 0 .4em .7em; border-left: 2px solid var(--edge) }
+#listening [data-cue] {
+  display: block;
+  width: 100%;
+  font: inherit;
+  background: transparent;
+  text-align: left;
+  padding: .06em .3em;
+  border: 0;
+  border-radius: 0;
+}
+#listening [data-cue]:is(:hover,[aria-current]) { color: var(--accent); background: var(--raised) }
+.listen-review,.listen-end { flex-wrap: wrap; margin-top: 12px }
+.listen-end { border-top: 1px solid var(--edge-soft); padding-top: 18px }
+.listen-result:empty { display: none }
+.listen-result,.listen-feedback { font: 14px/1.6 var(--font-ui,system-ui) }
+.listen-feedback { align-self: center; color: var(--mark,var(--muted)) }
+.listen-right { --mark: var(--correct) }
+.listen-wrong { --mark: var(--wrong) }
+.listen-choices:is(.listen-right,.listen-wrong) input:checked + span {
+  color: var(--mark);
+  background: color-mix(in srgb,var(--mark) 9%,transparent);
+}
+@media (max-width: 480px) {
+  .reader-subbar .section-nav { padding-inline: 6px }
+  .listen-transport { font-size: 12px }
+  #listen-current { flex: 1 0 47%; text-align: right }
+  .listen-transport label { margin-right: auto }
+  #listening .listen-choices { margin-left: 0 }
+  .listen-nav { gap: 4px }
+  .listen-heading { gap: 7px }
+  .listen-heading h2 { font-size: 1.35rem }
+}
